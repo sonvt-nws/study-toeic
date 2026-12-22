@@ -1,0 +1,161 @@
+{
+  "id": "g09",
+  "title": "Pronouns",
+  "title_vi": "Đại từ (nhân xưng, sở hữu, phản thân, bất định)",
+  "level": 1,
+  "summary_vi": "Đại từ là từ thay thế cho danh từ để khỏi lặp lại. Part 5 gần như đề nào cũng có 1–2 câu chọn giữa they/their/them/theirs/themselves – chỉ cần nhìn vị trí chỗ trống (chủ ngữ, tân ngữ, trước danh từ, đứng một mình, hay nhấn mạnh) là chọn đúng trong vài giây.",
+  "sections": [
+    {
+      "heading": "1. Bảng đại từ – học thuộc trước tiên",
+      "content": "**Đại từ** (pronoun) là từ dùng **thay cho danh từ** đã nhắc tới. Ví dụ: *Mr. Kim called. **He** wants to reschedule.* ('He' thay cho 'Mr. Kim').\n\n| Chủ ngữ | Tân ngữ | Tính từ sở hữu | Đại từ sở hữu | Phản thân |\n| I | me | my | mine | myself |\n| you | you | your | yours | yourself / yourselves |\n| he | him | his | his | himself |\n| she | her | her | hers | herself |\n| it | it | its | — | itself |\n| we | us | our | ours | ourselves |\n| they | them | their | theirs | themselves |\n\nGhi nhớ:\n- **Chủ ngữ**: đứng trước động từ, làm chủ hành động.\n- **Tân ngữ**: đứng sau động từ hoặc sau giới từ.\n- **Tính từ sở hữu**: luôn đứng **trước danh từ** (*my car, their office*).\n- **Đại từ sở hữu**: đứng **một mình**, thay cho 'tính từ sở hữu + danh từ' (*mine = my car*).\n- **Phản thân**: chủ ngữ tự làm cho chính mình, hoặc để nhấn mạnh.\n\nLưu ý: *its* (của nó) **không có dấu nháy**; *it's* = it is / it has.",
+      "examples": [
+        { "en": "She sent us the contract, and we signed it.", "vi": "Cô ấy đã gửi chúng tôi hợp đồng, và chúng tôi đã ký nó." },
+        { "en": "The company announced its new strategy.", "vi": "Công ty đã công bố chiến lược mới của mình. ('its' + danh từ)" },
+        { "en": "This laptop is mine, and that one is yours.", "vi": "Chiếc laptop này là của tôi, còn chiếc kia là của bạn." }
+      ]
+    },
+    {
+      "heading": "2. Chủ ngữ, tân ngữ và tính từ sở hữu – chọn theo vị trí",
+      "content": "Cách làm nhanh: **nhìn từ ngay sau chỗ trống**.\n\n- Sau chỗ trống là **động từ** → đại từ **chủ ngữ**: *------- will call you.* → *They*.\n- Chỗ trống đứng **sau động từ hoặc giới từ**, và sau nó **không có danh từ** → đại từ **tân ngữ**: *Please contact -------.* → *us*. / *between you and -------* → *me*.\n- Sau chỗ trống là **danh từ** (hoặc tính từ + danh từ) → **tính từ sở hữu**: *Please submit ------- report.* → *your*.\n\n**Bẫy**: có tính từ chen giữa vẫn là tính từ sở hữu: *------- new office* → *their new office*.\n\nĐại từ phải khớp với danh từ được thay: danh từ số ít chỉ vật/công ty → *it/its*; số nhiều → *they/them/their*.",
+      "examples": [
+        { "en": "Employees should keep their desks tidy.", "vi": "Nhân viên nên giữ bàn làm việc của họ gọn gàng. ('their' + danh từ 'desks')" },
+        { "en": "If you have questions, please e-mail me.", "vi": "Nếu bạn có câu hỏi, vui lòng gửi email cho tôi. (sau động từ → tân ngữ 'me')" },
+        { "en": "The firm moved its headquarters to Osaka.", "vi": "Công ty đã chuyển trụ sở chính đến Osaka. (firm số ít → its)" }
+      ]
+    },
+    {
+      "heading": "3. Đại từ sở hữu (mine, yours, theirs…)",
+      "content": "**Đại từ sở hữu** thay cho cả cụm 'tính từ sở hữu + danh từ', nên **không có danh từ theo sau**.\n\n- *Your proposal is more detailed than **ours**.* (ours = our proposal)\n- *This is not my umbrella. It's **hers**.* (hers = her umbrella)\n\nCấu trúc hay gặp: **a friend of mine / a colleague of hers / a client of theirs** (một người bạn của tôi…).\n\nPhân biệt nhanh:\n| Sau chỗ trống có danh từ | Sau chỗ trống không có danh từ |\n| their office → tính từ sở hữu | The office is theirs. → đại từ sở hữu |",
+      "examples": [
+        { "en": "Our sales figures are higher than theirs.", "vi": "Số liệu doanh thu của chúng tôi cao hơn của họ. (theirs = their sales figures)" },
+        { "en": "Mr. Ross is a former colleague of mine.", "vi": "Ông Ross là một đồng nghiệp cũ của tôi." }
+      ]
+    },
+    {
+      "heading": "4. Đại từ phản thân (myself, themselves…)",
+      "content": "**Đại từ phản thân** (reflexive) có đuôi *-self* (số ít) hoặc *-selves* (số nhiều). Có 3 cách dùng:\n\n- **Chủ ngữ và tân ngữ là cùng một người**: *She introduced **herself** to the clients.* (Cô ấy tự giới thiệu bản thân.)\n- **Nhấn mạnh** 'chính người đó' (có thể bỏ đi mà câu vẫn đủ): *The CEO **himself** answered the call.* / *I will check the figures **myself**.*\n- **By + phản thân** = tự mình, một mình (không ai giúp): *She completed the project **by herself**.*\n\nMẹo Part 5: câu **đã đủ thành phần** (S + V + O) mà còn chỗ trống ở cuối câu hoặc ngay sau chủ ngữ → thường là đại từ phản thân để nhấn mạnh. Hoặc sau *by* + chỗ trống → phản thân.",
+      "examples": [
+        { "en": "The participants introduced themselves at the start of the workshop.", "vi": "Những người tham gia tự giới thiệu bản thân khi bắt đầu buổi hội thảo." },
+        { "en": "Ms. Park designed the company logo herself.", "vi": "Chính bà Park đã tự thiết kế logo công ty." },
+        { "en": "New employees should not try to set up the software by themselves.", "vi": "Nhân viên mới không nên tự mình cài đặt phần mềm." }
+      ]
+    },
+    {
+      "heading": "5. Đại từ bất định và đại từ chỉ định",
+      "content": "**Đại từ bất định** (indefinite pronoun) chỉ người/vật không xác định:\n- *someone/somebody, anyone/anybody, everyone/everybody, no one/nobody* (người)\n- *something, anything, everything, nothing* (vật)\n- → Tất cả đi với **động từ số ít**: *Everyone **has** received the agenda.*\n- *some-* dùng trong câu khẳng định; *any-* trong câu phủ định, nghi vấn, hoặc nghĩa 'bất kỳ': *Anyone **who** is interested may apply.*\n\n**One / ones**: thay cho danh từ đếm được đã nhắc: *I don't like this model. Do you have a cheaper **one**?*\n\n**Another / the other / others / the others**:\n| Từ | Nghĩa | Ví dụ |\n| another | một cái/người khác (bất kỳ) | Would you like another? |\n| the other | cái/người còn lại (trong 2) | One is red; the other is blue. |\n| others | những cái/người khác | Some prefer email; others prefer calls. |\n| the others | những cái/người còn lại | Two arrived; the others are late. |\n\n**Those who** = những người mà: ***Those who** registered early will receive a discount.* (không dùng ~~them who~~ hay ~~they who~~).\n\n**That of / those of** thay cho danh từ để so sánh: *Our price is lower than **that of** our competitor.* (that = the price).",
+      "examples": [
+        { "en": "Everyone in the department is invited to the party.", "vi": "Mọi người trong phòng ban đều được mời đến bữa tiệc." },
+        { "en": "Those who wish to attend should register by Friday.", "vi": "Những ai muốn tham dự nên đăng ký trước thứ Sáu." },
+        { "en": "The new printer is faster than the old one.", "vi": "Máy in mới nhanh hơn máy in cũ. ('one' thay cho 'printer')" },
+        { "en": "The population of Tokyo is larger than that of Osaka.", "vi": "Dân số Tokyo lớn hơn dân số Osaka. ('that' = the population)" }
+      ]
+    },
+    {
+      "heading": "6. Lỗi thường gặp",
+      "content": "- **Dùng đại từ tân ngữ làm chủ ngữ hoặc ngược lại**: ~~Him and I will attend.~~ → *He and I will attend.* / ~~between you and I~~ → *between you and **me***.\n- **Nhầm its và it's**: *The company and **its** employees.*\n- **Dùng đại từ sở hữu trước danh từ**: ~~theirs office~~ → *their office*.\n- **Dùng phản thân không cần thiết**: ~~Please contact myself.~~ → *Please contact **me**.*\n- **Không khớp số ít/số nhiều**: *The company… **its**…* (không phải *their* trong văn phong trang trọng TOEIC).",
+      "examples": [
+        { "en": "The committee will announce its decision next week.", "vi": "Ủy ban sẽ công bố quyết định của mình vào tuần tới. (committee số ít → its)" },
+        { "en": "Ms. Ford and I will lead the training session.", "vi": "Bà Ford và tôi sẽ dẫn dắt buổi đào tạo. (chủ ngữ → I, không dùng 'me')" }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Nhìn từ ngay sau chỗ trống: động từ → chủ ngữ (they); danh từ hoặc adj + danh từ → tính từ sở hữu (their); không có gì/ dấu chấm / giới từ → tân ngữ (them) hoặc đại từ sở hữu (theirs) tùy nghĩa.",
+    "Sau 'by' + chỗ trống → gần như chắc chắn là phản thân (by himself, by themselves).",
+    "Câu đã đủ S + V + O mà chỗ trống ở cuối câu hoặc sau chủ ngữ → phản thân nhấn mạnh (The manager ------- reviewed it → himself).",
+    "Chủ ngữ là công ty/tổ chức số ít → dùng it/its; tìm danh từ mà đại từ thay thế để chọn số ít hay số nhiều.",
+    "'------- who + V' với nghĩa 'những người mà' → chọn 'those' (Those who…, anyone who…)."
+  ],
+  "exercises": [
+    {
+      "q": "Mr. Chen is out of the office today, but ------- will return tomorrow.",
+      "options": ["him", "his", "he", "himself"],
+      "answer": 2,
+      "explain_vi": "Chỗ trống đứng trước động từ 'will return' → cần đại từ chủ ngữ 'he'. 'him' là tân ngữ, không làm chủ ngữ được."
+    },
+    {
+      "q": "Please submit ------- expense reports to the accounting department by Friday.",
+      "options": ["yours", "your", "you", "yourself"],
+      "answer": 1,
+      "explain_vi": "Sau chỗ trống là cụm danh từ 'expense reports' → cần tính từ sở hữu 'your'. 'yours' là đại từ sở hữu, phải đứng một mình, không đứng trước danh từ."
+    },
+    {
+      "q": "If you have any questions about the order, please contact ------- directly.",
+      "options": ["we", "our", "ours", "us"],
+      "answer": 3,
+      "explain_vi": "Chỗ trống đứng sau động từ 'contact' và không có danh từ theo sau → đại từ tân ngữ 'us'. 'we' là chủ ngữ, không đứng sau động từ."
+    },
+    {
+      "q": "The company has improved ------- customer service significantly this year.",
+      "options": ["its", "it's", "it", "their"],
+      "answer": 0,
+      "explain_vi": "Trước cụm danh từ 'customer service' cần tính từ sở hữu; 'The company' số ít → 'its'. 'it's' = 'it is/has' – bẫy chính tả rất phổ biến."
+    },
+    {
+      "q": "Ms. Tanaka prefers to handle important client calls -------.",
+      "options": ["her", "herself", "hers", "she"],
+      "answer": 1,
+      "explain_vi": "Câu đã đủ (S + V + O), chỗ trống ở cuối câu để nhấn mạnh 'tự cô ấy' → phản thân 'herself'. 'hers' (của cô ấy) không hợp nghĩa."
+    },
+    {
+      "q": "Our proposal was accepted, but ------- was rejected because it was too expensive.",
+      "options": ["their", "them", "theirs", "they"],
+      "answer": 2,
+      "explain_vi": "Chỗ trống làm chủ ngữ của 'was rejected' và không có danh từ đi kèm, thay cho 'their proposal' → đại từ sở hữu 'theirs'. 'they' sai vì 'they was rejected' sai hòa hợp và sai nghĩa (họ bị từ chối); 'their' cần danh từ theo sau."
+    },
+    {
+      "q": "The new interns completed the assignment by -------, without any help from their supervisor.",
+      "options": ["themselves", "them", "their", "they"],
+      "answer": 0,
+      "explain_vi": "'by + phản thân' = tự mình → 'by themselves'. 'by them' nghĩa là 'bởi họ' (người khác) – không hợp với chủ ngữ cũng là 'the new interns'."
+    },
+    {
+      "q": "------- who are interested in joining the company softball team should contact Ms. Ruiz.",
+      "options": ["They", "Them", "Whoever", "Those"],
+      "answer": 3,
+      "explain_vi": "Cấu trúc 'Those who + V' = những người mà. 'They who' và 'Them who' không dùng trong tiếng Anh hiện đại; 'Whoever' đã bao hàm 'who' nên không đi kèm 'who' nữa."
+    },
+    {
+      "q": "Everyone in the marketing department ------- been asked to attend the meeting.",
+      "options": ["have", "has", "are", "were"],
+      "answer": 1,
+      "explain_vi": "Đại từ bất định 'Everyone' luôn đi với động từ số ít; sau chỗ trống là 'been' → 'has'. 'have' là bẫy vì 'Everyone' mang nghĩa 'tất cả mọi người'."
+    },
+    {
+      "q": "Before the training session began, the instructor asked the participants to introduce -------.",
+      "options": ["them", "their", "they", "themselves"],
+      "answer": 3,
+      "explain_vi": "Người thực hiện 'introduce' là 'the participants' và người được giới thiệu cũng chính là họ → phản thân 'themselves'. 'them' sẽ chỉ người khác, không phải chính những người tham gia."
+    },
+    {
+      "q": "This model is out of stock, but we can offer you a similar ------- at the same price.",
+      "options": ["it", "another", "one", "ones"],
+      "answer": 2,
+      "explain_vi": "Sau 'a similar' cần danh từ số ít thay cho 'model' → 'one'. 'ones' là số nhiều, không đi với 'a'; 'another' không đứng sau 'a similar'."
+    },
+    {
+      "q": "Although Mr. Silva and ------- work in different branches, we often collaborate on projects.",
+      "options": ["I", "me", "my", "myself"],
+      "answer": 0,
+      "explain_vi": "'Mr. Silva and -------' là chủ ngữ của 'work' → đại từ chủ ngữ 'I'. 'me' là lỗi phổ biến khi chủ ngữ ghép; thử bỏ 'Mr. Silva and' sẽ thấy 'me work' sai."
+    },
+    {
+      "q": "The fees charged by our firm are considerably lower than ------- of other consulting companies.",
+      "options": ["it", "those", "that", "them"],
+      "answer": 1,
+      "explain_vi": "Cần đại từ thay cho 'The fees' (số nhiều) trong phép so sánh, theo sau là 'of' → 'those of'. 'that of' dùng cho danh từ số ít – bẫy vì 'that of' là cấu trúc quen thuộc."
+    },
+    {
+      "q": "Two of the speakers have arrived, but ------- are still stuck in traffic.",
+      "options": ["the others", "another", "the other", "other"],
+      "answer": 0,
+      "explain_vi": "Chỉ 'những người còn lại' (số nhiều, xác định trong nhóm diễn giả) và đứng một mình làm chủ ngữ của 'are' → 'the others'. 'the other' đứng một mình chỉ một người còn lại (số ít), không đi với 'are'; 'another' là số ít."
+    },
+    {
+      "q": "Customers who register online can track the status of ------- orders at any time.",
+      "options": ["theirs", "them", "their", "themselves"],
+      "answer": 2,
+      "explain_vi": "Trước danh từ 'orders' cần tính từ sở hữu, thay cho 'Customers' (số nhiều) → 'their'. 'theirs' là đại từ sở hữu, không đứng trước danh từ; 'them' là tân ngữ."
+    }
+  ]
+}

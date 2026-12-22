@@ -1,0 +1,284 @@
+{
+  "id": "v21",
+  "title": "Technology & IT",
+  "title_vi": "Công nghệ & IT",
+  "level": 2,
+  "words": [
+    {
+      "word": "upgrade",
+      "ipa": "/ˈʌpɡreɪd/",
+      "pos": "n",
+      "meaning_vi": "sự nâng cấp; (v) nâng cấp",
+      "example": "The system upgrade will take place over the weekend.",
+      "example_vi": "Việc nâng cấp hệ thống sẽ diễn ra vào cuối tuần.",
+      "collocations": ["software upgrade", "upgrade to"],
+      "note_vi": "Danh từ nhấn âm 1 /ˈʌp-/, động từ nhấn âm 2 /ʌpˈɡreɪd/."
+    },
+    {
+      "word": "compatible",
+      "ipa": "/kəmˈpætəbəl/",
+      "pos": "adj",
+      "meaning_vi": "tương thích",
+      "example": "The new software is not compatible with older computers.",
+      "example_vi": "Phần mềm mới không tương thích với máy tính đời cũ.",
+      "family": "compatibility (n), incompatible (adj)",
+      "collocations": ["compatible with"]
+    },
+    {
+      "word": "troubleshoot",
+      "ipa": "/ˈtrʌbəlʃuːt/",
+      "pos": "v",
+      "meaning_vi": "khắc phục sự cố, xử lý lỗi",
+      "example": "The IT team is troubleshooting the network problem.",
+      "example_vi": "Đội IT đang khắc phục sự cố mạng.",
+      "family": "troubleshooting (n), troubleshooter (n)",
+      "collocations": ["troubleshooting guide"]
+    },
+    {
+      "word": "database",
+      "ipa": "/ˈdeɪtəbeɪs/",
+      "pos": "n",
+      "meaning_vi": "cơ sở dữ liệu",
+      "example": "Customer information is stored in a secure database.",
+      "example_vi": "Thông tin khách hàng được lưu trong một cơ sở dữ liệu bảo mật.",
+      "collocations": ["customer database", "update the database"]
+    },
+    {
+      "word": "server",
+      "ipa": "/ˈsɜːrvər/",
+      "pos": "n",
+      "meaning_vi": "máy chủ",
+      "example": "The email server will be down for maintenance tonight.",
+      "example_vi": "Máy chủ email sẽ ngừng hoạt động để bảo trì tối nay.",
+      "note_vi": "Ở nhà hàng, 'server' = người phục vụ bàn."
+    },
+    {
+      "word": "bandwidth",
+      "ipa": "/ˈbændwɪdθ/",
+      "pos": "n",
+      "meaning_vi": "băng thông; (nghĩa bóng) khả năng xử lý thêm việc",
+      "example": "Video calls use a lot of bandwidth.",
+      "example_vi": "Cuộc gọi video tiêu tốn nhiều băng thông."
+    },
+    {
+      "word": "encrypt",
+      "ipa": "/ɪnˈkrɪpt/",
+      "pos": "v",
+      "meaning_vi": "mã hóa",
+      "example": "All payment data is encrypted for your security.",
+      "example_vi": "Mọi dữ liệu thanh toán đều được mã hóa để bảo đảm an toàn cho bạn.",
+      "family": "encryption (n), decrypt (v)"
+    },
+    {
+      "word": "backup",
+      "ipa": "/ˈbækʌp/",
+      "pos": "n",
+      "meaning_vi": "bản sao lưu; sự dự phòng",
+      "example": "Make sure you have a backup of all important files.",
+      "example_vi": "Hãy chắc chắn bạn có bản sao lưu của mọi tệp quan trọng.",
+      "family": "back up (phrv)",
+      "collocations": ["backup copy", "backup generator"],
+      "note_vi": "backup (n/adj, viết liền) vs back up (động từ, viết rời)."
+    },
+    {
+      "word": "glitch",
+      "ipa": "/ɡlɪtʃ/",
+      "pos": "n",
+      "meaning_vi": "trục trặc nhỏ, lỗi",
+      "example": "A technical glitch delayed the launch of the website.",
+      "example_vi": "Một trục trặc kỹ thuật đã làm chậm việc ra mắt trang web.",
+      "collocations": ["technical glitch"]
+    },
+    {
+      "word": "outage",
+      "ipa": "/ˈaʊtɪdʒ/",
+      "pos": "n",
+      "meaning_vi": "sự cố mất điện/mất dịch vụ",
+      "example": "The power outage affected the entire building.",
+      "example_vi": "Sự cố mất điện ảnh hưởng đến toàn bộ tòa nhà.",
+      "collocations": ["power outage", "network outage"]
+    },
+    {
+      "word": "interface",
+      "ipa": "/ˈɪntərfeɪs/",
+      "pos": "n",
+      "meaning_vi": "giao diện",
+      "example": "The app has a simple and intuitive interface.",
+      "example_vi": "Ứng dụng có giao diện đơn giản và trực quan.",
+      "collocations": ["user interface"]
+    },
+    {
+      "word": "cutting-edge",
+      "ipa": "/ˌkʌtɪŋ ˈedʒ/",
+      "pos": "adj",
+      "meaning_vi": "tiên tiến nhất, hiện đại",
+      "example": "Our lab is equipped with cutting-edge technology.",
+      "example_vi": "Phòng thí nghiệm của chúng tôi được trang bị công nghệ tiên tiến nhất.",
+      "note_vi": "Đồng nghĩa: state-of-the-art, advanced."
+    },
+    {
+      "word": "obsolete",
+      "ipa": "/ˌɑːbsəˈliːt/",
+      "pos": "adj",
+      "meaning_vi": "lỗi thời",
+      "example": "Many of our computers are now obsolete and need replacing.",
+      "example_vi": "Nhiều máy tính của chúng tôi giờ đã lỗi thời và cần thay mới.",
+      "note_vi": "Đồng nghĩa: outdated."
+    },
+    {
+      "word": "innovative",
+      "ipa": "/ˈɪnəveɪtɪv/",
+      "pos": "adj",
+      "meaning_vi": "đổi mới, sáng tạo",
+      "example": "The company is known for its innovative products.",
+      "example_vi": "Công ty nổi tiếng với các sản phẩm sáng tạo.",
+      "family": "innovate (v), innovation (n), innovator (n)"
+    },
+    {
+      "word": "functionality",
+      "ipa": "/ˌfʌŋkʃəˈnæləti/",
+      "pos": "n",
+      "meaning_vi": "chức năng, tính năng",
+      "example": "The update adds new functionality to the mobile app.",
+      "example_vi": "Bản cập nhật bổ sung tính năng mới cho ứng dụng di động.",
+      "family": "function (n, v), functional (adj)"
+    },
+    {
+      "word": "configure",
+      "ipa": "/kənˈfɪɡjər/",
+      "pos": "v",
+      "meaning_vi": "cấu hình, thiết lập",
+      "example": "A technician will configure your laptop on your first day.",
+      "example_vi": "Một kỹ thuật viên sẽ cài đặt máy tính xách tay cho bạn vào ngày đầu tiên.",
+      "family": "configuration (n)"
+    },
+    {
+      "word": "user-friendly",
+      "ipa": "/ˌjuːzər ˈfrendli/",
+      "pos": "adj",
+      "meaning_vi": "dễ sử dụng",
+      "example": "The new booking system is very user-friendly.",
+      "example_vi": "Hệ thống đặt chỗ mới rất dễ sử dụng."
+    },
+    {
+      "word": "technician",
+      "ipa": "/tekˈnɪʃən/",
+      "pos": "n",
+      "meaning_vi": "kỹ thuật viên",
+      "example": "A technician is coming to repair the copier this afternoon.",
+      "example_vi": "Chiều nay một kỹ thuật viên sẽ đến sửa máy photocopy.",
+      "family": "technical (adj), technically (adv), technique (n)"
+    },
+    {
+      "word": "authentication",
+      "ipa": "/ɔːˌθentɪˈkeɪʃən/",
+      "pos": "n",
+      "meaning_vi": "sự xác thực",
+      "example": "Two-step authentication is required to access your account.",
+      "example_vi": "Cần xác thực hai bước để truy cập tài khoản của bạn.",
+      "family": "authenticate (v), authentic (adj)"
+    },
+    {
+      "word": "firewall",
+      "ipa": "/ˈfaɪərwɔːl/",
+      "pos": "n",
+      "meaning_vi": "tường lửa",
+      "example": "The firewall blocks unauthorized access to our network.",
+      "example_vi": "Tường lửa chặn truy cập trái phép vào mạng của chúng tôi."
+    },
+    {
+      "word": "device",
+      "ipa": "/dɪˈvaɪs/",
+      "pos": "n",
+      "meaning_vi": "thiết bị",
+      "example": "Please turn off all electronic devices during the presentation.",
+      "example_vi": "Vui lòng tắt mọi thiết bị điện tử trong buổi thuyết trình.",
+      "family": "devise (v)",
+      "note_vi": "device (n, /-s/) vs devise (v, /-z/ = nghĩ ra)."
+    },
+    {
+      "word": "peripheral",
+      "ipa": "/pəˈrɪfərəl/",
+      "pos": "n",
+      "meaning_vi": "thiết bị ngoại vi; (adj) thứ yếu",
+      "example": "Printers, scanners, and other peripherals are stored in Room 5.",
+      "example_vi": "Máy in, máy quét và các thiết bị ngoại vi khác được cất ở phòng 5."
+    },
+    {
+      "word": "update",
+      "ipa": "/ʌpˈdeɪt/",
+      "pos": "v",
+      "meaning_vi": "cập nhật; (n) bản cập nhật",
+      "example": "Please update your password every 90 days.",
+      "example_vi": "Vui lòng cập nhật mật khẩu mỗi 90 ngày.",
+      "family": "updated (adj), up-to-date (adj)",
+      "collocations": ["keep sb updated", "software update"]
+    },
+    {
+      "word": "storage",
+      "ipa": "/ˈstɔːrɪdʒ/",
+      "pos": "n",
+      "meaning_vi": "sự lưu trữ; dung lượng lưu trữ",
+      "example": "Each employee has 50 GB of cloud storage.",
+      "example_vi": "Mỗi nhân viên có 50 GB dung lượng lưu trữ đám mây.",
+      "family": "store (v)",
+      "collocations": ["cloud storage", "storage space"]
+    },
+    {
+      "word": "access",
+      "ipa": "/ˈækses/",
+      "pos": "n",
+      "meaning_vi": "quyền truy cập; (v) truy cập",
+      "example": "Only authorized staff have access to the financial records.",
+      "example_vi": "Chỉ nhân viên được ủy quyền mới có quyền truy cập hồ sơ tài chính.",
+      "family": "accessible (adj), accessibility (n)",
+      "collocations": ["have access to", "gain access"],
+      "note_vi": "Danh từ: access TO sth; động từ: access sth (không có 'to')."
+    },
+    {
+      "word": "log in",
+      "ipa": "/ˌlɔːɡ ˈɪn/",
+      "pos": "phrv",
+      "meaning_vi": "đăng nhập",
+      "example": "Log in to the employee portal to view your pay stubs.",
+      "example_vi": "Đăng nhập vào cổng nhân viên để xem phiếu lương.",
+      "family": "login (n)",
+      "note_vi": "Trái nghĩa: log out / log off."
+    },
+    {
+      "word": "restore",
+      "ipa": "/rɪˈstɔːr/",
+      "pos": "v",
+      "meaning_vi": "khôi phục",
+      "example": "Internet service was restored after two hours.",
+      "example_vi": "Dịch vụ Internet đã được khôi phục sau hai giờ.",
+      "family": "restoration (n)"
+    },
+    {
+      "word": "reboot",
+      "ipa": "/ˌriːˈbuːt/",
+      "pos": "v",
+      "meaning_vi": "khởi động lại",
+      "example": "Try rebooting your computer before calling the help desk.",
+      "example_vi": "Hãy thử khởi động lại máy tính trước khi gọi bộ phận hỗ trợ."
+    },
+    {
+      "word": "disrupt",
+      "ipa": "/dɪsˈrʌpt/",
+      "pos": "v",
+      "meaning_vi": "làm gián đoạn",
+      "example": "The maintenance work may disrupt email service briefly.",
+      "example_vi": "Công tác bảo trì có thể làm gián đoạn dịch vụ email trong thời gian ngắn.",
+      "family": "disruption (n), disruptive (adj)"
+    },
+    {
+      "word": "deploy",
+      "ipa": "/dɪˈplɔɪ/",
+      "pos": "v",
+      "meaning_vi": "triển khai",
+      "example": "The new security software will be deployed company-wide next month.",
+      "example_vi": "Phần mềm bảo mật mới sẽ được triển khai trên toàn công ty vào tháng tới.",
+      "family": "deployment (n)"
+    }
+  ]
+}

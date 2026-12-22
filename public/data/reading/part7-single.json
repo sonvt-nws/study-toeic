@@ -1,0 +1,568 @@
+{
+  "part": 7,
+  "title": "Single Passages",
+  "title_vi": "Đọc hiểu – đoạn đơn",
+  "directions_vi": "Đọc từng văn bản (email, thông báo, quảng cáo, bài báo, tin nhắn, biểu mẫu...) và trả lời các câu hỏi bên dưới. Chọn đáp án đúng nhất (A, B, C hoặc D). Mẹo: đọc câu hỏi trước để biết cần tìm thông tin gì; với câu 'NOT true' hãy loại trừ từng đáp án; với câu chèn câu [1]–[4], tìm từ nối/đại từ trong câu cần chèn để xác định vị trí.",
+  "items": [
+    {
+      "id": "r7s-001",
+      "level": 1,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "NOTICE — Brookside Tower Management",
+          "text": "Please be advised that Elevator B in Brookside Tower will be out of service on Thursday, October 12, from 9:00 A.M. to 3:00 P.M. for scheduled maintenance. Elevators A and C will operate as usual.\n\nTenants who expect large deliveries on that day should contact the building management office at 555-0147 to reserve the freight elevator. We apologize for any inconvenience.\n\n— Brookside Tower Management"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the purpose of the notice?",
+          "options": ["To announce a temporary service interruption", "To introduce a new building manager", "To explain a change in delivery fees", "To request feedback from tenants"],
+          "answer": 0,
+          "explain_vi": "Câu đầu: 'Elevator B ... will be out of service on Thursday, October 12, from 9:00 A.M. to 3:00 P.M. for scheduled maintenance' → thông báo tạm ngừng hoạt động thang máy.",
+          "type": "main-idea"
+        },
+        {
+          "q": "Why should some tenants call the management office?",
+          "options": ["To report a broken elevator", "To reserve the freight elevator", "To change their delivery address", "To schedule an inspection"],
+          "answer": 1,
+          "explain_vi": "'Tenants who expect large deliveries on that day should contact the building management office ... to reserve the freight elevator.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Thông báo: Thang máy B của tòa Brookside Tower ngừng hoạt động thứ Năm 12/10 từ 9h đến 15h để bảo trì; thang A và C vẫn hoạt động. Ai có hàng lớn giao hôm đó gọi ban quản lý để đặt thang chở hàng."
+    },
+    {
+      "id": "r7s-002",
+      "level": 1,
+      "doc_type": "text-chain",
+      "passages": [
+        {
+          "title": "Text-message chain",
+          "text": "Kevin Tran (9:42 A.M.): Hi Mina, are you still at the print shop?\nMina Lopez (9:44 A.M.): Yes, I'm picking up the brochures for this afternoon's client meeting now.\nKevin Tran (9:45 A.M.): Great. Could you also get 20 copies of the price list? I forgot to order them.\nMina Lopez (9:47 A.M.): Sure. They said it'll take about 15 minutes.\nKevin Tran (9:48 A.M.): That's fine. The meeting doesn't start until 2:00.\nMina Lopez (9:49 A.M.): No problem. See you back at the office."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Ms. Lopez agree to do?",
+          "options": ["Order new brochures", "Reschedule a meeting", "Get copies of a price list", "Call a client"],
+          "answer": 2,
+          "explain_vi": "Kevin hỏi: 'Could you also get 20 copies of the price list?' – Mina trả lời: 'Sure.'",
+          "type": "detail"
+        },
+        {
+          "q": "At 9:48 A.M., what does Mr. Tran mean when he writes, \"That's fine\"?",
+          "options": ["He is satisfied with the quality of the brochures.", "He does not mind waiting for the copies.", "He agrees to lead the client meeting.", "He will pay for the printing."],
+          "answer": 1,
+          "explain_vi": "Ngay trước đó Mina nói: 'it'll take about 15 minutes'. Kevin đáp 'That's fine. The meeting doesn't start until 2:00' → đợi 15 phút không sao vì cuộc họp còn lâu mới bắt đầu.",
+          "type": "implied-meaning"
+        }
+      ],
+      "translation_vi": "Kevin nhắn Mina (đang ở tiệm in lấy tờ rơi cho cuộc họp chiều) nhờ in thêm 20 bản bảng giá. Mina đồng ý, tiệm cần 15 phút; Kevin bảo không sao vì 2 giờ mới họp."
+    },
+    {
+      "id": "r7s-003",
+      "level": 1,
+      "doc_type": "advertisement",
+      "passages": [
+        {
+          "title": "Sunny Days Fitness Center",
+          "text": "Get in shape this summer at Sunny Days Fitness Center!\n\nNew members who sign up before June 30 will receive:\n- No registration fee (a $50 value)\n- Two free sessions with a personal trainer\n- A free Sunny Days water bottle\n\nOur center features a 25-meter indoor pool, modern exercise machines, and more than 30 group classes each week, including yoga, cycling, and dance. Childcare is available on weekday mornings.\n\nMonthly memberships start at just $39. Visit us at 210 Oak Street or call 555-0193 to book a free tour."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is being advertised?",
+          "options": ["A sports equipment store", "A swimming competition", "A children's summer camp", "A fitness center"],
+          "answer": 3,
+          "explain_vi": "Tiêu đề và câu đầu: 'Get in shape this summer at Sunny Days Fitness Center!' → quảng cáo trung tâm thể hình.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is NOT mentioned as a benefit for new members?",
+          "options": ["A discounted yoga mat", "A waived registration fee", "Free personal training sessions", "A free water bottle"],
+          "answer": 0,
+          "explain_vi": "Danh sách ưu đãi: 'No registration fee', 'Two free sessions with a personal trainer', 'A free Sunny Days water bottle'. Không có thảm yoga giảm giá.",
+          "type": "not-true"
+        },
+        {
+          "q": "According to the advertisement, how can people arrange a tour?",
+          "options": ["By sending an e-mail", "By calling the center", "By filling out an online form", "By visiting on weekends"],
+          "answer": 1,
+          "explain_vi": "Câu cuối: 'call 555-0193 to book a free tour' → gọi điện để đặt lịch tham quan.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Quảng cáo phòng tập Sunny Days: hội viên mới đăng ký trước 30/6 được miễn phí đăng ký, 2 buổi tập với huấn luyện viên và bình nước; có hồ bơi trong nhà, máy tập, hơn 30 lớp nhóm/tuần, giữ trẻ sáng các ngày thường; phí từ 39 đô/tháng, gọi điện để đặt lịch tham quan miễn phí."
+    },
+    {
+      "id": "r7s-004",
+      "level": 1,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: Daniel Kim / From: Sarah Wells, Lakeside Hotel / Date: April 3 / Subject: Your reservation",
+          "text": "Dear Mr. Kim,\n\nThank you for choosing the Lakeside Hotel. This e-mail confirms your reservation for a double room from April 18 to April 21 (three nights). The rate is $120 per night, including breakfast.\n\nCheck-in begins at 3:00 P.M., and check-out is at 11:00 A.M. If you plan to arrive after 10:00 P.M., please let us know in advance so that we can hold your room.\n\nWe also offer a free shuttle from Westport Station every hour. Simply call the front desk when you arrive at the station.\n\nWe look forward to welcoming you.\n\nSarah Wells\nGuest Services"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why was the e-mail sent?",
+          "options": ["To announce a price increase", "To ask for a payment", "To confirm a booking", "To offer a job"],
+          "answer": 2,
+          "explain_vi": "'This e-mail confirms your reservation for a double room from April 18 to April 21' → xác nhận đặt phòng.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is included in the room rate?",
+          "options": ["Parking", "Dinner", "A late check-out", "Breakfast"],
+          "answer": 3,
+          "explain_vi": "'The rate is $120 per night, including breakfast.'",
+          "type": "detail"
+        },
+        {
+          "q": "What should Mr. Kim do if he will arrive late at night?",
+          "options": ["Inform the hotel ahead of time", "Take a taxi from the station", "Pay for an extra night", "Pick up a key at the station"],
+          "answer": 0,
+          "explain_vi": "'If you plan to arrive after 10:00 P.M., please let us know in advance so that we can hold your room.' ('let us know in advance' = 'inform ahead of time').",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Email khách sạn Lakeside xác nhận ông Kim đặt phòng đôi 18–21/4, giá 120 đô/đêm gồm bữa sáng; nhận phòng 15h, trả phòng 11h, đến sau 22h phải báo trước; có xe đưa đón miễn phí từ ga Westport."
+    },
+    {
+      "id": "r7s-005",
+      "level": 2,
+      "doc_type": "invoice",
+      "passages": [
+        {
+          "title": "INVOICE — Greenway Office Furniture",
+          "text": "Greenway Office Furniture\n88 Industrial Road, Fairview\n\nInvoice No.: 20931\nDate: November 14\nBill to: Hartley Design Studio, 15 Bay Street, Fairview\n\nItem | Qty | Unit Price | Total\nErgonomic desk chair (black) | 6 | $145.00 | $870.00\nStanding desk (oak) | 2 | $410.00 | $820.00\nFiling cabinet (3-drawer) | 1 | $195.00 | $195.00\nDelivery and assembly | 1 | $0.00 | $0.00\n\nSubtotal: $1,885.00\nTax (8%): $150.80\nTotal due: $2,035.80\n\nPayment is due within 30 days of the invoice date. Free delivery and assembly apply to orders over $1,500. Please note that the filing cabinet is currently out of stock and will be shipped separately by December 1. Questions? Contact accounts@greenwayfurniture.com."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is suggested about Hartley Design Studio?",
+          "options": ["It has paid the invoice in full.", "It is located outside Fairview.", "It ordered three standing desks.", "It qualified for free delivery and assembly."],
+          "answer": 3,
+          "explain_vi": "'Free delivery and assembly apply to orders over $1,500' và đơn hàng có 'Subtotal: $1,885.00', dòng 'Delivery and assembly ... $0.00' → được miễn phí giao và lắp. Địa chỉ ở Fairview; chỉ đặt 2 bàn đứng; vẫn còn 'Total due'.",
+          "type": "inference"
+        },
+        {
+          "q": "By when must payment be made?",
+          "options": ["By November 14", "By December 1", "By December 14", "By December 31"],
+          "answer": 2,
+          "explain_vi": "'Payment is due within 30 days of the invoice date' và 'Date: November 14' → 14/11 + 30 ngày = 14/12. (1/12 là hạn giao tủ hồ sơ – bẫy.)",
+          "type": "inference"
+        },
+        {
+          "q": "What is indicated about the filing cabinet?",
+          "options": ["It will arrive after the other items.", "It has been discounted.", "It is available only in oak.", "It was removed from the order."],
+          "answer": 0,
+          "explain_vi": "'the filing cabinet is currently out of stock and will be shipped separately by December 1' → giao riêng, sau các món khác.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Hóa đơn của Greenway Office Furniture gửi Hartley Design Studio (14/11): 6 ghế, 2 bàn đứng, 1 tủ hồ sơ; tổng 2.035,80 đô gồm thuế; thanh toán trong 30 ngày; miễn phí giao và lắp cho đơn trên 1.500 đô; tủ hồ sơ hết hàng, giao riêng trước 1/12."
+    },
+    {
+      "id": "r7s-006",
+      "level": 2,
+      "doc_type": "text-chain",
+      "passages": [
+        {
+          "title": "Online Chat — Westfield Marketing Team",
+          "text": "Grace Liu [10:02 A.M.]: Good morning, everyone. The client from Norrby Foods just asked to move our presentation from Friday to Wednesday.\nOmar Haddad [10:04 A.M.]: Wednesday? That's only two days from now. The video isn't finished yet.\nGrace Liu [10:05 A.M.]: I know. How much more time do you need for the video, Omar?\nOmar Haddad [10:07 A.M.]: At least a day for editing. I could finish by Tuesday afternoon if I skip the team training tomorrow.\nRachel Simmons [10:10 A.M.]: I can take notes for you at the training and share them afterward.\nOmar Haddad [10:11 A.M.]: That would help a lot. Thanks, Rachel.\nGrace Liu [10:13 A.M.]: Great. Rachel, could you also update the sales figures in the slides? The client wants to see the third-quarter results.\nRachel Simmons [10:15 A.M.]: Consider it done.\nGrace Liu [10:16 A.M.]: Perfect. I'll let the client know we can make Wednesday work."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What problem does Ms. Liu mention?",
+          "options": ["A video file has been lost.", "A training session was canceled.", "Some sales figures are incorrect.", "A client has changed a schedule."],
+          "answer": 3,
+          "explain_vi": "'The client from Norrby Foods just asked to move our presentation from Friday to Wednesday' → khách hàng đổi lịch thuyết trình.",
+          "type": "detail"
+        },
+        {
+          "q": "What does Mr. Haddad offer to do?",
+          "options": ["Skip a training session", "Present to the client himself", "Call the client", "Update some slides"],
+          "answer": 0,
+          "explain_vi": "'I could finish by Tuesday afternoon if I skip the team training tomorrow.' (Cập nhật slide là việc của Rachel.)",
+          "type": "detail"
+        },
+        {
+          "q": "At 10:15 A.M., what does Ms. Simmons mean when she writes, \"Consider it done\"?",
+          "options": ["She has already finished the presentation.", "She will update the sales figures.", "She thinks the meeting should end.", "She wants the client to decide."],
+          "answer": 1,
+          "explain_vi": "Ngay trước đó Grace hỏi: 'Rachel, could you also update the sales figures in the slides?' – 'Consider it done' = 'Cứ coi như xong rồi', tức cô ấy chắc chắn sẽ làm.",
+          "type": "implied-meaning"
+        },
+        {
+          "q": "When will the presentation most likely take place?",
+          "options": ["On Monday", "On Tuesday", "On Wednesday", "On Friday"],
+          "answer": 2,
+          "explain_vi": "Câu cuối của Grace: 'I'll let the client know we can make Wednesday work.' → buổi thuyết trình chuyển sang thứ Tư (Friday là lịch cũ).",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Nhóm marketing trao đổi: khách hàng Norrby Foods dời buổi thuyết trình từ thứ Sáu sang thứ Tư. Omar cần thêm một ngày dựng video nên sẽ bỏ buổi đào tạo; Rachel ghi chép hộ và cập nhật số liệu bán hàng quý 3; Grace báo khách là kịp thứ Tư."
+    },
+    {
+      "id": "r7s-007",
+      "level": 2,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Riverton Gazette — Local Bookstore Turns a New Page",
+          "text": "RIVERTON (March 8) — For nearly 40 years, Page & Quill Books has been a fixture on Elm Street. [1] Now, the family-owned store is changing with the times.\n\nLast month, owner Teresa Morgan opened a small café inside the shop, serving coffee, tea, and baked goods from a local bakery. [2] \"People want a place to sit, read, and talk,\" said Ms. Morgan. \"The café gives them a reason to stay longer.\"\n\nThe store has also started hosting weekly events, including author readings, children's story hours, and a monthly book club. [3] According to Ms. Morgan, attendance at these events has grown steadily, and sales have increased by 18 percent since January.\n\nMs. Morgan's next project is an online ordering system, which she hopes to launch this summer. [4] \"We'll never stop being a neighborhood bookstore,\" she said, \"but we want to reach readers wherever they are.\""
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the article mainly about?",
+          "options": ["The opening of a new bakery", "Changes at a long-standing bookstore", "A local author's new book", "The history of Elm Street"],
+          "answer": 1,
+          "explain_vi": "'For nearly 40 years, Page & Quill Books has been a fixture on Elm Street... Now, the family-owned store is changing with the times.' Cả bài nói về các thay đổi (quán cà phê, sự kiện, bán hàng online).",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is NOT mentioned as an event held at Page & Quill Books?",
+          "options": ["Author readings", "Story hours for children", "A book club", "Writing workshops"],
+          "answer": 3,
+          "explain_vi": "'weekly events, including author readings, children's story hours, and a monthly book club' → không nhắc đến lớp dạy viết.",
+          "type": "not-true"
+        },
+        {
+          "q": "What is indicated about sales at the store?",
+          "options": ["They have risen since the start of the year.", "They dropped last month.", "Most of them come from the café.", "They are mostly made online."],
+          "answer": 0,
+          "explain_vi": "'sales have increased by 18 percent since January' → doanh số tăng từ đầu năm. Hệ thống đặt hàng online chưa ra mắt ('hopes to launch this summer').",
+          "type": "detail"
+        },
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"The pastries have proven especially popular with customers.\"",
+          "options": ["[1]", "[2]", "[3]", "[4]"],
+          "answer": 1,
+          "explain_vi": "'The pastries' (bánh ngọt) phải đứng sau câu nhắc đến đồ ăn: 'serving coffee, tea, and baked goods from a local bakery' → vị trí [2].",
+          "type": "sentence-insert"
+        }
+      ],
+      "translation_vi": "Bài báo: Hiệu sách gia đình Page & Quill (gần 40 năm trên phố Elm) đổi mới – mở quán cà phê nhỏ bán bánh từ tiệm địa phương, tổ chức sự kiện hằng tuần (đọc sách cùng tác giả, giờ kể chuyện cho trẻ em, câu lạc bộ sách); doanh số tăng 18% từ tháng 1; dự định mở bán hàng online mùa hè này."
+    },
+    {
+      "id": "r7s-008",
+      "level": 2,
+      "doc_type": "web-page",
+      "passages": [
+        {
+          "title": "www.citybikeshare.org/faq — CityBike Share: Frequently Asked Questions",
+          "text": "How do I rent a bike?\nDownload the CityBike app, create an account, and scan the code on any bike at one of our 85 stations. The lock will open automatically.\n\nHow much does it cost?\nA single ride costs $2 for the first 30 minutes and $1 for each additional 15 minutes. Monthly passes are available for $25 and include unlimited rides of up to 45 minutes each.\n\nWhat if a station is full when I return a bike?\nThe app will show the nearest station with open spaces. If you need extra time to reach that station, you will receive 15 free minutes.\n\nAre helmets provided?\nFor hygiene reasons, we do not provide helmets. However, CityBike members receive a 20 percent discount on helmets at Gear Up Cycle Shop on Market Street."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the purpose of the web page?",
+          "options": ["To announce the opening of a new station", "To advertise a cycling competition", "To answer common questions about a service", "To explain how to repair bicycles"],
+          "answer": 2,
+          "explain_vi": "Tiêu đề 'Frequently Asked Questions' và nội dung là các câu hỏi – trả lời về dịch vụ thuê xe đạp.",
+          "type": "main-idea"
+        },
+        {
+          "q": "How much would a single 60-minute ride cost?",
+          "options": ["$4", "$2", "$3", "$25"],
+          "answer": 0,
+          "explain_vi": "'$2 for the first 30 minutes and $1 for each additional 15 minutes' → 60 phút = 2 đô (30 phút đầu) + 2 × 1 đô (hai lần 15 phút) = 4 đô.",
+          "type": "inference"
+        },
+        {
+          "q": "What is suggested about Gear Up Cycle Shop?",
+          "options": ["It rents bicycles to tourists.", "It gives away free helmets.", "It is located inside a CityBike station.", "It has an arrangement with CityBike."],
+          "answer": 3,
+          "explain_vi": "'CityBike members receive a 20 percent discount on helmets at Gear Up Cycle Shop' → hai bên có thỏa thuận hợp tác giảm giá cho hội viên.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Trang hỏi đáp CityBike: thuê xe bằng app ở 85 trạm; giá 2 đô/30 phút đầu, thêm 1 đô mỗi 15 phút, vé tháng 25 đô; trạm đầy thì app chỉ trạm gần nhất và tặng 15 phút; không cung cấp mũ bảo hiểm nhưng hội viên được giảm 20% tại cửa hàng Gear Up."
+    },
+    {
+      "id": "r7s-009",
+      "level": 2,
+      "doc_type": "form",
+      "passages": [
+        {
+          "title": "Customer Feedback Form — Bellamy's Restaurant",
+          "text": "Name: Jonathan Reyes\nDate of visit: Saturday, May 20\nNumber of guests: 6\nOccasion: Birthday dinner\n\nPlease rate the following (1 = poor, 5 = excellent):\nFood quality: 5\nService: 3\nAtmosphere: 4\nValue for money: 4\n\nComments:\nThe food was outstanding, especially the grilled salmon, and the private room was perfect for our group. However, we waited almost 40 minutes for our main courses, and our server seemed to forget about our drink order. I understand Saturday nights are busy, but I hope you will consider adding more staff on weekends. We would still be happy to return.\n\nMay we contact you about your comments? [X] Yes  [ ] No\nE-mail: j.reyes@mailbox.com"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Mr. Reyes visit the restaurant?",
+          "options": ["To meet a client", "To attend a cooking class", "To interview for a job", "To celebrate a birthday"],
+          "answer": 3,
+          "explain_vi": "'Occasion: Birthday dinner' → đến ăn mừng sinh nhật.",
+          "type": "detail"
+        },
+        {
+          "q": "What aspect of the visit did Mr. Reyes rate lowest?",
+          "options": ["Atmosphere", "Food quality", "Value for money", "Service"],
+          "answer": 3,
+          "explain_vi": "Điểm số: 'Food quality: 5, Service: 3, Atmosphere: 4, Value for money: 4' → thấp nhất là Service (3).",
+          "type": "detail"
+        },
+        {
+          "q": "What does Mr. Reyes suggest?",
+          "options": ["Employing more workers on weekends", "Lowering the prices of main courses", "Adding more fish dishes", "Enlarging the private room"],
+          "answer": 0,
+          "explain_vi": "'I hope you will consider adding more staff on weekends' ('adding more staff' = 'employing more workers').",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Phiếu góp ý của ông Reyes về bữa tối sinh nhật 6 người tại nhà hàng Bellamy's: món ăn xuất sắc (cá hồi nướng), phòng riêng phù hợp, nhưng chờ món chính gần 40 phút và phục vụ quên đồ uống; đề nghị tăng nhân viên cuối tuần; đồng ý để nhà hàng liên hệ."
+    },
+    {
+      "id": "r7s-010",
+      "level": 2,
+      "doc_type": "memo",
+      "passages": [
+        {
+          "title": "MEMO — To: All Staff, Dalton Engineering / From: Mark Feldman, IT Manager / Date: June 2 / Subject: New Password Requirements",
+          "text": "To improve the security of our computer systems, the IT department will introduce new password requirements starting June 16. After that date, all passwords must contain at least 12 characters, including at least one number and one symbol. Passwords will also need to be changed every 90 days.\n\nYou will receive an automatic reminder five days before your password expires. If you do not update your password in time, your account will be temporarily locked, and you will need to contact the IT help desk to restore access.\n\nWe realize these changes may take some getting used to. To assist staff, the IT department will hold two short information sessions in Conference Room 3 on June 9 and June 12 at 4:00 P.M. Attendance is optional but recommended."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the main purpose of the memo?",
+          "options": ["To announce the hiring of IT staff", "To report a computer virus", "To describe changes to password rules", "To schedule computer repairs"],
+          "answer": 2,
+          "explain_vi": "Câu đầu: 'the IT department will introduce new password requirements starting June 16' → mô tả quy định mật khẩu mới.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What will happen if an employee does not change a password on time?",
+          "options": ["The employee's account will be blocked for a time.", "The employee will receive a warning letter.", "The employee must attend an information session.", "The password will be changed automatically."],
+          "answer": 0,
+          "explain_vi": "'If you do not update your password in time, your account will be temporarily locked' ('temporarily locked' = 'blocked for a time').",
+          "type": "detail"
+        },
+        {
+          "q": "The word \"restore\" in paragraph 2, line 3, is closest in meaning to",
+          "options": ["donate", "recover", "replace", "report"],
+          "answer": 1,
+          "explain_vi": "'contact the IT help desk to restore access' = liên hệ bộ phận IT để khôi phục quyền truy cập → 'recover' (lấy lại).",
+          "type": "vocabulary"
+        }
+      ],
+      "translation_vi": "Bản ghi nhớ của trưởng phòng IT: từ 16/6 mật khẩu phải có ít nhất 12 ký tự gồm số và ký hiệu, đổi 90 ngày/lần; có nhắc trước 5 ngày, không đổi kịp sẽ bị khóa tạm thời; có 2 buổi hướng dẫn (9/6 và 12/6, 16h, phòng họp 3), không bắt buộc."
+    },
+    {
+      "id": "r7s-011",
+      "level": 2,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: Laura Bennett / From: James Ortiz / Date: February 20 / Subject: Conference speaker invitation",
+          "text": "Dear Ms. Bennett,\n\nI am writing on behalf of the Pacific Retail Association to invite you to speak at our annual conference, which will be held in Vancouver from May 15 to 17. [1] Your recent book on customer loyalty has been widely discussed among our members, and we believe your insights would be extremely valuable.\n\nWe would like you to give a 45-minute keynote speech on the morning of May 16. [2] The association will cover your travel expenses and two nights' accommodation at the Harbourview Hotel, where the conference is taking place. We can also offer a speaker's fee of $2,000.\n\nIf you are interested, please reply by March 10 so that we can include your name in our promotional materials. [3] I would also be happy to arrange a phone call to discuss the details. [4]\n\nKind regards,\nJames Ortiz\nEvent Director, Pacific Retail Association"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why is Ms. Bennett being invited to the conference?",
+          "options": ["She has written a book that members admire.", "She is a member of the association.", "She organized last year's conference.", "She lives in Vancouver."],
+          "answer": 0,
+          "explain_vi": "'Your recent book on customer loyalty has been widely discussed among our members, and we believe your insights would be extremely valuable.'",
+          "type": "detail"
+        },
+        {
+          "q": "What is NOT offered to Ms. Bennett?",
+          "options": ["Payment for her travel", "A fee for speaking", "A booth to sell her book", "Accommodation for two nights"],
+          "answer": 2,
+          "explain_vi": "Thư nêu: 'cover your travel expenses and two nights' accommodation' và 'a speaker's fee of $2,000'. Không đề cập gian hàng bán sách.",
+          "type": "not-true"
+        },
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Following your talk, there will be a 15-minute question-and-answer session.\"",
+          "options": ["[1]", "[2]", "[3]", "[4]"],
+          "answer": 1,
+          "explain_vi": "'your talk' chỉ bài phát biểu vừa được nhắc: 'We would like you to give a 45-minute keynote speech on the morning of May 16.' → câu chèn đứng ngay sau, ở vị trí [2].",
+          "type": "sentence-insert"
+        }
+      ],
+      "translation_vi": "Email mời bà Bennett làm diễn giả chính 45 phút sáng 16/5 tại hội nghị thường niên của Hiệp hội Bán lẻ Thái Bình Dương ở Vancouver (15–17/5), vì cuốn sách về lòng trung thành khách hàng của bà. Hiệp hội trả chi phí đi lại, 2 đêm khách sạn và thù lao 2.000 đô; đề nghị trả lời trước 10/3."
+    },
+    {
+      "id": "r7s-012",
+      "level": 2,
+      "doc_type": "text-chain",
+      "passages": [
+        {
+          "title": "Text-message chain",
+          "text": "Alicia Moreno (2:31 P.M.): Hi Ben. The projector in Meeting Room 4 isn't turning on, and my presentation starts at 3:00.\nBen Carter (2:33 P.M.): Did you check that it's plugged in? The cleaning staff sometimes unplug it.\nAlicia Moreno (2:34 P.M.): Yes, that was the first thing I tried.\nBen Carter (2:35 P.M.): OK. Room 6 is free all afternoon, and its projector was serviced last week.\nAlicia Moreno (2:36 P.M.): Good idea. I'll let my attendees know. Can you take a look at the one in Room 4 later?\nBen Carter (2:37 P.M.): I'll put in a repair request right now."
+        }
+      ],
+      "questions": [
+        {
+          "q": "At 2:34 P.M., what does Ms. Moreno mean when she writes, \"Yes, that was the first thing I tried\"?",
+          "options": ["She has given presentations in Room 4 before.", "She contacted the cleaning staff.", "She already checked the power connection.", "She wants to try a different presentation."],
+          "answer": 2,
+          "explain_vi": "Ben hỏi: 'Did you check that it's plugged in?' – Alicia trả lời đó là điều đầu tiên cô đã thử → cô đã kiểm tra dây cắm điện rồi.",
+          "type": "implied-meaning"
+        },
+        {
+          "q": "What will Ms. Moreno most likely do next?",
+          "options": ["Cancel her presentation", "Inform people that the meeting will be in Room 6", "Fix the projector herself", "Submit a repair request"],
+          "answer": 1,
+          "explain_vi": "Ben gợi ý 'Room 6 is free all afternoon', Alicia đáp 'Good idea. I'll let my attendees know.' → cô sẽ báo người tham dự chuyển sang phòng 6. (Yêu cầu sửa chữa là việc của Ben.)",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Alicia báo máy chiếu phòng họp 4 không bật được, 3 giờ cô thuyết trình; cô đã kiểm tra dây cắm. Ben đề xuất dùng phòng 6 (máy chiếu vừa bảo trì); Alicia sẽ báo người tham dự, Ben gửi yêu cầu sửa máy phòng 4."
+    },
+    {
+      "id": "r7s-013",
+      "level": 3,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Business Today — The Rise of the Four-Day Workweek",
+          "text": "A growing number of companies are experimenting with a four-day workweek, and early results suggest the approach may benefit both employers and employees. Last year, Norland Analytics, a data firm with 450 staff, began a six-month trial in which employees worked four eight-hour days while receiving their full salaries.\n\nThe outcome surprised even the company's leadership. Productivity, measured by completed projects, rose by 12 percent, while the number of sick days taken fell by nearly a third. \"We expected to see output decline slightly,\" admitted chief operating officer Hanna Lindqvist. \"Instead, people became far more disciplined about how they used their time.\" Meetings were shortened, and many routine tasks were automated.\n\nNot every business, however, is well suited to the model. Companies that must provide services seven days a week, such as hospitals and retailers, face greater challenges in implementing a shorter week without hiring additional staff. Critics also point out that some employees in trials have reported working longer hours on their four days, which may offset the benefits over time.\n\nNorland has since made the four-day schedule permanent. Ms. Lindqvist says the policy has also given the company an edge in recruitment: applications for open positions have doubled since the change was announced."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the article mainly about?",
+          "options": ["Ways to automate routine tasks", "The effects of reducing the workweek", "Hiring problems at hospitals", "A company's financial difficulties"],
+          "answer": 1,
+          "explain_vi": "Câu mở đầu: 'A growing number of companies are experimenting with a four-day workweek, and early results suggest...' – cả bài phân tích kết quả, hạn chế của tuần làm 4 ngày.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is indicated about Norland Analytics' trial?",
+          "options": ["It lasted for a full year.", "It included only managers.", "It led to a drop in output.", "Employees continued to receive full pay."],
+          "answer": 3,
+          "explain_vi": "'employees worked four eight-hour days while receiving their full salaries'. Thử nghiệm kéo dài 'six-month' (không phải 1 năm) và năng suất tăng 12%.",
+          "type": "detail"
+        },
+        {
+          "q": "The word \"offset\" in paragraph 3, line 5, is closest in meaning to",
+          "options": ["publish", "launch", "cancel out", "calculate"],
+          "answer": 2,
+          "explain_vi": "'working longer hours on their four days, which may offset the benefits over time' = làm việc nhiều giờ hơn có thể làm mất đi (bù trừ) lợi ích → 'cancel out'.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "What is suggested about Norland Analytics since the policy became permanent?",
+          "options": ["It has become more attractive to job applicants.", "It has opened a hospital division.", "It has reduced its number of employees.", "It has returned to a five-day schedule for some teams."],
+          "answer": 0,
+          "explain_vi": "'the policy has also given the company an edge in recruitment: applications for open positions have doubled' → công ty hấp dẫn người tìm việc hơn.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Bài báo về tuần làm việc 4 ngày: Norland Analytics thử nghiệm 6 tháng (giữ nguyên lương) – năng suất tăng 12%, ngày nghỉ ốm giảm gần 1/3 nhờ họp ngắn hơn, tự động hóa việc lặp lại. Mô hình khó áp dụng cho bệnh viện, bán lẻ, và có lo ngại nhân viên làm nhiều giờ hơn. Norland đã áp dụng lâu dài; số đơn ứng tuyển tăng gấp đôi."
+    },
+    {
+      "id": "r7s-014",
+      "level": 3,
+      "doc_type": "letter",
+      "passages": [
+        {
+          "title": "Marlow Property Management — Letter to Ms. Ingrid Sorensen",
+          "text": "Dear Ms. Sorensen,\n\nWe are writing regarding your lease for Unit 5B at 220 Harrington Avenue, which is set to expire on August 31. [1] We have valued having you as a tenant over the past three years and would be pleased to offer you a renewal.\n\nAs you may be aware, property taxes in the area rose considerably this year. As a result, the monthly rent for a renewed one-year lease will be $1,480, an increase of $60 over your current rate. [2] Alternatively, should you choose a two-year lease, we can hold the increase to $35 per month for the entire term.\n\nWe are also pleased to inform you that the building's laundry room and lobby will be fully renovated this fall. [3] Tenants will not be charged for these improvements.\n\nPlease indicate your decision by signing and returning the enclosed form no later than July 15. [4] If we do not hear from you by that date, we will assume that you intend to vacate the unit at the end of your lease.\n\nSincerely,\nPeter Lang\nLeasing Manager"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why was the letter sent?",
+          "options": ["To request an overdue payment", "To offer to extend a rental agreement", "To announce the sale of a building", "To schedule a repair visit"],
+          "answer": 1,
+          "explain_vi": "'your lease ... is set to expire on August 31... would be pleased to offer you a renewal' → đề nghị gia hạn hợp đồng thuê.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is suggested about a two-year lease?",
+          "options": ["It requires an immediate deposit.", "It is only available to new tenants.", "It would begin on July 15.", "Its monthly rent would be $1,455."],
+          "answer": 3,
+          "explain_vi": "Thuê 1 năm: '$1,480, an increase of $60' → giá hiện tại 1.420 đô. Thuê 2 năm: 'hold the increase to $35 per month' → 1.420 + 35 = 1.455 đô.",
+          "type": "inference"
+        },
+        {
+          "q": "According to the letter, what will happen if Ms. Sorensen does not respond by July 15?",
+          "options": ["Her rent will increase automatically.", "She will receive a two-year lease.", "The company will consider her to be leaving.", "She will be charged for renovations."],
+          "answer": 2,
+          "explain_vi": "'If we do not hear from you by that date, we will assume that you intend to vacate the unit' ('vacate' = dọn đi).",
+          "type": "detail"
+        },
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"We understand this may come as unwelcome news, and we have tried to keep the increase as small as possible.\"",
+          "options": ["[1]", "[2]", "[3]", "[4]"],
+          "answer": 1,
+          "explain_vi": "'this ... unwelcome news' và 'the increase' chỉ việc tăng giá thuê vừa nêu: 'an increase of $60 over your current rate' → vị trí [2], trước phương án thay thế 'Alternatively...'.",
+          "type": "sentence-insert"
+        }
+      ],
+      "translation_vi": "Thư của công ty quản lý bất động sản gửi bà Sorensen: hợp đồng thuê căn 5B hết hạn 31/8, đề nghị gia hạn – thuê 1 năm giá 1.480 đô/tháng (tăng 60 đô do thuế tăng) hoặc thuê 2 năm chỉ tăng 35 đô; phòng giặt và sảnh sẽ được cải tạo miễn phí vào mùa thu; phải ký trả lời trước 15/7, nếu không sẽ coi như bà dọn đi."
+    },
+    {
+      "id": "r7s-015",
+      "level": 3,
+      "doc_type": "review",
+      "passages": [
+        {
+          "title": "www.techcritique.com — Aurora X2 Wireless Headphones, reviewed by Felix Hartmann (4/5 stars)",
+          "text": "After two weeks of daily use, I can say the Aurora X2 is one of the most comfortable pairs of headphones I have tested. The ear cushions are soft without being bulky, and I wore them for an entire transatlantic flight without discomfort.\n\nSound quality is excellent for the price ($179). Bass is rich but never overwhelming, and voices in podcasts come through clearly. The noise-canceling feature, while effective against steady sounds such as engine hum, is less successful at blocking sudden noises like conversations nearby.\n\nMy main complaint concerns the companion app. Pairing the headphones with my phone took several attempts, and the equalizer settings reset each time the app was closed. The manufacturer, Lumen Audio, told me an update addressing these issues is due next month.\n\nBattery life is a genuine highlight. Lumen claims 35 hours, and in my testing the X2 lasted just over 37. For travelers who want comfort and long battery life without paying premium prices, the Aurora X2 is easy to recommend."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What problem does the reviewer mention?",
+          "options": ["The ear cushions are too bulky.", "The price is higher than expected.", "An app does not keep the user's settings.", "The bass overwhelms other sounds."],
+          "answer": 2,
+          "explain_vi": "'the equalizer settings reset each time the app was closed' → ứng dụng không lưu cài đặt. Các đáp án khác trái với bài: 'soft without being bulky', 'excellent for the price', 'rich but never overwhelming'.",
+          "type": "detail"
+        },
+        {
+          "q": "What is indicated about the headphones' battery?",
+          "options": ["It lasted longer than advertised.", "It must be replaced every year.", "It takes 35 hours to charge.", "It weakens when noise canceling is used."],
+          "answer": 0,
+          "explain_vi": "'Lumen claims 35 hours, and in my testing the X2 lasted just over 37' → pin dùng lâu hơn mức nhà sản xuất công bố.",
+          "type": "detail"
+        },
+        {
+          "q": "For whom does the reviewer most recommend the headphones?",
+          "options": ["Professional sound engineers", "Travelers on a moderate budget", "People who work near loud conversations", "Users who change equalizer settings often"],
+          "answer": 1,
+          "explain_vi": "Câu cuối: 'For travelers who want comfort and long battery life without paying premium prices, the Aurora X2 is easy to recommend.' ('without paying premium prices' = ngân sách vừa phải).",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Bài đánh giá tai nghe Aurora X2 (179 đô, 4/5 sao): rất thoải mái, âm thanh tốt so với giá, chống ồn tốt với tiếng đều nhưng kém với tiếng nói chuyện; nhược điểm là ứng dụng khó kết nối và không lưu cài đặt (sắp có bản cập nhật); pin dùng hơn 37 giờ, vượt mức công bố 35 giờ; phù hợp người hay đi xa với ngân sách vừa phải."
+    },
+    {
+      "id": "r7s-016",
+      "level": 1,
+      "doc_type": "schedule",
+      "passages": [
+        {
+          "title": "Lakewood Community Center — Spring Class Schedule",
+          "text": "Class | Day | Time | Instructor | Fee\nBeginner Painting | Monday | 6:00–7:30 P.M. | Ana Ruiz | $60\nIntroduction to Photography | Tuesday | 7:00–8:30 P.M. | Leo Park | $75\nConversational Spanish | Wednesday | 6:30–8:00 P.M. | Ana Ruiz | $55\nHome Cooking Basics | Saturday | 10:00 A.M.–12:00 P.M. | Grace Hill | $80\n\nAll classes run for eight weeks, beginning the week of April 3. Fees include all materials except for Introduction to Photography, for which students must bring their own camera. Register at the front desk or online at www.lakewoodcc.org."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which class is held on a weekend?",
+          "options": ["Beginner Painting", "Introduction to Photography", "Conversational Spanish", "Home Cooking Basics"],
+          "answer": 3,
+          "explain_vi": "Bảng lịch: 'Home Cooking Basics | Saturday' → lớp nấu ăn vào thứ Bảy (cuối tuần).",
+          "type": "detail"
+        },
+        {
+          "q": "What is indicated about Ms. Ruiz?",
+          "options": ["She teaches two different classes.", "She charges the highest fee.", "She requires students to bring cameras.", "She teaches on weekends."],
+          "answer": 0,
+          "explain_vi": "Ana Ruiz xuất hiện ở hai dòng: 'Beginner Painting | Monday' và 'Conversational Spanish | Wednesday' → dạy hai lớp.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Lịch lớp học mùa xuân của trung tâm cộng đồng Lakewood: vẽ (thứ Hai), nhiếp ảnh (thứ Ba, tự mang máy ảnh), tiếng Tây Ban Nha giao tiếp (thứ Tư), nấu ăn (thứ Bảy); mỗi lớp 8 tuần từ tuần 3/4; đăng ký tại quầy hoặc online."
+    }
+  ]
+}

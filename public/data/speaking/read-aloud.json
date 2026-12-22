@@ -1,0 +1,201 @@
+{
+  "id": "read-aloud",
+  "title": "Read a Text Aloud",
+  "title_vi": "Đọc to đoạn văn",
+  "questions": "1-2",
+  "prep_seconds": 45,
+  "response_seconds": 45,
+  "timings": {
+    "prep_seconds": 45,
+    "response_seconds": 45
+  },
+  "scoring_vi": [
+    "Phát âm (Pronunciation): âm cuối, nguyên âm, phụ âm rõ ràng, người nghe hiểu được dễ dàng",
+    "Ngữ điệu và trọng âm (Intonation & Stress): nhấn đúng từ quan trọng, lên giọng/xuống giọng tự nhiên, ngắt nghỉ đúng chỗ theo dấu câu và cụm nghĩa",
+    "Thang điểm mỗi câu 0-3; điểm Q1-2 góp vào tổng điểm Speaking quy đổi 0-200"
+  ],
+  "strategy_vi": [
+    "Dùng 45 giây chuẩn bị để đọc thầm (hoặc đọc nhẩm khẽ) toàn bộ đoạn một lần, đánh dấu chỗ ngắt / và từ khó.",
+    "Tìm trước danh sách 3 thứ (A, B, and C): lên giọng ở A ↗, lên giọng ở B ↗, xuống giọng ở C ↘.",
+    "Tên riêng (Hartfield, Kowalski...) đọc tự tin, nhất quán; đừng dừng lại sửa — giám khảo không trừ điểm nặng nếu đọc hợp lý.",
+    "Đọc chậm hơn tốc độ nói bình thường một chút (~130-150 từ/phút); 45 giây là dư cho 60-70 từ, không cần vội.",
+    "Phát âm rõ âm cuối (-s, -ed, -t, -k) — lỗi phổ biến nhất của người Việt; nối âm phụ âm cuối + nguyên âm đầu (check_in, pick_up).",
+    "Nhấn trọng âm vào từ mang nội dung (danh từ, động từ chính, tính từ, số liệu), đọc lướt từ chức năng (a, the, of, to).",
+    "Câu hỏi Yes/No lên giọng ↗, câu hỏi Wh- xuống giọng ↘, câu kết thúc bằng dấu chấm xuống giọng ↘.",
+    "Nếu đọc sai một từ, chỉ đọc lại từ đó một lần rồi đi tiếp, không đọc lại cả câu."
+  ],
+  "templates": [
+    {
+      "label_vi": "Ngữ điệu liệt kê 3 thứ",
+      "en": "fresh bread ↗ / pastries ↗ / and coffee ↘"
+    },
+    {
+      "label_vi": "Câu hỏi Yes/No (lên giọng)",
+      "en": "Are you looking for a relaxing weekend getaway? ↗"
+    },
+    {
+      "label_vi": "Câu hỏi Wh- (xuống giọng)",
+      "en": "What makes our service different? ↘"
+    },
+    {
+      "label_vi": "Ngắt sau cụm trạng ngữ đầu câu",
+      "en": "Starting next Monday, / the east entrance will be closed."
+    },
+    {
+      "label_vi": "Ngắt trước mệnh đề quan hệ / cụm dài",
+      "en": "our guest today is Dr. Ellen Park, / who has written three books on urban design."
+    }
+  ],
+  "items": [
+    {
+      "id": "s-ra-001",
+      "level": 1,
+      "prompt": "Attention, shoppers. Thank you for visiting Greenway Market. Today only, all fresh fruit, dairy products, and baked goods are twenty percent off. Be sure to stop by our deli counter in aisle seven, where you can sample our new line of sandwiches. Our store will close early this evening at eight o'clock. We appreciate your business and hope you enjoy your shopping.",
+      "sample": "Attention, shoppers. / Thank you for visiting Greenway Market. / Today only, / all fresh fruit ↗, / dairy products ↗, / and baked goods ↘ / are twenty percent off. / Be sure to stop by our deli counter in aisle seven, / where you can sample our new line of sandwiches. / Our store will close early this evening / at eight o'clock. / We appreciate your business / and hope you enjoy your shopping.",
+      "sample_vi": "Thông báo trong siêu thị: giảm giá 20% trái cây, sản phẩm sữa và đồ nướng; quầy deli lối số 7; đóng cửa sớm lúc 8 giờ.",
+      "pronunciation_notes_vi": [
+        "Danh sách 3: fruit ↗ / dairy products ↗ / and baked goods ↘ — ngắt ngắn sau mỗi mục.",
+        "Trọng âm: GREENway MARket, TWENty PERcent, DAIry /ˈdeəri/ (không đọc 'đai-ri').",
+        "deli /ˈdeli/, aisle /aɪl/ — chữ s câm, đọc như 'I'll'.",
+        "Nối âm: stop_by, line_of, close_early, eight_o'clock /eɪt əˈklɒk/.",
+        "Âm cuối: products /ˈprɒdʌkts/ (đọc rõ -cts), goods /ɡʊdz/, sandwiches /ˈsænwɪdʒɪz/.",
+        "appreciate /əˈpriːʃieɪt/ — nhấn âm 2."
+      ]
+    },
+    {
+      "id": "s-ra-002",
+      "level": 2,
+      "prompt": "Good morning, passengers, and welcome aboard Coastal Airways flight 302 to Vancouver. Our flight time today will be approximately two hours and fifteen minutes. Please make sure your seat belt is fastened, your tray table is up, and your carry-on bags are stored under the seat in front of you. Shortly after takeoff, our crew will be serving complimentary drinks and light snacks.",
+      "sample": "Good morning, passengers, / and welcome aboard Coastal Airways flight three-oh-two / to Vancouver. / Our flight time today / will be approximately two hours and fifteen minutes. / Please make sure your seat belt is fastened ↗, / your tray table is up ↗, / and your carry-on bags are stored under the seat in front of you ↘. / Shortly after takeoff, / our crew will be serving complimentary drinks / and light snacks.",
+      "sample_vi": "Thông báo trên máy bay: thời gian bay 2 giờ 15 phút; thắt dây an toàn, gập bàn, cất hành lý; phục vụ đồ uống miễn phí.",
+      "pronunciation_notes_vi": [
+        "Số chuyến bay 302 đọc 'three-oh-two'.",
+        "Danh sách 3 mệnh đề: fastened ↗ / up ↗ / in front of you ↘.",
+        "Vancouver /vænˈkuːvə(r)/ — nhấn âm 2; approximately /əˈprɒksɪmətli/ — nhấn âm 2.",
+        "fastened /ˈfɑːsnd/ — chữ t câm; complimentary /ˌkɒmplɪˈmentri/ — nhấn âm 3.",
+        "Nối âm: welcome_aboard, bags_are, after_takeoff.",
+        "Ngắt sau cụm trạng ngữ đầu câu: 'Shortly after takeoff, /'."
+      ]
+    },
+    {
+      "id": "s-ra-003",
+      "level": 2,
+      "prompt": "You're listening to Business Today on WKRP radio. I'm your host, Daniel Kowalski. On this evening's program, we'll be talking about how small companies can compete with large corporations. My guest is Maria Santos, the founder of Bright Path Consulting. Later in the show, we'll hear from listeners, answer your questions, and share some tips for growing your business online. Stay with us.",
+      "sample": "You're listening to Business Today / on W-K-R-P radio. / I'm your host, / Daniel Kowalski. / On this evening's program, / we'll be talking about / how small companies can compete with large corporations. / My guest is Maria Santos, / the founder of Bright Path Consulting. / Later in the show, / we'll hear from listeners ↗, / answer your questions ↗, / and share some tips for growing your business online ↘. / Stay with us.",
+      "sample_vi": "Giới thiệu chương trình radio kinh doanh: khách mời Maria Santos, nhà sáng lập công ty tư vấn; phần sau nghe ý kiến thính giả.",
+      "pronunciation_notes_vi": [
+        "Tên đài viết tắt đọc từng chữ: W-K-R-P /ˌdʌbljuː keɪ ɑː ˈpiː/.",
+        "Kowalski /kəˈwɒlski/, Santos /ˈsæntəʊs/ — đọc tự tin, không ngập ngừng.",
+        "Danh sách 3 động từ: hear from listeners ↗ / answer your questions ↗ / share some tips ↘.",
+        "corporations /ˌkɔːpəˈreɪʃnz/ nhấn âm 3; consulting /kənˈsʌltɪŋ/ nhấn âm 2.",
+        "Nối âm: host_is → 'I'm your host, /', compete_with, Stay_with_us.",
+        "Kết thúc 'Stay with us.' xuống giọng, thân thiện."
+      ]
+    },
+    {
+      "id": "s-ra-004",
+      "level": 1,
+      "prompt": "Welcome to the Riverside History Museum. Our guided tour will begin in about five minutes at the main entrance. During the tour, you'll see ancient pottery, traditional clothing, and tools used by early farmers in the region. Please do not touch any of the displays, and remember that photography is not allowed in the special exhibition hall. The tour will last approximately one hour.",
+      "sample": "Welcome to the Riverside History Museum. / Our guided tour will begin in about five minutes / at the main entrance. / During the tour, / you'll see ancient pottery ↗, / traditional clothing ↗, / and tools used by early farmers in the region ↘. / Please do not touch any of the displays, / and remember that photography is not allowed / in the special exhibition hall. / The tour will last approximately one hour.",
+      "sample_vi": "Thông tin tour bảo tàng: tour bắt đầu sau 5 phút; xem đồ gốm, trang phục truyền thống, nông cụ; không chạm hiện vật, không chụp ảnh ở phòng triển lãm đặc biệt.",
+      "pronunciation_notes_vi": [
+        "Danh sách 3: pottery ↗ / clothing ↗ / tools ... region ↘.",
+        "ancient /ˈeɪnʃənt/ (không đọc 'en-xi-ần'), pottery /ˈpɒtəri/, clothing /ˈkləʊðɪŋ/.",
+        "photography /fəˈtɒɡrəfi/ — nhấn âm 2 (khác PHOto). exhibition /ˌeksɪˈbɪʃn/ — h câm.",
+        "Nối âm: guided_tour, about_five, touch_any_of.",
+        "Nhấn mạnh 'not' trong 'do NOT touch' và 'is NOT allowed' để thể hiện lệnh cấm.",
+        "region /ˈriːdʒən/; hour /ˈaʊə(r)/ — h câm."
+      ]
+    },
+    {
+      "id": "s-ra-005",
+      "level": 2,
+      "prompt": "Are you planning a party, a business lunch, or a family celebration? Let Bella Vista Catering take care of everything. For over fifteen years, we've provided delicious meals, friendly staff, and beautiful table settings for events of all sizes. Visit our website today to view our menus and request a free price estimate. Bella Vista Catering: great food, made simple.",
+      "sample": "Are you planning a party ↗, / a business lunch ↗, / or a family celebration ↘? / Let Bella Vista Catering / take care of everything. / For over fifteen years, / we've provided delicious meals ↗, / friendly staff ↗, / and beautiful table settings ↘ / for events of all sizes. / Visit our website today / to view our menus / and request a free price estimate. / Bella Vista Catering: / great food, / made simple.",
+      "sample_vi": "Quảng cáo dịch vụ tiệc: hơn 15 năm kinh nghiệm; xem thực đơn và yêu cầu báo giá miễn phí trên website.",
+      "pronunciation_notes_vi": [
+        "Câu hỏi lựa chọn có 'or': party ↗ / lunch ↗ / celebration ↘ (xuống giọng ở cuối vì là lựa chọn liệt kê).",
+        "Danh sách 3 thứ hai: meals ↗ / staff ↗ / settings ↘.",
+        "catering /ˈkeɪtərɪŋ/, delicious /dɪˈlɪʃəs/, estimate (n) /ˈestɪmət/ — danh từ đọc -mət, không phải -meɪt.",
+        "Âm cuối: meals /miːlz/, sizes /ˈsaɪzɪz/, menus /ˈmenjuːz/.",
+        "Nối âm: take_care_of_everything, events_of_all.",
+        "Slogan cuối đọc chậm, nhấn GREAT FOOD / made SIMPLE, giọng nhiệt tình như quảng cáo."
+      ]
+    },
+    {
+      "id": "s-ra-006",
+      "level": 2,
+      "prompt": "This is a message for all employees at the Hartfield office. Starting next Monday, the east parking area will be closed for repaving. During this time, staff members should park in the north lot, the visitor garage, or the public lot on Elm Street. The work is expected to be completed by Friday, June twelfth. We apologize for any inconvenience and thank you for your patience.",
+      "sample": "This is a message for all employees / at the Hartfield office. / Starting next Monday, / the east parking area will be closed / for repaving. / During this time, / staff members should park in the north lot ↗, / the visitor garage ↗, / or the public lot on Elm Street ↘. / The work is expected to be completed / by Friday, / June twelfth. / We apologize for any inconvenience / and thank you for your patience.",
+      "sample_vi": "Thông báo nội bộ: bãi đỗ xe phía đông đóng cửa để trải nhựa lại; nhân viên đỗ ở bãi phía bắc, garage khách hoặc bãi công cộng phố Elm.",
+      "pronunciation_notes_vi": [
+        "employees /ɪmˈplɔɪiːz/ — nhấn âm 3 hoặc 2 đều chấp nhận; Hartfield /ˈhɑːtfiːld/.",
+        "Danh sách 3 với 'or': north lot ↗ / visitor garage ↗ / public lot on Elm Street ↘.",
+        "repaving /riːˈpeɪvɪŋ/, garage /ˈɡærɑːʒ/ (Anh) hoặc /ɡəˈrɑːʒ/ (Mỹ).",
+        "twelfth /twelfθ/ — cụm phụ âm khó, đọc rõ -lfθ.",
+        "inconvenience /ˌɪnkənˈviːniəns/ nhấn âm 3; patience /ˈpeɪʃns/.",
+        "Nối âm: east_area → 'the east parking area', apologize_for_any, expected_to."
+      ]
+    },
+    {
+      "id": "s-ra-007",
+      "level": 3,
+      "prompt": "Good evening, and welcome to the annual Lakeside Technology Awards. Tonight, we celebrate the creativity, dedication, and hard work of engineers from across the country. Our keynote speaker, Dr. Priya Raman, has spent nearly two decades developing affordable solar energy systems for rural communities. After her presentation, we'll announce this year's winners in the categories of design, innovation, and sustainability.",
+      "sample": "Good evening, / and welcome to the annual Lakeside Technology Awards. / Tonight, / we celebrate the creativity ↗, / dedication ↗, / and hard work ↘ / of engineers from across the country. / Our keynote speaker, / Dr. Priya Raman, / has spent nearly two decades / developing affordable solar energy systems / for rural communities. / After her presentation, / we'll announce this year's winners / in the categories of design ↗, / innovation ↗, / and sustainability ↘.",
+      "sample_vi": "Mở đầu lễ trao giải công nghệ: diễn giả chính Dr. Priya Raman phát triển hệ thống năng lượng mặt trời giá rẻ; công bố giải thiết kế, đổi mới, bền vững.",
+      "pronunciation_notes_vi": [
+        "Hai danh sách 3: creativity ↗ / dedication ↗ / hard work ↘ và design ↗ / innovation ↗ / sustainability ↘.",
+        "Từ nhiều âm tiết: technology /tekˈnɒlədʒi/, creativity /ˌkriːeɪˈtɪvəti/, sustainability /səˌsteɪnəˈbɪləti/ (nhấn 'BIL').",
+        "Priya Raman /ˈpriːjə ˈrɑːmən/; decades /ˈdekeɪdz/; rural /ˈrʊərəl/ — âm r khó, đọc chậm.",
+        "affordable /əˈfɔːdəbl/, keynote /ˈkiːnəʊt/, categories /ˈkætəɡəriz/.",
+        "Ngắt quanh cụm đồng vị: 'Our keynote speaker, / Dr. Priya Raman, / has spent...'.",
+        "Nối âm: welcome_to_the_annual, hard_work_of, solar_energy."
+      ]
+    },
+    {
+      "id": "s-ra-008",
+      "level": 1,
+      "prompt": "Thank you for calling Peterson Dental Clinic. Our office is currently closed. Our regular hours are Monday through Friday, from eight thirty a.m. to five p.m. If you would like to make, change, or cancel an appointment, please press one. For directions to our clinic, press two. If this is a dental emergency, please hang up and call our after-hours number at 555-0142.",
+      "sample": "Thank you for calling Peterson Dental Clinic. / Our office is currently closed. / Our regular hours are Monday through Friday, / from eight thirty a.m. / to five p.m. / If you would like to make ↗, / change ↗, / or cancel an appointment ↘, / please press one. / For directions to our clinic, / press two. / If this is a dental emergency, / please hang up / and call our after-hours number / at five-five-five, / oh-one-four-two.",
+      "sample_vi": "Tin nhắn tự động của phòng khám nha khoa: giờ làm việc; bấm 1 để đặt/đổi/hủy hẹn, bấm 2 để xem đường đi; khẩn cấp gọi số ngoài giờ.",
+      "pronunciation_notes_vi": [
+        "Danh sách 3 động từ: make ↗ / change ↗ / or cancel an appointment ↘.",
+        "Số điện thoại đọc từng số, ngắt nhóm: five-five-five / oh-one-four-two.",
+        "a.m. /ˌeɪ ˈem/, p.m. /ˌpiː ˈem/; through /θruː/ (âm θ đặt lưỡi giữa răng).",
+        "dental /ˈdentl/, clinic /ˈklɪnɪk/, emergency /ɪˈmɜːdʒənsi/ nhấn âm 2.",
+        "Nối âm: cancel_an_appointment, hang_up, office_is.",
+        "Âm cuối: hours /ˈaʊəz/, directions /dəˈrekʃnz/."
+      ]
+    },
+    {
+      "id": "s-ra-009",
+      "level": 3,
+      "prompt": "In local news, the city of Westbrook has approved a plan to renovate Central Library. The project, which will cost an estimated four million dollars, includes a larger children's section, a modern computer lab, and an outdoor reading garden. Construction is scheduled to begin in early September. While the main building is closed, residents can borrow books from temporary locations at City Hall and Oakridge Community Center.",
+      "sample": "In local news, / the city of Westbrook / has approved a plan to renovate Central Library. / The project, / which will cost an estimated four million dollars, / includes a larger children's section ↗, / a modern computer lab ↗, / and an outdoor reading garden ↘. / Construction is scheduled to begin / in early September. / While the main building is closed, / residents can borrow books from temporary locations / at City Hall / and Oakridge Community Center.",
+      "sample_vi": "Tin địa phương: thành phố Westbrook duyệt kế hoạch cải tạo thư viện trung tâm 4 triệu đô; khu thiếu nhi, phòng máy tính, vườn đọc sách ngoài trời; mượn sách tạm ở Tòa thị chính và trung tâm cộng đồng Oakridge.",
+      "pronunciation_notes_vi": [
+        "Mệnh đề quan hệ chen giữa: 'The project, / which will cost ... dollars, / includes...' — ngắt hai bên, hạ giọng nhẹ ở phần chen.",
+        "Danh sách 3: children's section ↗ / computer lab ↗ / reading garden ↘.",
+        "renovate /ˈrenəveɪt/, library /ˈlaɪbrəri/, estimated (adj) /ˈestɪmeɪtɪd/.",
+        "scheduled /ˈʃedjuːld/ (Anh) hoặc /ˈskedʒuːld/ (Mỹ) — chọn một cách và giữ nguyên.",
+        "temporary /ˈtemprəri/, residents /ˈrezɪdənts/ — đọc rõ -nts.",
+        "Nối âm: approved_a_plan, outdoor_reading, books_from."
+      ]
+    },
+    {
+      "id": "s-ra-010",
+      "level": 2,
+      "prompt": "Welcome aboard the Harbor Lights evening cruise. Over the next ninety minutes, we'll sail past the historic lighthouse, the old fishing village, and the famous Bayview Bridge. Refreshments are available on the lower deck, and restrooms are located at the back of the boat. For your safety, please remain seated while we are leaving the dock. Now sit back, relax, and enjoy the view.",
+      "sample": "Welcome aboard the Harbor Lights evening cruise. / Over the next ninety minutes, / we'll sail past the historic lighthouse ↗, / the old fishing village ↗, / and the famous Bayview Bridge ↘. / Refreshments are available on the lower deck, / and restrooms are located at the back of the boat. / For your safety, / please remain seated / while we are leaving the dock. / Now sit back ↗, / relax ↗, / and enjoy the view ↘.",
+      "sample_vi": "Thông báo trên du thuyền buổi tối: đi qua ngọn hải đăng, làng chài cổ, cầu Bayview; đồ ăn nhẹ ở tầng dưới; ngồi yên khi tàu rời bến.",
+      "pronunciation_notes_vi": [
+        "Hai danh sách 3: lighthouse ↗ / village ↗ / Bridge ↘ và sit back ↗ / relax ↗ / enjoy the view ↘.",
+        "cruise /kruːz/, historic /hɪˈstɒrɪk/, lighthouse /ˈlaɪthaʊs/, village /ˈvɪlɪdʒ/.",
+        "ninety /ˈnaɪnti/ — phân biệt với nineteen; refreshments /rɪˈfreʃmənts/.",
+        "Nối âm: Welcome_aboard, sail_past, back_of_the boat, sit_back.",
+        "Âm cuối: restrooms /ˈrestruːmz/, located /ləʊˈkeɪtɪd/ (-ed đọc /ɪd/), seated /ˈsiːtɪd/.",
+        "Câu cuối đọc chậm, giọng thư giãn, xuống giọng ở 'view'."
+      ]
+    }
+  ]
+}

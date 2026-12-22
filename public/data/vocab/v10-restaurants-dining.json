@@ -1,0 +1,317 @@
+{
+  "id": "v10",
+  "title": "Restaurants & Dining",
+  "title_vi": "Nhà hàng & ăn uống",
+  "level": 1,
+  "words": [
+    {
+      "word": "appetizer",
+      "ipa": "/ˈæpɪtaɪzər/",
+      "pos": "n",
+      "meaning_vi": "món khai vị",
+      "example": "We ordered soup and salad as appetizers.",
+      "example_vi": "Chúng tôi gọi súp và salad làm món khai vị.",
+      "family": "appetite (n)",
+      "collocations": ["order an appetizer"],
+      "note_vi": "appetite = sự thèm ăn (khác appetizer). Anh-Anh: starter."
+    },
+    {
+      "word": "entrée",
+      "ipa": "/ˈɑːntreɪ/",
+      "pos": "n",
+      "meaning_vi": "món chính",
+      "example": "All entrées are served with rice or potatoes.",
+      "example_vi": "Tất cả món chính được phục vụ kèm cơm hoặc khoai tây.",
+      "collocations": ["main entrée"],
+      "note_vi": "Ở Mỹ entrée = món chính (main course). Cũng viết entree."
+    },
+    {
+      "word": "beverage",
+      "ipa": "/ˈbevərɪdʒ/",
+      "pos": "n",
+      "meaning_vi": "đồ uống",
+      "example": "Hot and cold beverages are served in the lobby.",
+      "example_vi": "Đồ uống nóng và lạnh được phục vụ ở sảnh.",
+      "collocations": ["food and beverages", "beverage menu"],
+      "note_vi": "Từ trang trọng của drink, rất hay gặp trong thông báo, thực đơn."
+    },
+    {
+      "word": "cuisine",
+      "ipa": "/kwɪˈziːn/",
+      "pos": "n",
+      "meaning_vi": "ẩm thực",
+      "example": "The restaurant specializes in Italian cuisine.",
+      "example_vi": "Nhà hàng chuyên về ẩm thực Ý.",
+      "collocations": ["local cuisine", "Thai cuisine"]
+    },
+    {
+      "word": "chef",
+      "ipa": "/ʃef/",
+      "pos": "n",
+      "meaning_vi": "đầu bếp",
+      "example": "The head chef created a new seasonal menu.",
+      "example_vi": "Bếp trưởng đã tạo ra thực đơn theo mùa mới.",
+      "collocations": ["head chef", "pastry chef"],
+      "note_vi": "Đọc /ʃef/ (âm 'sh'), không phải 'chép'."
+    },
+    {
+      "word": "cater",
+      "ipa": "/ˈkeɪtər/",
+      "pos": "v",
+      "meaning_vi": "cung cấp đồ ăn (cho sự kiện); phục vụ nhu cầu",
+      "example": "Bellini's will cater the company's holiday party.",
+      "example_vi": "Nhà hàng Bellini's sẽ cung cấp đồ ăn cho tiệc lễ của công ty.",
+      "family": "catering (n), caterer (n)",
+      "collocations": ["catering service", "cater to"],
+      "note_vi": "cater TO sb = đáp ứng nhu cầu ai (cater to business travelers)."
+    },
+    {
+      "word": "dessert",
+      "ipa": "/dɪˈzɜːrt/",
+      "pos": "n",
+      "meaning_vi": "món tráng miệng",
+      "example": "Would you like to see the dessert menu?",
+      "example_vi": "Bạn có muốn xem thực đơn tráng miệng không?",
+      "collocations": ["dessert menu"],
+      "note_vi": "dessert (2 s, trọng âm sau) ≠ desert /ˈdezərt/ (sa mạc)."
+    },
+    {
+      "word": "ingredient",
+      "ipa": "/ɪnˈɡriːdiənt/",
+      "pos": "n",
+      "meaning_vi": "nguyên liệu, thành phần",
+      "example": "We use only fresh, local ingredients.",
+      "example_vi": "Chúng tôi chỉ dùng nguyên liệu tươi tại địa phương.",
+      "collocations": ["fresh ingredients", "key ingredient"]
+    },
+    {
+      "word": "recipe",
+      "ipa": "/ˈresəpi/",
+      "pos": "n",
+      "meaning_vi": "công thức nấu ăn",
+      "example": "This soup is made from a family recipe.",
+      "example_vi": "Món súp này được làm từ công thức gia truyền.",
+      "collocations": ["recipe for"],
+      "note_vi": "Đọc /ˈresəpi/ (3 âm tiết). Đừng nhầm với receipt (hóa đơn)."
+    },
+    {
+      "word": "dine",
+      "ipa": "/daɪn/",
+      "pos": "v",
+      "meaning_vi": "dùng bữa",
+      "example": "Guests can dine on the outdoor patio.",
+      "example_vi": "Khách có thể dùng bữa ở hiên ngoài trời.",
+      "family": "dining (n), diner (n)",
+      "collocations": ["dine out", "dining area"],
+      "note_vi": "'dining room/area' = phòng/khu vực ăn uống."
+    },
+    {
+      "word": "diner",
+      "ipa": "/ˈdaɪnər/",
+      "pos": "n",
+      "meaning_vi": "thực khách; quán ăn bình dân",
+      "example": "The restaurant can seat up to 80 diners.",
+      "example_vi": "Nhà hàng có thể phục vụ tới 80 thực khách.",
+      "family": "dine (v)",
+      "collocations": ["local diner"],
+      "note_vi": "Đừng nhầm với dinner (bữa tối)."
+    },
+    {
+      "word": "patron",
+      "ipa": "/ˈpeɪtrən/",
+      "pos": "n",
+      "meaning_vi": "khách quen, khách hàng",
+      "example": "Patrons are asked not to smoke in the dining area.",
+      "example_vi": "Khách hàng được yêu cầu không hút thuốc trong khu vực ăn uống.",
+      "family": "patronage (n), patronize (v)",
+      "collocations": ["restaurant patrons", "library patrons"],
+      "note_vi": "Từ trang trọng cho customer (nhà hàng, thư viện, rạp hát)."
+    },
+    {
+      "word": "specialty",
+      "ipa": "/ˈspeʃəlti/",
+      "pos": "n",
+      "meaning_vi": "món đặc biệt, đặc sản",
+      "example": "Grilled salmon is the chef's specialty.",
+      "example_vi": "Cá hồi nướng là món đặc biệt của bếp trưởng.",
+      "family": "special (adj), specialize (v)",
+      "collocations": ["house specialty", "specialize in"],
+      "note_vi": "specialize IN sth."
+    },
+    {
+      "word": "vegetarian",
+      "ipa": "/ˌvedʒəˈteriən/",
+      "pos": "adj",
+      "meaning_vi": "chay",
+      "example": "Do you have any vegetarian options?",
+      "example_vi": "Bạn có món chay nào không?",
+      "family": "vegetarian (n), vegetable (n)",
+      "collocations": ["vegetarian dish", "vegetarian option"]
+    },
+    {
+      "word": "order",
+      "ipa": "/ˈɔːrdər/",
+      "pos": "v",
+      "meaning_vi": "gọi món, đặt hàng",
+      "example": "Are you ready to order?",
+      "example_vi": "Quý khách đã sẵn sàng gọi món chưa?",
+      "family": "order (n)",
+      "collocations": ["take an order", "place an order", "out of order"],
+      "note_vi": "'out of order' = bị hỏng; 'in order to' = để. 'take sb's order' = ghi món."
+    },
+    {
+      "word": "check",
+      "ipa": "/tʃek/",
+      "pos": "n",
+      "meaning_vi": "hóa đơn (nhà hàng)",
+      "example": "Could we have the check, please?",
+      "example_vi": "Cho chúng tôi xin hóa đơn được không?",
+      "collocations": ["split the check", "pick up the check"],
+      "note_vi": "Anh-Mỹ: check; Anh-Anh: bill. 'pick up the check' = trả tiền (bao)."
+    },
+    {
+      "word": "tip",
+      "ipa": "/tɪp/",
+      "pos": "n",
+      "meaning_vi": "tiền boa; mẹo",
+      "example": "A 15 percent tip is customary in this country.",
+      "example_vi": "Tiền boa 15 phần trăm là thông lệ ở nước này.",
+      "family": "tip (v)",
+      "collocations": ["leave a tip", "useful tips"]
+    },
+    {
+      "word": "gratuity",
+      "ipa": "/ɡrəˈtuːəti/",
+      "pos": "n",
+      "meaning_vi": "tiền boa (trang trọng)",
+      "example": "An 18 percent gratuity is added for groups of six or more.",
+      "example_vi": "Tiền boa 18 phần trăm được tính thêm cho nhóm từ sáu người.",
+      "collocations": ["gratuity included"],
+      "note_vi": "Paraphrase của tip trong Part 7."
+    },
+    {
+      "word": "party",
+      "ipa": "/ˈpɑːrti/",
+      "pos": "n",
+      "meaning_vi": "nhóm khách; bên (trong hợp đồng); bữa tiệc",
+      "example": "We have a table for a party of four at 7 p.m.",
+      "example_vi": "Chúng tôi có bàn cho nhóm bốn người lúc 7 giờ tối.",
+      "collocations": ["a party of four", "both parties"],
+      "note_vi": "Nhà hàng: 'a party of 6' = nhóm 6 người. Hợp đồng: 'both parties' = cả hai bên."
+    },
+    {
+      "word": "seat",
+      "ipa": "/siːt/",
+      "pos": "v",
+      "meaning_vi": "xếp chỗ ngồi; có sức chứa",
+      "example": "The hostess will seat you in a few minutes.",
+      "example_vi": "Nhân viên đón khách sẽ xếp chỗ cho bạn trong vài phút.",
+      "family": "seat (n), seating (n)",
+      "collocations": ["be seated", "seating capacity"],
+      "note_vi": "'Please be seated' = mời ngồi. seat là ngoại động từ: seat sb (không nói 'seat down')."
+    },
+    {
+      "word": "booth",
+      "ipa": "/buːθ/",
+      "pos": "n",
+      "meaning_vi": "ghế dài có vách (nhà hàng); gian hàng (hội chợ)",
+      "example": "Could we have a booth by the window?",
+      "example_vi": "Cho chúng tôi một bàn ghế dài cạnh cửa sổ được không?",
+      "collocations": ["window booth", "trade show booth"],
+      "note_vi": "Ở hội chợ thương mại, booth = gian hàng trưng bày."
+    },
+    {
+      "word": "buffet",
+      "ipa": "/bəˈfeɪ/",
+      "pos": "n",
+      "meaning_vi": "tiệc tự chọn",
+      "example": "A breakfast buffet is served from 6 to 10 a.m.",
+      "example_vi": "Bữa sáng tự chọn phục vụ từ 6 đến 10 giờ sáng.",
+      "collocations": ["breakfast buffet", "all-you-can-eat buffet"],
+      "note_vi": "Đọc /bəˈfeɪ/, t câm."
+    },
+    {
+      "word": "takeout",
+      "ipa": "/ˈteɪkaʊt/",
+      "pos": "n",
+      "meaning_vi": "đồ ăn mang đi",
+      "example": "We ordered takeout for the late meeting.",
+      "example_vi": "Chúng tôi gọi đồ ăn mang đi cho buổi họp muộn.",
+      "family": "take out (phrv)",
+      "collocations": ["takeout order", "for here or to go"],
+      "note_vi": "Anh-Anh: takeaway."
+    },
+    {
+      "word": "flavor",
+      "ipa": "/ˈfleɪvər/",
+      "pos": "n",
+      "meaning_vi": "hương vị",
+      "example": "The new snack comes in three flavors.",
+      "example_vi": "Món ăn vặt mới có ba hương vị.",
+      "family": "flavorful (adj)",
+      "collocations": ["rich flavor", "artificial flavors"]
+    },
+    {
+      "word": "refreshments",
+      "ipa": "/rɪˈfreʃmənts/",
+      "pos": "n",
+      "meaning_vi": "đồ ăn nhẹ và nước uống",
+      "example": "Light refreshments will be served after the lecture.",
+      "example_vi": "Đồ ăn nhẹ và nước uống sẽ được phục vụ sau bài giảng.",
+      "family": "refresh (v), refreshing (adj)",
+      "collocations": ["light refreshments"],
+      "note_vi": "Luôn dùng số nhiều với nghĩa này; rất hay gặp trong thông báo sự kiện."
+    },
+    {
+      "word": "culinary",
+      "ipa": "/ˈkʌlɪneri/",
+      "pos": "adj",
+      "meaning_vi": "thuộc ẩm thực, nấu nướng",
+      "example": "She graduated from a well-known culinary school.",
+      "example_vi": "Cô ấy tốt nghiệp từ một trường dạy nấu ăn nổi tiếng.",
+      "collocations": ["culinary school", "culinary skills"]
+    },
+    {
+      "word": "allergy",
+      "ipa": "/ˈælərdʒi/",
+      "pos": "n",
+      "meaning_vi": "dị ứng",
+      "example": "Please let your server know about any food allergies.",
+      "example_vi": "Vui lòng cho nhân viên phục vụ biết nếu bạn bị dị ứng thực phẩm.",
+      "family": "allergic (adj)",
+      "collocations": ["food allergy", "allergic to"],
+      "note_vi": "allergic TO sth."
+    },
+    {
+      "word": "portion",
+      "ipa": "/ˈpɔːrʃn/",
+      "pos": "n",
+      "meaning_vi": "khẩu phần; phần",
+      "example": "The portions at this restaurant are very generous.",
+      "example_vi": "Khẩu phần ở nhà hàng này rất nhiều.",
+      "collocations": ["generous portions", "a portion of"],
+      "note_vi": "'a portion of the profits' = một phần lợi nhuận."
+    },
+    {
+      "word": "utensil",
+      "ipa": "/juːˈtensl/",
+      "pos": "n",
+      "meaning_vi": "dụng cụ (ăn uống, nấu bếp)",
+      "example": "Plastic utensils are available next to the napkins.",
+      "example_vi": "Dụng cụ ăn bằng nhựa có sẵn cạnh khăn giấy.",
+      "collocations": ["kitchen utensils"],
+      "note_vi": "Part 1: 'Utensils have been laid out on the table.'"
+    },
+    {
+      "word": "host",
+      "ipa": "/hoʊst/",
+      "pos": "v",
+      "meaning_vi": "tổ chức, đăng cai",
+      "example": "The firm will host a dinner for its top clients.",
+      "example_vi": "Công ty sẽ tổ chức một bữa tối cho các khách hàng hàng đầu.",
+      "family": "host (n), hostess (n)",
+      "collocations": ["host an event", "host a dinner"],
+      "note_vi": "host (n) ở nhà hàng = người đón và xếp chỗ khách."
+    }
+  ]
+}

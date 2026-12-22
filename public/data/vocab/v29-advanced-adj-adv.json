@@ -1,0 +1,299 @@
+{
+  "id": "v29",
+  "title": "Advanced Adjectives & Adverbs",
+  "title_vi": "Tính từ & trạng từ nâng cao",
+  "level": 3,
+  "words": [
+    {
+      "word": "inadvertently",
+      "ipa": "/ˌɪnədˈvɜːrtəntli/",
+      "pos": "adv",
+      "meaning_vi": "vô tình, sơ ý",
+      "example": "The invoice was inadvertently sent to the wrong client.",
+      "example_vi": "Hóa đơn đã vô tình bị gửi nhầm cho khách hàng khác.",
+      "family": "inadvertent (adj)",
+      "note_vi": "Đồng nghĩa: accidentally, unintentionally; trái nghĩa: deliberately, intentionally."
+    },
+    {
+      "word": "meticulous",
+      "ipa": "/məˈtɪkjələs/",
+      "pos": "adj",
+      "meaning_vi": "tỉ mỉ, kỹ lưỡng",
+      "example": "Ms. Ruiz is known for her meticulous attention to detail.",
+      "example_vi": "Cô Ruiz nổi tiếng với sự chú ý tỉ mỉ đến từng chi tiết.",
+      "family": "meticulously (adv)",
+      "collocations": ["meticulous records", "meticulously planned"]
+    },
+    {
+      "word": "substantial",
+      "ipa": "/səbˈstænʃəl/",
+      "pos": "adj",
+      "meaning_vi": "đáng kể, lớn",
+      "example": "The new process resulted in substantial savings.",
+      "example_vi": "Quy trình mới mang lại khoản tiết kiệm đáng kể.",
+      "family": "substantially (adv), substance (n)",
+      "collocations": ["substantial increase", "substantially lower"]
+    },
+    {
+      "word": "tentative",
+      "ipa": "/ˈtentətɪv/",
+      "pos": "adj",
+      "meaning_vi": "tạm thời, chưa chắc chắn",
+      "example": "The tentative schedule will be confirmed next week.",
+      "example_vi": "Lịch trình dự kiến sẽ được xác nhận vào tuần tới.",
+      "family": "tentatively (adv)",
+      "collocations": ["tentative agreement", "tentatively scheduled"],
+      "note_vi": "'tentatively scheduled for May 3' = dự kiến vào ngày 3/5 (có thể thay đổi)."
+    },
+    {
+      "word": "provisional",
+      "ipa": "/prəˈvɪʒənəl/",
+      "pos": "adj",
+      "meaning_vi": "tạm thời (chờ xác nhận chính thức)",
+      "example": "You will receive a provisional license until the official one arrives.",
+      "example_vi": "Bạn sẽ nhận giấy phép tạm thời cho đến khi giấy phép chính thức được cấp.",
+      "family": "provisionally (adv)"
+    },
+    {
+      "word": "preliminary",
+      "ipa": "/prɪˈlɪmɪneri/",
+      "pos": "adj",
+      "meaning_vi": "sơ bộ, ban đầu",
+      "example": "Preliminary results suggest that the campaign was a success.",
+      "example_vi": "Kết quả sơ bộ cho thấy chiến dịch đã thành công.",
+      "collocations": ["preliminary findings", "preliminary interview"]
+    },
+    {
+      "word": "comprehensive",
+      "ipa": "/ˌkɑːmprɪˈhensɪv/",
+      "pos": "adj",
+      "meaning_vi": "toàn diện, bao quát",
+      "example": "New employees receive a comprehensive training manual.",
+      "example_vi": "Nhân viên mới nhận được một sổ tay đào tạo toàn diện.",
+      "family": "comprehensively (adv), comprehend (v), comprehension (n)",
+      "note_vi": "comprehensive (toàn diện) ≠ comprehensible (dễ hiểu)."
+    },
+    {
+      "word": "exceptionally",
+      "ipa": "/ɪkˈsepʃənəli/",
+      "pos": "adv",
+      "meaning_vi": "đặc biệt, phi thường",
+      "example": "The team performed exceptionally well this quarter.",
+      "example_vi": "Đội đã làm việc đặc biệt tốt trong quý này.",
+      "family": "exceptional (adj), exception (n)",
+      "note_vi": "'with the exception of' = ngoại trừ."
+    },
+    {
+      "word": "considerably",
+      "ipa": "/kənˈsɪdərəbli/",
+      "pos": "adv",
+      "meaning_vi": "đáng kể",
+      "example": "Costs have risen considerably since last year.",
+      "example_vi": "Chi phí đã tăng đáng kể kể từ năm ngoái.",
+      "family": "considerable (adj), consider (v), considerate (adj)",
+      "note_vi": "considerable (đáng kể) ≠ considerate (chu đáo, ân cần)."
+    },
+    {
+      "word": "consistently",
+      "ipa": "/kənˈsɪstəntli/",
+      "pos": "adv",
+      "meaning_vi": "một cách nhất quán, đều đặn",
+      "example": "Our products have consistently received high ratings.",
+      "example_vi": "Sản phẩm của chúng tôi liên tục nhận được đánh giá cao.",
+      "family": "consistent (adj), consistency (n)",
+      "collocations": ["consistent with"]
+    },
+    {
+      "word": "accordingly",
+      "ipa": "/əˈkɔːrdɪŋli/",
+      "pos": "adv",
+      "meaning_vi": "theo đó, phù hợp với điều đó",
+      "example": "The schedule has changed, so please plan accordingly.",
+      "example_vi": "Lịch trình đã thay đổi, vì vậy hãy lên kế hoạch cho phù hợp.",
+      "family": "accordance (n), according to (prep)",
+      "note_vi": "Thường đứng cuối câu sau động từ: 'adjust accordingly', 'plan accordingly'."
+    },
+    {
+      "word": "respectively",
+      "ipa": "/rɪˈspektɪvli/",
+      "pos": "adv",
+      "meaning_vi": "lần lượt, tương ứng",
+      "example": "Mr. Lee and Ms. Kim were promoted to director and manager, respectively.",
+      "example_vi": "Ông Lee và cô Kim lần lượt được thăng chức giám đốc và quản lý.",
+      "family": "respective (adj)",
+      "note_vi": "respectively (lần lượt) ≠ respectfully (một cách tôn trọng)."
+    },
+    {
+      "word": "subsequently",
+      "ipa": "/ˈsʌbsɪkwəntli/",
+      "pos": "adv",
+      "meaning_vi": "sau đó",
+      "example": "The product was tested and subsequently approved for sale.",
+      "example_vi": "Sản phẩm đã được thử nghiệm và sau đó được phê duyệt để bán.",
+      "family": "subsequent (adj)",
+      "collocations": ["subsequent to"],
+      "note_vi": "'subsequent to' = sau khi (trang trọng, = after)."
+    },
+    {
+      "word": "approximately",
+      "ipa": "/əˈprɑːksɪmətli/",
+      "pos": "adv",
+      "meaning_vi": "khoảng chừng, xấp xỉ",
+      "example": "The renovation will take approximately six weeks.",
+      "example_vi": "Việc cải tạo sẽ mất khoảng sáu tuần.",
+      "family": "approximate (adj, v), approximation (n)",
+      "note_vi": "Part 5: trạng từ đứng trước con số → approximately / nearly / roughly."
+    },
+    {
+      "word": "adequately",
+      "ipa": "/ˈædɪkwətli/",
+      "pos": "adv",
+      "meaning_vi": "đầy đủ, thỏa đáng",
+      "example": "Make sure the samples are adequately packed before shipping.",
+      "example_vi": "Hãy đảm bảo mẫu được đóng gói đầy đủ trước khi gửi.",
+      "family": "adequate (adj), inadequate (adj)"
+    },
+    {
+      "word": "rigorous",
+      "ipa": "/ˈrɪɡərəs/",
+      "pos": "adj",
+      "meaning_vi": "nghiêm ngặt, khắt khe",
+      "example": "All products go through rigorous quality testing.",
+      "example_vi": "Mọi sản phẩm đều trải qua kiểm tra chất lượng nghiêm ngặt.",
+      "family": "rigorously (adv), rigor (n)"
+    },
+    {
+      "word": "indispensable",
+      "ipa": "/ˌɪndɪˈspensəbəl/",
+      "pos": "adj",
+      "meaning_vi": "không thể thiếu",
+      "example": "Mr. Patel has become an indispensable member of the team.",
+      "example_vi": "Ông Patel đã trở thành thành viên không thể thiếu của đội.",
+      "collocations": ["indispensable to/for"],
+      "note_vi": "Đồng nghĩa: essential, vital."
+    },
+    {
+      "word": "pertinent",
+      "ipa": "/ˈpɜːrtənənt/",
+      "pos": "adj",
+      "meaning_vi": "liên quan, thích đáng",
+      "example": "Please attach all pertinent documents to your application.",
+      "example_vi": "Vui lòng đính kèm mọi tài liệu liên quan vào hồ sơ của bạn.",
+      "collocations": ["pertinent to"],
+      "note_vi": "Đồng nghĩa: relevant."
+    },
+    {
+      "word": "prospective",
+      "ipa": "/prəˈspektɪv/",
+      "pos": "adj",
+      "meaning_vi": "tiềm năng, tương lai",
+      "example": "We will give prospective clients a tour of the facility.",
+      "example_vi": "Chúng tôi sẽ đưa khách hàng tiềm năng đi tham quan cơ sở.",
+      "family": "prospect (n)",
+      "collocations": ["prospective employer", "prospective buyer"]
+    },
+    {
+      "word": "reputable",
+      "ipa": "/ˈrepjətəbəl/",
+      "pos": "adj",
+      "meaning_vi": "có uy tín",
+      "example": "Always buy equipment from a reputable dealer.",
+      "example_vi": "Luôn mua thiết bị từ nhà phân phối có uy tín.",
+      "family": "reputation (n), reputed (adj)"
+    },
+    {
+      "word": "versatile",
+      "ipa": "/ˈvɜːrsətəl/",
+      "pos": "adj",
+      "meaning_vi": "đa năng, linh hoạt",
+      "example": "This versatile printer can also scan and fax.",
+      "example_vi": "Máy in đa năng này còn có thể quét và fax.",
+      "family": "versatility (n)"
+    },
+    {
+      "word": "conducive",
+      "ipa": "/kənˈduːsɪv/",
+      "pos": "adj",
+      "meaning_vi": "có lợi cho, tạo điều kiện thuận lợi",
+      "example": "The quiet office is conducive to productive work.",
+      "example_vi": "Văn phòng yên tĩnh tạo điều kiện cho làm việc hiệu quả.",
+      "collocations": ["conducive to"],
+      "note_vi": "Luôn đi với 'to': conducive TO + N/V-ing."
+    },
+    {
+      "word": "unprecedented",
+      "ipa": "/ʌnˈpresɪdentɪd/",
+      "pos": "adj",
+      "meaning_vi": "chưa từng có",
+      "example": "The company achieved unprecedented growth last year.",
+      "example_vi": "Công ty đã đạt mức tăng trưởng chưa từng có năm ngoái.",
+      "family": "precedent (n)"
+    },
+    {
+      "word": "notably",
+      "ipa": "/ˈnoʊtəbli/",
+      "pos": "adv",
+      "meaning_vi": "đáng chú ý, đặc biệt là",
+      "example": "Several regions, most notably the north, saw sales increase.",
+      "example_vi": "Nhiều khu vực, đáng chú ý nhất là miền Bắc, có doanh số tăng.",
+      "family": "notable (adj), note (v, n)"
+    },
+    {
+      "word": "exclusively",
+      "ipa": "/ɪkˈskluːsɪvli/",
+      "pos": "adv",
+      "meaning_vi": "dành riêng, độc quyền",
+      "example": "This offer is available exclusively to online customers.",
+      "example_vi": "Ưu đãi này chỉ dành riêng cho khách hàng trực tuyến.",
+      "family": "exclusive (adj), exclude (v), exclusion (n)"
+    },
+    {
+      "word": "temporarily",
+      "ipa": "/ˌtempəˈrerəli/",
+      "pos": "adv",
+      "meaning_vi": "tạm thời",
+      "example": "The east entrance is temporarily closed for repairs.",
+      "example_vi": "Lối vào phía đông tạm thời đóng cửa để sửa chữa.",
+      "family": "temporary (adj)",
+      "note_vi": "Trái nghĩa: permanently."
+    },
+    {
+      "word": "inevitably",
+      "ipa": "/ɪnˈevɪtəbli/",
+      "pos": "adv",
+      "meaning_vi": "chắc chắn, không thể tránh khỏi",
+      "example": "Rising fuel costs will inevitably lead to higher fares.",
+      "example_vi": "Chi phí nhiên liệu tăng chắc chắn sẽ dẫn đến giá vé cao hơn.",
+      "family": "inevitable (adj)"
+    },
+    {
+      "word": "thoroughly",
+      "ipa": "/ˈθɜːroʊli/",
+      "pos": "adv",
+      "meaning_vi": "kỹ lưỡng, triệt để",
+      "example": "Please read the contract thoroughly before signing.",
+      "example_vi": "Vui lòng đọc kỹ hợp đồng trước khi ký.",
+      "family": "thorough (adj)",
+      "note_vi": "thorough /ˈθɜːroʊ/ (kỹ lưỡng) ≠ through (xuyên qua) ≠ though (mặc dù)."
+    },
+    {
+      "word": "readily",
+      "ipa": "/ˈredəli/",
+      "pos": "adv",
+      "meaning_vi": "sẵn sàng, dễ dàng",
+      "example": "Spare parts are readily available at most hardware stores.",
+      "example_vi": "Phụ tùng thay thế có sẵn ở hầu hết các cửa hàng kim khí.",
+      "family": "ready (adj)",
+      "collocations": ["readily available", "readily accessible"]
+    },
+    {
+      "word": "periodically",
+      "ipa": "/ˌpɪriˈɑːdɪkli/",
+      "pos": "adv",
+      "meaning_vi": "định kỳ",
+      "example": "The fire alarms are tested periodically.",
+      "example_vi": "Chuông báo cháy được kiểm tra định kỳ.",
+      "family": "periodic (adj), period (n), periodical (n)"
+    }
+  ]
+}

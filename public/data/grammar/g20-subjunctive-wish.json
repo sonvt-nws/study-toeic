@@ -1,0 +1,152 @@
+{
+  "id": "g20",
+  "title": "Subjunctive & Wish",
+  "title_vi": "Giả định (recommend that S + V nguyên mẫu), wish, it's time",
+  "level": 3,
+  "summary_vi": "Thức giả định (subjunctive) dùng V nguyên mẫu sau các động từ, tính từ, danh từ chỉ yêu cầu, đề nghị, sự cần thiết (recommend that he attend). Ngoài ra còn các cấu trúc wish, if only, it's (high) time, would rather, as if – dùng thì 'lùi' để diễn tả điều không có thật.",
+  "sections": [
+    {
+      "heading": "1. Giả định với 'that': S + V nguyên mẫu",
+      "content": "**Thức giả định (subjunctive mood)** là dạng động từ đặc biệt diễn tả yêu cầu, đề nghị, mong muốn – không phải sự thật. Trong mệnh đề 'that' sau các từ dưới đây, động từ ở dạng **nguyên mẫu không to** cho MỌI chủ ngữ (không thêm -s, không chia quá khứ):\n\n`S1 + recommend / suggest / request... + that + S2 + (not) + V nguyên mẫu`\n\n- Động từ: **recommend, suggest, request, require, insist, demand, ask, propose, urge, advise, order, mandate, stipulate**.\n- Phủ định: `that he **not** be late` (not đặt trước V, không dùng doesn't).\n- Bị động: `that the report **be** submitted`.\n- Tiếng Anh-Anh có thể dùng `should + V` (that he should attend) – nghĩa giống hệt.",
+      "examples": [
+        { "en": "The manager recommended that Ms. Ortiz attend the leadership course.", "vi": "Quản lý đề nghị cô Ortiz tham gia khóa học lãnh đạo. (attend, không phải attends)" },
+        { "en": "The client requested that the delivery be made before noon.", "vi": "Khách hàng yêu cầu việc giao hàng được thực hiện trước buổi trưa." },
+        { "en": "We suggest that he not sign the contract until the lawyer reviews it.", "vi": "Chúng tôi đề nghị anh ấy không ký hợp đồng cho đến khi luật sư xem xét." }
+      ]
+    },
+    {
+      "heading": "2. Giả định sau tính từ và danh từ",
+      "content": "- **It is + tính từ + that + S + V nguyên mẫu**: essential, vital, crucial, imperative (bắt buộc), important, necessary, mandatory, advisable, urgent.\n  - `It is essential that every employee **complete** the survey.`\n- **Danh từ + that + S + V nguyên mẫu**: recommendation, suggestion, request, requirement, proposal, insistence.\n  - `The board approved the proposal that the office **be** relocated.`\n\nLưu ý: `It is important **for** sb **to** V` cũng đúng và có nghĩa tương tự.",
+      "examples": [
+        { "en": "It is imperative that all safety goggles be worn in the lab.", "vi": "Bắt buộc phải đeo kính bảo hộ trong phòng thí nghiệm." },
+        { "en": "It is vital that the shipment reach the client by Friday.", "vi": "Điều cực kỳ quan trọng là lô hàng phải đến tay khách trước thứ Sáu." },
+        { "en": "The auditor's recommendation that the firm hire an additional accountant was accepted.", "vi": "Đề xuất của kiểm toán viên rằng công ty thuê thêm một kế toán đã được chấp nhận." }
+      ]
+    },
+    {
+      "heading": "3. Wish và If only",
+      "content": "`wish` (ước) / `if only` (giá mà) dùng thì 'lùi một bậc' để nói điều trái thực tế:\n\n| Ước về | Cấu trúc | Ví dụ |\n| --- | --- | --- |\n| Hiện tại | S + wish + S + V2 (be → were) | I wish I **had** more time. |\n| Quá khứ | S + wish + S + had + V3 | I wish I **had attended** the seminar. |\n| Tương lai / phàn nàn | S + wish + S + would + V | I wish the printer **would work**. |\n\n- `wish + to V` = muốn (trang trọng): `Customers who wish to cancel should call us.`\n- `wish + O + N`: `We wish you a successful year.`\n- Phân biệt: `hope` + thì bình thường (điều có thể xảy ra): `I hope the client likes it.`",
+      "examples": [
+        { "en": "Many staff members wish the office were closer to the train station.", "vi": "Nhiều nhân viên ước văn phòng gần ga tàu hơn." },
+        { "en": "Mr. Hale wishes he had invested in the company earlier.", "vi": "Ông Hale ước mình đã đầu tư vào công ty sớm hơn." },
+        { "en": "Anyone who wishes to join the tour should sign up at the front desk.", "vi": "Ai muốn tham gia chuyến tham quan nên đăng ký tại quầy lễ tân." }
+      ]
+    },
+    {
+      "heading": "4. It's (high) time, would rather, as if",
+      "content": "- `It's time / It's high time / It's about time + S + V2` = đã đến lúc (lẽ ra phải làm rồi): `It's time we **updated** our website.`\n- `It's time + (for sb) + to V` = đến lúc làm gì (bình thường): `It's time to leave.`\n- `would rather + V nguyên mẫu` (bản thân thích hơn): `I'd rather take the train.`\n- `would rather + S2 + V2` (muốn người khác làm gì ở hiện tại): `I'd rather you **sent** the file today.`\n- `would rather + S2 + had + V3` (về quá khứ).\n- `as if / as though + S + V2/had V3` = như thể (không có thật): `He talks as if he **were** the owner.`",
+      "examples": [
+        { "en": "It's high time the company replaced its outdated software.", "vi": "Đã đến lúc công ty thay phần mềm lạc hậu của mình." },
+        { "en": "I would rather you didn't share these figures with the press yet.", "vi": "Tôi muốn anh chưa chia sẻ những số liệu này với báo chí." },
+        { "en": "The new intern acts as if he were the department head.", "vi": "Thực tập sinh mới cư xử như thể cậu ấy là trưởng phòng." }
+      ]
+    },
+    {
+      "heading": "5. Lỗi thường gặp",
+      "content": "- *recommend that he attends* → SAI (theo chuẩn TOEIC). Đúng: `that he attend`.\n- *It is essential that the form is signed* → TOEIC chọn `be signed`.\n- *I wish I have more time* → SAI. Đúng: `I wish I had`.\n- *It's time we start* → TOEIC chọn `started` (V2).\n- *recommend him to attend* → không chuẩn. Dùng `recommend that he attend` hoặc `recommend attending`.",
+      "examples": [
+        { "en": "The doctor insisted that the patient rest for a week.", "vi": "Bác sĩ khăng khăng bệnh nhân phải nghỉ ngơi một tuần." },
+        { "en": "It is mandatory that each visitor wear an ID badge.", "vi": "Bắt buộc mỗi khách tham quan phải đeo thẻ nhận dạng." }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Thấy recommend / suggest / request / require / insist / ask + that + chủ ngữ số ít + chỗ trống: chọn V nguyên mẫu (attend, be), KHÔNG chọn dạng -s hay will.",
+    "Thấy 'It is essential / imperative / vital / crucial / mandatory that...' → V nguyên mẫu; nếu chủ ngữ là vật → 'be + V3'.",
+    "Bẫy thường gặp: đáp án chia -s đúng 'hòa hợp chủ ngữ' nhìn rất hợp lý – nhớ là giả định thắng hòa hợp.",
+    "'wish' + chỗ trống: nhìn trạng từ thời gian – hiện tại → V2/were; quá khứ (yesterday, last year) → had V3.",
+    "'It's time we ___' → V2; 'It's time to ___' → V nguyên mẫu."
+  ],
+  "exercises": [
+    {
+      "q": "The consultant recommended that the company ------- its customer service hours.",
+      "options": ["extends", "extend", "extended", "will extend"],
+      "answer": 1,
+      "explain_vi": "Sau 'recommend that' dùng giả định: S + V nguyên mẫu → 'extend' dù chủ ngữ là số ít 'the company'. 'Extends' là bẫy hòa hợp chủ ngữ."
+    },
+    {
+      "q": "It is essential that every participant ------- the safety form before the factory tour.",
+      "options": ["signs", "signed", "sign", "will sign"],
+      "answer": 2,
+      "explain_vi": "'It is essential that + S + V nguyên mẫu' → 'sign'. Không thêm -s dù 'every participant' là số ít."
+    },
+    {
+      "q": "Many employees wish the cafeteria ------- open later in the evening.",
+      "options": ["stayed", "stays", "will stay", "has stayed"],
+      "answer": 0,
+      "explain_vi": "Ước về hiện tại (trái thực tế: căng-tin không mở muộn) → 'wish + S + V2' → 'stayed'."
+    },
+    {
+      "q": "The landlord requested that the rent ------- by the first day of each month.",
+      "options": ["pays", "is paid", "paid", "be paid"],
+      "answer": 3,
+      "explain_vi": "Giả định sau 'request that', tiền thuê được trả (bị động) → 'be + V3' = 'be paid'. 'Is paid' là bẫy chia thì thông thường."
+    },
+    {
+      "q": "It's high time the city council ------- the problem of traffic congestion downtown.",
+      "options": ["addressed", "address", "addresses", "will address"],
+      "answer": 0,
+      "explain_vi": "'It's high time + S + V2' (đã đến lúc lẽ ra phải làm) → 'addressed'."
+    },
+    {
+      "q": "Mr. Bianchi wishes he ------- the early-registration discount for last month's conference.",
+      "options": ["used", "has used", "had used", "would use"],
+      "answer": 2,
+      "explain_vi": "Ước về quá khứ ('last month's conference') → 'wish + S + had + V3' → 'had used'."
+    },
+    {
+      "q": "The safety inspector insisted that the damaged scaffolding ------- immediately.",
+      "options": ["removes", "is removed", "was removed", "be removed"],
+      "answer": 3,
+      "explain_vi": "'Insist that' + giả định; giàn giáo bị tháo dỡ (bị động) → 'be removed'. 'Was removed' là bẫy lùi thì theo 'insisted'."
+    },
+    {
+      "q": "Customers who ------- to receive a paper copy of their statement should contact the branch.",
+      "options": ["wish", "wished", "wishing", "had wished"],
+      "answer": 0,
+      "explain_vi": "'Wish to V' = muốn (trang trọng), dùng thì hiện tại bình thường vì đây là sự thật chung. Chủ ngữ 'who' thay cho 'customers' (số nhiều) → 'wish'."
+    },
+    {
+      "q": "The board's suggestion that the annual report ------- online rather than in print was widely supported.",
+      "options": ["publishes", "be published", "published", "is publishing"],
+      "answer": 1,
+      "explain_vi": "Danh từ 'suggestion that' + giả định; báo cáo được xuất bản (bị động) → 'be published'. Động từ chính của câu là 'was supported'."
+    },
+    {
+      "q": "I would rather you ------- the financial details with anyone outside the department.",
+      "options": ["don't share", "not share", "didn't share", "won't share"],
+      "answer": 2,
+      "explain_vi": "'Would rather + S2 + V2' (muốn người khác làm/không làm ở hiện tại) → 'didn't share'. 'Not share' là dạng giả định của recommend/suggest, không dùng sau 'would rather + S'."
+    },
+    {
+      "q": "It is imperative that the new software ------- before the end of the fiscal year.",
+      "options": ["installs", "is installing", "be installed", "will be installed"],
+      "answer": 2,
+      "explain_vi": "'It is imperative that' + V nguyên mẫu; phần mềm được cài (bị động) → 'be installed'."
+    },
+    {
+      "q": "The guidelines stipulate that each applicant ------- three letters of reference.",
+      "options": ["submit", "submits", "submitted", "submitting"],
+      "answer": 0,
+      "explain_vi": "'Stipulate' (quy định) thuộc nhóm động từ yêu cầu → giả định V nguyên mẫu 'submit'. 'Submits' là bẫy hòa hợp với 'each applicant'."
+    },
+    {
+      "q": "The new manager speaks about the company's history as though she ------- there for decades.",
+      "options": ["works", "has worked", "will work", "had worked"],
+      "answer": 3,
+      "explain_vi": "'As though' + điều không có thật trong quá khứ (thực tế cô ấy mới đến) → 'had + V3'. 'Has worked' diễn tả sự thật, mâu thuẫn với ngữ cảnh 'new manager'."
+    },
+    {
+      "q": "Legal advisors urged that the firm ------- any public statement until the investigation concluded.",
+      "options": ["does not issue", "not issue", "did not issue", "would not issue"],
+      "answer": 1,
+      "explain_vi": "Sau 'urge that' dùng giả định; phủ định giả định là 'not + V nguyên mẫu' → 'not issue'. 'Did not issue' là bẫy lùi thì theo 'urged'."
+    },
+    {
+      "q": "Given the rising number of complaints, it is crucial that the hotel ------- its housekeeping procedures without delay.",
+      "options": ["revises", "revise", "revised", "would revise"],
+      "answer": 1,
+      "explain_vi": "'It is crucial that + S + V nguyên mẫu' → 'revise'. Cụm mở đầu 'Given...' chỉ là thông tin phụ, không ảnh hưởng đến cấu trúc giả định."
+    }
+  ]
+}

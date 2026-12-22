@@ -1,0 +1,150 @@
+{
+  "id": "describe-picture",
+  "title": "Describe a Picture",
+  "title_vi": "Mô tả tranh",
+  "questions": "3-4",
+  "prep_seconds": 45,
+  "response_seconds": 30,
+  "timings": {
+    "prep_seconds": 45,
+    "response_seconds": 30
+  },
+  "scoring_vi": [
+    "Phát âm (Pronunciation)",
+    "Ngữ điệu và trọng âm (Intonation & Stress)",
+    "Ngữ pháp (Grammar): dùng đúng thì hiện tại tiếp diễn, there is/are, giới từ chỉ vị trí",
+    "Từ vựng (Vocabulary): chính xác, đa dạng, phù hợp với cảnh",
+    "Tính mạch lạc (Cohesion): câu trả lời có trình tự, liên kết rõ ràng",
+    "Thang điểm mỗi câu 0-3"
+  ],
+  "strategy_vi": [
+    "Đi theo khung 4 bước cố định: Địa điểm → Người/hành động chính → Chi tiết xung quanh → Cảm nhận/suy đoán.",
+    "Dùng 45 giây chuẩn bị để chọn 1 nhân vật chính và 3-4 chi tiết (vật, vị trí, màu sắc nếu chắc chắn); không cần viết câu hoàn chỉnh.",
+    "Hành động đang diễn ra: dùng hiện tại tiếp diễn (is typing, are waiting); trạng thái/vật thể: There is/are, is placed, is parked.",
+    "Mô tả theo hướng không gian: In the foreground / In the background / On the left / On the right / Next to...",
+    "Chỉ nói điều nhìn thấy chắc chắn; phần suy đoán dùng 'It seems that... / He might be... / It looks like...'.",
+    "30 giây ≈ 70-90 từ ở tốc độ tự nhiên — nói 5-7 câu là đủ, tránh dừng lâu (im lặng bị trừ điểm mạch lạc).",
+    "Nếu không biết tên một đồ vật, mô tả vòng: 'a machine used for carrying boxes' thay vì dừng lại.",
+    "Kết bằng câu cảm nhận để câu trả lời có kết thúc tự nhiên, không bị cắt ngang."
+  ],
+  "templates": [
+    {
+      "label_vi": "Mở đầu – địa điểm",
+      "en": "This picture was taken in/at ..."
+    },
+    {
+      "label_vi": "Mở đầu – địa điểm (biến thể)",
+      "en": "This is a picture of a busy ... / It looks like this photo was taken in ..."
+    },
+    {
+      "label_vi": "Nhân vật chính",
+      "en": "The first thing I notice is a man/woman who is ...ing."
+    },
+    {
+      "label_vi": "Vị trí – tiền cảnh",
+      "en": "In the foreground, there is/are ..."
+    },
+    {
+      "label_vi": "Vị trí – hậu cảnh",
+      "en": "In the background, I can see ..."
+    },
+    {
+      "label_vi": "Bên trái / bên phải",
+      "en": "On the left side of the picture, ... / To the right of ..., ..."
+    },
+    {
+      "label_vi": "Mô tả người",
+      "en": "He is wearing ... / She is holding ... in her hand."
+    },
+    {
+      "label_vi": "Suy đoán",
+      "en": "It seems that ... / They might be ... / It looks like ..."
+    },
+    {
+      "label_vi": "Kết – cảm nhận",
+      "en": "Overall, the atmosphere seems calm / busy / professional."
+    }
+  ],
+  "items": [
+    {
+      "id": "s-dp-001",
+      "level": 1,
+      "image": "assets/images/scenes/office-typing.svg",
+      "prompt": "Describe the picture on your screen in as much detail as you can.",
+      "sample": "This picture was taken in an office. The first thing I notice is a man who is sitting at his desk and typing on a laptop. He seems to be concentrating on his work. On the desk, there is a coffee mug and a stack of papers, so he might be preparing a report. Next to the desk, there is a potted plant, and behind him I can see a window. Overall, it looks like a quiet and comfortable place to work.",
+      "sample_vi": "Văn phòng: người đàn ông đang gõ laptop → cốc cà phê, xấp giấy → chậu cây, cửa sổ → không khí yên tĩnh."
+    },
+    {
+      "id": "s-dp-002",
+      "level": 2,
+      "image": "assets/images/scenes/meeting-room.svg",
+      "prompt": "Describe the picture on your screen in as much detail as you can.",
+      "sample": "This picture shows a business meeting in a conference room. At the front of the room, a woman is standing and pointing at a bar chart on a screen. She might be explaining sales results or a project update. Four people are seated around an oval table and listening to her. On the table, there are several notebooks and glasses of water, so it seems that the meeting will last for a while. Overall, the atmosphere looks professional and focused.",
+      "sample_vi": "Phòng họp: người phụ nữ đứng chỉ vào biểu đồ cột → 4 người ngồi quanh bàn oval → sổ, ly nước → không khí chuyên nghiệp."
+    },
+    {
+      "id": "s-dp-003",
+      "level": 2,
+      "image": "assets/images/scenes/warehouse-boxes.svg",
+      "prompt": "Describe the picture on your screen in as much detail as you can.",
+      "sample": "This picture was taken inside a warehouse. In the foreground, a worker wearing a hard hat is pushing a hand truck. The hand truck is loaded with several cardboard boxes, so he is probably moving products to another area. In the background, I can see tall shelves stacked with boxes. On one side, a forklift is parked, and nobody is operating it at the moment. Overall, the warehouse seems well organized, and it looks like a busy workplace.",
+      "sample_vi": "Kho hàng: công nhân đội mũ bảo hộ đẩy xe đẩy tay chở thùng → kệ chất đầy thùng → xe nâng đang đỗ → kho ngăn nắp."
+    },
+    {
+      "id": "s-dp-004",
+      "level": 1,
+      "image": "assets/images/scenes/restaurant-waiter.svg",
+      "prompt": "Describe the picture on your screen in as much detail as you can.",
+      "sample": "This is a picture of a restaurant. In the middle of the picture, a waiter is pouring water into a glass. He is serving a couple who are seated at a table. There are menus on the table, so it seems that they haven't ordered their meal yet. Above the table, several lamps are hanging from the ceiling. The couple might be celebrating a special occasion. Overall, the restaurant looks cozy, and the service seems friendly.",
+      "sample_vi": "Nhà hàng: bồi bàn rót nước cho cặp đôi → thực đơn trên bàn (chưa gọi món) → đèn treo → ấm cúng."
+    },
+    {
+      "id": "s-dp-005",
+      "level": 2,
+      "image": "assets/images/scenes/kitchen-chef.svg",
+      "prompt": "Describe the picture on your screen in as much detail as you can.",
+      "sample": "This picture was taken in a commercial kitchen, probably in a restaurant. The main person is a chef wearing a white hat. He is chopping vegetables on a cutting board, and he looks very skillful. Behind him, there are some pots on a stove, so he might be preparing a soup or a sauce. On the wall, various kitchen utensils are hanging neatly. Overall, the kitchen looks clean and well equipped, and the chef seems busy getting ready for customers.",
+      "sample_vi": "Bếp nhà hàng: đầu bếp đội mũ trắng thái rau → nồi trên bếp → dụng cụ treo tường → bếp sạch, đầy đủ."
+    },
+    {
+      "id": "s-dp-006",
+      "level": 2,
+      "image": "assets/images/scenes/train-platform.svg",
+      "prompt": "Describe the picture on your screen in as much detail as you can.",
+      "sample": "This picture shows a train station platform. Several passengers are waiting for their train. On one side, a man is looking up at the departure board, perhaps checking the time or his platform number. Near him, a woman is standing with a rolling suitcase, so she might be going on a trip. On the track, a train is arriving at the station. Overall, it looks like an ordinary busy day for commuters and travelers.",
+      "sample_vi": "Sân ga: hành khách chờ tàu → người đàn ông nhìn bảng giờ tàu → người phụ nữ với vali kéo → tàu đang vào ga."
+    },
+    {
+      "id": "s-dp-007",
+      "level": 3,
+      "image": "assets/images/scenes/airport-checkin.svg",
+      "prompt": "Describe the picture on your screen in as much detail as you can.",
+      "sample": "This picture was taken at an airport check-in counter. In the foreground, a traveler is placing a suitcase on a scale, probably to check the weight of the bag before the flight. Behind the counter, an airline agent is looking at a computer screen. She might be printing a boarding pass or confirming the passenger's reservation. Above the counter, there is a departure sign. Overall, the scene looks organized, and it seems that the traveler is about to begin a journey.",
+      "sample_vi": "Quầy check-in sân bay: hành khách đặt vali lên cân → nhân viên hãng bay nhìn màn hình → biển khởi hành phía trên."
+    },
+    {
+      "id": "s-dp-008",
+      "level": 1,
+      "image": "assets/images/scenes/park-bench.svg",
+      "prompt": "Describe the picture on your screen in as much detail as you can.",
+      "sample": "This is a picture of a park. On the left, an elderly man is sitting on a bench and reading a newspaper. He looks relaxed. On the path in front of him, a woman is jogging, so she is probably exercising in the morning. In the background, there are many trees and a fountain. It seems to be a nice day. Overall, the park looks peaceful, and it is a good place for people to relax or stay active.",
+      "sample_vi": "Công viên: ông cụ đọc báo trên ghế → người phụ nữ chạy bộ → cây và đài phun nước → yên bình."
+    },
+    {
+      "id": "s-dp-009",
+      "level": 2,
+      "image": "assets/images/scenes/hotel-lobby.svg",
+      "prompt": "Describe the picture on your screen in as much detail as you can.",
+      "sample": "This picture was taken in a hotel lobby. At the front desk, a receptionist is handing a key card to a guest. It seems that the guest is checking in. Nearby, there is a luggage cart with several suitcases on it, so the guest might have just arrived from the airport. In the lobby, I can also see a sofa and a large plant, which make the space look welcoming. Overall, it looks like a comfortable and well-run hotel.",
+      "sample_vi": "Sảnh khách sạn: lễ tân đưa thẻ phòng → xe đẩy hành lý → ghế sofa, cây lớn → khách sạn tiện nghi."
+    },
+    {
+      "id": "s-dp-010",
+      "level": 3,
+      "image": "assets/images/scenes/presentation-audience.svg",
+      "prompt": "Describe the picture on your screen in as much detail as you can.",
+      "sample": "This picture shows a conference hall during a presentation. On the stage, a man is speaking at a podium with a microphone. Above the stage, there is a large banner, which probably shows the name of the event. In front of him, rows of audience members are seated, and some of them are taking notes. This suggests that the speech contains useful information. Overall, the event seems formal and well attended, and the audience looks interested.",
+      "sample_vi": "Hội trường: người đàn ông phát biểu ở bục có micro → băng rôn phía trên → khán giả ngồi hàng, vài người ghi chép."
+    }
+  ]
+}

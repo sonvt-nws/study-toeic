@@ -1,0 +1,277 @@
+{
+  "id": "g14",
+  "title": "Passive Voice",
+  "title_vi": "Câu bị động",
+  "level": 2,
+  "summary_vi": "Câu bị động (passive voice) dùng khi chủ ngữ là đối tượng CHỊU tác động của hành động: be + V3 (quá khứ phân từ). Part 5 thường cho 4 dạng của cùng một động từ và yêu cầu chọn chủ động hay bị động, đúng thì.",
+  "sections": [
+    {
+      "heading": "1. Chủ động và bị động là gì?",
+      "content": "- **Chủ động (active)**: chủ ngữ TỰ làm hành động. `The manager approved the budget.` (Quản lý duyệt ngân sách.)\n- **Bị động (passive)**: chủ ngữ BỊ/ĐƯỢC tác động. `The budget was approved (by the manager).` (Ngân sách được duyệt.)\n\nCông thức chung: **S + be (chia thì) + V3/V-ed (+ by + người làm)**.\n- V3 = quá khứ phân từ (past participle): approved, sent, written, held...\n- `by + O` chỉ thêm khi người làm quan trọng; trong TOEIC thường bỏ.\n\nCách chuyển: tân ngữ (object) của câu chủ động → chủ ngữ câu bị động. Vì vậy **chỉ ngoại động từ** (động từ có tân ngữ: send, approve, hold) mới có bị động. Nội động từ (không có tân ngữ: arrive, happen, occur, rise, remain, exist) **không bao giờ** ở bị động.",
+      "examples": [
+        {
+          "en": "The annual conference is held in Singapore every year.",
+          "vi": "Hội nghị thường niên được tổ chức ở Singapore mỗi năm."
+        },
+        {
+          "en": "All invoices were sent to the accounting department yesterday.",
+          "vi": "Tất cả hóa đơn đã được gửi đến phòng kế toán hôm qua."
+        },
+        {
+          "en": "The problem occurred during the system update.",
+          "vi": "Sự cố xảy ra trong lúc cập nhật hệ thống. (occur là nội động từ → không có bị động)"
+        }
+      ]
+    },
+    {
+      "heading": "2. Bị động ở các thì",
+      "content": "| Thì | Chủ động | Bị động |\n| --- | --- | --- |\n| Hiện tại đơn | They clean the office. | The office **is cleaned**. |\n| Hiện tại tiếp diễn | They are cleaning the office. | The office **is being cleaned**. |\n| Hiện tại hoàn thành | They have cleaned the office. | The office **has been cleaned**. |\n| Quá khứ đơn | They cleaned the office. | The office **was cleaned**. |\n| Quá khứ tiếp diễn | They were cleaning... | The office **was being cleaned**. |\n| Quá khứ hoàn thành | They had cleaned... | The office **had been cleaned**. |\n| Tương lai đơn | They will clean... | The office **will be cleaned**. |\n| Động từ khuyết thiếu | They must clean... | The office **must be cleaned**. |\n| Tương lai hoàn thành | They will have cleaned... | The office **will have been cleaned**. |\n\nMẹo: chia thì cho **be**, còn động từ chính luôn ở V3.",
+      "examples": [
+        {
+          "en": "The lobby is being renovated, so please use the side entrance.",
+          "vi": "Sảnh đang được sửa chữa, vì vậy vui lòng dùng lối vào bên hông."
+        },
+        {
+          "en": "Your application has been forwarded to the hiring manager.",
+          "vi": "Đơn ứng tuyển của bạn đã được chuyển đến quản lý tuyển dụng."
+        },
+        {
+          "en": "The results will be announced at the end of the month.",
+          "vi": "Kết quả sẽ được công bố vào cuối tháng."
+        }
+      ]
+    },
+    {
+      "heading": "3. Cách nhận biết chủ động hay bị động trong Part 5",
+      "content": "Hai câu hỏi cần trả lời:\n1. **Sau chỗ trống có tân ngữ (danh từ) không?** Có tân ngữ → thường là chủ động. Không có tân ngữ (sau đó là giới từ, trạng từ, dấu chấm) → thường là bị động.\n2. **Chủ ngữ có tự làm được hành động không?** `The report` không tự 'viết' → bị động. `Mr. Lee` tự 'viết' được → chủ động.\n\nNgoại lệ: động từ có 2 tân ngữ (give, send, offer, award, grant) ở bị động vẫn còn một danh từ phía sau: `Ms. Park was awarded a bonus.` (Cô Park được thưởng một khoản tiền.)",
+      "examples": [
+        {
+          "en": "The committee reviewed the proposals carefully.",
+          "vi": "Ủy ban đã xem xét kỹ các đề xuất. (có tân ngữ → chủ động)"
+        },
+        {
+          "en": "The proposals were reviewed carefully by the committee.",
+          "vi": "Các đề xuất đã được ủy ban xem xét kỹ. (không có tân ngữ → bị động)"
+        },
+        {
+          "en": "All new employees are given an orientation packet.",
+          "vi": "Tất cả nhân viên mới được phát một bộ tài liệu định hướng. (động từ 2 tân ngữ)"
+        }
+      ]
+    },
+    {
+      "heading": "4. Bị động + giới từ và cấu trúc đặc biệt",
+      "content": "Nhiều cụm bị động cố định rất hay ra thi:\n- `be required to V` (được yêu cầu), `be expected to V` (được kỳ vọng), `be scheduled to V / for N` (được lên lịch)\n- `be supposed to V` (đáng lẽ phải), `be allowed / permitted to V` (được phép), `be encouraged to V` (được khuyến khích)\n- `be based in/on`, `be located in`, `be interested in`, `be satisfied with`, `be involved in`, `be committed to + V-ing/N`, `be dedicated to + V-ing/N`, `be exposed to`, `be equipped with`\n\nCấu trúc khách quan: `It is said / reported / expected that + S + V` hoặc `S + is said / expected + to V`.\n\nThể sai khiến (causative): `have + O + V3` / `get + O + V3` = nhờ ai làm gì: `We had the printer repaired.`",
+      "examples": [
+        {
+          "en": "All staff are required to attend the safety workshop.",
+          "vi": "Tất cả nhân viên được yêu cầu tham dự buổi hội thảo an toàn."
+        },
+        {
+          "en": "The new branch is expected to open next spring.",
+          "vi": "Chi nhánh mới dự kiến sẽ khai trương vào mùa xuân tới."
+        },
+        {
+          "en": "We are committed to providing excellent customer service.",
+          "vi": "Chúng tôi cam kết cung cấp dịch vụ khách hàng xuất sắc."
+        },
+        {
+          "en": "Ms. Dao had her presentation slides reviewed by a designer.",
+          "vi": "Cô Đào đã nhờ một nhà thiết kế xem lại các slide thuyết trình."
+        }
+      ]
+    },
+    {
+      "heading": "5. Lỗi thường gặp",
+      "content": "- Dùng bị động cho nội động từ: *The price was risen* → SAI. Đúng: `The price rose.` (Phân biệt: `raise` là ngoại động từ → `Prices were raised`.)\n- Quên 'be': *The report sent yesterday.* (khi đó 'sent' thành quá khứ chủ động, câu sai nghĩa) → `The report was sent yesterday.`\n- Dùng V-ing thay V3: *The meeting is holding in Room 3* → SAI. Đúng: `is being held` / `is held`.\n- Nhầm `be used to + V-ing` (quen với) với `be used to + V` (được dùng để).",
+      "examples": [
+        {
+          "en": "Ticket prices were raised by ten percent.",
+          "vi": "Giá vé đã được tăng mười phần trăm."
+        },
+        {
+          "en": "Ticket prices rose by ten percent.",
+          "vi": "Giá vé đã tăng mười phần trăm."
+        },
+        {
+          "en": "This room is used to store old files.",
+          "vi": "Căn phòng này được dùng để chứa hồ sơ cũ."
+        }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Khi 4 đáp án là các dạng của cùng một động từ (approve, approved, is approving, will be approved): kiểm tra ngay sau chỗ trống có tân ngữ hay không – không có → chọn bị động.",
+    "Thấy 'by + người/tổ chức' sau chỗ trống → gần như chắc chắn là bị động.",
+    "Chủ ngữ là vật (report, order, meeting, product) + động từ cần tác nhân bên ngoài → bị động; nhưng cẩn thận nội động từ (arrive, occur, rise, remain, expire) không bao giờ bị động.",
+    "Sau chủ ngữ + trạng từ như 'recently, already, successfully' vẫn có thể là bị động: 'has been successfully completed' – đừng bị trạng từ chen giữa đánh lừa.",
+    "Học thuộc cụm 'be + V3 + to V' (be required/expected/scheduled/encouraged to) vì TOEIC hỏi rất thường xuyên."
+  ],
+  "exercises": [
+    {
+      "q": "The quarterly sales report ------- to all regional managers last Friday.",
+      "options": [
+        "sent",
+        "was sent",
+        "has sent",
+        "sending"
+      ],
+      "answer": 1,
+      "explain_vi": "Báo cáo không tự 'gửi' được, và sau chỗ trống không có tân ngữ → bị động. 'Last Friday' → quá khứ đơn → 'was sent'. 'Sent' (chủ động quá khứ) là bẫy vì thiếu 'be'."
+    },
+    {
+      "q": "Participants ------- to arrive at least fifteen minutes before the workshop begins.",
+      "options": [
+        "encourage",
+        "are encouraging",
+        "are encouraged",
+        "have encouraged"
+      ],
+      "answer": 2,
+      "explain_vi": "Cụm 'be encouraged to V' = được khuyến khích làm gì. Người tham gia được (người tổ chức) khuyến khích → bị động. Các đáp án chủ động sẽ cần tân ngữ sau động từ."
+    },
+    {
+      "q": "The east wing of the museum ------- at the moment, so some exhibits are unavailable.",
+      "options": [
+        "is being renovated",
+        "is renovating",
+        "renovates",
+        "has renovated"
+      ],
+      "answer": 0,
+      "explain_vi": "'At the moment' → hiện tại tiếp diễn; cánh bảo tàng không tự sửa → bị động: is being + V3. 'Is renovating' là chủ động, cần tân ngữ."
+    },
+    {
+      "q": "Unfortunately, the shipment ------- at the warehouse until late Tuesday evening.",
+      "options": [
+        "was not arrived",
+        "did not arrive",
+        "was not arriving by",
+        "has not been arrived"
+      ],
+      "answer": 1,
+      "explain_vi": "'Arrive' là nội động từ (không có tân ngữ) nên KHÔNG có bị động → loại 'was not arrived' và 'has not been arrived'. Đáp án đúng: 'did not arrive'."
+    },
+    {
+      "q": "Mr. Sato ------- the Employee of the Year award at last night's banquet.",
+      "options": [
+        "presented",
+        "was presenting",
+        "has presented",
+        "was presented"
+      ],
+      "answer": 3,
+      "explain_vi": "'Present' có hai tân ngữ (present someone something / present someone with something). Ông Sato là người NHẬN giải → bị động 'was presented', vẫn còn danh từ 'the award' phía sau. Đây là ngoại lệ của quy tắc 'không có tân ngữ'."
+    },
+    {
+      "q": "All expense reports must ------- by the department head before reimbursement is issued.",
+      "options": [
+        "approve",
+        "approving",
+        "be approved",
+        "been approved"
+      ],
+      "answer": 2,
+      "explain_vi": "Sau động từ khuyết thiếu 'must' dùng 'be + V3' cho bị động. Báo cáo được trưởng phòng duyệt (có 'by the department head'). 'Been approved' sai vì sau must không dùng 'been' trực tiếp."
+    },
+    {
+      "q": "The Lindale Hotel ------- conveniently near the convention center and the central train station.",
+      "options": [
+        "is located",
+        "locates",
+        "is locating",
+        "location"
+      ],
+      "answer": 0,
+      "explain_vi": "Cụm cố định 'be located' = nằm ở. Khách sạn không 'định vị' cái gì → bị động. 'Locates' chủ động cần tân ngữ."
+    },
+    {
+      "q": "By the end of next year, more than 500 new charging stations ------- across the region.",
+      "options": [
+        "will install",
+        "will have been installed",
+        "have installed",
+        "are installing"
+      ],
+      "answer": 1,
+      "explain_vi": "'By the end of next year' → tương lai hoàn thành. Trạm sạc được lắp đặt → bị động: will have been + V3. 'Will install' là chủ động và sai thì."
+    },
+    {
+      "q": "Customer complaints ------- dramatically since the company introduced its online help center.",
+      "options": [
+        "have been decreased",
+        "were decreased",
+        "have decreased",
+        "decreasing"
+      ],
+      "answer": 2,
+      "explain_vi": "'Decrease' ở đây là nội động từ (tự giảm) → không dùng bị động. 'Since' → hiện tại hoàn thành 'have decreased'. 'Have been decreased' là bẫy bị động."
+    },
+    {
+      "q": "Applicants who ------- for a second interview will be contacted by e-mail within a week.",
+      "options": [
+        "select",
+        "are selecting",
+        "have selected",
+        "are selected"
+      ],
+      "answer": 3,
+      "explain_vi": "Ứng viên được (công ty) chọn → bị động 'are selected'. Sau chỗ trống là giới từ 'for', không có tân ngữ. Các đáp án chủ động nghĩa là ứng viên tự chọn – sai nghĩa."
+    },
+    {
+      "q": "It ------- that the merger will create nearly 2,000 new jobs in the area.",
+      "options": [
+        "estimates",
+        "is estimated",
+        "estimated",
+        "is estimating"
+      ],
+      "answer": 1,
+      "explain_vi": "Cấu trúc khách quan 'It is estimated that + S + V' = người ta ước tính rằng. 'It' không thể tự ước tính → bị động."
+    },
+    {
+      "q": "The conference room ------- for the board meeting, so the training session has been moved to Room 204.",
+      "options": [
+        "has been reserved",
+        "has reserved",
+        "is reserving",
+        "reserves"
+      ],
+      "answer": 0,
+      "explain_vi": "Phòng được đặt trước (cho cuộc họp) → bị động, hiện tại hoàn thành phù hợp với kết quả hiện tại. Sau chỗ trống là 'for', không có tân ngữ → loại chủ động."
+    },
+    {
+      "q": "Ms. Ferreira had the contract ------- by the legal team before she signed it.",
+      "options": [
+        "review",
+        "reviewing",
+        "to review",
+        "reviewed"
+      ],
+      "answer": 3,
+      "explain_vi": "Thể sai khiến 'have + vật + V3': nhờ ai đó xem lại hợp đồng. Hợp đồng được xem xét → V3 'reviewed'. 'Have + người + V nguyên mẫu' mới dùng 'review', nhưng ở đây tân ngữ là vật (the contract) và có 'by the legal team'."
+    },
+    {
+      "q": "Only employees who have completed safety training ------- to operate the new packaging machines.",
+      "options": [
+        "permit",
+        "have permitted",
+        "are permitted",
+        "permitting"
+      ],
+      "answer": 2,
+      "explain_vi": "Cụm 'be permitted to V' = được phép làm gì. Nhân viên được cho phép → bị động. Chủ ngữ chính là 'Only employees', mệnh đề 'who have completed safety training' xen giữa – đừng để nó gây nhiễu."
+    },
+    {
+      "q": "The award-winning documentary, which ------- in over thirty countries, will premiere on national television next week.",
+      "options": [
+        "has been screened",
+        "has screened",
+        "screening",
+        "is screening"
+      ],
+      "answer": 0,
+      "explain_vi": "Bộ phim được chiếu (bởi các rạp) → bị động; 'in over thirty countries' (tính đến nay) → hiện tại hoàn thành: has been screened. 'Has screened' thiếu tân ngữ nên sai."
+    }
+  ]
+}

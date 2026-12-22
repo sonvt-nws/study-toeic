@@ -1,0 +1,324 @@
+{
+  "id": "v07",
+  "title": "Communication & Email",
+  "title_vi": "Giao tiếp & email",
+  "level": 1,
+  "words": [
+    {
+      "word": "correspondence",
+      "ipa": "/ˌkɔːrəˈspɑːndəns/",
+      "pos": "n",
+      "meaning_vi": "thư từ, sự trao đổi thư từ",
+      "example": "Please keep copies of all correspondence with the client.",
+      "example_vi": "Vui lòng giữ bản sao tất cả thư từ trao đổi với khách hàng.",
+      "family": "correspond (v), correspondent (n)",
+      "collocations": ["business correspondence", "correspond with"],
+      "note_vi": "Không đếm được. correspond WITH sb (trao đổi thư) / correspond TO sth (tương ứng với)."
+    },
+    {
+      "word": "attach",
+      "ipa": "/əˈtætʃ/",
+      "pos": "v",
+      "meaning_vi": "đính kèm",
+      "example": "I have attached the revised schedule to this e-mail.",
+      "example_vi": "Tôi đã đính kèm lịch trình sửa đổi vào email này.",
+      "family": "attachment (n), attached (adj)",
+      "collocations": ["attach a file", "please find attached"],
+      "note_vi": "attach A TO B. 'Please find attached...' / 'Attached is...' là mẫu câu email chuẩn."
+    },
+    {
+      "word": "enclose",
+      "ipa": "/ɪnˈkloʊz/",
+      "pos": "v",
+      "meaning_vi": "gửi kèm (trong phong bì)",
+      "example": "A copy of the invoice is enclosed with this letter.",
+      "example_vi": "Bản sao hóa đơn được gửi kèm thư này.",
+      "family": "enclosure (n), enclosed (adj)",
+      "collocations": ["enclosed is", "please find enclosed"],
+      "note_vi": "enclose dùng cho thư giấy; attach dùng cho email."
+    },
+    {
+      "word": "forward",
+      "ipa": "/ˈfɔːrwərd/",
+      "pos": "v",
+      "meaning_vi": "chuyển tiếp",
+      "example": "Could you forward this message to the sales team?",
+      "example_vi": "Bạn có thể chuyển tiếp tin nhắn này cho nhóm bán hàng không?",
+      "collocations": ["forward an e-mail", "look forward to"],
+      "note_vi": "forward A TO B. Đừng nhầm với 'look forward to + V-ing'."
+    },
+    {
+      "word": "respond",
+      "ipa": "/rɪˈspɑːnd/",
+      "pos": "v",
+      "meaning_vi": "trả lời, phản hồi",
+      "example": "We will respond to your inquiry within two business days.",
+      "example_vi": "Chúng tôi sẽ phản hồi yêu cầu của bạn trong vòng hai ngày làm việc.",
+      "family": "response (n), responsive (adj)",
+      "collocations": ["respond to", "in response to"],
+      "note_vi": "respond TO sth (bắt buộc có TO). 'in response to' = để đáp lại."
+    },
+    {
+      "word": "regarding",
+      "ipa": "/rɪˈɡɑːrdɪŋ/",
+      "pos": "prep",
+      "meaning_vi": "về, liên quan đến",
+      "example": "I am writing regarding your recent order.",
+      "example_vi": "Tôi viết thư này về đơn hàng gần đây của bạn.",
+      "family": "regard (v, n), regardless (adv)",
+      "collocations": ["regarding your request", "with regard to"],
+      "note_vi": "Đồng nghĩa: concerning, about, with regard to. 'regardless of' = bất kể (khác nghĩa)."
+    },
+    {
+      "word": "inquiry",
+      "ipa": "/ˈɪnkwəri/",
+      "pos": "n",
+      "meaning_vi": "yêu cầu thông tin, câu hỏi",
+      "example": "Thank you for your inquiry about our services.",
+      "example_vi": "Cảm ơn bạn đã hỏi về dịch vụ của chúng tôi.",
+      "family": "inquire (v)",
+      "collocations": ["inquiry about", "make an inquiry"],
+      "note_vi": "inquire ABOUT sth. Cũng viết enquiry (Anh-Anh)."
+    },
+    {
+      "word": "recipient",
+      "ipa": "/rɪˈsɪpiənt/",
+      "pos": "n",
+      "meaning_vi": "người nhận",
+      "example": "The e-mail was sent to the wrong recipient.",
+      "example_vi": "Email đã được gửi nhầm người nhận.",
+      "family": "receive (v)",
+      "collocations": ["award recipient", "intended recipient"]
+    },
+    {
+      "word": "draft",
+      "ipa": "/dræft/",
+      "pos": "n",
+      "meaning_vi": "bản nháp",
+      "example": "Please review the first draft of the press release.",
+      "example_vi": "Vui lòng xem lại bản nháp đầu tiên của thông cáo báo chí.",
+      "family": "draft (v)",
+      "collocations": ["first draft", "draft a contract"],
+      "note_vi": "Động từ draft = soạn thảo (draft a letter)."
+    },
+    {
+      "word": "announcement",
+      "ipa": "/əˈnaʊnsmənt/",
+      "pos": "n",
+      "meaning_vi": "thông báo",
+      "example": "The CEO made an announcement about the merger.",
+      "example_vi": "Tổng giám đốc đã ra thông báo về việc sáp nhập.",
+      "family": "announce (v)",
+      "collocations": ["make an announcement", "official announcement"],
+      "note_vi": "announce sth TO sb (không nói 'announce sb sth')."
+    },
+    {
+      "word": "clarify",
+      "ipa": "/ˈklærəfaɪ/",
+      "pos": "v",
+      "meaning_vi": "làm rõ",
+      "example": "Could you clarify the terms of the agreement?",
+      "example_vi": "Bạn có thể làm rõ các điều khoản của thỏa thuận không?",
+      "family": "clarification (n), clear (adj)",
+      "collocations": ["clarify a point", "ask for clarification"]
+    },
+    {
+      "word": "acknowledge",
+      "ipa": "/əkˈnɑːlɪdʒ/",
+      "pos": "v",
+      "meaning_vi": "xác nhận đã nhận; thừa nhận",
+      "example": "Please acknowledge receipt of this letter.",
+      "example_vi": "Vui lòng xác nhận đã nhận được thư này.",
+      "family": "acknowledgment (n)",
+      "collocations": ["acknowledge receipt", "acknowledge the contribution"],
+      "note_vi": "'acknowledge receipt of' = xác nhận đã nhận được — cụm cố định trong thư thương mại."
+    },
+    {
+      "word": "reminder",
+      "ipa": "/rɪˈmaɪndər/",
+      "pos": "n",
+      "meaning_vi": "lời nhắc",
+      "example": "This is a reminder that your payment is due on Friday.",
+      "example_vi": "Đây là lời nhắc rằng khoản thanh toán của bạn đến hạn vào thứ Sáu.",
+      "family": "remind (v)",
+      "collocations": ["friendly reminder", "send a reminder"],
+      "note_vi": "remind sb OF sth / remind sb TO do / remind sb THAT. Không dùng 'remind' như 'remember'."
+    },
+    {
+      "word": "urgent",
+      "ipa": "/ˈɜːrdʒənt/",
+      "pos": "adj",
+      "meaning_vi": "khẩn cấp",
+      "example": "I need to speak with Mr. Kim about an urgent matter.",
+      "example_vi": "Tôi cần nói chuyện với ông Kim về một việc khẩn cấp.",
+      "family": "urgency (n), urgently (adv)",
+      "collocations": ["urgent matter", "urgently needed"]
+    },
+    {
+      "word": "feedback",
+      "ipa": "/ˈfiːdbæk/",
+      "pos": "n",
+      "meaning_vi": "ý kiến phản hồi",
+      "example": "We welcome your feedback on our new Web site.",
+      "example_vi": "Chúng tôi hoan nghênh phản hồi của bạn về trang web mới.",
+      "collocations": ["customer feedback", "feedback on"],
+      "note_vi": "Không đếm được: không có 'a feedback' hay 'feedbacks'."
+    },
+    {
+      "word": "mention",
+      "ipa": "/ˈmenʃn/",
+      "pos": "v",
+      "meaning_vi": "đề cập",
+      "example": "The speaker mentioned that the event was sold out.",
+      "example_vi": "Diễn giả đã đề cập rằng sự kiện đã bán hết vé.",
+      "family": "mention (n)",
+      "collocations": ["as mentioned above", "mention that"],
+      "note_vi": "mention + tân ngữ trực tiếp (không có 'about'). Câu hỏi Part 3/4: 'What does the man mention about...?'"
+    },
+    {
+      "word": "voicemail",
+      "ipa": "/ˈvɔɪsmeɪl/",
+      "pos": "n",
+      "meaning_vi": "thư thoại",
+      "example": "I left a voicemail for the client this morning.",
+      "example_vi": "Tôi đã để lại thư thoại cho khách hàng sáng nay.",
+      "collocations": ["leave a voicemail", "check voicemail"],
+      "note_vi": "Part 4 thường là tin nhắn thoại (telephone message)."
+    },
+    {
+      "word": "get back to",
+      "ipa": "/ɡet ˈbæk tə/",
+      "pos": "phrv",
+      "meaning_vi": "liên lạc lại, trả lời sau",
+      "example": "I'll check the schedule and get back to you this afternoon.",
+      "example_vi": "Tôi sẽ kiểm tra lịch và liên lạc lại với bạn chiều nay.",
+      "collocations": ["get back to sb"],
+      "note_vi": "Rất hay gặp trong hội thoại Part 2, 3. Đồng nghĩa: call sb back."
+    },
+    {
+      "word": "look forward to",
+      "ipa": "/lʊk ˈfɔːrwərd tə/",
+      "pos": "phrv",
+      "meaning_vi": "mong chờ",
+      "example": "We look forward to working with you.",
+      "example_vi": "Chúng tôi mong được hợp tác với bạn.",
+      "collocations": ["look forward to hearing from you"],
+      "note_vi": "TO là giới từ → theo sau V-ing: look forward to hearing (KHÔNG phải 'to hear'). Bẫy Part 5 kinh điển."
+    },
+    {
+      "word": "concern",
+      "ipa": "/kənˈsɜːrn/",
+      "pos": "n",
+      "meaning_vi": "mối lo ngại, quan tâm",
+      "example": "If you have any concerns, please contact me directly.",
+      "example_vi": "Nếu bạn có bất kỳ lo ngại nào, vui lòng liên hệ trực tiếp với tôi.",
+      "family": "concern (v), concerned (adj), concerning (prep)",
+      "collocations": ["express concern", "be concerned about"],
+      "note_vi": "be concerned ABOUT (lo lắng về); concerning = regarding (về)."
+    },
+    {
+      "word": "apologize",
+      "ipa": "/əˈpɑːlədʒaɪz/",
+      "pos": "v",
+      "meaning_vi": "xin lỗi",
+      "example": "We apologize for the delay in shipping your order.",
+      "example_vi": "Chúng tôi xin lỗi vì sự chậm trễ trong việc giao đơn hàng của bạn.",
+      "family": "apology (n)",
+      "collocations": ["apologize for", "sincere apologies"],
+      "note_vi": "apologize TO sb FOR sth. Không dùng 'apologize sb'."
+    },
+    {
+      "word": "inconvenience",
+      "ipa": "/ˌɪnkənˈviːniəns/",
+      "pos": "n",
+      "meaning_vi": "sự bất tiện",
+      "example": "We apologize for any inconvenience this may cause.",
+      "example_vi": "Chúng tôi xin lỗi vì bất kỳ sự bất tiện nào điều này có thể gây ra.",
+      "family": "inconvenient (adj), convenience (n)",
+      "collocations": ["apologize for the inconvenience", "cause inconvenience"]
+    },
+    {
+      "word": "sincerely",
+      "ipa": "/sɪnˈsɪrli/",
+      "pos": "adv",
+      "meaning_vi": "chân thành",
+      "example": "We sincerely appreciate your patience.",
+      "example_vi": "Chúng tôi chân thành cảm ơn sự kiên nhẫn của bạn.",
+      "family": "sincere (adj), sincerity (n)",
+      "collocations": ["Sincerely yours", "sincerely apologize"],
+      "note_vi": "Part 5 hay cho chỗ trống trước động từ appreciate/apologize → chọn trạng từ sincerely."
+    },
+    {
+      "word": "courier",
+      "ipa": "/ˈkʊriər/",
+      "pos": "n",
+      "meaning_vi": "dịch vụ chuyển phát, người đưa thư",
+      "example": "The contract was sent by courier this morning.",
+      "example_vi": "Hợp đồng đã được gửi bằng dịch vụ chuyển phát sáng nay.",
+      "collocations": ["by courier", "courier service"]
+    },
+    {
+      "word": "notice",
+      "ipa": "/ˈnoʊtɪs/",
+      "pos": "n",
+      "meaning_vi": "thông báo; sự báo trước",
+      "example": "Prices are subject to change without notice.",
+      "example_vi": "Giá có thể thay đổi mà không cần báo trước.",
+      "family": "notice (v), noticeable (adj), noticeably (adv)",
+      "collocations": ["without notice", "on short notice", "until further notice"],
+      "note_vi": "'on short notice' = báo gấp; 'until further notice' = cho đến khi có thông báo mới."
+    },
+    {
+      "word": "update",
+      "ipa": "/ˈʌpdeɪt/",
+      "pos": "n",
+      "meaning_vi": "bản cập nhật, thông tin mới",
+      "example": "I'll send you an update on the project tomorrow.",
+      "example_vi": "Tôi sẽ gửi bạn thông tin cập nhật về dự án vào ngày mai.",
+      "family": "update (v) /ʌpˈdeɪt/, updated (adj)",
+      "collocations": ["update on", "software update"]
+    },
+    {
+      "word": "assure",
+      "ipa": "/əˈʃʊr/",
+      "pos": "v",
+      "meaning_vi": "cam đoan, trấn an",
+      "example": "I assure you that the problem will be fixed today.",
+      "example_vi": "Tôi cam đoan với bạn rằng sự cố sẽ được khắc phục hôm nay.",
+      "family": "assurance (n)",
+      "collocations": ["rest assured", "assure sb that"],
+      "note_vi": "assure + NGƯỜI + that (ensure không có tân ngữ chỉ người). 'Rest assured that...' = hãy yên tâm."
+    },
+    {
+      "word": "convey",
+      "ipa": "/kənˈveɪ/",
+      "pos": "v",
+      "meaning_vi": "truyền đạt",
+      "example": "Please convey my thanks to your team.",
+      "example_vi": "Vui lòng chuyển lời cảm ơn của tôi đến nhóm của bạn.",
+      "collocations": ["convey a message", "convey thanks"]
+    },
+    {
+      "word": "promptly",
+      "ipa": "/ˈprɑːmptli/",
+      "pos": "adv",
+      "meaning_vi": "nhanh chóng; đúng giờ",
+      "example": "The meeting will begin promptly at 9 a.m.",
+      "example_vi": "Cuộc họp sẽ bắt đầu đúng 9 giờ sáng.",
+      "family": "prompt (adj, v)",
+      "collocations": ["respond promptly", "promptly at noon"],
+      "note_vi": "'promptly at + giờ' = đúng giờ. prompt (adj) = nhanh chóng (prompt reply)."
+    },
+    {
+      "word": "further",
+      "ipa": "/ˈfɜːrðər/",
+      "pos": "adj",
+      "meaning_vi": "thêm, hơn nữa",
+      "example": "Please contact us if you need further assistance.",
+      "example_vi": "Vui lòng liên hệ chúng tôi nếu bạn cần hỗ trợ thêm.",
+      "family": "furthermore (adv)",
+      "collocations": ["further information", "until further notice"],
+      "note_vi": "further = thêm (trừu tượng); farther = xa hơn (khoảng cách). furthermore = hơn nữa (liên từ trạng ngữ)."
+    }
+  ]
+}

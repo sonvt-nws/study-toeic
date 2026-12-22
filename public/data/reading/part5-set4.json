@@ -1,0 +1,307 @@
+{
+  "part": 5,
+  "set": 4,
+  "title": "Set 4 – Advanced 900+",
+  "items": [
+    {
+      "id": "r5-091",
+      "level": 3,
+      "q": "------- had the new CEO taken office than she announced a major restructuring.",
+      "options": ["No sooner", "Hardly", "Scarcely", "Only"],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Đảo ngữ 'No sooner + had S + V3 + than...' = vừa mới... thì. Dấu hiệu quyết định là 'than'. 'Hardly/Scarcely' cũng đảo ngữ nhưng đi với 'when', không đi với 'than'.",
+      "translation_vi": "Nữ CEO mới vừa nhậm chức thì đã công bố một đợt tái cơ cấu lớn."
+    },
+    {
+      "id": "r5-092",
+      "level": 3,
+      "q": "The board recommended that the budget proposal ------- before the end of the quarter.",
+      "options": ["revises", "be revised", "is revised", "will revise"],
+      "answer": 1,
+      "category": "verb-tense",
+      "explain_vi": "Thức giả định: recommend/suggest/request/insist/require + that + S + V nguyên mẫu (không chia). Đề xuất 'được sửa' → bị động 'be revised'. 'is revised' là chia thông thường – sai trong cấu trúc giả định.",
+      "translation_vi": "Hội đồng khuyến nghị rằng đề xuất ngân sách cần được điều chỉnh trước cuối quý."
+    },
+    {
+      "id": "r5-093",
+      "level": 3,
+      "q": "The two companies reached a ------- agreement after months of negotiations, though final approval is still pending.",
+      "options": ["hesitant", "reluctant", "tentative", "doubtful"],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'tentative agreement' = thỏa thuận sơ bộ (chưa chính thức) – khớp với 'final approval is still pending'. 'hesitant/reluctant/doubtful' mô tả thái độ con người, không đi với 'agreement'.",
+      "translation_vi": "Hai công ty đã đạt được thỏa thuận sơ bộ sau nhiều tháng đàm phán, dù vẫn đang chờ phê duyệt cuối cùng."
+    },
+    {
+      "id": "r5-094",
+      "level": 2,
+      "q": "The new parental leave policy applies ------- to full-time employees.",
+      "options": ["exclusive", "exclusion", "exclusively", "excluding"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "'applies to' là cụm động từ hoàn chỉnh; chỗ trống bổ nghĩa cho động từ → trạng từ 'exclusively' (chỉ riêng). 'excluding' (ngoại trừ) là giới từ, sẽ cần bỏ 'to' và làm ngược nghĩa.",
+      "translation_vi": "Chính sách nghỉ phép chăm con mới chỉ áp dụng cho nhân viên toàn thời gian."
+    },
+    {
+      "id": "r5-095",
+      "level": 3,
+      "q": "The audit revealed several ------- in the company's accounting records.",
+      "options": ["dissents", "distractions", "departures", "discrepancies"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'discrepancy' = sự chênh lệch, không khớp (số liệu) – collocation với audit/records. 'dissent' = bất đồng quan điểm; 'distraction' = sự xao nhãng; 'departure' = sự khởi hành/rời đi.",
+      "translation_vi": "Cuộc kiểm toán phát hiện một số chênh lệch trong sổ sách kế toán của công ty."
+    },
+    {
+      "id": "r5-096",
+      "level": 3,
+      "q": "The shipment will be delayed ------- the customs paperwork is completed promptly.",
+      "options": ["unless", "whereas", "in case", "as though"],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "'unless' = trừ khi (= if ... not): sẽ bị chậm nếu giấy tờ KHÔNG hoàn tất kịp – logic đúng. 'in case' = phòng khi (đề phòng), làm câu vô lý; 'whereas' chỉ đối lập.",
+      "translation_vi": "Lô hàng sẽ bị chậm trừ khi thủ tục hải quan được hoàn tất nhanh chóng."
+    },
+    {
+      "id": "r5-097",
+      "level": 3,
+      "q": "The firm's success is attributable largely to its ------- workforce.",
+      "options": ["dedicate", "dedicating", "dedicated", "dedication"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Trước danh từ 'workforce' cần tính từ; 'dedicated' (tận tụy) là tính từ dạng V3 mô tả trạng thái. 'dedicating' mang nghĩa chủ động 'đang cống hiến cái gì đó', không dùng làm tính từ chỉ phẩm chất.",
+      "translation_vi": "Thành công của công ty phần lớn nhờ vào đội ngũ nhân viên tận tụy."
+    },
+    {
+      "id": "r5-098",
+      "level": 3,
+      "q": "Only after the contract had been signed ------- the details of the payment schedule.",
+      "options": ["the parties discussed", "did the parties discuss", "the parties did discuss", "discussed the parties"],
+      "answer": 1,
+      "category": "adverb",
+      "explain_vi": "'Only after/Only when/Only then' đứng đầu câu → mệnh đề chính đảo ngữ: trợ động từ + S + V (did the parties discuss). Câu không đảo ngữ (A, C) sai; D đảo sai cấu trúc.",
+      "translation_vi": "Chỉ sau khi hợp đồng được ký, các bên mới thảo luận chi tiết lịch thanh toán."
+    },
+    {
+      "id": "r5-099",
+      "level": 2,
+      "q": "Employees must ------- with all safety regulations at the facility.",
+      "options": ["adhere", "conform", "comply", "observe"],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "Cả 4 đều mang nghĩa 'tuân thủ' nhưng giới từ khác nhau: 'comply WITH', 'adhere TO', 'conform TO', 'observe + O' (không giới từ). Có 'with' → 'comply'.",
+      "translation_vi": "Nhân viên phải tuân thủ mọi quy định an toàn tại cơ sở."
+    },
+    {
+      "id": "r5-100",
+      "level": 3,
+      "q": "The ------- of the new tax law has caused confusion among small business owners.",
+      "options": ["complex", "complexly", "complexion", "complexity"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "'The ___ of' → danh từ, nghĩa 'sự phức tạp' → 'complexity'. Bẫy: 'complex' cũng có thể là danh từ nhưng nghĩa 'khu phức hợp'; 'complexion' = nước da.",
+      "translation_vi": "Sự phức tạp của luật thuế mới đã gây bối rối cho các chủ doanh nghiệp nhỏ."
+    },
+    {
+      "id": "r5-101",
+      "level": 3,
+      "q": "The committee will review all proposals, the most promising of ------- will receive funding.",
+      "options": ["them", "which", "whom", "that"],
+      "answer": 1,
+      "category": "relative",
+      "explain_vi": "Cấu trúc 'số lượng/so sánh nhất + of + which/whom' trong mệnh đề quan hệ (tiền ngữ 'proposals' là vật → which). 'them' sẽ tạo hai mệnh đề độc lập nối bằng dấu phẩy – sai ngữ pháp; 'that' không đứng sau giới từ.",
+      "translation_vi": "Ủy ban sẽ xem xét tất cả đề xuất, trong đó những đề xuất triển vọng nhất sẽ nhận được tài trợ."
+    },
+    {
+      "id": "r5-102",
+      "level": 3,
+      "q": "The company's revenue has grown ------- over the past three years, despite intense competition.",
+      "options": ["firmly", "solidly", "tightly", "steadily"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "Collocation 'grow steadily' = tăng trưởng đều đặn, thường đi với 'over the past ... years'. 'firmly' đi với believe/hold; 'tightly' đi với hold/control.",
+      "translation_vi": "Doanh thu của công ty đã tăng trưởng đều đặn trong ba năm qua, bất chấp cạnh tranh gay gắt."
+    },
+    {
+      "id": "r5-103",
+      "level": 3,
+      "q": "It is essential that every employee ------- the training module by Friday.",
+      "options": ["completes", "complete", "completed", "will complete"],
+      "answer": 1,
+      "category": "verb-tense",
+      "explain_vi": "Giả định sau 'It is essential/imperative/vital/important that + S + V nguyên mẫu'. Dù chủ ngữ số ít (every employee) vẫn dùng 'complete', không thêm -s.",
+      "translation_vi": "Điều thiết yếu là mọi nhân viên phải hoàn thành học phần đào tạo trước thứ Sáu."
+    },
+    {
+      "id": "r5-104",
+      "level": 3,
+      "q": "Mr. Reyes is ------- the most qualified candidate for the position.",
+      "options": ["argue", "arguable", "arguably", "argument"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Câu đã đủ (is + the most qualified candidate) → chỗ trống là trạng từ bổ nghĩa cho cả cụm: 'arguably' (có thể nói là). 'arguably + so sánh nhất' là cách dùng rất phổ biến.",
+      "translation_vi": "Có thể nói ông Reyes là ứng viên đủ tiêu chuẩn nhất cho vị trí này."
+    },
+    {
+      "id": "r5-105",
+      "level": 3,
+      "q": "------- the merger proceeds as planned, the combined company will be the largest in the region.",
+      "options": ["Assuming", "Owing to", "In spite of", "Whereas"],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "'Assuming (that) + mệnh đề' = giả sử rằng, với điều kiện – hợp nghĩa điều kiện. 'Owing to/In spite of' là giới từ, không đi với mệnh đề; 'Whereas' chỉ đối lập.",
+      "translation_vi": "Giả sử việc sáp nhập diễn ra theo kế hoạch, công ty hợp nhất sẽ là công ty lớn nhất khu vực."
+    },
+    {
+      "id": "r5-106",
+      "level": 3,
+      "q": "The new branch manager has a ------- record of increasing sales in difficult markets.",
+      "options": ["proven", "proved", "approved", "improved"],
+      "answer": 0,
+      "category": "word-form",
+      "explain_vi": "Collocation 'a proven (track) record' = thành tích đã được chứng minh. Khi làm tính từ trước danh từ, dùng 'proven' chứ không dùng 'proved'. 'approved/improved' sai nghĩa.",
+      "translation_vi": "Giám đốc chi nhánh mới có thành tích đã được chứng minh trong việc tăng doanh số ở những thị trường khó khăn."
+    },
+    {
+      "id": "r5-107",
+      "level": 3,
+      "q": "------- the terms of the agreement, the supplier must deliver the goods within 14 days.",
+      "options": ["Below", "Beneath", "Under", "Among"],
+      "answer": 2,
+      "category": "preposition",
+      "explain_vi": "'Under the terms of the agreement/contract/law' = theo điều khoản của – cụm cố định. 'Below/Beneath' chỉ vị trí vật lý thấp hơn; 'Among' = giữa nhiều đối tượng.",
+      "translation_vi": "Theo các điều khoản của thỏa thuận, nhà cung cấp phải giao hàng trong vòng 14 ngày."
+    },
+    {
+      "id": "r5-108",
+      "level": 3,
+      "q": "The results of the survey ------- in next month's newsletter.",
+      "options": ["are publishing", "are to be published", "have published", "publish"],
+      "answer": 1,
+      "category": "passive",
+      "explain_vi": "'be to be V3' = sẽ được (theo kế hoạch) – bị động tương lai trang trọng. Kết quả 'được đăng', không tự đăng → loại các dạng chủ động A, C, D.",
+      "translation_vi": "Kết quả khảo sát sẽ được đăng trên bản tin tháng tới."
+    },
+    {
+      "id": "r5-109",
+      "level": 2,
+      "q": "The board was ------- impressed by the candidate's detailed business plan.",
+      "options": ["favorable", "favor", "favorite", "favorably"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Trước tính từ/phân từ 'impressed' cần trạng từ → 'favorably'. 'favorably impressed' = có ấn tượng tốt. 'favorable' là tính từ, không bổ nghĩa cho tính từ khác.",
+      "translation_vi": "Hội đồng có ấn tượng tốt với kế hoạch kinh doanh chi tiết của ứng viên."
+    },
+    {
+      "id": "r5-110",
+      "level": 3,
+      "q": "The CFO cautioned that the projected figures are ------- to change.",
+      "options": ["depending", "according", "relative", "subject"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'be subject to change/approval' = có thể thay đổi / phải chịu sự phê duyệt – cụm rất hay gặp trong TOEIC. 'depending on', 'according to', 'relative to' không mang nghĩa này.",
+      "translation_vi": "Giám đốc tài chính lưu ý rằng các số liệu dự báo có thể thay đổi."
+    },
+    {
+      "id": "r5-111",
+      "level": 2,
+      "q": "The product has been popular not only in Asia ------- in Europe.",
+      "options": ["but also", "and also", "as well", "or else"],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Liên từ tương quan: 'not only ... but (also) ...'. Các cặp khác: either...or, neither...nor, both...and. 'and also' không đi với 'not only'.",
+      "translation_vi": "Sản phẩm này không chỉ được ưa chuộng ở châu Á mà còn ở châu Âu."
+    },
+    {
+      "id": "r5-112",
+      "level": 2,
+      "q": "Customers have responded ------- to the redesigned packaging.",
+      "options": ["positive", "positivity", "positively", "positives"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "'respond' là nội động từ → cần trạng từ: 'respond positively to'. Bẫy: 'positive' là tính từ, chỉ đứng sau linking verb (be, seem, become).",
+      "translation_vi": "Khách hàng đã phản hồi tích cực với bao bì được thiết kế lại."
+    },
+    {
+      "id": "r5-113",
+      "level": 2,
+      "q": "The company will ------- the cost of travel for all participants.",
+      "options": ["spend", "charge", "afford", "cover"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'cover the cost' = chi trả chi phí. 'spend' đi với 'money on'; 'charge' = tính phí (cho khách); 'afford' = có đủ khả năng chi trả, thường đi với 'can'.",
+      "translation_vi": "Công ty sẽ chi trả chi phí đi lại cho tất cả người tham gia."
+    },
+    {
+      "id": "r5-114",
+      "level": 3,
+      "q": "------- it not been for the timely intervention of the IT team, the data would have been lost.",
+      "options": ["Had", "Were", "Should", "Has"],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Đảo ngữ câu điều kiện loại 3: 'Had it not been for + N' = If it had not been for (nếu không nhờ). Dấu hiệu: 'been' và 'would have been'. 'Were it not for' là loại 2 và không đi với 'been'.",
+      "translation_vi": "Nếu không nhờ sự can thiệp kịp thời của đội IT, dữ liệu đã bị mất."
+    },
+    {
+      "id": "r5-115",
+      "level": 3,
+      "q": "The new procedure has proven ------- in reducing errors.",
+      "options": ["effect", "effectively", "effectiveness", "effective"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "'prove' dùng như linking verb (= tỏ ra là) → theo sau là tính từ 'effective'. Bẫy: chọn trạng từ 'effectively' vì tưởng bổ nghĩa động từ.",
+      "translation_vi": "Quy trình mới đã tỏ ra hiệu quả trong việc giảm sai sót."
+    },
+    {
+      "id": "r5-116",
+      "level": 3,
+      "q": "The sales figures for this quarter are higher than ------- of the previous quarter.",
+      "options": ["those", "that", "these", "them"],
+      "answer": 0,
+      "category": "pronoun",
+      "explain_vi": "Trong so sánh, dùng 'that/those of' để thay cho danh từ đã nhắc, tránh lặp. 'figures' số nhiều → 'those'. 'that' thay danh từ số ít; 'them' không đi với 'of' theo cách này.",
+      "translation_vi": "Số liệu doanh thu quý này cao hơn số liệu của quý trước."
+    },
+    {
+      "id": "r5-117",
+      "level": 3,
+      "q": "The manager objected to ------- the project deadline again.",
+      "options": ["extend", "extending", "be extended", "have extend"],
+      "answer": 1,
+      "category": "gerund-infinitive",
+      "explain_vi": "'object to + V-ing' ('to' là giới từ) → 'extending'. Bẫy giống 'look forward to', 'be committed to', 'be dedicated to'.",
+      "translation_vi": "Người quản lý phản đối việc gia hạn thời hạn dự án thêm lần nữa."
+    },
+    {
+      "id": "r5-118",
+      "level": 3,
+      "q": "The ------- the order, the larger the discount customers receive.",
+      "options": ["big", "bigger", "biggest", "more big"],
+      "answer": 1,
+      "category": "comparison",
+      "explain_vi": "So sánh kép 'The + so sánh hơn ..., the + so sánh hơn ...' = càng... càng. Vế sau 'the larger' → vế đầu 'the bigger'.",
+      "translation_vi": "Đơn hàng càng lớn, khách hàng nhận được mức giảm giá càng cao."
+    },
+    {
+      "id": "r5-119",
+      "level": 2,
+      "q": "Ms. Kwan's ------- to detail makes her an ideal candidate for the audit team.",
+      "options": ["attentive", "attentively", "attend", "attention"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Sau sở hữu cách 'Ms. Kwan's' cần danh từ làm chủ ngữ → 'attention'. Cụm 'attention to detail' = sự tỉ mỉ.",
+      "translation_vi": "Sự tỉ mỉ của cô Kwan khiến cô trở thành ứng viên lý tưởng cho nhóm kiểm toán."
+    },
+    {
+      "id": "r5-120",
+      "level": 3,
+      "q": "The negotiations were ------- by a disagreement over licensing fees.",
+      "options": ["hampered", "handled", "harvested", "hastened"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'hamper' = cản trở; bất đồng về phí cản trở đàm phán – hợp logic. 'hastened' = đẩy nhanh (ngược nghĩa); 'handled' = xử lý; 'harvested' = thu hoạch.",
+      "translation_vi": "Các cuộc đàm phán bị cản trở bởi bất đồng về phí cấp phép."
+    }
+  ]
+}

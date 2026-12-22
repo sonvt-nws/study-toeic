@@ -1,0 +1,283 @@
+{
+  "id": "v28",
+  "title": "Legal & Compliance",
+  "title_vi": "Pháp lý & tuân thủ",
+  "level": 3,
+  "words": [
+    {
+      "word": "compliance",
+      "ipa": "/kəmˈplaɪəns/",
+      "pos": "n",
+      "meaning_vi": "sự tuân thủ",
+      "example": "The factory was inspected to ensure compliance with safety regulations.",
+      "example_vi": "Nhà máy đã được thanh tra để đảm bảo tuân thủ quy định an toàn.",
+      "family": "comply (v), compliant (adj)",
+      "collocations": ["in compliance with", "compliance officer"],
+      "note_vi": "comply WITH (động từ) — không dùng 'comply to'."
+    },
+    {
+      "word": "regulation",
+      "ipa": "/ˌreɡjəˈleɪʃən/",
+      "pos": "n",
+      "meaning_vi": "quy định, điều lệ",
+      "example": "New regulations require all food labels to list allergens.",
+      "example_vi": "Quy định mới yêu cầu mọi nhãn thực phẩm phải liệt kê chất gây dị ứng.",
+      "family": "regulate (v), regulatory (adj), regulator (n)",
+      "collocations": ["safety regulations", "regulatory approval"]
+    },
+    {
+      "word": "litigation",
+      "ipa": "/ˌlɪtɪˈɡeɪʃən/",
+      "pos": "n",
+      "meaning_vi": "sự kiện tụng, tranh chấp tại tòa",
+      "example": "The two companies settled the dispute to avoid costly litigation.",
+      "example_vi": "Hai công ty đã giải quyết tranh chấp để tránh kiện tụng tốn kém.",
+      "family": "litigate (v)"
+    },
+    {
+      "word": "lawsuit",
+      "ipa": "/ˈlɔːsuːt/",
+      "pos": "n",
+      "meaning_vi": "vụ kiện",
+      "example": "A customer filed a lawsuit against the manufacturer.",
+      "example_vi": "Một khách hàng đã đệ đơn kiện nhà sản xuất.",
+      "collocations": ["file a lawsuit", "lawsuit against"]
+    },
+    {
+      "word": "attorney",
+      "ipa": "/əˈtɜːrni/",
+      "pos": "n",
+      "meaning_vi": "luật sư",
+      "example": "Please have your attorney review the agreement before signing.",
+      "example_vi": "Vui lòng nhờ luật sư xem lại thỏa thuận trước khi ký.",
+      "note_vi": "Đồng nghĩa: lawyer, legal counsel."
+    },
+    {
+      "word": "clause",
+      "ipa": "/klɔːz/",
+      "pos": "n",
+      "meaning_vi": "điều khoản",
+      "example": "The contract includes a clause about early termination.",
+      "example_vi": "Hợp đồng có một điều khoản về chấm dứt sớm.",
+      "collocations": ["termination clause", "confidentiality clause"]
+    },
+    {
+      "word": "provision",
+      "ipa": "/prəˈvɪʒən/",
+      "pos": "n",
+      "meaning_vi": "điều khoản; sự cung cấp",
+      "example": "Under the provisions of the agreement, payment is due monthly.",
+      "example_vi": "Theo các điều khoản của thỏa thuận, khoản thanh toán đến hạn hằng tháng.",
+      "family": "provide (v), provided that (conj)",
+      "note_vi": "'provided that' = với điều kiện là (liên từ, hay gặp Part 5)."
+    },
+    {
+      "word": "binding",
+      "ipa": "/ˈbaɪndɪŋ/",
+      "pos": "adj",
+      "meaning_vi": "có tính ràng buộc",
+      "example": "Once signed, this agreement is legally binding.",
+      "example_vi": "Sau khi ký, thỏa thuận này có hiệu lực ràng buộc pháp lý.",
+      "family": "bind (v)",
+      "collocations": ["legally binding", "binding contract"]
+    },
+    {
+      "word": "breach",
+      "ipa": "/briːtʃ/",
+      "pos": "n",
+      "meaning_vi": "sự vi phạm; (v) vi phạm",
+      "example": "Failure to deliver on time would be a breach of contract.",
+      "example_vi": "Không giao hàng đúng hạn sẽ là vi phạm hợp đồng.",
+      "collocations": ["breach of contract", "data breach"]
+    },
+    {
+      "word": "jurisdiction",
+      "ipa": "/ˌdʒʊrɪsˈdɪkʃən/",
+      "pos": "n",
+      "meaning_vi": "quyền tài phán, thẩm quyền",
+      "example": "This matter falls under the jurisdiction of the local court.",
+      "example_vi": "Vấn đề này thuộc thẩm quyền của tòa án địa phương."
+    },
+    {
+      "word": "enforce",
+      "ipa": "/ɪnˈfɔːrs/",
+      "pos": "v",
+      "meaning_vi": "thi hành, áp dụng (luật)",
+      "example": "The new parking rules will be strictly enforced.",
+      "example_vi": "Các quy định đỗ xe mới sẽ được thi hành nghiêm ngặt.",
+      "family": "enforcement (n)",
+      "collocations": ["law enforcement", "strictly enforced"]
+    },
+    {
+      "word": "infringe",
+      "ipa": "/ɪnˈfrɪndʒ/",
+      "pos": "v",
+      "meaning_vi": "vi phạm (bản quyền, quyền lợi)",
+      "example": "The design was found to infringe on a competitor's patent.",
+      "example_vi": "Thiết kế bị phát hiện vi phạm bằng sáng chế của đối thủ.",
+      "family": "infringement (n)",
+      "collocations": ["infringe on/upon", "copyright infringement"]
+    },
+    {
+      "word": "intellectual property",
+      "ipa": "/ˌɪntəˌlektʃuəl ˈprɑːpərti/",
+      "pos": "n",
+      "meaning_vi": "sở hữu trí tuệ",
+      "example": "Employees must not share the company's intellectual property.",
+      "example_vi": "Nhân viên không được chia sẻ tài sản trí tuệ của công ty."
+    },
+    {
+      "word": "patent",
+      "ipa": "/ˈpætənt/",
+      "pos": "n",
+      "meaning_vi": "bằng sáng chế; (v) cấp bằng sáng chế",
+      "example": "The company holds patents for several medical devices.",
+      "example_vi": "Công ty nắm giữ bằng sáng chế cho một số thiết bị y tế.",
+      "collocations": ["apply for a patent", "patent pending"]
+    },
+    {
+      "word": "trademark",
+      "ipa": "/ˈtreɪdmɑːrk/",
+      "pos": "n",
+      "meaning_vi": "nhãn hiệu (đã đăng ký)",
+      "example": "The logo is a registered trademark of our company.",
+      "example_vi": "Logo là nhãn hiệu đã đăng ký của công ty chúng tôi."
+    },
+    {
+      "word": "copyright",
+      "ipa": "/ˈkɑːpiraɪt/",
+      "pos": "n",
+      "meaning_vi": "bản quyền",
+      "example": "All photos on this website are protected by copyright.",
+      "example_vi": "Mọi hình ảnh trên trang web này đều được bảo vệ bản quyền.",
+      "family": "copyrighted (adj)"
+    },
+    {
+      "word": "waive",
+      "ipa": "/weɪv/",
+      "pos": "v",
+      "meaning_vi": "miễn, từ bỏ (quyền, phí)",
+      "example": "The bank agreed to waive the late fee this time.",
+      "example_vi": "Ngân hàng đồng ý miễn phí trễ hạn lần này.",
+      "family": "waiver (n)",
+      "collocations": ["waive a fee", "sign a waiver"],
+      "note_vi": "waive /weɪv/ đồng âm với wave (vẫy tay) — dễ nghe nhầm."
+    },
+    {
+      "word": "indemnify",
+      "ipa": "/ɪnˈdemnɪfaɪ/",
+      "pos": "v",
+      "meaning_vi": "bồi thường, bảo đảm bồi hoàn",
+      "example": "The supplier agrees to indemnify the buyer against any losses.",
+      "example_vi": "Nhà cung cấp đồng ý bồi hoàn cho bên mua mọi tổn thất.",
+      "family": "indemnity (n)"
+    },
+    {
+      "word": "notarize",
+      "ipa": "/ˈnoʊtəraɪz/",
+      "pos": "v",
+      "meaning_vi": "công chứng",
+      "example": "The documents must be notarized before submission.",
+      "example_vi": "Các giấy tờ phải được công chứng trước khi nộp.",
+      "family": "notary (n)"
+    },
+    {
+      "word": "null and void",
+      "ipa": "/ˌnʌl ənd ˈvɔɪd/",
+      "pos": "phr",
+      "meaning_vi": "vô hiệu, không có giá trị pháp lý",
+      "example": "Any changes made without written consent are null and void.",
+      "example_vi": "Mọi thay đổi không có sự đồng ý bằng văn bản đều vô hiệu."
+    },
+    {
+      "word": "amendment",
+      "ipa": "/əˈmendmənt/",
+      "pos": "n",
+      "meaning_vi": "sự sửa đổi, bản sửa đổi",
+      "example": "Both parties must approve any amendment to the contract.",
+      "example_vi": "Hai bên phải phê duyệt mọi sửa đổi đối với hợp đồng.",
+      "family": "amend (v)"
+    },
+    {
+      "word": "ordinance",
+      "ipa": "/ˈɔːrdənəns/",
+      "pos": "n",
+      "meaning_vi": "quy định của địa phương, sắc lệnh",
+      "example": "A city ordinance prohibits construction noise after 9 P.M.",
+      "example_vi": "Quy định của thành phố cấm tiếng ồn xây dựng sau 9 giờ tối."
+    },
+    {
+      "word": "prohibit",
+      "ipa": "/proʊˈhɪbɪt/",
+      "pos": "v",
+      "meaning_vi": "cấm",
+      "example": "Photography is strictly prohibited inside the facility.",
+      "example_vi": "Nghiêm cấm chụp ảnh bên trong cơ sở.",
+      "family": "prohibition (n), prohibitive (adj)",
+      "collocations": ["prohibit sb from doing sth"],
+      "note_vi": "prohibit sb FROM V-ing; 'prohibitive cost' = chi phí quá cao (không phải 'bị cấm')."
+    },
+    {
+      "word": "consent",
+      "ipa": "/kənˈsent/",
+      "pos": "n",
+      "meaning_vi": "sự đồng ý, chấp thuận",
+      "example": "Personal data will not be shared without your consent.",
+      "example_vi": "Dữ liệu cá nhân sẽ không được chia sẻ khi chưa có sự đồng ý của bạn.",
+      "collocations": ["written consent", "consent to"]
+    },
+    {
+      "word": "disclose",
+      "ipa": "/dɪsˈkloʊz/",
+      "pos": "v",
+      "meaning_vi": "tiết lộ, công bố",
+      "example": "The terms of the agreement were not disclosed.",
+      "example_vi": "Các điều khoản của thỏa thuận không được công bố.",
+      "family": "disclosure (n)"
+    },
+    {
+      "word": "non-disclosure agreement",
+      "ipa": "/ˌnɑːn dɪsˈkloʊʒər əˌɡriːmənt/",
+      "pos": "n",
+      "meaning_vi": "thỏa thuận không tiết lộ thông tin (NDA)",
+      "example": "Consultants must sign a non-disclosure agreement before the project starts.",
+      "example_vi": "Các chuyên gia tư vấn phải ký NDA trước khi dự án bắt đầu."
+    },
+    {
+      "word": "arbitration",
+      "ipa": "/ˌɑːrbɪˈtreɪʃən/",
+      "pos": "n",
+      "meaning_vi": "sự phân xử, trọng tài",
+      "example": "Disputes will be resolved through arbitration rather than in court.",
+      "example_vi": "Các tranh chấp sẽ được giải quyết bằng trọng tài thay vì ra tòa.",
+      "family": "arbitrate (v), arbitrator (n)"
+    },
+    {
+      "word": "settlement",
+      "ipa": "/ˈsetəlmənt/",
+      "pos": "n",
+      "meaning_vi": "sự dàn xếp, hòa giải; khoản bồi thường",
+      "example": "The two parties reached a settlement out of court.",
+      "example_vi": "Hai bên đã đạt được thỏa thuận dàn xếp ngoài tòa.",
+      "family": "settle (v)",
+      "collocations": ["reach a settlement", "out-of-court settlement"]
+    },
+    {
+      "word": "verdict",
+      "ipa": "/ˈvɜːrdɪkt/",
+      "pos": "n",
+      "meaning_vi": "phán quyết; nhận định",
+      "example": "The court's verdict is expected next week.",
+      "example_vi": "Phán quyết của tòa dự kiến sẽ có vào tuần tới."
+    },
+    {
+      "word": "legitimate",
+      "ipa": "/lɪˈdʒɪtəmət/",
+      "pos": "adj",
+      "meaning_vi": "hợp pháp, chính đáng",
+      "example": "Expenses must be for legitimate business purposes.",
+      "example_vi": "Các khoản chi phải phục vụ mục đích kinh doanh chính đáng.",
+      "family": "legitimately (adv), legitimacy (n)"
+    }
+  ]
+}

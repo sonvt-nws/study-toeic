@@ -1,0 +1,291 @@
+{
+  "id": "g02",
+  "title": "Sentence Structure",
+  "title_vi": "Cấu trúc câu cơ bản (S-V-O-C)",
+  "level": 1,
+  "summary_vi": "Mọi câu tiếng Anh đều xây trên khung Chủ ngữ (S) + Động từ (V), có thể thêm Tân ngữ (O) và Bổ ngữ (C). Biết câu đang 'thiếu' thành phần nào là biết ngay chỗ trống cần loại từ gì.",
+  "sections": [
+    {
+      "heading": "1. Bốn thành phần chính của câu",
+      "content": "Hãy tưởng tượng câu như một chiếc xe: phải có **khung** và **động cơ** mới chạy được.\n\n- **S – Chủ ngữ (Subject)**: người/vật *thực hiện* hành động hoặc được nói tới. Thường là **danh từ** hoặc **đại từ** (*I, she, the company*). Đứng **đầu câu**, trước động từ.\n- **V – Động từ (Verb)**: hành động/trạng thái, là 'động cơ' của câu. **Bắt buộc phải có** và phải **chia thì** (works, worked, will work…).\n- **O – Tân ngữ (Object)**: người/vật *nhận* hành động. Là danh từ/đại từ, đứng **sau động từ**. Ví dụ: *sign **the contract*** (ký cái gì? → hợp đồng).\n- **C – Bổ ngữ (Complement)**: từ nói thêm về chủ ngữ hoặc tân ngữ (thường là **tính từ** hoặc **danh từ**). Ví dụ: *The room is **clean**.* (clean nói về 'the room').\n\nNgoài ra còn **trạng ngữ** (adverbial – A): thông tin thêm về thời gian, nơi chốn, cách thức (*yesterday, in the office, quickly*). Trạng ngữ có thể bỏ đi mà câu vẫn đúng ngữ pháp.",
+      "examples": [
+        {
+          "en": "The manager signed the contract.",
+          "vi": "Người quản lý (S) đã ký (V) hợp đồng (O)."
+        },
+        {
+          "en": "The report is accurate.",
+          "vi": "Bản báo cáo (S) thì (V) chính xác (C)."
+        },
+        {
+          "en": "Our office opens at 8 a.m.",
+          "vi": "Văn phòng chúng tôi (S) mở cửa (V) lúc 8 giờ sáng (trạng ngữ thời gian)."
+        }
+      ]
+    },
+    {
+      "heading": "2. Năm mẫu câu cơ bản",
+      "content": "Hầu hết câu tiếng Anh thuộc một trong 5 mẫu sau:\n\n| Mẫu | Công thức | Ví dụ |\n| 1 | S + V | The price increased. (Giá đã tăng.) |\n| 2 | S + V + C | The meeting was productive. (Cuộc họp hiệu quả.) |\n| 3 | S + V + O | She sent the invoice. (Cô ấy đã gửi hóa đơn.) |\n| 4 | S + V + O + O | He gave me a brochure. (Anh ấy đưa tôi một tờ quảng cáo.) |\n| 5 | S + V + O + C | They made the process simple. (Họ làm cho quy trình đơn giản.) |\n\n- **Nội động từ** (intransitive verb) không cần tân ngữ: *arrive, rise, occur, happen, depart, respond (to)*. Ta nói *Prices **rose**.*, không nói ~~rose the prices~~.\n- **Ngoại động từ** (transitive verb) bắt buộc có tân ngữ: *discuss, contact, attend, reach, raise*. Ta nói *discuss **the plan*** (không có 'about'), *contact **Mr. Kim*** (không có 'to').\n- Mẫu 5 hay gặp với *make, keep, find, consider*: *keep customers **satisfied**, find the job **rewarding***. Sau tân ngữ dùng **tính từ**, không dùng trạng từ.",
+      "examples": [
+        {
+          "en": "The shipment arrived yesterday.",
+          "vi": "Lô hàng đã đến hôm qua. (S + V; 'arrive' không cần tân ngữ)"
+        },
+        {
+          "en": "We will discuss the budget tomorrow.",
+          "vi": "Chúng ta sẽ thảo luận ngân sách vào ngày mai. ('discuss' + tân ngữ trực tiếp, không dùng 'about')"
+        },
+        {
+          "en": "The HR team sent all employees a reminder.",
+          "vi": "Phòng nhân sự đã gửi cho tất cả nhân viên một lời nhắc. (S + V + O + O)"
+        },
+        {
+          "en": "Regular updates keep our clients informed.",
+          "vi": "Các bản cập nhật thường xuyên giúp khách hàng luôn nắm thông tin. (S + V + O + C)"
+        }
+      ]
+    },
+    {
+      "heading": "3. Động từ nối (linking verbs) + tính từ",
+      "content": "**Động từ nối** không chỉ hành động mà 'nối' chủ ngữ với một đặc điểm của nó. Sau động từ nối dùng **tính từ** (hoặc danh từ), **không dùng trạng từ**.\n\nCác động từ nối thường gặp: *be, become, remain, stay, seem, appear, look, sound, feel, prove, turn, grow*.\n\n- *The results **seem promising**.* (Kết quả có vẻ hứa hẹn.)\n- *Prices **remained stable**.* (Giá vẫn ổn định.)\n- *The new system **proved effective**.* (Hệ thống mới tỏ ra hiệu quả.)\n\nSo sánh: *She **looked** carefully at the document.* — ở đây 'look at' là hành động 'nhìn' → dùng trạng từ. Còn *She **looked** tired.* — 'look' = 'trông có vẻ' → động từ nối → tính từ.",
+      "examples": [
+        {
+          "en": "The new manager seems very capable.",
+          "vi": "Người quản lý mới có vẻ rất có năng lực. (seem + tính từ)"
+        },
+        {
+          "en": "Demand for electric cars has become strong.",
+          "vi": "Nhu cầu xe điện đã trở nên mạnh mẽ. (become + tính từ)"
+        },
+        {
+          "en": "Please remain seated until the plane stops.",
+          "vi": "Vui lòng ngồi yên cho đến khi máy bay dừng hẳn. (remain + tính từ/phân từ)"
+        }
+      ]
+    },
+    {
+      "heading": "4. Mỗi mệnh đề chỉ có một động từ chính",
+      "content": "**Mệnh đề** (clause) là một cụm có đủ S + V. Một câu đơn chỉ có **một** động từ chính được chia thì. Nếu đã có động từ chính, những động từ khác phải ở dạng **to V**, **V-ing** hoặc **V3/V-ed** (không chia thì).\n\n- ~~The manager **wants** **reviews** the report.~~ → *The manager wants **to review** the report.*\n- ~~Employees **who** **attending** the seminar…~~ → *Employees **attending** the seminar **must** register.* (attending = rút gọn, động từ chính là 'must register')\n\nMuốn có hai động từ chia thì, phải có **liên từ** (and, but, because, when…) hoặc **đại từ quan hệ** (who, which, that) nối hai mệnh đề:\n*She **finished** the report **and** **sent** it to her boss.*\n\n**Mẹo Part 5:** Đếm số động từ chia thì trong câu. Nếu câu **chưa có** động từ chính → chọn động từ chia thì. Nếu **đã có** rồi → loại các đáp án là động từ chia thì.",
+      "examples": [
+        {
+          "en": "Visitors wishing to tour the factory must sign in first.",
+          "vi": "Khách muốn tham quan nhà máy phải đăng ký trước. ('wishing' không chia thì; động từ chính là 'must sign')"
+        },
+        {
+          "en": "The director decided to hire two more assistants.",
+          "vi": "Giám đốc quyết định thuê thêm hai trợ lý. (động từ chính 'decided', 'to hire' không chia thì)"
+        },
+        {
+          "en": "The store closed early because the power went out.",
+          "vi": "Cửa hàng đóng cửa sớm vì mất điện. (hai mệnh đề nối bằng 'because', mỗi mệnh đề một động từ chính)"
+        }
+      ]
+    },
+    {
+      "heading": "5. Chủ ngữ giả 'It' và 'There'",
+      "content": "Tiếng Anh luôn cần chủ ngữ, nên khi không có chủ ngữ thật ở đầu câu, người ta dùng **chủ ngữ giả**:\n\n- **There + be + danh từ**: diễn tả 'có…'. Động từ *be* chia theo danh từ phía sau. *There **is** a problem. / There **are** two problems.*\n- **It + be + adj + to V / that…**: *It is important **to arrive** on time.* (Việc đến đúng giờ là quan trọng.) *It is likely **that** the meeting will be postponed.*\n- **It** cũng dùng cho thời gian, thời tiết, khoảng cách: *It takes 20 minutes to get to the airport.*\n\nLỗi thường gặp: dịch 'có' thành *have*: ~~It has many restaurants near the hotel.~~ → *There are many restaurants near the hotel.*",
+      "examples": [
+        {
+          "en": "There are several parking spaces behind the building.",
+          "vi": "Có một vài chỗ đậu xe phía sau tòa nhà."
+        },
+        {
+          "en": "It is necessary to renew your membership every year.",
+          "vi": "Cần phải gia hạn thẻ thành viên mỗi năm."
+        },
+        {
+          "en": "There has been a change in the schedule.",
+          "vi": "Đã có một sự thay đổi trong lịch trình."
+        }
+      ]
+    },
+    {
+      "heading": "6. Lỗi thường gặp",
+      "content": "- **Thiếu động từ**: ~~The meeting very long.~~ → *The meeting **was** very long.*\n- **Thêm giới từ sau ngoại động từ**: ~~discuss about, contact to, attend to the meeting, reach to~~ → *discuss the issue, contact us, attend the meeting, reach the office*.\n- **Dùng nội động từ với tân ngữ / thể bị động**: ~~The accident was occurred.~~ → *The accident **occurred**.* (occur, happen, arrive không có bị động).\n- **Dùng trạng từ sau động từ nối hoặc sau tân ngữ ở mẫu 5**: ~~keep the office cleanly~~ → *keep the office **clean***.\n- **Nhầm 'rise' và 'raise'**: *rise* (nội động từ – tự tăng): *Costs rose.* / *raise* (ngoại động từ – nâng cái gì lên): *The company raised prices.*",
+      "examples": [
+        {
+          "en": "Several problems occurred during the installation.",
+          "vi": "Một vài sự cố đã xảy ra trong lúc lắp đặt. (không dùng 'were occurred')"
+        },
+        {
+          "en": "The company raised its prices by 5 percent.",
+          "vi": "Công ty đã tăng giá 5%. ('raise' + tân ngữ 'its prices')"
+        }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Đầu tiên hãy tìm động từ chính của câu. Câu chưa có động từ chia thì → đáp án phải là động từ chia thì; câu đã có rồi → loại hết các đáp án là động từ chia thì.",
+    "Chỗ trống đứng ngay sau be/become/remain/seem/prove → chọn tính từ.",
+    "Sau make/keep/find/consider + tân ngữ → chọn tính từ (keep costs low, find the seminar useful).",
+    "Ngoại động từ discuss, contact, attend, reach, approach, enter, mention không đi với giới từ: đáp án có 'about/to/with' ngay sau những từ này thường là bẫy.",
+    "Nội động từ (rise, occur, arrive, happen, respond, proceed) không có tân ngữ và không có dạng bị động: loại ngay đáp án 'was risen', 'was occurred'."
+  ],
+  "exercises": [
+    {
+      "q": "The new restaurant on Main Street ------- very popular with office workers.",
+      "options": [
+        "is",
+        "being",
+        "to be",
+        "been"
+      ],
+      "answer": 0,
+      "explain_vi": "Câu có chủ ngữ 'The new restaurant…' nhưng chưa có động từ chính → cần động từ chia thì 'is'. 'being', 'to be', 'been' đều không chia thì nên không thể làm động từ chính."
+    },
+    {
+      "q": "Prices for raw materials ------- sharply last quarter.",
+      "options": [
+        "raised",
+        "rose",
+        "were risen",
+        "rising"
+      ],
+      "answer": 1,
+      "explain_vi": "Câu cần động từ chính, và giá 'tự tăng' (không có tân ngữ) → nội động từ 'rose'. 'raised' cần tân ngữ (raise something) – sau chỗ trống không có tân ngữ nên sai; 'were risen' sai vì 'rise' không có bị động."
+    },
+    {
+      "q": "The participants found the workshop extremely -------.",
+      "options": [
+        "usefully",
+        "use",
+        "useful",
+        "usefulness"
+      ],
+      "answer": 2,
+      "explain_vi": "Mẫu S + V + O + C với 'find': 'found the workshop + tính từ' → 'useful'. 'usefully' là trạng từ – sau tân ngữ ở mẫu này không dùng trạng từ."
+    },
+    {
+      "q": "We will ------- the proposal at the next board meeting.",
+      "options": [
+        "discuss about",
+        "discussion",
+        "discussing",
+        "discuss"
+      ],
+      "answer": 3,
+      "explain_vi": "Sau 'will' cần động từ nguyên mẫu, và 'discuss' là ngoại động từ đi thẳng với tân ngữ 'the proposal'. 'discuss about' là lỗi kinh điển – 'discuss' không cần 'about'."
+    },
+    {
+      "q": "------- are many hotels within walking distance of the convention center.",
+      "options": [
+        "There",
+        "It",
+        "They",
+        "This"
+      ],
+      "answer": 0,
+      "explain_vi": "Diễn tả 'có nhiều khách sạn' → 'There are + danh từ số nhiều'. 'It' không đi với 'are' và không dùng để nói 'có…'; 'They are many hotels' sai nghĩa (họ là nhiều khách sạn)."
+    },
+    {
+      "q": "The sales figures for this month look -------.",
+      "options": [
+        "encouragingly",
+        "encouraging",
+        "encourage",
+        "encouragement"
+      ],
+      "answer": 1,
+      "explain_vi": "'look' ở đây là động từ nối (trông có vẻ) → theo sau là tính từ 'encouraging' (đáng khích lệ). 'encouragingly' là trạng từ – lỗi phổ biến vì nghĩ 'look' là động từ hành động."
+    },
+    {
+      "q": "Ms. Garcia ------- the client to confirm the delivery date.",
+      "options": [
+        "contacted to",
+        "contacting",
+        "contacted",
+        "contact with"
+      ],
+      "answer": 2,
+      "explain_vi": "Câu cần động từ chính chia thì, và 'contact' là ngoại động từ đi thẳng với tân ngữ 'the client' → 'contacted'. 'contacted to' sai vì thêm giới từ không cần thiết; 'contacting' không chia thì."
+    },
+    {
+      "q": "It is essential ------- all safety guidelines when operating the machinery.",
+      "options": [
+        "follow",
+        "to follow",
+        "followed",
+        "follows"
+      ],
+      "answer": 1,
+      "explain_vi": "Cấu trúc chủ ngữ giả 'It is + adj + to V' → 'to follow'. 'follow' hoặc 'follows' là động từ chia thì, nhưng câu đã có động từ chính 'is' nên không thể thêm động từ chia thì nữa."
+    },
+    {
+      "q": "A minor problem ------- during the software update, but it was fixed quickly.",
+      "options": [
+        "occurred",
+        "was occurred",
+        "occurring",
+        "has been occurred"
+      ],
+      "answer": 0,
+      "explain_vi": "'occur' (xảy ra) là nội động từ, không có thể bị động → chỉ dùng chủ động 'occurred'. 'was occurred' và 'has been occurred' là bẫy vì người học hay nghĩ 'vấn đề được xảy ra'."
+    },
+    {
+      "q": "The training manual ------- new employees understand the company's procedures.",
+      "options": [
+        "helping",
+        "to help",
+        "helps",
+        "helpful"
+      ],
+      "answer": 2,
+      "explain_vi": "Chủ ngữ 'The training manual' chưa có động từ chính → cần động từ chia thì 'helps' (số ít thêm -s). 'helping' và 'to help' không chia thì; 'helpful' là tính từ."
+    },
+    {
+      "q": "To keep customers -------, the store offers a generous return policy.",
+      "options": [
+        "satisfaction",
+        "satisfying",
+        "satisfy",
+        "satisfied"
+      ],
+      "answer": 3,
+      "explain_vi": "Mẫu 'keep + O + C': 'keep customers + tính từ'. Khách hàng 'cảm thấy hài lòng' → 'satisfied'. 'satisfying' nghĩa là 'làm người khác hài lòng', không hợp với 'customers' (khách hàng là người cảm nhận)."
+    },
+    {
+      "q": "All passengers ------- to Seoul should proceed to Gate 12.",
+      "options": [
+        "travel",
+        "traveling",
+        "travels",
+        "are traveling"
+      ],
+      "answer": 1,
+      "explain_vi": "Động từ chính của câu là 'should proceed'. Chỗ trống bổ nghĩa cho 'passengers' (= passengers who are traveling) → dạng rút gọn 'traveling'. 'are traveling' là động từ chia thì, sẽ khiến câu có hai động từ chính mà không có liên từ."
+    },
+    {
+      "q": "The board of directors considers the merger ------- for the company's future.",
+      "options": [
+        "beneficially",
+        "benefit",
+        "beneficial",
+        "benefited"
+      ],
+      "answer": 2,
+      "explain_vi": "Mẫu 'consider + O + C' → sau tân ngữ 'the merger' cần tính từ 'beneficial' (có lợi). 'beneficially' là trạng từ, không làm bổ ngữ cho tân ngữ."
+    },
+    {
+      "q": "The marketing director, along with her assistants, ------- the trade fair in Frankfurt every year.",
+      "options": [
+        "attending",
+        "attends to",
+        "to attend",
+        "attends"
+      ],
+      "answer": 3,
+      "explain_vi": "Câu cần động từ chính; 'along with her assistants' chỉ là phần chen giữa, chủ ngữ thật là 'The marketing director' (số ít) → 'attends'. 'attend' là ngoại động từ nên 'attends to' (có nghĩa khác là 'chăm lo, xử lý') không phù hợp với 'the trade fair'."
+    },
+    {
+      "q": "Employees who wish to work from home on Fridays ------- submit a request to their supervisor.",
+      "options": [
+        "must",
+        "needing",
+        "having",
+        "to"
+      ],
+      "answer": 0,
+      "explain_vi": "Mệnh đề quan hệ 'who wish to work… Fridays' bổ nghĩa cho 'Employees'; câu vẫn chưa có động từ chính → 'must submit'. 'needing' hay 'having' không chia thì, khiến câu thiếu động từ chính – bẫy vì động từ 'wish' trong mệnh đề quan hệ dễ bị tưởng là động từ chính."
+    }
+  ]
+}

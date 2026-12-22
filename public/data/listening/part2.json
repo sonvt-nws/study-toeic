@@ -1,0 +1,1128 @@
+{
+  "part": 2,
+  "title": "Question-Response",
+  "title_vi": "Hỏi – đáp",
+  "directions_vi": "Bạn sẽ nghe một câu hỏi hoặc câu nói, sau đó là ba câu trả lời (A), (B), (C). Tất cả chỉ được đọc một lần và không in trong đề. Chọn câu đáp lại phù hợp nhất. Mẹo: nghe kỹ từ để hỏi đầu câu (Who/What/When/Where/Why/How); cẩn thận với đáp án lặp lại từ hoặc có âm giống câu hỏi; câu hỏi Wh- không trả lời Yes/No; đáp án đúng nhiều khi là câu trả lời gián tiếp như 'Tôi chưa biết' hoặc 'Hãy hỏi phòng X'.",
+  "items": [
+    {
+      "id": "l2-001",
+      "level": 1,
+      "accent": "US",
+      "question": "Who's in charge of the new project?",
+      "options": [
+        "Ms. Tanaka from Marketing.",
+        "It's a new product.",
+        "Yes, I'm in charge."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hỏi AI phụ trách dự án mới → trả lời bằng tên người là phù hợp. (B) sai: lặp từ new, nói về sản phẩm (trả lời What). (C) sai: câu hỏi Who không trả lời bằng Yes/No.",
+      "type": "wh-who"
+    },
+    {
+      "id": "l2-002",
+      "level": 1,
+      "accent": "UK",
+      "question": "Who should I give this report to?",
+      "options": [
+        "By tomorrow morning.",
+        "It's a long report.",
+        "To the department manager."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Hỏi đưa báo cáo cho AI → 'Cho trưởng phòng'. (A) sai: trả lời thời gian (When). (B) sai: lặp từ report, không trả lời ai.",
+      "type": "wh-who"
+    },
+    {
+      "id": "l2-003",
+      "level": 2,
+      "accent": "AU",
+      "question": "Who's going to pick up the clients from the airport?",
+      "options": [
+        "Their flight lands at six.",
+        "I think Daniel volunteered.",
+        "Pick any seat you like."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi AI sẽ đón khách → 'Tôi nghĩ Daniel đã xung phong'. (A) sai: liên tưởng đến sân bay nhưng trả lời thời gian (When). (C) sai: lặp từ pick nhưng nghĩa khác (chọn).",
+      "type": "wh-who"
+    },
+    {
+      "id": "l2-004",
+      "level": 2,
+      "accent": "CA",
+      "question": "Who designed the company's new logo?",
+      "options": [
+        "An outside agency did.",
+        "I like the blue color.",
+        "Sign here, please."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hỏi AI thiết kế logo → 'Một công ty bên ngoài' (chủ thể có thể là tổ chức). (B) sai: nêu ý kiến về logo, không trả lời ai. (C) sai: bẫy âm gần: sign nghe giống design.",
+      "type": "wh-who"
+    },
+    {
+      "id": "l2-005",
+      "level": 2,
+      "accent": "US",
+      "question": "Who was the last person to use the projector?",
+      "options": [
+        "It's in the storage room.",
+        "The sales team had it this morning.",
+        "Yes, it was the last one."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi AI dùng máy chiếu cuối cùng → 'Nhóm sales dùng sáng nay'. (A) sai: trả lời vị trí (Where). (C) sai: lặp từ last và trả lời Yes/No cho câu hỏi Who.",
+      "type": "wh-who"
+    },
+    {
+      "id": "l2-006",
+      "level": 3,
+      "accent": "UK",
+      "question": "Who approved the overtime for this weekend?",
+      "options": [
+        "Check with the payroll office.",
+        "About twelve hours.",
+        "I'll prove it to you."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Câu trả lời gián tiếp: người nói không biết nên chỉ chỗ có thể hỏi (phòng lương) — dạng đáp án hay gặp ở mức điểm cao. (B) sai: trả lời số lượng giờ (How many/How long). (C) sai: bẫy âm gần: prove nghe giống approve.",
+      "type": "wh-who"
+    },
+    {
+      "id": "l2-007",
+      "level": 1,
+      "accent": "AU",
+      "question": "Who's that woman talking to Mr. Lee?",
+      "options": [
+        "She's our new accountant.",
+        "We talked for an hour.",
+        "At the front desk."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hỏi người phụ nữ kia là AI → giới thiệu chức danh 'kế toán mới'. (B) sai: lặp từ talk, không cho biết đó là ai. (C) sai: trả lời vị trí (Where).",
+      "type": "wh-who"
+    },
+    {
+      "id": "l2-008",
+      "level": 1,
+      "accent": "CA",
+      "question": "What time does the store open?",
+      "options": [
+        "It's in the shopping mall.",
+        "Yes, it's open now.",
+        "At nine o'clock."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): What time = mấy giờ → 'Lúc 9 giờ'. (A) sai: trả lời vị trí (Where). (B) sai: lặp từ open và trả lời Yes/No cho câu hỏi Wh-.",
+      "type": "wh-what"
+    },
+    {
+      "id": "l2-009",
+      "level": 1,
+      "accent": "US",
+      "question": "What's the topic of today's seminar?",
+      "options": [
+        "Online marketing strategies.",
+        "In Room 305.",
+        "About two hours long."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hỏi chủ đề hội thảo → nêu chủ đề. (B) sai: trả lời địa điểm (Where). (C) sai: trả lời độ dài (How long).",
+      "type": "wh-what"
+    },
+    {
+      "id": "l2-010",
+      "level": 2,
+      "accent": "UK",
+      "question": "What did you think of the new menu?",
+      "options": [
+        "I think it's on the table.",
+        "A few new items.",
+        "The pasta dishes were excellent."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): What did you think of = bạn thấy thế nào → nêu nhận xét. (A) sai: lặp từ think nhưng trả lời vị trí. (B) sai: lặp từ new, mô tả thực đơn chứ không nêu ý kiến.",
+      "type": "wh-what"
+    },
+    {
+      "id": "l2-011",
+      "level": 2,
+      "accent": "AU",
+      "question": "What's the fastest way to get to the convention center?",
+      "options": [
+        "Take the subway on the green line.",
+        "It starts at ten.",
+        "Yes, it's very fast."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hỏi cách nhanh nhất để đến trung tâm hội nghị → 'Đi tàu điện tuyến xanh'. (B) sai: trả lời thời gian (When). (C) sai: lặp từ fast, trả lời Yes/No.",
+      "type": "wh-what"
+    },
+    {
+      "id": "l2-012",
+      "level": 2,
+      "accent": "CA",
+      "question": "What kind of printer should we order?",
+      "options": [
+        "Order number 4529.",
+        "Next to the copier.",
+        "One that can print in color."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): What kind = loại nào → 'Loại in được màu'. (A) sai: lặp từ order nhưng nghĩa là đơn hàng. (B) sai: trả lời vị trí (Where).",
+      "type": "wh-what"
+    },
+    {
+      "id": "l2-013",
+      "level": 3,
+      "accent": "US",
+      "question": "What's causing the delay in shipping?",
+      "options": [
+        "About three days.",
+        "There's a problem with our supplier.",
+        "Ship it by express mail."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi NGUYÊN NHÂN chậm giao hàng → 'Nhà cung cấp gặp vấn đề'. (A) sai: trả lời thời lượng chậm (How long), không phải nguyên nhân. (C) sai: lặp gốc từ ship (shipping).",
+      "type": "wh-what"
+    },
+    {
+      "id": "l2-014",
+      "level": 2,
+      "accent": "UK",
+      "question": "What should I bring to the job interview?",
+      "options": [
+        "The interview went well.",
+        "Bring it back tomorrow.",
+        "A copy of your CV and two references."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Hỏi nên mang gì → liệt kê đồ cần mang. (A) sai: lặp từ interview, nói về kết quả trong quá khứ. (B) sai: lặp từ bring, không trả lời mang gì.",
+      "type": "wh-what"
+    },
+    {
+      "id": "l2-015",
+      "level": 1,
+      "accent": "AU",
+      "question": "When does the next train leave?",
+      "options": [
+        "In about ten minutes.",
+        "From platform four.",
+        "It's a long train ride."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hỏi KHI NÀO tàu chạy → 'Khoảng 10 phút nữa'. (B) sai: trả lời vị trí (Where). (C) sai: lặp từ train.",
+      "type": "wh-when"
+    },
+    {
+      "id": "l2-016",
+      "level": 1,
+      "accent": "CA",
+      "question": "When is the report due?",
+      "options": [
+        "Yes, it's done.",
+        "By Friday afternoon.",
+        "To the director."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Due = hạn nộp → 'Trước chiều thứ Sáu'. (A) sai: trả lời Yes/No; bẫy âm gần done/due. (C) sai: trả lời nộp cho ai (Who).",
+      "type": "wh-when"
+    },
+    {
+      "id": "l2-017",
+      "level": 2,
+      "accent": "US",
+      "question": "When will the renovation be finished?",
+      "options": [
+        "The lobby and the cafeteria.",
+        "Not until the end of next month.",
+        "I finished it yesterday."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi khi nào cải tạo xong → 'Phải đến cuối tháng sau'. (A) sai: trả lời khu vực cải tạo (What/Where). (C) sai: lặp từ finish, sai chủ thể và thì.",
+      "type": "wh-when"
+    },
+    {
+      "id": "l2-018",
+      "level": 2,
+      "accent": "UK",
+      "question": "When did you start working here?",
+      "options": [
+        "About three years ago.",
+        "I usually start at eight.",
+        "On the fifth floor."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hỏi bắt đầu làm ở đây khi nào → 'Khoảng 3 năm trước'. (B) sai: lặp từ start, nói giờ bắt đầu hằng ngày chứ không phải thời điểm vào làm. (C) sai: liên tưởng đến here, trả lời vị trí (Where).",
+      "type": "wh-when"
+    },
+    {
+      "id": "l2-019",
+      "level": 2,
+      "accent": "AU",
+      "question": "When are we meeting the client from Singapore?",
+      "options": [
+        "At their head office.",
+        "Thursday at two, I believe.",
+        "Nice to meet you."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi khi nào gặp khách → nêu ngày giờ. (A) sai: trả lời địa điểm (Where). (C) sai: lặp từ meet, câu chào hỏi không liên quan.",
+      "type": "wh-when"
+    },
+    {
+      "id": "l2-020",
+      "level": 3,
+      "accent": "CA",
+      "question": "When can I expect a reply about my application?",
+      "options": [
+        "Please apply online.",
+        "We'll contact all applicants within a week.",
+        "I expected that."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi khi nào có phản hồi → 'Trong vòng một tuần chúng tôi sẽ liên hệ'. (A) sai: bẫy từ cùng gốc: apply / application. (C) sai: lặp từ expect, nghĩa không liên quan.",
+      "type": "wh-when"
+    },
+    {
+      "id": "l2-021",
+      "level": 2,
+      "accent": "US",
+      "question": "When was the last time the software was updated?",
+      "options": [
+        "Around five dollars a month.",
+        "Update the contact list.",
+        "You'd have to ask the IT department."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Câu trả lời gián tiếp: người nói không biết và chỉ người có thể biết (phòng IT). (A) sai: trả lời giá tiền (How much). (B) sai: lặp từ update.",
+      "type": "wh-when"
+    },
+    {
+      "id": "l2-022",
+      "level": 1,
+      "accent": "UK",
+      "question": "Where is the nearest bank?",
+      "options": [
+        "It opens at nine.",
+        "Just around the corner.",
+        "I need to cash a check."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi Ở ĐÂU → 'Ngay góc phố'. (A) sai: trả lời thời gian (When). (C) sai: liên tưởng đến ngân hàng nhưng không chỉ vị trí.",
+      "type": "wh-where"
+    },
+    {
+      "id": "l2-023",
+      "level": 1,
+      "accent": "AU",
+      "question": "Where did you put the meeting notes?",
+      "options": [
+        "Yesterday afternoon.",
+        "Note that down, please.",
+        "In the top drawer."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Hỏi để biên bản họp ở đâu → 'Trong ngăn kéo trên cùng'. (A) sai: trả lời thời gian (When). (B) sai: lặp từ note nhưng là động từ 'ghi lại'.",
+      "type": "wh-where"
+    },
+    {
+      "id": "l2-024",
+      "level": 1,
+      "accent": "CA",
+      "question": "Where are we holding the year-end party?",
+      "options": [
+        "Hold the door, please.",
+        "On December twentieth.",
+        "At the Grand Hotel downtown."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Hỏi tổ chức tiệc cuối năm ở đâu → nêu địa điểm. (A) sai: lặp từ hold, nghĩa khác (giữ cửa). (B) sai: trả lời ngày (When).",
+      "type": "wh-where"
+    },
+    {
+      "id": "l2-025",
+      "level": 2,
+      "accent": "US",
+      "question": "Where can I find the shipping forms?",
+      "options": [
+        "Ask at the front desk.",
+        "They were shipped on Monday.",
+        "Fill them out in pen."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hỏi tìm mẫu đơn ở đâu → 'Hỏi ở quầy lễ tân'. (B) sai: lặp gốc từ ship. (C) sai: liên quan đến mẫu đơn nhưng nói cách điền (How).",
+      "type": "wh-where"
+    },
+    {
+      "id": "l2-026",
+      "level": 2,
+      "accent": "UK",
+      "question": "Where's the closest place to get some lunch?",
+      "options": [
+        "Around noon, usually.",
+        "There's a deli across the street.",
+        "I'm close to finishing."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi chỗ ăn trưa gần nhất → 'Có tiệm đồ ăn bên kia đường'. (A) sai: trả lời thời gian (When). (C) sai: lặp close nhưng nghĩa 'sắp' (close to).",
+      "type": "wh-where"
+    },
+    {
+      "id": "l2-027",
+      "level": 3,
+      "accent": "AU",
+      "question": "Where should I send the signed contract?",
+      "options": [
+        "Directly to our legal team.",
+        "Sign at the bottom.",
+        "It's a three-year contract."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hỏi gửi hợp đồng đi đâu → 'Gửi thẳng cho phòng pháp chế'. (B) sai: lặp gốc từ sign. (C) sai: lặp từ contract, trả lời thời hạn.",
+      "type": "wh-where"
+    },
+    {
+      "id": "l2-028",
+      "level": 1,
+      "accent": "CA",
+      "question": "Where do you live?",
+      "options": [
+        "For five years.",
+        "In an apartment near the station.",
+        "I'd love to."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi sống ở đâu → nêu nơi ở. (A) sai: trả lời khoảng thời gian (How long). (C) sai: bẫy âm gần: love nghe giống live.",
+      "type": "wh-where"
+    },
+    {
+      "id": "l2-029",
+      "level": 1,
+      "accent": "US",
+      "question": "Why are you leaving early today?",
+      "options": [
+        "At four thirty.",
+        "Leave it on the desk.",
+        "I have a doctor's appointment."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Hỏi TẠI SAO về sớm → nêu lý do (có hẹn bác sĩ). Đáp án không cần bắt đầu bằng Because. (A) sai: trả lời thời gian (When). (B) sai: lặp từ leave, nghĩa khác (để lại).",
+      "type": "wh-why"
+    },
+    {
+      "id": "l2-030",
+      "level": 2,
+      "accent": "UK",
+      "question": "Why was the flight canceled?",
+      "options": [
+        "Because of the snowstorm.",
+        "Flight 207 to Boston.",
+        "I'll cancel my order."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hỏi lý do hủy chuyến bay → 'Vì bão tuyết'. (B) sai: lặp từ flight, trả lời chuyến nào (What). (C) sai: lặp từ cancel.",
+      "type": "wh-why"
+    },
+    {
+      "id": "l2-031",
+      "level": 2,
+      "accent": "AU",
+      "question": "Why is the conference room locked?",
+      "options": [
+        "Yes, I locked it.",
+        "The room holds forty people.",
+        "Maintenance is working on the air conditioning."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Hỏi lý do phòng họp bị khóa → 'Bộ phận bảo trì đang sửa điều hòa'. (A) sai: trả lời Yes/No cho câu hỏi Why. (B) sai: lặp từ room, nói sức chứa.",
+      "type": "wh-why"
+    },
+    {
+      "id": "l2-032",
+      "level": 3,
+      "accent": "CA",
+      "question": "Why hasn't the budget been approved yet?",
+      "options": [
+        "About fifty thousand dollars.",
+        "The director is still reviewing it.",
+        "Yes, it was approved."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi tại sao ngân sách chưa được duyệt → 'Giám đốc vẫn đang xem xét'. (A) sai: trả lời số tiền (How much). (C) sai: trả lời Yes/No và mâu thuẫn với câu hỏi.",
+      "type": "wh-why"
+    },
+    {
+      "id": "l2-033",
+      "level": 2,
+      "accent": "US",
+      "question": "Why did sales drop last quarter?",
+      "options": [
+        "By about ten percent.",
+        "Drop it off at reception.",
+        "We're still analyzing the data."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Câu trả lời gián tiếp: chưa biết lý do vì vẫn đang phân tích số liệu. (A) sai: nói mức giảm (How much), không phải lý do. (B) sai: lặp từ drop, nghĩa khác (gửi lại).",
+      "type": "wh-why"
+    },
+    {
+      "id": "l2-034",
+      "level": 1,
+      "accent": "UK",
+      "question": "How do you get to work?",
+      "options": [
+        "At eight thirty.",
+        "I usually take the bus.",
+        "I work in sales."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): How = bằng cách nào → 'Tôi thường đi xe buýt'. (A) sai: trả lời thời gian (When). (C) sai: lặp từ work, nói về công việc.",
+      "type": "wh-how"
+    },
+    {
+      "id": "l2-035",
+      "level": 1,
+      "accent": "AU",
+      "question": "How much is this jacket?",
+      "options": [
+        "It's made of cotton.",
+        "Yes, very much.",
+        "It's on sale for forty dollars."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): How much = giá bao nhiêu → nêu giá. (A) sai: nói chất liệu (What). (B) sai: lặp từ much, trả lời Yes/No.",
+      "type": "wh-how"
+    },
+    {
+      "id": "l2-036",
+      "level": 2,
+      "accent": "CA",
+      "question": "How long will the training session last?",
+      "options": [
+        "It was the last one.",
+        "About two hours.",
+        "In the main auditorium."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): How long = bao lâu → 'Khoảng 2 tiếng'. (A) sai: lặp từ last nhưng nghĩa 'cuối cùng'. (C) sai: trả lời địa điểm (Where).",
+      "type": "wh-how"
+    },
+    {
+      "id": "l2-037",
+      "level": 1,
+      "accent": "US",
+      "question": "How often do you check your email?",
+      "options": [
+        "Several times a day.",
+        "Yes, I checked it.",
+        "To my personal account."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): How often = bao lâu một lần → 'Vài lần mỗi ngày'. (B) sai: trả lời Yes/No cho câu hỏi How. (C) sai: liên tưởng email nhưng không trả lời tần suất.",
+      "type": "wh-how"
+    },
+    {
+      "id": "l2-038",
+      "level": 3,
+      "accent": "UK",
+      "question": "How did the client react to our proposal?",
+      "options": [
+        "She asked for a few more details.",
+        "By email, I think.",
+        "We proposed a lower price."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hỏi khách phản ứng THẾ NÀO → 'Cô ấy yêu cầu thêm chi tiết'. (B) sai: hiểu How là phương tiện, nhưng câu hỏi về phản ứng. (C) sai: lặp gốc từ propose.",
+      "type": "wh-how"
+    },
+    {
+      "id": "l2-039",
+      "level": 2,
+      "accent": "AU",
+      "question": "How many people signed up for the workshop?",
+      "options": [
+        "Sign up online.",
+        "More than thirty so far.",
+        "It's on Saturday."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): How many = bao nhiêu người → 'Hơn 30 người tính đến giờ'. (A) sai: lặp cụm sign up. (C) sai: trả lời thời gian (When).",
+      "type": "wh-how"
+    },
+    {
+      "id": "l2-040",
+      "level": 1,
+      "accent": "CA",
+      "question": "Do you have a pen I could borrow?",
+      "options": [
+        "Sure, here you go.",
+        "I borrowed it last week.",
+        "It's a ten-minute walk."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hỏi mượn bút → 'Được, đây bạn'. (B) sai: lặp từ borrow, sai ngữ cảnh. (C) sai: bẫy âm gần: ten nghe giống pen.",
+      "type": "yes-no"
+    },
+    {
+      "id": "l2-041",
+      "level": 1,
+      "accent": "US",
+      "question": "Is the cafeteria open on weekends?",
+      "options": [
+        "The coffee is good there.",
+        "Open the window, please.",
+        "No, only Monday to Friday."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Câu hỏi Yes/No → 'Không, chỉ thứ Hai đến thứ Sáu'. (A) sai: liên tưởng căng-tin nhưng không trả lời. (B) sai: lặp từ open.",
+      "type": "yes-no"
+    },
+    {
+      "id": "l2-042",
+      "level": 2,
+      "accent": "UK",
+      "question": "Have you finished the sales presentation?",
+      "options": [
+        "The sales were higher.",
+        "Yes, it's a nice present.",
+        "Almost, I just need to add a chart."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Hỏi đã xong bài thuyết trình chưa → 'Gần xong, chỉ cần thêm biểu đồ' (trả lời không dùng Yes/No). (A) sai: lặp từ sales. (B) sai: bẫy âm gần: present (món quà) / presentation.",
+      "type": "yes-no"
+    },
+    {
+      "id": "l2-043",
+      "level": 2,
+      "accent": "AU",
+      "question": "Did you get my message about the schedule change?",
+      "options": [
+        "Change is good.",
+        "Yes, I'll update the calendar.",
+        "I got here by taxi."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi đã nhận tin nhắn chưa → 'Rồi, tôi sẽ cập nhật lịch'. (A) sai: lặp từ change. (C) sai: lặp get/got nhưng nghĩa 'đến nơi'.",
+      "type": "yes-no"
+    },
+    {
+      "id": "l2-044",
+      "level": 2,
+      "accent": "CA",
+      "question": "Are you going to apply for the manager position?",
+      "options": [
+        "Apply the paint evenly.",
+        "I'm still thinking about it.",
+        "She's a great manager."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Câu trả lời không Yes/No nhưng hợp lý: 'Tôi vẫn đang cân nhắc'. (A) sai: lặp apply nhưng nghĩa 'bôi/quét'. (C) sai: lặp từ manager.",
+      "type": "yes-no"
+    },
+    {
+      "id": "l2-045",
+      "level": 1,
+      "accent": "US",
+      "question": "Would you like coffee or tea?",
+      "options": [
+        "Yes, I would.",
+        "Tea, please.",
+        "In the kitchen."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Câu hỏi lựa chọn → chọn một trong hai. (A) sai: câu hỏi lựa chọn (A or B) không trả lời Yes/No. (C) sai: trả lời vị trí (Where).",
+      "type": "choice"
+    },
+    {
+      "id": "l2-046",
+      "level": 2,
+      "accent": "UK",
+      "question": "Should we meet in the morning or after lunch?",
+      "options": [
+        "Yes, let's meet.",
+        "The afternoon works better for me.",
+        "I had a big lunch."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Chọn 'sau bữa trưa' nhưng diễn đạt lại bằng afternoon. (A) sai: câu hỏi lựa chọn không trả lời Yes. (C) sai: lặp từ lunch.",
+      "type": "choice"
+    },
+    {
+      "id": "l2-047",
+      "level": 1,
+      "accent": "AU",
+      "question": "Do you want to pay by card or in cash?",
+      "options": [
+        "The cashier is over there.",
+        "About sixty dollars.",
+        "I'll use my credit card."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Chọn trả bằng thẻ. (A) sai: liên tưởng cash/cashier. (B) sai: trả lời số tiền (How much).",
+      "type": "choice"
+    },
+    {
+      "id": "l2-048",
+      "level": 3,
+      "accent": "CA",
+      "question": "Is the workshop for new employees or for managers?",
+      "options": [
+        "Yes, I work here.",
+        "It's open to everyone.",
+        "Manage your time carefully."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Không chọn A hay B mà trả lời 'cả hai/ai cũng được' — dạng đáp án thứ ba hay gặp. (A) sai: trả lời Yes cho câu hỏi lựa chọn; lặp work. (C) sai: bẫy từ cùng gốc: manage / manager.",
+      "type": "choice"
+    },
+    {
+      "id": "l2-049",
+      "level": 3,
+      "accent": "US",
+      "question": "Would you prefer a window seat or an aisle seat?",
+      "options": [
+        "Either is fine with me.",
+        "I'll close the window.",
+        "I'll see you there."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): 'Cái nào cũng được' — trả lời hợp lệ cho câu hỏi lựa chọn. (B) sai: lặp từ window. (C) sai: bẫy âm gần: see / seat.",
+      "type": "choice"
+    },
+    {
+      "id": "l2-050",
+      "level": 1,
+      "accent": "UK",
+      "question": "You're coming to the party, aren't you?",
+      "options": [
+        "It was a great party.",
+        "Coming soon to theaters.",
+        "Yes, I wouldn't miss it."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Câu hỏi đuôi xác nhận → 'Có, tôi không bỏ lỡ đâu'. (A) sai: lặp từ party, sai thì (quá khứ). (B) sai: lặp từ coming.",
+      "type": "tag"
+    },
+    {
+      "id": "l2-051",
+      "level": 2,
+      "accent": "AU",
+      "question": "The shipment arrived this morning, didn't it?",
+      "options": [
+        "Ship it overnight.",
+        "Every morning at nine.",
+        "No, it's been delayed until tomorrow."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Xác nhận hàng đã đến chưa → 'Chưa, bị hoãn đến mai'. (A) sai: lặp gốc từ ship. (B) sai: lặp từ morning.",
+      "type": "tag"
+    },
+    {
+      "id": "l2-052",
+      "level": 2,
+      "accent": "CA",
+      "question": "Ms. Park works in the accounting department, doesn't she?",
+      "options": [
+        "The park is very beautiful.",
+        "It doesn't work.",
+        "Actually, she transferred to Sales."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Câu trả lời đính chính bằng Actually — cô ấy đã chuyển sang phòng Sales. (A) sai: bẫy: Park là họ người, không phải công viên. (B) sai: lặp work nhưng nghĩa 'hoạt động (máy)'.",
+      "type": "tag"
+    },
+    {
+      "id": "l2-053",
+      "level": 3,
+      "accent": "US",
+      "question": "We've already paid the electricity bill, haven't we?",
+      "options": [
+        "I'll check the bank statement.",
+        "The lights are on.",
+        "Bill is out of the office."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Trả lời gián tiếp: không chắc nên sẽ kiểm tra sao kê ngân hàng. (B) sai: liên tưởng đến điện. (C) sai: bẫy: Bill là tên người, không phải hóa đơn.",
+      "type": "tag"
+    },
+    {
+      "id": "l2-054",
+      "level": 1,
+      "accent": "UK",
+      "question": "This printer is new, isn't it?",
+      "options": [
+        "Print twenty copies.",
+        "We got it just last week.",
+        "No, the news is good."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Xác nhận máy in mới → 'Mới mua tuần trước'. (A) sai: lặp gốc từ print. (C) sai: bẫy âm gần: news / new.",
+      "type": "tag"
+    },
+    {
+      "id": "l2-055",
+      "level": 1,
+      "accent": "AU",
+      "question": "Isn't it raining outside?",
+      "options": [
+        "The training starts soon.",
+        "Outside the building.",
+        "Yes, take an umbrella."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Câu hỏi phủ định trả lời như câu hỏi thường: 'Có, mang ô đi'. (A) sai: bẫy âm gần: training / raining. (B) sai: lặp từ outside.",
+      "type": "negative"
+    },
+    {
+      "id": "l2-056",
+      "level": 2,
+      "accent": "CA",
+      "question": "Didn't you send the invoice yesterday?",
+      "options": [
+        "No, I'm going to send it today.",
+        "Yes, it's an invoice.",
+        "It cost two hundred dollars."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): 'Chưa, hôm nay tôi mới gửi' — trả lời nhất quán. (B) sai: có Yes nhưng nội dung không trả lời đã gửi chưa. (C) sai: liên tưởng hóa đơn, trả lời giá (How much).",
+      "type": "negative"
+    },
+    {
+      "id": "l2-057",
+      "level": 2,
+      "accent": "US",
+      "question": "Aren't you supposed to be at the conference?",
+      "options": [
+        "It was postponed until next week.",
+        "A conference call.",
+        "I suppose so."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Giải thích tại sao không ở hội nghị: 'Nó bị hoãn sang tuần sau'. (B) sai: lặp từ conference. (C) sai: bẫy âm gần: suppose / supposed.",
+      "type": "negative"
+    },
+    {
+      "id": "l2-058",
+      "level": 3,
+      "accent": "UK",
+      "question": "Haven't we met somewhere before?",
+      "options": [
+        "Maybe at the trade show last spring.",
+        "Let's meet at the entrance.",
+        "Before five o'clock."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hỏi đã gặp nhau chưa → 'Có lẽ ở hội chợ mùa xuân năm ngoái'. (B) sai: lặp từ meet. (C) sai: lặp từ before, trả lời thời gian.",
+      "type": "negative"
+    },
+    {
+      "id": "l2-059",
+      "level": 2,
+      "accent": "AU",
+      "question": "Shouldn't the technician have fixed the copier by now?",
+      "options": [
+        "Two copies, please.",
+        "He's stuck in traffic.",
+        "Now is a good time."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Giải thích lý do chưa sửa: kỹ thuật viên bị kẹt xe. (A) sai: bẫy cùng gốc: copies / copier. (C) sai: lặp từ now.",
+      "type": "negative"
+    },
+    {
+      "id": "l2-060",
+      "level": 1,
+      "accent": "CA",
+      "question": "Why don't we take a short break?",
+      "options": [
+        "That's a good idea.",
+        "Because it broke.",
+        "Take the second exit."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Why don't we = lời đề nghị, không phải hỏi lý do → đồng ý. (B) sai: bẫy: trả lời Because như câu hỏi lý do; broke nghe giống break. (C) sai: lặp từ take.",
+      "type": "suggestion"
+    },
+    {
+      "id": "l2-061",
+      "level": 1,
+      "accent": "US",
+      "question": "Let's have lunch at the new Italian restaurant.",
+      "options": [
+        "It's new to me.",
+        "Sure, what time?",
+        "Lunch was served at noon."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Đề nghị đi ăn trưa → đồng ý và hỏi giờ. (A) sai: lặp từ new. (C) sai: lặp từ lunch, sai thì.",
+      "type": "suggestion"
+    },
+    {
+      "id": "l2-062",
+      "level": 2,
+      "accent": "UK",
+      "question": "Would you like me to help you with those boxes?",
+      "options": [
+        "Thanks, that would be great.",
+        "They're full of books.",
+        "I like the color."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Lời đề nghị giúp đỡ → cảm ơn và nhận lời. (B) sai: liên quan đến thùng nhưng không đáp lời đề nghị. (C) sai: lặp từ like.",
+      "type": "suggestion"
+    },
+    {
+      "id": "l2-063",
+      "level": 2,
+      "accent": "AU",
+      "question": "How about ordering some pizza for the team?",
+      "options": [
+        "Good idea, I'll call the restaurant.",
+        "About twenty minutes.",
+        "The team won the game."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): How about = lời đề nghị → đồng ý và hành động. (B) sai: lặp about, trả lời thời gian (How long). (C) sai: lặp từ team.",
+      "type": "suggestion"
+    },
+    {
+      "id": "l2-064",
+      "level": 3,
+      "accent": "CA",
+      "question": "Why don't you ask Mr. Chen for help?",
+      "options": [
+        "Because it's helpful.",
+        "I'll help you.",
+        "He's on vacation this week."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Từ chối gián tiếp: ông Chen đang nghỉ phép nên không hỏi được. (A) sai: trả lời Because như câu hỏi lý do. (B) sai: lặp từ help, sai vai (người được gợi ý không phải người nói).",
+      "type": "suggestion"
+    },
+    {
+      "id": "l2-065",
+      "level": 3,
+      "accent": "US",
+      "question": "Shall I reserve a table for the client dinner?",
+      "options": [
+        "Ms. Wong already took care of it.",
+        "The table is made of wood.",
+        "Yes, the dinner was delicious."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Từ chối gián tiếp: cô Wong đã đặt rồi nên không cần. (B) sai: lặp từ table. (C) sai: sai thì; bữa tối chưa diễn ra.",
+      "type": "suggestion"
+    },
+    {
+      "id": "l2-066",
+      "level": 2,
+      "accent": "UK",
+      "question": "I can't find my car keys anywhere.",
+      "options": [
+        "Did you check your coat pocket?",
+        "The car is new.",
+        "The key to success is hard work."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Câu trần thuật than phiền → đáp lại bằng gợi ý tìm trong túi áo khoác. (B) sai: lặp từ car. (C) sai: lặp key nhưng nghĩa 'bí quyết'.",
+      "type": "statement"
+    },
+    {
+      "id": "l2-067",
+      "level": 2,
+      "accent": "AU",
+      "question": "The printer on the third floor is out of order.",
+      "options": [
+        "Third in line.",
+        "Place your order online.",
+        "I'll call the repair service."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Out of order = hỏng → đề nghị gọi thợ sửa. (A) sai: lặp từ third. (B) sai: lặp order nhưng nghĩa 'đơn hàng'.",
+      "type": "statement"
+    },
+    {
+      "id": "l2-068",
+      "level": 1,
+      "accent": "CA",
+      "question": "This report has several mistakes in it.",
+      "options": [
+        "Several of us went.",
+        "Sorry, I'll correct them right away.",
+        "It's ten pages long."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Báo cáo có lỗi → xin lỗi và sửa ngay. (A) sai: lặp từ several. (C) sai: liên tưởng báo cáo, không đáp lời phàn nàn.",
+      "type": "statement"
+    },
+    {
+      "id": "l2-069",
+      "level": 3,
+      "accent": "US",
+      "question": "The client wants to move the meeting to Thursday.",
+      "options": [
+        "The movers arrived early.",
+        "Thursday's weather looks good.",
+        "Then I'll need to reschedule my trip."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Phản hồi hệ quả: phải dời lịch chuyến đi. (A) sai: bẫy cùng gốc: movers / move. (B) sai: lặp từ Thursday.",
+      "type": "statement"
+    },
+    {
+      "id": "l2-070",
+      "level": 3,
+      "accent": "UK",
+      "question": "I heard the company is opening a branch in Hanoi.",
+      "options": [
+        "Yes, it was announced at yesterday's meeting.",
+        "A tree branch fell.",
+        "The store opens at ten."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Xác nhận tin: đã được thông báo trong cuộc họp hôm qua. (B) sai: lặp branch nhưng nghĩa 'cành cây'. (C) sai: lặp gốc từ open.",
+      "type": "statement"
+    },
+    {
+      "id": "l2-071",
+      "level": 2,
+      "accent": "AU",
+      "question": "Who's leading the training next week?",
+      "options": [
+        "Next Wednesday.",
+        "She's reading a training manual.",
+        "It hasn't been decided yet."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Đáp án gián tiếp: chưa quyết định ai — không nêu tên nhưng vẫn hợp lý. (A) sai: trả lời thời gian (When). (B) sai: bẫy âm gần reading / leading và lặp training.",
+      "type": "indirect"
+    },
+    {
+      "id": "l2-072",
+      "level": 2,
+      "accent": "CA",
+      "question": "When will the new software be installed?",
+      "options": [
+        "Check with the IT team.",
+        "Install it carefully.",
+        "It's the newest version."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Đáp án gián tiếp: người nói không biết và chỉ người cần hỏi. (B) sai: lặp từ install. (C) sai: lặp gốc từ new.",
+      "type": "indirect"
+    },
+    {
+      "id": "l2-073",
+      "level": 3,
+      "accent": "US",
+      "question": "Where's the budget report for April?",
+      "options": [
+        "In April.",
+        "It's over budget.",
+        "Mr. Gomez is still working on it."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Đáp án gián tiếp: báo cáo chưa xong nên chưa có ở đâu cả. (A) sai: lặp April, trả lời thời gian (When). (B) sai: lặp từ budget.",
+      "type": "indirect"
+    },
+    {
+      "id": "l2-074",
+      "level": 2,
+      "accent": "UK",
+      "question": "Could you send me the updated price list?",
+      "options": [
+        "I updated my phone.",
+        "It's a long list.",
+        "The prices haven't changed since last month."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Đáp án gián tiếp: giá không đổi nên danh sách cũ vẫn dùng được (không cần gửi bản mới). (A) sai: lặp từ update. (B) sai: lặp từ list.",
+      "type": "indirect"
+    },
+    {
+      "id": "l2-075",
+      "level": 3,
+      "accent": "AU",
+      "question": "How much will the repairs cost?",
+      "options": [
+        "Yes, it costs a lot.",
+        "We're still waiting for an estimate.",
+        "The repairman arrived late."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Đáp án gián tiếp: chưa biết giá vì đang chờ báo giá (estimate). (A) sai: trả lời Yes cho câu hỏi How much. (C) sai: lặp gốc từ repair.",
+      "type": "indirect"
+    },
+    {
+      "id": "l2-076",
+      "level": 2,
+      "accent": "CA",
+      "question": "Are you attending the workshop on Friday?",
+      "options": [
+        "I didn't know there was one.",
+        "The shop closes on Friday.",
+        "She's the attendant."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Đáp án gián tiếp: người nói không biết có hội thảo — không Yes/No nhưng hợp lý. (B) sai: bẫy: shop trong workshop, lặp Friday. (C) sai: bẫy cùng gốc: attendant / attending.",
+      "type": "indirect"
+    },
+    {
+      "id": "l2-077",
+      "level": 3,
+      "accent": "US",
+      "question": "Which supplier did we choose for the office furniture?",
+      "options": [
+        "The chairs are comfortable.",
+        "The manager will announce it on Monday.",
+        "Choose any color you like."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Đáp án gián tiếp: chưa công bố, thứ Hai quản lý sẽ thông báo. (A) sai: liên tưởng đồ nội thất, không trả lời nhà cung cấp nào. (C) sai: lặp gốc từ choose.",
+      "type": "indirect"
+    },
+    {
+      "id": "l2-078",
+      "level": 3,
+      "accent": "UK",
+      "question": "Why is the elevator out of service?",
+      "options": [
+        "The service was excellent.",
+        "There's a notice posted in the lobby.",
+        "The fifth floor."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Đáp án gián tiếp: chỉ chỗ có thông báo giải thích lý do. (A) sai: lặp service nhưng nghĩa 'dịch vụ'. (C) sai: liên tưởng thang máy, trả lời vị trí.",
+      "type": "indirect"
+    },
+    {
+      "id": "l2-079",
+      "level": 3,
+      "accent": "AU",
+      "question": "Has the marketing plan been finalized?",
+      "options": [
+        "It's my final day.",
+        "We're meeting about it this afternoon.",
+        "Market prices are rising."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Đáp án gián tiếp: chưa, chiều nay còn họp về nó. (A) sai: bẫy cùng gốc: final / finalized. (C) sai: bẫy cùng gốc: market / marketing.",
+      "type": "indirect"
+    },
+    {
+      "id": "l2-080",
+      "level": 3,
+      "accent": "CA",
+      "question": "Do you know when the director gets back?",
+      "options": [
+        "Yes, I know her well.",
+        "Put it back on the shelf.",
+        "Her assistant should know."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Đáp án gián tiếp: không biết, nhưng trợ lý của bà ấy sẽ biết. (A) sai: bẫy Yes/No: hiểu nhầm là 'biết giám đốc' thay vì biết thời gian. (B) sai: lặp từ back.",
+      "type": "indirect"
+    }
+  ]
+}

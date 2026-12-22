@@ -1,0 +1,124 @@
+{
+  "id": "respond-info",
+  "title": "Respond to Questions Using Information Provided",
+  "title_vi": "Trả lời câu hỏi dựa trên thông tin cho sẵn",
+  "questions": "8-10",
+  "reading_seconds": 45,
+  "prep_seconds": 3,
+  "response_seconds": [15, 15, 30],
+  "timings": { "reading_seconds": 45, "prep_seconds": 3, "q8_seconds": 15, "q9_seconds": 15, "q10_seconds": 30, "q10_note": "Câu 10 được đọc 2 lần" },
+  "scoring_vi": [
+    "Phát âm, ngữ điệu và trọng âm",
+    "Ngữ pháp và từ vựng",
+    "Tính mạch lạc (Cohesion)",
+    "Tính chính xác và đầy đủ của thông tin (Relevance & Completeness): trả lời đúng dữ liệu trong bảng, đủ mọi mục được hỏi",
+    "Thang điểm mỗi câu 0-3"
+  ],
+  "strategy_vi": [
+    "45 giây đọc: xác định loại tài liệu, ngày/giờ/địa điểm, giá tiền, và các mục 'bất thường' (cancelled, moved, optional, extra fee) — Q9 hay hỏi vào điểm này.",
+    "Q8 (15s) thường hỏi thông tin cơ bản: ngày, giờ, địa điểm, bắt đầu lúc nào. Trả lời câu hoàn chỉnh, không chỉ đọc một con số.",
+    "Q9 (15s) thường là người gọi hiểu SAI thông tin ('I heard that... is that right?') → sửa lịch sự: 'Actually, I'm afraid that's not correct. ...'.",
+    "Q10 (30s) được nghe 2 lần: yêu cầu nêu TẤT CẢ các mục liên quan (thường 2-3 mục). Lần nghe thứ 2 hãy dò bảng và đánh dấu các mục cần nói.",
+    "Câu khung Q10: 'There are two sessions about ... . First, at 10 a.m., ... will ... in Room B. Second, ...'.",
+    "Đọc giờ và ngày chuẩn: 'nine thirty a.m.', 'on Tuesday, May third', 'from 1 to 2:30 p.m.'. Chuyển ký hiệu (Rm. → Room, Dept. → Department).",
+    "Giữ vai nhân viên trả lời điện thoại: giọng thân thiện, có thể mở bằng 'Sure, let me check that for you.' nhưng đừng tốn quá 2 giây."
+  ],
+  "templates": [
+    { "label_vi": "Mở đầu thân thiện", "en": "Sure, let me check the schedule for you." },
+    { "label_vi": "Cung cấp thời gian / địa điểm", "en": "The conference will be held on ... at ..., and it starts at ..." },
+    { "label_vi": "Sửa thông tin sai (Q9)", "en": "Actually, I'm afraid that's not correct. ... has been changed to ..." },
+    { "label_vi": "Xác nhận đúng (Q9)", "en": "Yes, that's right. In addition, ..." },
+    { "label_vi": "Q10 – liệt kê", "en": "There are two ... First, at ..., ... Then, at ..., ..." },
+    { "label_vi": "Q10 – kết", "en": "So those are the ... you might be interested in." }
+  ],
+  "items": [
+    {
+      "id": "s-ri-001",
+      "level": 2,
+      "context": "Pacific Marketing Conference\nGrand Harbor Hotel, Seattle — Saturday, April 18\nRegistration fee: $120 (members $90)\n\n8:30 – 9:00 a.m.    Registration & breakfast (Main Lobby)\n9:00 – 10:00 a.m.   Keynote: The Future of Digital Advertising — Laura Chen\n10:15 – 11:15 a.m.  Workshop: Writing Effective Social Media Posts — Kevin Park\n11:30 – 12:30 p.m.  Panel: Building Customer Loyalty\n12:30 – 1:30 p.m.   Lunch (Ballroom)\n1:30 – 2:30 p.m.    Workshop: Video Marketing on a Budget — Sara Ortiz\n2:45 – 3:45 p.m.    Workshop: Measuring Social Media Success — Kevin Park\n3:45 p.m.           Closing remarks",
+      "prompt": "Hi, I'm planning to attend the marketing conference next month, and I'd like to ask you some questions about it.",
+      "sub_questions": [
+        { "q": "Where will the conference be held, and what date is it?", "prep_seconds": 3, "response_seconds": 15, "sample": "The conference will be held at the Grand Harbor Hotel in Seattle on Saturday, April eighteenth. Registration and breakfast start at eight thirty a.m." },
+        { "q": "I heard the registration fee is ninety dollars for everyone. Is that right?", "prep_seconds": 3, "response_seconds": 15, "sample": "Actually, I'm afraid that's not quite right. The fee is ninety dollars only for members. For non-members, the registration fee is one hundred twenty dollars." },
+        { "q": "I'm especially interested in social media. Could you tell me about all the sessions on that topic?", "prep_seconds": 3, "response_seconds": 30, "sample": "Sure. There are two workshops on social media, and both are led by Kevin Park. The first one is from ten fifteen to eleven fifteen a.m., and it's about writing effective social media posts. The second one is in the afternoon, from two forty-five to three forty-five, and it's called Measuring Social Media Success. So you could attend both of them, one in the morning and one after lunch." }
+      ]
+    },
+    {
+      "id": "s-ri-002",
+      "level": 2,
+      "context": "Interview Schedule — Position: Sales Associate\nInterviewer: Mark Davis, Sales Manager\nDate: Tuesday, June 9 — Location: Room 204\n\n9:00 a.m.    Jessica Lee — 3 years retail experience, Brookside Mall\n10:00 a.m.   Tom Fischer — recent graduate, Business degree (CANCELED)\n11:00 a.m.   Nadia Ahmed — 5 years sales experience, Delta Electronics\n12:00 p.m.   Lunch\n1:30 p.m.    Ryan Cooper — 2 years customer service, Sunrise Hotels\n2:30 p.m.    Emily Tran — 4 years sales experience, Metro Furniture",
+      "prompt": "Hi, this is Mark Davis. I'm going to interview candidates for the sales associate position, but I left my schedule at home. Could you answer a few questions for me?",
+      "sub_questions": [
+        { "q": "Where are the interviews going to take place, and what time is the first one?", "prep_seconds": 3, "response_seconds": 15, "sample": "The interviews will take place in Room two-oh-four on Tuesday, June ninth. Your first interview is at nine a.m. with Jessica Lee." },
+        { "q": "I believe I'm meeting Tom Fischer at ten o'clock, right?", "prep_seconds": 3, "response_seconds": 15, "sample": "Actually, that interview has been canceled. So you'll be free from ten to eleven, and your next interview is with Nadia Ahmed at eleven a.m." },
+        { "q": "Can you tell me about the candidates who have previous sales experience?", "prep_seconds": 3, "response_seconds": 30, "sample": "Sure. There are two candidates with sales experience. First, at eleven a.m., you'll meet Nadia Ahmed. She has five years of sales experience at Delta Electronics. Then, in the afternoon at two thirty, you'll interview Emily Tran, who has four years of sales experience at Metro Furniture. Jessica Lee also has three years of retail experience at Brookside Mall, which might be relevant as well." }
+      ]
+    },
+    {
+      "id": "s-ri-003",
+      "level": 2,
+      "context": "Travel Itinerary — Ms. Angela Ruiz\nBusiness Trip to Singapore\n\nMon, Oct 5   Depart Chicago 11:40 p.m. — Skyline Air SA 218\nWed, Oct 7   Arrive Singapore 6:15 a.m.\n             Hotel: Marina Park Hotel (check-in 2 p.m.)\n             3:00 p.m. Meeting with Orion Tech — Orion office, 12th floor\nThu, Oct 8   9:00 a.m. Factory tour — Jurong Industrial Park\n             7:00 p.m. Dinner with Orion Tech managers — Lotus Restaurant\nFri, Oct 9   10:00 a.m. Contract signing — Orion office\n             Depart Singapore 8:50 p.m. — Skyline Air SA 219",
+      "prompt": "Hi, this is Angela Ruiz. I'm calling about my business trip to Singapore. I don't have my itinerary with me, so I hope you can help.",
+      "sub_questions": [
+        { "q": "What's my flight number, and what time do I leave Chicago?", "prep_seconds": 3, "response_seconds": 15, "sample": "Your flight is Skyline Air SA two-one-eight. It departs from Chicago on Monday, October fifth, at eleven forty p.m." },
+        { "q": "I can check in to my hotel as soon as I arrive in the morning, can't I?", "prep_seconds": 3, "response_seconds": 15, "sample": "Unfortunately, no. You arrive at six fifteen a.m. on Wednesday, but check-in at the Marina Park Hotel isn't until two p.m." },
+        { "q": "Could you tell me about all of my plans with Orion Tech?", "prep_seconds": 3, "response_seconds": 30, "sample": "Of course. You have three events with Orion Tech. First, on Wednesday at three p.m., you have a meeting at the Orion office on the twelfth floor. Second, on Thursday evening at seven, you'll have dinner with Orion Tech managers at Lotus Restaurant. Finally, on Friday at ten a.m., you'll sign the contract at the Orion office. You also have a factory tour on Thursday morning at Jurong Industrial Park." }
+      ]
+    },
+    {
+      "id": "s-ri-004",
+      "level": 1,
+      "context": "Westside Community Center — Spring Classes\nAll classes run 8 weeks, starting March 2\n\nClass                    Day / Time               Fee    Room\nBeginner Photography     Mon 6:00–8:00 p.m.        $95    Room 3\nYoga for Everyone        Tue & Thu 7:00–8:00 a.m.   $80    Studio A\nIntroduction to Spanish  Wed 6:30–8:00 p.m.        $110   Room 5\nHome Cooking Basics      Sat 10:00 a.m.–12:00 p.m.  $130*  Kitchen\nWatercolor Painting      Sat 1:00–3:00 p.m.        $100   Room 3\n* Fee includes all ingredients",
+      "prompt": "Hello, I saw an advertisement for your spring classes, and I'd like some information.",
+      "sub_questions": [
+        { "q": "When do the classes start, and how long do they last?", "prep_seconds": 3, "response_seconds": 15, "sample": "All of our spring classes start on March second, and each class runs for eight weeks." },
+        { "q": "The cooking class costs one hundred thirty dollars. Do I have to pay extra for ingredients?", "prep_seconds": 3, "response_seconds": 15, "sample": "No, you don't. The fee of one hundred thirty dollars includes all the ingredients, so there's no extra cost." },
+        { "q": "I work on weekdays, so I can only take classes on weekends. Which classes could I take?", "prep_seconds": 3, "response_seconds": 30, "sample": "There are two classes on weekends, and both are on Saturday. In the morning, from ten a.m. to noon, there's Home Cooking Basics in the kitchen. It costs one hundred thirty dollars. Then, in the afternoon from one to three p.m., there's Watercolor Painting in Room three, which costs one hundred dollars. Since they don't overlap, you could actually take both of them." }
+      ]
+    },
+    {
+      "id": "s-ri-005",
+      "level": 3,
+      "context": "RESUME — Daniel Morgan\nApplying for: Marketing Manager\n\nEducation\n  2012  Master of Business Administration — Northfield University\n  2009  B.A. in Communications — Lakeview College\n\nWork Experience\n  2018 – present  Senior Marketing Specialist, Brightline Foods\n  2013 – 2018     Marketing Assistant, Cole & Partners Advertising\n  2009 – 2012     Sales Representative, Vista Home Products\n\nSkills\n  Fluent in Spanish; data analysis software; social media campaigns\nAward\n  2021 Brightline Foods Employee of the Year",
+      "prompt": "Hi, this is Karen from Human Resources. I'm about to interview Daniel Morgan for the marketing manager position, but I can't find his resume. Can you help me?",
+      "sub_questions": [
+        { "q": "Where does Daniel work now, and what is his position?", "prep_seconds": 3, "response_seconds": 15, "sample": "Daniel currently works at Brightline Foods. He has been a senior marketing specialist there since twenty eighteen." },
+        { "q": "I think he got his MBA in two thousand nine. Is that correct?", "prep_seconds": 3, "response_seconds": 15, "sample": "No, that's not correct. He received his bachelor's degree in Communications from Lakeview College in two thousand nine. He got his MBA from Northfield University in twenty twelve." },
+        { "q": "Could you give me the details of his work experience?", "prep_seconds": 3, "response_seconds": 30, "sample": "Sure. Daniel has three positions on his resume. First, from two thousand nine to twenty twelve, he was a sales representative at Vista Home Products. Then, from twenty thirteen to twenty eighteen, he worked as a marketing assistant at Cole and Partners Advertising. Since twenty eighteen, he has been a senior marketing specialist at Brightline Foods, and he was named Employee of the Year there in twenty twenty-one." }
+      ]
+    },
+    {
+      "id": "s-ri-006",
+      "level": 2,
+      "context": "Greenfield Public Library — Events in May\n\nDate        Time            Event                                  Location\nMay 4 (Sat)  10:00 a.m.     Story Time for Children (ages 3-6)    Children's Room\nMay 9 (Thu)  6:30 p.m.      Author Talk: Helen Brooks              Main Hall\nMay 15 (Wed) 7:00 p.m.      Book Club: \"The Silent River\"          Room 2\nMay 18 (Sat) 2:00 p.m.      Computer Basics Workshop               Computer Lab\nMay 25 (Sat) 10:00 a.m.     Used Book Sale (until 4 p.m.)          Lobby\n\nAll events are free. Registration required for the Computer Basics Workshop.",
+      "prompt": "Hi, I'm interested in some of the library's events this month. Could you give me some information?",
+      "sub_questions": [
+        { "q": "When is the author talk, and where will it be held?", "prep_seconds": 3, "response_seconds": 15, "sample": "The author talk with Helen Brooks is on Thursday, May ninth, at six thirty p.m. It will be held in the Main Hall." },
+        { "q": "I'd like to go to the computer workshop. I can just show up, right?", "prep_seconds": 3, "response_seconds": 15, "sample": "Actually, you need to register in advance for the Computer Basics Workshop. It's free, but registration is required. It's on May eighteenth at two p.m." },
+        { "q": "What events are happening on Saturdays this month?", "prep_seconds": 3, "response_seconds": 30, "sample": "There are three Saturday events this month. First, on May fourth at ten a.m., there's Story Time for children aged three to six in the Children's Room. Second, on May eighteenth at two p.m., we have the Computer Basics Workshop in the Computer Lab. And finally, on May twenty-fifth, there's a used book sale in the lobby from ten a.m. to four p.m. All of them are free." }
+      ]
+    },
+    {
+      "id": "s-ri-007",
+      "level": 3,
+      "context": "New Employee Orientation — Halvorsen Engineering\nMonday, September 14 — Building C\n\n8:45 a.m.    Welcome coffee (Lobby)\n9:00 a.m.    Company history and values — CEO Robert Halvorsen (Auditorium)\n10:00 a.m.   Health and safety training — Linda Wu (Room 110)\n11:00 a.m.   IT setup: email and security passwords — IT Dept. (Computer Room)\n12:00 p.m.   Lunch with team leaders (Cafeteria)\n1:30 p.m.    Employee benefits overview — HR Dept. (Room 110)\n2:30 p.m.    Building tour — moved to Tuesday, 9:00 a.m.\n3:00 p.m.    Q&A session — HR Dept. (Room 110)",
+      "prompt": "Hi, I'm starting work at Halvorsen Engineering next week, and I have some questions about the orientation.",
+      "sub_questions": [
+        { "q": "What time should I arrive, and where should I go first?", "prep_seconds": 3, "response_seconds": 15, "sample": "The orientation is on Monday, September fourteenth, in Building C. You should arrive by eight forty-five for the welcome coffee in the lobby." },
+        { "q": "There's a building tour on Monday afternoon, right?", "prep_seconds": 3, "response_seconds": 15, "sample": "Actually, the building tour has been moved. It will now take place on Tuesday morning at nine a.m. instead of Monday afternoon." },
+        { "q": "Could you tell me about all the sessions led by the Human Resources department?", "prep_seconds": 3, "response_seconds": 30, "sample": "Sure. The HR department is leading two sessions, both in Room one-ten. First, at one thirty p.m., there's an overview of employee benefits. Then, at three p.m., HR will hold a question-and-answer session, so you can ask anything you'd like to know about the company. Both sessions are in the afternoon, after lunch with your team leaders." }
+      ]
+    },
+    {
+      "id": "s-ri-008",
+      "level": 3,
+      "context": "Riverside Dental Clinic — Dr. Sophia Kim\nAppointments for Friday, November 20\n\nTime         Patient           Treatment            Notes\n9:00 a.m.    Paul Harris       Cleaning\n9:45 a.m.    Grace Lin         Tooth filling         New patient — bring insurance card\n10:30 a.m.   (open)\n11:00 a.m.   Omar Haddad       Check-up\n12:00 p.m.   Lunch\n1:00 p.m.    Lucy Bennett      Cleaning\n2:00 p.m.    Victor Moreno     Tooth filling         Rescheduled from Nov. 13\n3:00 p.m.    Clinic closes early — staff meeting",
+      "prompt": "Hi, this is Dr. Kim. I'm on my way to the clinic, and I'd like to check my schedule for today.",
+      "sub_questions": [
+        { "q": "Who is my first patient, and what time is the appointment?", "prep_seconds": 3, "response_seconds": 15, "sample": "Your first patient is Paul Harris at nine a.m. He's coming in for a cleaning." },
+        { "q": "I'll be seeing patients until five today, won't I?", "prep_seconds": 3, "response_seconds": 15, "sample": "No, the clinic closes early today at three p.m., because there's a staff meeting. Your last appointment is at two p.m. with Victor Moreno." },
+        { "q": "Can you tell me about the patients who are coming in for tooth fillings?", "prep_seconds": 3, "response_seconds": 30, "sample": "Sure. You have two patients for tooth fillings today. The first is Grace Lin at nine forty-five a.m. She's a new patient, so she'll bring her insurance card. The second is Victor Moreno at two p.m. His appointment was rescheduled from November thirteenth. Also, there's an open slot at ten thirty, in case you need extra time." }
+      ]
+    }
+  ]
+}

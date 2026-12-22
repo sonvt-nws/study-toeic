@@ -1,0 +1,554 @@
+{
+  "part": 7,
+  "title": "Multiple Passages",
+  "title_vi": "Đọc hiểu – nhiều đoạn",
+  "directions_vi": "Mỗi bộ gồm 2 hoặc 3 văn bản liên quan đến nhau, đi kèm 5 câu hỏi. Chọn đáp án đúng nhất (A, B, C hoặc D). Lưu ý: luôn có 1–2 câu 'liên kết' (cross-reference) cần ghép thông tin từ hai văn bản – ví dụ ngày trong email + điều kiện trong quảng cáo. Hãy xác định câu hỏi đề cập văn bản nào, rồi tìm thông tin bổ sung ở văn bản còn lại.",
+  "items": [
+    {
+      "id": "r7m-001",
+      "level": 1,
+      "doc_type": "advertisement",
+      "passages": [
+        {
+          "title": "Job Advertisement — Harmon Dental Clinic",
+          "text": "Part-time Receptionist Wanted\n\nHarmon Dental Clinic is looking for a part-time receptionist to work Tuesday, Thursday, and Saturday mornings from 8:00 A.M. to 1:00 P.M. Duties include greeting patients, answering phones, and scheduling appointments.\n\nApplicants should have at least one year of customer service experience. Knowledge of a second language is a plus.\n\nTo apply, send a résumé to Dr. Helen Brooks at hbrooks@harmondental.com by March 20."
+        },
+        {
+          "title": "E-mail — To: Helen Brooks / From: Tomás Rivera / Date: March 15 / Subject: Receptionist position",
+          "text": "Dear Dr. Brooks,\n\nI am writing to apply for the part-time receptionist position advertised on your Web site. For the past two years, I have worked at the front desk of the Westlake Fitness Club, where I check in members and handle phone inquiries. I also speak Spanish fluently, which I believe would be useful in serving your patients.\n\nI am currently taking evening classes at Brennan Community College, so the morning schedule suits me perfectly. However, I have a family commitment on Saturdays during April, so I would only be able to begin working Saturdays from May 1.\n\nMy résumé is attached.\n\nSincerely,\nTomás Rivera"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is NOT mentioned as a duty of the receptionist?",
+          "options": ["Greeting patients", "Answering phones", "Scheduling appointments", "Cleaning equipment"],
+          "answer": 3,
+          "explain_vi": "Quảng cáo: 'Duties include greeting patients, answering phones, and scheduling appointments.' → không có việc vệ sinh thiết bị.",
+          "type": "not-true"
+        },
+        {
+          "q": "Where did Mr. Rivera learn about the job?",
+          "options": ["On the clinic's Web site", "In a newspaper", "At a community college", "At a fitness club"],
+          "answer": 0,
+          "explain_vi": "Email: 'the part-time receptionist position advertised on your Web site'.",
+          "type": "detail"
+        },
+        {
+          "q": "What qualification does Mr. Rivera have that the clinic considers an advantage?",
+          "options": ["He has a dental degree.", "He has worked at a clinic.", "He speaks another language.", "He can work evenings."],
+          "answer": 2,
+          "explain_vi": "Liên kết 2 văn bản: Quảng cáo ghi 'Knowledge of a second language is a plus' (điểm cộng); email ghi 'I also speak Spanish fluently' → anh ấy nói được ngoại ngữ.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why does Mr. Rivera mention Brennan Community College?",
+          "options": ["To show that he has medical training", "To explain why the work hours are convenient for him", "To suggest a place for an interview", "To provide a reference"],
+          "answer": 1,
+          "explain_vi": "'I am currently taking evening classes at Brennan Community College, so the morning schedule suits me perfectly.' → giải thích vì sao ca sáng phù hợp với anh.",
+          "type": "inference"
+        },
+        {
+          "q": "On which workday will Mr. Rivera be unable to work in April?",
+          "options": ["Saturday", "Tuesday", "Thursday", "Monday"],
+          "answer": 0,
+          "explain_vi": "Liên kết: Quảng cáo nêu lịch làm 'Tuesday, Thursday, and Saturday mornings'; email: 'I have a family commitment on Saturdays during April' → tháng 4 anh không làm được thứ Bảy. (Thứ Hai không phải ngày làm việc của vị trí này.)",
+          "type": "cross-reference"
+        }
+      ],
+      "translation_vi": "Quảng cáo: Phòng khám nha khoa Harmon tuyển lễ tân bán thời gian (sáng thứ Ba, Năm, Bảy, 8h–13h), cần 1 năm kinh nghiệm chăm sóc khách hàng, biết ngoại ngữ là lợi thế, nộp hồ sơ trước 20/3. Email: Tomás Rivera ứng tuyển – 2 năm làm lễ tân câu lạc bộ thể hình, nói thạo tiếng Tây Ban Nha, học buổi tối nên hợp ca sáng, nhưng tháng 4 bận thứ Bảy, chỉ làm thứ Bảy từ 1/5."
+    },
+    {
+      "id": "r7m-002",
+      "level": 1,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "Coastline Rail — Weekend Service Changes",
+          "text": "Due to track repairs between Milford and Easton, the following changes will apply on Saturday, September 9, and Sunday, September 10:\n\n- Trains will not stop at Easton or Bayview stations.\n- Free shuttle buses will run between Milford and Bayview every 20 minutes.\n- Travel times may increase by up to 40 minutes.\n\nRegular service will resume on Monday, September 11. We thank passengers for their patience."
+        },
+        {
+          "title": "E-mail — To: Mark Osei / From: Julia Fenwick / Date: September 6 / Subject: Saturday visit",
+          "text": "Hi Mark,\n\nI'm looking forward to visiting you and seeing your new apartment in Bayview this Saturday. I was planning to take the 10:15 train from Milford, which usually arrives at 11:00. I just read that the trains will not be stopping at your station this weekend, so I'll take the shuttle bus instead.\n\nCould we meet at noon instead of 11:15? Then we'll still have time for lunch at that seafood restaurant you mentioned. Also, I'm bringing the photo album you asked for.\n\nSee you soon,\nJulia"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why will the train service change?",
+          "options": ["A station is being renamed.", "Work is being done on the tracks.", "A holiday parade will take place.", "Bad weather is expected."],
+          "answer": 1,
+          "explain_vi": "Câu đầu thông báo: 'Due to track repairs between Milford and Easton...' → sửa chữa đường ray.",
+          "type": "detail"
+        },
+        {
+          "q": "What is indicated in the notice?",
+          "options": ["Tickets will be cheaper.", "Trains will run more often.", "Easton station will close permanently.", "Passengers will not pay for the buses."],
+          "answer": 3,
+          "explain_vi": "'Free shuttle buses will run between Milford and Bayview' → xe buýt đưa đón miễn phí. Ga Easton chỉ tạm không dừng, 'Regular service will resume on Monday'.",
+          "type": "detail"
+        },
+        {
+          "q": "Why did Ms. Fenwick write the e-mail?",
+          "options": ["To suggest a later meeting time", "To cancel her visit", "To recommend a restaurant", "To ask for directions"],
+          "answer": 0,
+          "explain_vi": "'Could we meet at noon instead of 11:15?' → đề nghị gặp muộn hơn.",
+          "type": "main-idea"
+        },
+        {
+          "q": "Why most likely does Ms. Fenwick want to meet at noon?",
+          "options": ["She has to buy a photo album first.", "Her trip may take longer than usual.", "The restaurant opens at noon.", "Mr. Osei will be at work until then."],
+          "answer": 1,
+          "explain_vi": "Liên kết: Email cho biết cô phải đi xe buýt thay tàu; thông báo ghi 'Travel times may increase by up to 40 minutes' → chuyến đi có thể lâu hơn nên cô hẹn muộn hơn (11:15 → 12:00).",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What does Ms. Fenwick say she will bring?",
+          "options": ["A map", "Some seafood", "A photo album", "A train ticket"],
+          "answer": 2,
+          "explain_vi": "'Also, I'm bringing the photo album you asked for.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Thông báo: do sửa đường ray, ngày 9–10/9 tàu không dừng ở ga Easton và Bayview; có xe buýt miễn phí Milford–Bayview 20 phút/chuyến, thời gian đi có thể lâu hơn 40 phút. Email: Julia sẽ đến thăm Mark ở Bayview thứ Bảy, sẽ đi xe buýt thay tàu nên xin hẹn lúc 12h thay vì 11h15, và mang theo cuốn album ảnh."
+    },
+    {
+      "id": "r7m-003",
+      "level": 2,
+      "doc_type": "web-page",
+      "passages": [
+        {
+          "title": "www.grandviewhotel.com/meetings — Grandview Hotel Meeting Rooms",
+          "text": "Room | Capacity | Features | Half-day rate\nMaple Room | 20 | Projector, whiteboard | $250\nCedar Room | 50 | Projector, sound system | $400\nWillow Hall | 120 | Stage, sound system, projector | $750\nOak Suite | 12 | Video-conferencing equipment, whiteboard | $300\n\nAll bookings include free Wi-Fi and bottled water. Catering can be arranged for an additional charge. Bookings made at least 30 days in advance receive a 10 percent discount."
+        },
+        {
+          "title": "E-mail — To: events@grandviewhotel.com / From: Leah Novak / Date: May 2 / Subject: Room booking for June 14",
+          "text": "Hello,\n\nI would like to reserve a meeting room for a half-day training workshop on the morning of June 14. We expect about 35 participants, and our presenter will need a sound system and a projector. We would also like coffee and pastries served at 10:00 A.M.\n\nPlease send me a quote that includes the discount for early booking.\n\nBest regards,\nLeah Novak\nTraining Coordinator, Brightpath Consulting"
+        }
+      ],
+      "questions": [
+        {
+          "q": "According to the Web page, what is NOT included with every booking?",
+          "options": ["Free Wi-Fi", "Bottled water", "Catering service", "Use of the room for a half day"],
+          "answer": 2,
+          "explain_vi": "'All bookings include free Wi-Fi and bottled water. Catering can be arranged for an additional charge.' → dịch vụ ăn uống phải trả thêm.",
+          "type": "not-true"
+        },
+        {
+          "q": "Which room will Ms. Novak most likely reserve?",
+          "options": ["Maple Room", "Cedar Room", "Willow Hall", "Oak Suite"],
+          "answer": 1,
+          "explain_vi": "Liên kết: Email cần chỗ cho 'about 35 participants' và 'a sound system and a projector'. Bảng phòng: Maple (20) và Oak (12) quá nhỏ; Cedar Room sức chứa 50, có 'Projector, sound system' – phù hợp và rẻ hơn Willow Hall (120 người).",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What does Ms. Novak request in addition to a room?",
+          "options": ["Overnight accommodation", "A video recording", "A parking pass", "Refreshments"],
+          "answer": 3,
+          "explain_vi": "'We would also like coffee and pastries served at 10:00 A.M.' → đồ ăn uống nhẹ (refreshments).",
+          "type": "detail"
+        },
+        {
+          "q": "What is suggested about Ms. Novak's booking?",
+          "options": ["It qualifies for a discount.", "It is for a full day.", "It must be paid in cash.", "It was made by phone."],
+          "answer": 0,
+          "explain_vi": "Liên kết: Email gửi ngày 'May 2' cho sự kiện 'June 14' (hơn 30 ngày); trang web: 'Bookings made at least 30 days in advance receive a 10 percent discount' → được giảm giá.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is Ms. Novak's position?",
+          "options": ["Hotel manager", "Caterer", "Training coordinator", "Professional presenter"],
+          "answer": 2,
+          "explain_vi": "Chữ ký email: 'Leah Novak, Training Coordinator, Brightpath Consulting'.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Trang web khách sạn Grandview liệt kê 4 phòng họp (sức chứa, thiết bị, giá nửa ngày); mọi đặt phòng có Wi-Fi và nước miễn phí, ăn uống tính thêm, đặt trước 30 ngày giảm 10%. Email của Leah Novak (điều phối đào tạo) đặt phòng sáng 14/6 cho khoảng 35 người, cần âm thanh và máy chiếu, cà phê bánh lúc 10h, xin báo giá có giảm giá đặt sớm."
+    },
+    {
+      "id": "r7m-004",
+      "level": 2,
+      "doc_type": "review",
+      "passages": [
+        {
+          "title": "Customer Review — Breeze 300 Air Purifier (2/5 stars) — posted by Sandra Okoye, October 3",
+          "text": "I ordered the Breeze 300 air purifier from HomeAir's online store on September 20 because it was advertised as \"whisper-quiet.\" The unit cleans the air well, and I noticed a difference in my allergies within days. However, on its highest setting it is far louder than I expected—too loud to use in my bedroom at night. I also paid an extra $15 for express shipping, but the purifier arrived a week after I ordered it, the same time standard delivery would have taken. I'm disappointed."
+        },
+        {
+          "title": "E-mail — To: Sandra Okoye / From: Paul Dunn, HomeAir Customer Care / Date: October 5 / Subject: Your review of the Breeze 300",
+          "text": "Dear Ms. Okoye,\n\nThank you for taking the time to review the Breeze 300. We are glad to hear that the purifier has helped with your allergies.\n\nRegarding the noise, the Breeze 300 includes a \"night mode,\" which runs the fan at its lowest speed and turns off the display lights. Instructions can be found on page 6 of the user manual.\n\nWe also apologize for the delay in delivery. Our records show that a problem at our warehouse affected express orders placed between September 18 and 22. We have refunded the shipping fee to your credit card, and you should see it on your next statement.\n\nSincerely,\nPaul Dunn\nCustomer Care Team"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Ms. Okoye praise about the product?",
+          "options": ["It is quiet at night.", "It is inexpensive.", "It cleans the air effectively.", "It has a modern design."],
+          "answer": 2,
+          "explain_vi": "Bài đánh giá: 'The unit cleans the air well, and I noticed a difference in my allergies within days.' (Cô chê tiếng ồn, nên 'quiet at night' sai.)",
+          "type": "detail"
+        },
+        {
+          "q": "What does Mr. Dunn recommend?",
+          "options": ["Using a particular operating mode", "Returning the product", "Buying a different model", "Contacting the warehouse"],
+          "answer": 0,
+          "explain_vi": "'the Breeze 300 includes a \"night mode,\" which runs the fan at its lowest speed... Instructions can be found on page 6' → gợi ý dùng chế độ ban đêm.",
+          "type": "detail"
+        },
+        {
+          "q": "How much money will be returned to Ms. Okoye?",
+          "options": ["The full price of the purifier", "$5", "$30", "$15"],
+          "answer": 3,
+          "explain_vi": "Liên kết: Email: 'We have refunded the shipping fee'; bài đánh giá: 'I also paid an extra $15 for express shipping' → được hoàn 15 đô.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why did Ms. Okoye's order most likely arrive late?",
+          "options": ["It was sent to the wrong address.", "A warehouse problem affected her order.", "She chose standard shipping.", "The product was out of stock."],
+          "answer": 1,
+          "explain_vi": "Liên kết: Cô đặt hàng 'on September 20' với giao nhanh; email: 'a problem at our warehouse affected express orders placed between September 18 and 22' → đơn của cô nằm trong khoảng thời gian bị ảnh hưởng.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "In the e-mail, the word \"affected\" in paragraph 3, line 2, is closest in meaning to",
+          "options": ["had an impact on", "pretended", "moved emotionally", "preferred"],
+          "answer": 0,
+          "explain_vi": "'a problem at our warehouse affected express orders' = sự cố ở kho đã ảnh hưởng đến các đơn giao nhanh → 'had an impact on'. 'moved emotionally' (làm xúc động) là nghĩa khác của 'affect', không hợp ngữ cảnh.",
+          "type": "vocabulary"
+        }
+      ],
+      "translation_vi": "Đánh giá 2 sao của Sandra Okoye: máy lọc không khí Breeze 300 lọc tốt, đỡ dị ứng, nhưng ở mức cao quá ồn để dùng ban đêm; trả thêm 15 đô giao nhanh mà vẫn mất một tuần. Email phản hồi: hướng dẫn dùng 'night mode' (trang 6 sách hướng dẫn), xin lỗi vì sự cố kho ảnh hưởng đơn giao nhanh 18–22/9 và hoàn phí vận chuyển."
+    },
+    {
+      "id": "r7m-005",
+      "level": 3,
+      "doc_type": "memo",
+      "passages": [
+        {
+          "title": "MEMO — To: All Employees, Fennick Pharmaceuticals / From: Human Resources / Date: January 15, 2026 / Subject: Professional Development Fund",
+          "text": "We are pleased to announce that the Professional Development Fund will continue this year. Full-time employees who have completed at least one year of service may apply for up to $1,200 to cover the cost of job-related courses, certifications, or conferences. Part-time employees with at least two years of service are eligible for up to $600.\n\nApplications must be approved by the employee's department manager before being submitted to Human Resources. Requests should be submitted at least four weeks before the start of the course.\n\nReimbursement will be made only after proof of successful completion, such as a certificate or transcript, is provided. Please note that funds are limited and will be allocated on a first-come, first-served basis."
+        },
+        {
+          "title": "Professional Development Fund — Application Form",
+          "text": "Employee name: Rafael Duarte\nDepartment: Quality Control\nEmployment status: Full-time\nEmployment start date: March 2, 2024\nCourse title: Advanced Data Analysis for Laboratory Professionals\nProvider: Kingsley Institute (online)\nCourse dates: February 26 – April 20, 2026\nCost: $1,450\nAmount requested: $1,450\nReason: The course will help me apply statistical methods to our product testing, reducing the time needed to identify quality issues.\nManager approval: Sofia Brandt, Quality Control Manager (signed January 22, 2026)\nDate submitted to HR: January 24, 2026"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the purpose of the memo?",
+          "options": ["To introduce a new training course", "To announce changes to salaries", "To request volunteers for a conference", "To explain the rules of an ongoing benefit"],
+          "answer": 3,
+          "explain_vi": "'the Professional Development Fund will continue this year' rồi nêu điều kiện, thủ tục → giải thích quy định của một phúc lợi đang được duy trì.",
+          "type": "main-idea"
+        },
+        {
+          "q": "According to the memo, what must employees provide before receiving payment?",
+          "options": ["A receipt from the course provider", "Evidence that they finished the course", "A letter from a colleague", "A summary of the course content"],
+          "answer": 1,
+          "explain_vi": "'Reimbursement will be made only after proof of successful completion, such as a certificate or transcript, is provided.'",
+          "type": "detail"
+        },
+        {
+          "q": "What is suggested about Mr. Duarte's request?",
+          "options": ["It exceeds the amount he is eligible to receive.", "It was submitted too late.", "It lacks his manager's approval.", "It is for a part-time employee."],
+          "answer": 0,
+          "explain_vi": "Liên kết: Mẫu đơn ghi 'Full-time', làm từ 2024 (hơn 1 năm) và 'Amount requested: $1,450'; bản ghi nhớ: nhân viên toàn thời gian 'may apply for up to $1,200' → số tiền xin vượt mức tối đa.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is indicated about Mr. Duarte's application?",
+          "options": ["It was rejected by Ms. Brandt.", "It is for an in-person course.", "It met the advance-notice requirement.", "It was submitted before his manager signed it."],
+          "answer": 2,
+          "explain_vi": "Liên kết: Bản ghi nhớ yêu cầu nộp 'at least four weeks before the start of the course'; mẫu đơn nộp HR 'January 24', khóa học bắt đầu 'February 26' (hơn 4 tuần) → đáp ứng yêu cầu. Quản lý ký 22/1, trước ngày nộp; khóa học là 'online'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why does Mr. Duarte want to take the course?",
+          "options": ["To qualify for a promotion", "To find quality problems more quickly", "To teach other employees", "To earn a university degree"],
+          "answer": 1,
+          "explain_vi": "'Reason: ... reducing the time needed to identify quality issues.' → phát hiện vấn đề chất lượng nhanh hơn.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Bản ghi nhớ: Quỹ phát triển nghề nghiệp tiếp tục năm nay – nhân viên toàn thời gian (≥1 năm) được tối đa 1.200 đô, bán thời gian (≥2 năm) tối đa 600 đô; cần quản lý duyệt, nộp trước khóa học ít nhất 4 tuần, chỉ hoàn tiền khi có chứng nhận hoàn thành. Mẫu đơn: Rafael Duarte (phòng QC, toàn thời gian) xin 1.450 đô cho khóa phân tích dữ liệu online 26/2–20/4, quản lý ký 22/1, nộp HR 24/1."
+    },
+    {
+      "id": "r7m-006",
+      "level": 2,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "E-mail — To: orders@printpro.com / From: Kenji Watanabe / Date: July 8 / Subject: Order #5521",
+          "text": "Hello,\n\nI received my order of business cards this morning. Unfortunately, there are two problems. First, I ordered 500 cards but received only 250. Second, my job title is printed as \"Sales Assistant\" instead of \"Sales Director.\"\n\nI need the corrected cards before a trade fair on July 15, where I will be meeting many potential clients. Please let me know how you can resolve this as soon as possible.\n\nKenji Watanabe"
+        },
+        {
+          "title": "PrintPro — Order Summary",
+          "text": "Order #5521\nOrder date: June 30\nCustomer: Kenji Watanabe, Mercer Industrial Supplies\n\nItem: Business cards, premium matte, double-sided\nQuantity: 500 — $64.00\nText (side 1): Kenji Watanabe / Sales Director / Mercer Industrial Supplies / k.watanabe@mercerind.com\nShipping: Standard (5–7 business days) — $6.00\nTotal paid: $70.00\n\nNote: Need your order fast? Rush production with overnight shipping is available for an additional $25."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Mr. Watanabe write the e-mail?",
+          "options": ["To place a new order", "To request a catalog", "To ask about a trade fair", "To report problems with an order"],
+          "answer": 3,
+          "explain_vi": "'I received my order of business cards this morning. Unfortunately, there are two problems.' → báo lỗi đơn hàng.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is suggested about the error in Mr. Watanabe's job title?",
+          "options": ["It was the printing company's mistake.", "It was in Mr. Watanabe's original text.", "It appeared on the back of the cards.", "It was corrected before shipping."],
+          "answer": 0,
+          "explain_vi": "Liên kết: Email cho biết thẻ in sai thành 'Sales Assistant'; nhưng bản tóm tắt đơn hàng ghi nội dung đặt in là 'Sales Director' → khách đặt đúng, lỗi do công ty in.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why does Mr. Watanabe need the cards quickly?",
+          "options": ["He is starting a new job.", "His current supply has run out.", "He will attend a trade fair.", "He is moving to a new office."],
+          "answer": 2,
+          "explain_vi": "'I need the corrected cards before a trade fair on July 15'.",
+          "type": "detail"
+        },
+        {
+          "q": "What is indicated about the cards Mr. Watanabe received?",
+          "options": ["They were printed on glossy paper.", "They were half the quantity he paid for.", "They were delivered by overnight shipping.", "They had the wrong e-mail address."],
+          "answer": 1,
+          "explain_vi": "Email: 'I ordered 500 cards but received only 250'; đơn hàng: 'Quantity: 500' → chỉ nhận một nửa. Giấy là 'premium matte' (không phải bóng), giao hàng 'Standard'.",
+          "type": "detail"
+        },
+        {
+          "q": "What service could help Mr. Watanabe receive new cards in time?",
+          "options": ["A discount on future orders", "Digital business cards", "Store pickup", "Rush production and fast shipping"],
+          "answer": 3,
+          "explain_vi": "Liên kết: Anh cần thẻ trước 15/7 (email ngày 8/7), giao thường mất '5–7 business days' – có thể không kịp; ghi chú đơn hàng: 'Rush production with overnight shipping is available' → dịch vụ in gấp, giao qua đêm.",
+          "type": "cross-reference"
+        }
+      ],
+      "translation_vi": "Email của Kenji Watanabe báo đơn danh thiếp bị lỗi: đặt 500 chỉ nhận 250, chức danh in sai 'Sales Assistant' thay vì 'Sales Director'; cần thẻ mới trước hội chợ 15/7. Bản tóm tắt đơn hàng: 500 thẻ, nội dung ghi đúng 'Sales Director', giao thường 5–7 ngày làm việc, có dịch vụ in gấp giao qua đêm thêm 25 đô."
+    },
+    {
+      "id": "r7m-007",
+      "level": 2,
+      "doc_type": "advertisement",
+      "passages": [
+        {
+          "title": "Riverside Culinary School — Summer Weekend Workshops",
+          "text": "Workshop | Date | Instructor | Fee\nFresh Pasta Made Simple | June 7 | Marco Bellini | $85\nThai Street Food | June 14 | Ploy Siriwan | $90\nBaking Sourdough Bread | June 21 | Anne Dubois | $95\nKnife Skills for Beginners | June 28 | Marco Bellini | $70\n\nAll workshops run from 10:00 A.M. to 2:00 P.M. and include lunch. Students who register for two or more workshops receive 15 percent off the total fee. Class size is limited to 12."
+        },
+        {
+          "title": "E-mail — To: registration@riversideculinary.com / From: Diane Holt / Date: May 20 / Subject: Registration",
+          "text": "Hello,\n\nI'd like to sign up for the Thai Street Food and Knife Skills workshops. I have a severe peanut allergy—could you tell me whether the Thai workshop can accommodate this?\n\nAlso, I'll be traveling the weekend of June 7, so unfortunately I can't attend the pasta class, though it sounds wonderful.\n\nThanks,\nDiane Holt"
+        },
+        {
+          "title": "E-mail — To: Diane Holt / From: Ploy Siriwan / Date: May 22 / Subject: Your allergy question",
+          "text": "Dear Ms. Holt,\n\nThe registration office forwarded your message to me. Thank you for letting us know about your allergy. Although some traditional dishes use peanuts, I will prepare a peanut-free version of each recipe for our class, and all students will use the same ingredients, so there will be no risk of cross-contact.\n\nPlease also note that my workshop has been moved to June 15 because the school kitchen is being inspected on June 14. The time remains the same.\n\nI look forward to cooking with you!\n\nPloy Siriwan"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is indicated about the workshops in the advertisement?",
+          "options": ["A meal is included.", "They are held on weekday evenings.", "They are all taught by one instructor.", "They have no size limit."],
+          "answer": 0,
+          "explain_vi": "'All workshops run from 10:00 A.M. to 2:00 P.M. and include lunch.' Các đáp án khác sai: học cuối tuần, 3 giáo viên, 'Class size is limited to 12'.",
+          "type": "detail"
+        },
+        {
+          "q": "What discount will Ms. Holt most likely receive?",
+          "options": ["5 percent", "10 percent", "15 percent", "20 percent"],
+          "answer": 2,
+          "explain_vi": "Liên kết: Email của Holt đăng ký hai lớp 'Thai Street Food and Knife Skills'; quảng cáo: 'Students who register for two or more workshops receive 15 percent off' → giảm 15%.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Who will teach Ms. Holt's June 28 workshop?",
+          "options": ["Ploy Siriwan", "Marco Bellini", "Anne Dubois", "Diane Holt"],
+          "answer": 1,
+          "explain_vi": "Liên kết: Holt đăng ký lớp Knife Skills; bảng lịch: 'Knife Skills for Beginners | June 28 | Marco Bellini'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What does Ms. Siriwan promise to do?",
+          "options": ["Refund part of the fee", "Move Ms. Holt to another class", "Send recipes in advance", "Adapt recipes to avoid an allergen"],
+          "answer": 3,
+          "explain_vi": "'I will prepare a peanut-free version of each recipe for our class' → điều chỉnh công thức để tránh chất gây dị ứng (đậu phộng).",
+          "type": "detail"
+        },
+        {
+          "q": "When will Ms. Holt most likely attend the Thai Street Food workshop?",
+          "options": ["June 15", "June 14", "June 7", "June 28"],
+          "answer": 0,
+          "explain_vi": "Liên kết: Quảng cáo ghi lớp Thai Street Food ngày 14/6, nhưng email của Siriwan: 'my workshop has been moved to June 15 because the school kitchen is being inspected on June 14' → học ngày 15/6.",
+          "type": "cross-reference"
+        }
+      ],
+      "translation_vi": "Quảng cáo 4 lớp nấu ăn cuối tuần mùa hè (10h–14h, có bữa trưa, đăng ký từ 2 lớp giảm 15%, tối đa 12 người). Email 1: Diane Holt đăng ký lớp món Thái và kỹ năng dùng dao, hỏi về dị ứng đậu phộng, không dự được lớp mì Ý vì đi xa. Email 2: giáo viên Ploy Siriwan sẽ làm mọi món không có đậu phộng và báo lớp dời sang 15/6 do kiểm tra bếp ngày 14/6."
+    },
+    {
+      "id": "r7m-008",
+      "level": 3,
+      "doc_type": "web-page",
+      "passages": [
+        {
+          "title": "www.metrocommercial.com — Available Office Spaces",
+          "text": "Unit | Location | Size | Monthly rent | Notes\nA | 14 Kent Street, 3rd floor | 180 m² | $3,200 | Near Central Station; no on-site parking\nB | 77 Harbor Road, ground floor | 220 m² | $3,900 | 15 parking spaces; available from September 1\nC | 9 Linden Avenue, 5th floor | 250 m² | $3,600 | Shared conference room; parking garage next door ($80 per space per month)\nD | 302 Pine Boulevard, 2nd floor | 160 m² | $2,700 | Recently renovated; available immediately\n\nAll units come with high-speed Internet. Contact agent Olivia Grant at 555-0168 to arrange a viewing."
+        },
+        {
+          "title": "E-mail — To: Jenna Price / From: Martin Cole / Date: July 10 / Subject: Office search",
+          "text": "Jenna,\n\nAs we discussed, our lease ends on August 31, and our team will grow to 25 people by the end of the year, so we'll need at least 200 square meters. Free parking on site is important, since most of our designers drive to work. Our budget is up to $4,000 per month.\n\nCould you arrange viewings of any spaces that meet these requirements for next week? I'm away on Tuesday but free the rest of the week.\n\nMartin Cole\nCEO, Lumora Design"
+        },
+        {
+          "title": "Text-message chain",
+          "text": "Jenna Price (2:05 P.M.): Hi Olivia, this is Jenna Price from Lumora Design. We'd like to view a space on Thursday morning.\nOlivia Grant (2:07 P.M.): Of course. Which unit are you interested in?\nJenna Price (2:08 P.M.): The one on Harbor Road. Is 10:00 OK?\nOlivia Grant (2:10 P.M.): I have another viewing then. How about 11:30?\nJenna Price (2:11 P.M.): That works. My boss will be joining me.\nOlivia Grant (2:12 P.M.): Great. I'll meet you both at the front entrance."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is suggested about Unit A?",
+          "options": ["It has the largest floor area.", "It is convenient for people who travel by train.", "It includes a shared conference room.", "It is available from September 1."],
+          "answer": 1,
+          "explain_vi": "Ghi chú Unit A: 'Near Central Station' → thuận tiện cho người đi tàu. Diện tích lớn nhất là Unit C; phòng họp chung là Unit C; có từ 1/9 là Unit B.",
+          "type": "inference"
+        },
+        {
+          "q": "Why did Mr. Cole write the e-mail?",
+          "options": ["To announce his retirement", "To request a budget increase", "To describe what the company needs in a new office", "To cancel a lease early"],
+          "answer": 2,
+          "explain_vi": "Email nêu yêu cầu: 'at least 200 square meters', 'Free parking on site is important', 'budget is up to $4,000' và nhờ sắp xếp xem văn phòng.",
+          "type": "main-idea"
+        },
+        {
+          "q": "Why is Unit B the most suitable choice for Lumora Design?",
+          "options": ["It meets the company's size, parking, and budget needs.", "It has the lowest rent.", "It has been recently renovated.", "It is located near Central Station."],
+          "answer": 0,
+          "explain_vi": "Liên kết: Yêu cầu trong email (≥200 m², đỗ xe miễn phí tại chỗ, ≤4.000 đô, hợp đồng cũ hết 31/8). Unit B: '220 m²', '15 parking spaces', '$3,900', 'available from September 1' → đáp ứng tất cả. Unit C đủ rộng nhưng gửi xe ở gara bên cạnh mất phí.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "At 2:10 P.M., what does Ms. Grant mean when she writes, \"I have another viewing then\"?",
+          "options": ["She has already rented out the unit.", "She wants Ms. Price to see a different unit.", "She needs to check with the owner.", "She cannot meet at the requested time."],
+          "answer": 3,
+          "explain_vi": "Jenna hỏi 'Is 10:00 OK?', Olivia trả lời có lịch xem nhà khác lúc đó và đề nghị 'How about 11:30?' → cô không gặp được lúc 10h.",
+          "type": "implied-meaning"
+        },
+        {
+          "q": "What will most likely happen on Thursday?",
+          "options": ["Ms. Price will sign a lease for Unit C.", "Ms. Price and Mr. Cole will tour a property at 77 Harbor Road.", "Ms. Grant will show Unit D at 10:00.", "Mr. Cole will be away on business."],
+          "answer": 1,
+          "explain_vi": "Liên kết: Tin nhắn: xem căn 'on Harbor Road' lúc 11:30 thứ Năm, 'My boss will be joining me'; email: Mr. Cole (sếp) 'away on Tuesday but free the rest of the week'; trang web: Harbor Road là '77 Harbor Road' (Unit B) → hai người sẽ cùng xem văn phòng ở 77 Harbor Road.",
+          "type": "cross-reference"
+        }
+      ],
+      "translation_vi": "Trang web liệt kê 4 văn phòng cho thuê (vị trí, diện tích, giá, ghi chú). Email: CEO Martin Cole của Lumora Design cần văn phòng ≥200 m², có chỗ đỗ xe miễn phí, ngân sách ≤4.000 đô/tháng, hợp đồng cũ hết 31/8; anh bận thứ Ba. Tin nhắn: Jenna Price hẹn môi giới Olivia Grant xem căn ở Harbor Road sáng thứ Năm lúc 11h30 (10h môi giới bận), sếp cô sẽ đi cùng."
+    },
+    {
+      "id": "r7m-009",
+      "level": 3,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Portville Business Journal — Solano Coffee Expands Delivery Service",
+          "text": "PORTVILLE (April 4) — Solano Coffee, which operates nine cafés across the Portville region, announced yesterday that it will extend its home delivery service to all locations starting May 1.\n\nThe service, first tested at the Harbor Street and Glenwood cafés last autumn, allows customers to order through the Solano app and receive drinks and pastries within 30 minutes. According to marketing director Elise Fontaine, delivery orders now account for nearly a quarter of sales at the two test sites. \"Customers told us they love our coffee but don't always have time to visit,\" she said.\n\nTo manage the expected rise in orders, the company plans to hire 40 delivery staff. Deliveries will be free for orders over $15; a $3 fee will apply to smaller orders."
+        },
+        {
+          "title": "www.solanocoffee.com/careers — Delivery Associate (Part-time)",
+          "text": "Locations: All Portville cafés\n\nResponsibilities:\n- Deliver orders promptly and safely\n- Maintain a friendly, professional manner\n- Keep delivery bags clean\n\nRequirements:\n- Valid driver's license or own bicycle\n- Smartphone for use with the Solano delivery app\n- Availability for at least two weekend shifts per month\n\nPay: $16 per hour plus tips. Employees receive a free drink each shift and a 30 percent discount on all purchases.\n\nApply by April 25. Training will take place the week before the service launches."
+        },
+        {
+          "title": "E-mail — To: hiring@solanocoffee.com / From: Nadia Rahman / Date: April 20 / Subject: Delivery Associate application",
+          "text": "Dear Hiring Manager,\n\nI am applying for the part-time delivery associate position at your Glenwood café, where I have been a regular customer for years. In fact, I have used the delivery service many times since it began there and have always been impressed by how quickly my orders arrive.\n\nI am a university student and do not own a car, but I cycle everywhere and know the Glenwood neighborhood very well. I am available on weekends and on weekday evenings.\n\nMy résumé is attached.\n\nRegards,\nNadia Rahman"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the article mainly about?",
+          "options": ["The opening of a new café", "A change in coffee prices", "The retirement of a director", "The extension of a service to more locations"],
+          "answer": 3,
+          "explain_vi": "Câu đầu bài báo: Solano Coffee 'will extend its home delivery service to all locations starting May 1' → mở rộng dịch vụ giao hàng ra tất cả chi nhánh.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is indicated about the delivery service in the article?",
+          "options": ["It is available only at night.", "It charges a fee for smaller orders.", "It was first tested in May.", "It is operated by another company."],
+          "answer": 1,
+          "explain_vi": "'Deliveries will be free for orders over $15; a $3 fee will apply to smaller orders.' Dịch vụ được thử nghiệm từ 'last autumn', không phải tháng 5.",
+          "type": "detail"
+        },
+        {
+          "q": "When will training for new delivery associates most likely take place?",
+          "options": ["The last week of April", "The first week of May", "The week of April 4", "In the autumn"],
+          "answer": 0,
+          "explain_vi": "Liên kết: Tin tuyển dụng: 'Training will take place the week before the service launches'; bài báo: dịch vụ mở rộng 'starting May 1' → đào tạo vào tuần cuối tháng 4.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Which job requirement does Ms. Rahman indicate that she meets?",
+          "options": ["She has a driver's license.", "She has worked in a café.", "She can travel by bicycle.", "She can work only on weekdays."],
+          "answer": 2,
+          "explain_vi": "Liên kết: Tin tuyển dụng yêu cầu 'Valid driver's license or own bicycle'; email: 'I ... do not own a car, but I cycle everywhere' → cô đáp ứng điều kiện bằng xe đạp. Cô cũng làm được cuối tuần, nên 'only on weekdays' sai.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is suggested about Ms. Rahman?",
+          "options": ["She works in Solano's marketing department.", "She lives near the Harbor Street café.", "She was interviewed by Ms. Fontaine.", "She has used the delivery service since its trial period."],
+          "answer": 3,
+          "explain_vi": "Liên kết: Email: 'I have used the delivery service many times since it began there' (ở Glenwood); bài báo: dịch vụ 'first tested at the Harbor Street and Glenwood cafés last autumn' → cô dùng dịch vụ từ giai đoạn thử nghiệm.",
+          "type": "cross-reference"
+        }
+      ],
+      "translation_vi": "Bài báo: Solano Coffee (9 quán) mở rộng giao hàng ra mọi chi nhánh từ 1/5, sau khi thử nghiệm ở Harbor Street và Glenwood từ mùa thu năm ngoái (chiếm gần 1/4 doanh số); tuyển 40 nhân viên giao hàng; miễn phí đơn trên 15 đô, đơn nhỏ hơn tính 3 đô. Tin tuyển dụng: cần bằng lái hoặc xe đạp, điện thoại thông minh, làm ít nhất 2 ca cuối tuần/tháng; 16 đô/giờ; nộp trước 25/4; đào tạo tuần trước khi ra mắt. Email: Nadia Rahman (sinh viên, đi xe đạp, khách quen dùng dịch vụ từ khi thử nghiệm ở Glenwood) ứng tuyển."
+    },
+    {
+      "id": "r7m-010",
+      "level": 3,
+      "doc_type": "schedule",
+      "passages": [
+        {
+          "title": "Green Building Summit — Day 2 Program (Thursday, October 22), Lakeview Convention Center",
+          "text": "Time | Session | Speaker | Location\n9:00–10:00 | Keynote: The Future of Zero-Energy Homes | Dr. Amara Osei | Main Hall\n10:15–11:15 | Recycled Materials in Construction | Liam Novak | Room 201\n11:30–12:30 | Financing Sustainable Projects | Carla Mendes | Room 105\n12:30–1:30 | Lunch (Terrace Café) | — | —\n1:30–2:30 | Smart Lighting Systems | Ravi Kapoor | Room 201\n2:45–3:45 | Panel: Green Building Policy | Moderator: Helen Strauss | Main Hall\n\nSessions in Room 105 have a capacity of 40; advance sign-up is required at the registration desk."
+        },
+        {
+          "title": "E-mail — To: Helen Strauss, Program Director / From: Liam Novak / Date: October 15 / Subject: Session conflict",
+          "text": "Dear Ms. Strauss,\n\nI have just learned that my flight from Oslo on the morning of October 22 has been canceled, and the earliest replacement flight arrives at noon. Would it be possible to switch my session with one in the afternoon? I'd be happy to take any slot after 1:00 P.M.\n\nMy presentation materials are ready, and I could send them to you in advance if needed.\n\nWith apologies,\nLiam Novak"
+        },
+        {
+          "title": "E-mail — To: All Registered Attendees / From: Helen Strauss / Date: October 19 / Subject: Program change for Thursday",
+          "text": "Dear Summit attendees,\n\nPlease note that two sessions on Thursday have been rescheduled. \"Recycled Materials in Construction\" will now take place at 1:30 P.M., and \"Smart Lighting Systems\" has moved to the morning time slot previously held by Mr. Novak's session. Both sessions remain in Room 201.\n\nIn addition, because of high demand, \"Financing Sustainable Projects\" will move to the Main Hall, and advance sign-up for it is no longer necessary.\n\nWe apologize for any inconvenience and look forward to seeing you.\n\nHelen Strauss\nProgram Director"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Mr. Novak write to Ms. Strauss?",
+          "options": ["To propose a new topic", "To ask about payment", "To request a different time for his talk", "To cancel his attendance"],
+          "answer": 2,
+          "explain_vi": "'Would it be possible to switch my session with one in the afternoon?' → xin đổi giờ trình bày.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What does Mr. Novak offer to do?",
+          "options": ["Provide his presentation materials beforehand", "Pay for a new flight", "Lead the panel discussion", "Speak by video"],
+          "answer": 0,
+          "explain_vi": "'My presentation materials are ready, and I could send them to you in advance if needed.'",
+          "type": "detail"
+        },
+        {
+          "q": "At what time will Mr. Kapoor most likely give his presentation?",
+          "options": ["9:00 A.M.", "10:15 A.M.", "11:30 A.M.", "1:30 P.M."],
+          "answer": 1,
+          "explain_vi": "Liên kết: Chương trình: Ravi Kapoor trình bày 'Smart Lighting Systems'; email thông báo: 'Smart Lighting Systems has moved to the morning time slot previously held by Mr. Novak's session'; khung giờ cũ của Novak là '10:15–11:15' → 10:15 sáng. (1:30 là giờ cũ – bẫy.)",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is suggested about Mr. Novak's request?",
+          "options": ["It was rejected because no slots were available.", "It resulted in a room change.", "It caused the keynote to be moved.", "It was granted in a way that fit his availability."],
+          "answer": 3,
+          "explain_vi": "Liên kết: Novak xin 'any slot after 1:00 P.M.' (máy bay đến trưa); thông báo: phiên của anh 'will now take place at 1:30 P.M.', vẫn ở 'Room 201' → yêu cầu được chấp nhận và phù hợp lịch của anh.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is indicated about Ms. Mendes's session?",
+          "options": ["It has been canceled.", "It will start after lunch.", "Attendees can now join it without registering in advance.", "It will be moderated by Ms. Strauss."],
+          "answer": 2,
+          "explain_vi": "Liên kết: Chương trình: phiên 'Financing Sustainable Projects | Carla Mendes | Room 105', và 'Room 105 ... advance sign-up is required'; thông báo: phiên này 'will move to the Main Hall, and advance sign-up for it is no longer necessary' → không cần đăng ký trước nữa.",
+          "type": "cross-reference"
+        }
+      ],
+      "translation_vi": "Chương trình ngày 2 hội nghị Green Building Summit (22/10) gồm các phiên và phòng; phòng 105 chứa 40 người, phải đăng ký trước. Email 1: diễn giả Liam Novak bị hủy chuyến bay, chuyến thay thế đến trưa, xin đổi sang buổi chiều (sau 13h) và sẵn sàng gửi tài liệu trước. Email 2: ban tổ chức thông báo phiên của Novak chuyển sang 13h30, phiên của Ravi Kapoor chuyển lên 10h15 (vẫn phòng 201); phiên của Carla Mendes chuyển sang hội trường chính, không cần đăng ký trước."
+    }
+  ]
+}

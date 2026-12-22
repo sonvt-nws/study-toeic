@@ -1,0 +1,306 @@
+{
+  "id": "v08",
+  "title": "Travel & Airport",
+  "title_vi": "Du lịch & sân bay",
+  "level": 1,
+  "words": [
+    {
+      "word": "itinerary",
+      "ipa": "/aɪˈtɪnəreri/",
+      "pos": "n",
+      "meaning_vi": "lịch trình chuyến đi",
+      "example": "Your travel itinerary has been sent to your e-mail.",
+      "example_vi": "Lịch trình chuyến đi của bạn đã được gửi đến email.",
+      "collocations": ["travel itinerary", "revised itinerary"],
+      "note_vi": "Phát âm aɪ-TIN-ə-rer-i. Hay xuất hiện trong Part 7 dạng bảng lịch trình."
+    },
+    {
+      "word": "boarding pass",
+      "ipa": "/ˈbɔːrdɪŋ pæs/",
+      "pos": "n",
+      "meaning_vi": "thẻ lên máy bay",
+      "example": "Please have your boarding pass ready at the gate.",
+      "example_vi": "Vui lòng chuẩn bị sẵn thẻ lên máy bay tại cổng.",
+      "family": "board (v), boarding (n)",
+      "collocations": ["print a boarding pass", "mobile boarding pass"]
+    },
+    {
+      "word": "departure",
+      "ipa": "/dɪˈpɑːrtʃər/",
+      "pos": "n",
+      "meaning_vi": "sự khởi hành",
+      "example": "Please arrive two hours before your departure time.",
+      "example_vi": "Vui lòng đến trước giờ khởi hành hai tiếng.",
+      "family": "depart (v)",
+      "collocations": ["departure time", "departure gate", "depart from"],
+      "note_vi": "depart FROM + nơi đi / depart FOR + nơi đến. Đừng nhầm với department."
+    },
+    {
+      "word": "arrival",
+      "ipa": "/əˈraɪvl/",
+      "pos": "n",
+      "meaning_vi": "sự đến nơi",
+      "example": "The arrival of Flight 208 has been delayed.",
+      "example_vi": "Việc hạ cánh của chuyến bay 208 đã bị hoãn.",
+      "family": "arrive (v)",
+      "collocations": ["upon arrival", "arrival time"],
+      "note_vi": "arrive AT (địa điểm nhỏ) / arrive IN (thành phố, quốc gia). Không dùng 'arrive to'."
+    },
+    {
+      "word": "destination",
+      "ipa": "/ˌdestɪˈneɪʃn/",
+      "pos": "n",
+      "meaning_vi": "điểm đến",
+      "example": "Bali is a popular tourist destination.",
+      "example_vi": "Bali là một điểm đến du lịch phổ biến.",
+      "collocations": ["final destination", "tourist destination"]
+    },
+    {
+      "word": "delay",
+      "ipa": "/dɪˈleɪ/",
+      "pos": "n",
+      "meaning_vi": "sự chậm trễ",
+      "example": "Heavy snow caused long delays at the airport.",
+      "example_vi": "Tuyết rơi dày gây ra sự chậm trễ kéo dài ở sân bay.",
+      "family": "delay (v), delayed (adj)",
+      "collocations": ["without delay", "flight delay"],
+      "note_vi": "Động từ delay + V-ing (delay sending). 'without delay' = ngay lập tức."
+    },
+    {
+      "word": "luggage",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "pos": "n",
+      "meaning_vi": "hành lý",
+      "example": "Each passenger may check two pieces of luggage.",
+      "example_vi": "Mỗi hành khách được ký gửi hai kiện hành lý.",
+      "collocations": ["a piece of luggage", "carry-on luggage"],
+      "note_vi": "Không đếm được (giống baggage): không có 'luggages'. Dùng 'pieces of luggage'."
+    },
+    {
+      "word": "baggage claim",
+      "ipa": "/ˈbæɡɪdʒ kleɪm/",
+      "pos": "n",
+      "meaning_vi": "khu nhận hành lý",
+      "example": "Passengers from Flight 112 can collect their bags at baggage claim 4.",
+      "example_vi": "Hành khách chuyến bay 112 có thể nhận hành lý ở khu nhận hành lý số 4.",
+      "collocations": ["baggage claim area"],
+      "note_vi": "claim (v) = nhận lại / yêu cầu bồi thường."
+    },
+    {
+      "word": "carry-on",
+      "ipa": "/ˈkæri ɑːn/",
+      "pos": "adj",
+      "meaning_vi": "(hành lý) xách tay",
+      "example": "Carry-on bags must fit in the overhead bin.",
+      "example_vi": "Túi xách tay phải vừa với ngăn hành lý phía trên.",
+      "collocations": ["carry-on bag", "carry-on item"]
+    },
+    {
+      "word": "customs",
+      "ipa": "/ˈkʌstəmz/",
+      "pos": "n",
+      "meaning_vi": "hải quan",
+      "example": "It took an hour to get through customs.",
+      "example_vi": "Mất một tiếng để qua hải quan.",
+      "collocations": ["go through customs", "customs declaration form"],
+      "note_vi": "Luôn có -s với nghĩa hải quan. custom (số ít) = phong tục."
+    },
+    {
+      "word": "passport",
+      "ipa": "/ˈpæspɔːrt/",
+      "pos": "n",
+      "meaning_vi": "hộ chiếu",
+      "example": "Make sure your passport is valid for at least six months.",
+      "example_vi": "Hãy đảm bảo hộ chiếu của bạn còn hạn ít nhất sáu tháng.",
+      "collocations": ["renew a passport", "passport control"]
+    },
+    {
+      "word": "check in",
+      "ipa": "/tʃek ˈɪn/",
+      "pos": "phrv",
+      "meaning_vi": "làm thủ tục (lên máy bay, nhận phòng)",
+      "example": "You can check in online 24 hours before your flight.",
+      "example_vi": "Bạn có thể làm thủ tục trực tuyến 24 giờ trước chuyến bay.",
+      "family": "check-in (n, adj)",
+      "collocations": ["check-in counter", "check in at the hotel"],
+      "note_vi": "Động từ tách rời 'check in'; danh từ/tính từ có gạch nối 'check-in'."
+    },
+    {
+      "word": "aisle",
+      "ipa": "/aɪl/",
+      "pos": "n",
+      "meaning_vi": "lối đi (giữa các hàng ghế, kệ)",
+      "example": "Would you prefer a window seat or an aisle seat?",
+      "example_vi": "Bạn thích ghế cạnh cửa sổ hay ghế cạnh lối đi?",
+      "collocations": ["aisle seat", "walk down the aisle"],
+      "note_vi": "Chữ s câm: /aɪl/ (đồng âm với isle). Part 1 hay dùng trong siêu thị và máy bay."
+    },
+    {
+      "word": "layover",
+      "ipa": "/ˈleɪoʊvər/",
+      "pos": "n",
+      "meaning_vi": "thời gian quá cảnh, dừng chân",
+      "example": "We have a three-hour layover in Dubai.",
+      "example_vi": "Chúng tôi có ba tiếng quá cảnh tại Dubai.",
+      "collocations": ["short layover"],
+      "note_vi": "Đồng nghĩa: stopover. Chuyến bay thẳng = nonstop / direct flight."
+    },
+    {
+      "word": "terminal",
+      "ipa": "/ˈtɜːrmɪnl/",
+      "pos": "n",
+      "meaning_vi": "nhà ga (sân bay)",
+      "example": "International flights depart from Terminal 2.",
+      "example_vi": "Các chuyến bay quốc tế khởi hành từ nhà ga số 2.",
+      "collocations": ["airport terminal", "bus terminal"]
+    },
+    {
+      "word": "gate",
+      "ipa": "/ɡeɪt/",
+      "pos": "n",
+      "meaning_vi": "cổng (lên máy bay)",
+      "example": "The flight to Paris will now depart from Gate 15.",
+      "example_vi": "Chuyến bay đến Paris giờ sẽ khởi hành từ cổng 15.",
+      "collocations": ["gate change", "boarding gate"],
+      "note_vi": "Thông báo đổi cổng là dạng bài kinh điển Part 4."
+    },
+    {
+      "word": "board",
+      "ipa": "/bɔːrd/",
+      "pos": "v",
+      "meaning_vi": "lên (máy bay, tàu, xe)",
+      "example": "Passengers may now board the aircraft.",
+      "example_vi": "Hành khách bây giờ có thể lên máy bay.",
+      "family": "boarding (n), board (n)",
+      "collocations": ["board a plane", "on board"],
+      "note_vi": "board + tân ngữ trực tiếp (board the train). board (n) còn là hội đồng quản trị (board of directors)."
+    },
+    {
+      "word": "round-trip",
+      "ipa": "/ˌraʊnd ˈtrɪp/",
+      "pos": "adj",
+      "meaning_vi": "khứ hồi",
+      "example": "A round-trip ticket to Seoul costs $650.",
+      "example_vi": "Vé khứ hồi đến Seoul giá 650 đô la.",
+      "collocations": ["round-trip ticket", "one-way ticket"],
+      "note_vi": "Trái nghĩa: one-way (một chiều)."
+    },
+    {
+      "word": "fare",
+      "ipa": "/fer/",
+      "pos": "n",
+      "meaning_vi": "giá vé (phương tiện)",
+      "example": "Bus fares will increase by 5 percent next month.",
+      "example_vi": "Giá vé xe buýt sẽ tăng 5 phần trăm vào tháng tới.",
+      "collocations": ["air fare", "bus fare"],
+      "note_vi": "fare = giá vé đi lại; fee = phí dịch vụ; fair = hội chợ / công bằng (đồng âm)."
+    },
+    {
+      "word": "excursion",
+      "ipa": "/ɪkˈskɜːrʒn/",
+      "pos": "n",
+      "meaning_vi": "chuyến tham quan ngắn",
+      "example": "The hotel offers a half-day excursion to the islands.",
+      "example_vi": "Khách sạn tổ chức chuyến tham quan nửa ngày đến các hòn đảo.",
+      "collocations": ["day excursion", "go on an excursion"]
+    },
+    {
+      "word": "sightseeing",
+      "ipa": "/ˈsaɪtsiːɪŋ/",
+      "pos": "n",
+      "meaning_vi": "việc tham quan",
+      "example": "We'll have a free afternoon for sightseeing.",
+      "example_vi": "Chúng ta sẽ có một buổi chiều tự do để tham quan.",
+      "collocations": ["go sightseeing", "sightseeing tour"]
+    },
+    {
+      "word": "travel agency",
+      "ipa": "/ˈtrævl ˌeɪdʒənsi/",
+      "pos": "n",
+      "meaning_vi": "công ty du lịch, đại lý lữ hành",
+      "example": "Our travel agency can arrange flights and hotels for you.",
+      "example_vi": "Công ty du lịch của chúng tôi có thể sắp xếp chuyến bay và khách sạn cho bạn.",
+      "family": "travel agent (n)",
+      "collocations": ["travel agent", "book through a travel agency"],
+      "note_vi": "agency (công ty) vs agent (người)."
+    },
+    {
+      "word": "overhead compartment",
+      "ipa": "/ˌoʊvərhed kəmˈpɑːrtmənt/",
+      "pos": "n",
+      "meaning_vi": "ngăn hành lý phía trên ghế",
+      "example": "Please store your bags in the overhead compartment.",
+      "example_vi": "Vui lòng để túi của bạn vào ngăn hành lý phía trên.",
+      "collocations": ["overhead bin"]
+    },
+    {
+      "word": "security checkpoint",
+      "ipa": "/sɪˈkjʊrəti ˈtʃekpɔɪnt/",
+      "pos": "n",
+      "meaning_vi": "điểm kiểm tra an ninh",
+      "example": "Liquids must be removed from bags at the security checkpoint.",
+      "example_vi": "Chất lỏng phải được lấy ra khỏi túi tại điểm kiểm tra an ninh.",
+      "collocations": ["go through security"]
+    },
+    {
+      "word": "declare",
+      "ipa": "/dɪˈkler/",
+      "pos": "v",
+      "meaning_vi": "khai báo (hải quan); tuyên bố",
+      "example": "Do you have anything to declare?",
+      "example_vi": "Bạn có gì cần khai báo không?",
+      "family": "declaration (n)",
+      "collocations": ["declare goods", "customs declaration"]
+    },
+    {
+      "word": "book",
+      "ipa": "/bʊk/",
+      "pos": "v",
+      "meaning_vi": "đặt (vé, phòng, bàn)",
+      "example": "I'd like to book a flight to London for next Monday.",
+      "example_vi": "Tôi muốn đặt một chuyến bay đến London vào thứ Hai tới.",
+      "family": "booking (n)",
+      "collocations": ["book a flight", "fully booked"],
+      "note_vi": "Đồng nghĩa: reserve, make a reservation. 'fully booked' = kín chỗ."
+    },
+    {
+      "word": "souvenir",
+      "ipa": "/ˌsuːvəˈnɪr/",
+      "pos": "n",
+      "meaning_vi": "quà lưu niệm",
+      "example": "The gift shop sells local souvenirs.",
+      "example_vi": "Cửa hàng quà tặng bán quà lưu niệm địa phương.",
+      "collocations": ["souvenir shop"]
+    },
+    {
+      "word": "jet lag",
+      "ipa": "/ˈdʒet læɡ/",
+      "pos": "n",
+      "meaning_vi": "mệt mỏi do lệch múi giờ",
+      "example": "I'm still recovering from jet lag after my trip to New York.",
+      "example_vi": "Tôi vẫn đang hồi phục sau lệch múi giờ từ chuyến đi New York.",
+      "family": "jet-lagged (adj)",
+      "collocations": ["suffer from jet lag"]
+    },
+    {
+      "word": "flight attendant",
+      "ipa": "/ˈflaɪt əˌtendənt/",
+      "pos": "n",
+      "meaning_vi": "tiếp viên hàng không",
+      "example": "A flight attendant helped the passenger with her bag.",
+      "example_vi": "Một tiếp viên hàng không đã giúp hành khách với chiếc túi của cô ấy.",
+      "collocations": ["cabin crew"],
+      "note_vi": "attendant = người phục vụ (parking attendant, gas station attendant)."
+    },
+    {
+      "word": "upgrade",
+      "ipa": "/ˌʌpˈɡreɪd/",
+      "pos": "v",
+      "meaning_vi": "nâng hạng, nâng cấp",
+      "example": "He was upgraded to business class at no extra cost.",
+      "example_vi": "Anh ấy được nâng lên hạng thương gia mà không mất thêm phí.",
+      "family": "upgrade (n) /ˈʌpɡreɪd/",
+      "collocations": ["upgrade to", "free upgrade"]
+    }
+  ]
+}

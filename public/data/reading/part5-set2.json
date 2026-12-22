@@ -1,0 +1,307 @@
+{
+  "part": 5,
+  "set": 2,
+  "title": "Set 2 – Intermediate",
+  "items": [
+    {
+      "id": "r5-031",
+      "level": 2,
+      "q": "The board of directors approved the proposal ------- after a brief discussion.",
+      "options": ["unanimous", "unanimity", "unanimousness", "unanimously"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Câu đã hoàn chỉnh (S + approved + O) → chỗ trống bổ nghĩa cho động từ 'approved' → trạng từ 'unanimously' (nhất trí). 'unanimous' là tính từ, cần danh từ đi kèm.",
+      "translation_vi": "Hội đồng quản trị đã nhất trí thông qua đề xuất sau một cuộc thảo luận ngắn."
+    },
+    {
+      "id": "r5-032",
+      "level": 2,
+      "q": "Ms. Garcia was ------- to the position of regional sales director.",
+      "options": ["promoted", "proceeded", "progressed", "prompted"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'be promoted to + chức vụ' = được thăng chức. 'proceed/progress' là nội động từ, không dùng bị động; 'prompt' (thúc đẩy) không hợp nghĩa.",
+      "translation_vi": "Cô Garcia được thăng chức lên vị trí giám đốc kinh doanh khu vực."
+    },
+    {
+      "id": "r5-033",
+      "level": 2,
+      "q": "By the time the client arrived, the team ------- the presentation.",
+      "options": ["finishes", "has finished", "had finished", "will finish"],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "'By the time + quá khứ đơn (arrived)' → hành động xảy ra trước đó dùng quá khứ hoàn thành 'had finished'. 'has finished' là hiện tại hoàn thành, không khớp mốc quá khứ.",
+      "translation_vi": "Trước khi khách hàng đến, nhóm đã hoàn thành bài thuyết trình."
+    },
+    {
+      "id": "r5-034",
+      "level": 2,
+      "q": "The new safety regulations ------- by all factory employees.",
+      "options": ["must follow", "must be followed", "must following", "must have follow"],
+      "answer": 1,
+      "category": "passive",
+      "explain_vi": "Quy định 'được tuân theo' bởi nhân viên (có 'by') → bị động với động từ khuyết thiếu: 'must be + V3'. 'must follow' là chủ động, cần tân ngữ phía sau.",
+      "translation_vi": "Các quy định an toàn mới phải được toàn bộ công nhân nhà máy tuân thủ."
+    },
+    {
+      "id": "r5-035",
+      "level": 2,
+      "q": "Applications will be accepted ------- the end of the month.",
+      "options": ["until", "since", "during", "within"],
+      "answer": 0,
+      "category": "preposition",
+      "explain_vi": "'until' = cho đến khi (hành động kéo dài liên tục tới mốc đó) – hợp với 'will be accepted'. 'since' dùng với thì hoàn thành; 'during/within' đi với khoảng thời gian, không đi với mốc 'the end'.",
+      "translation_vi": "Hồ sơ sẽ được tiếp nhận cho đến cuối tháng."
+    },
+    {
+      "id": "r5-036",
+      "level": 2,
+      "q": "The marketing team conducted an ------- analysis of competitors' pricing.",
+      "options": ["extend", "extensively", "extension", "extensive"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Giữa mạo từ 'an' và danh từ 'analysis' cần tính từ → 'extensive' (sâu rộng). 'extensively' là trạng từ, không bổ nghĩa cho danh từ.",
+      "translation_vi": "Nhóm marketing đã tiến hành phân tích sâu rộng về giá của đối thủ."
+    },
+    {
+      "id": "r5-037",
+      "level": 2,
+      "q": "------- the weather was bad, the outdoor event went ahead as planned.",
+      "options": ["Although", "Despite", "Because", "However"],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Sau chỗ trống là mệnh đề (the weather was bad) + nghĩa nhượng bộ → liên từ 'Although'. 'Despite' là giới từ, chỉ đi với danh từ/V-ing; 'However' là trạng từ, cần dấu phẩy và không nối hai mệnh đề như vậy.",
+      "translation_vi": "Mặc dù thời tiết xấu, sự kiện ngoài trời vẫn diễn ra như kế hoạch."
+    },
+    {
+      "id": "r5-038",
+      "level": 2,
+      "q": "Please make sure all receipts are ------- to your expense report.",
+      "options": ["joined", "connected", "combined", "attached"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'be attached to' = được đính kèm vào (tài liệu, email) – collocation chuẩn với receipts/report. 'connected' dùng cho kết nối kỹ thuật; 'combined' là gộp lại.",
+      "translation_vi": "Vui lòng đảm bảo tất cả hóa đơn được đính kèm vào báo cáo chi phí của bạn."
+    },
+    {
+      "id": "r5-039",
+      "level": 2,
+      "q": "Employees ------- contracts expire this month should contact HR.",
+      "options": ["who", "whose", "whom", "which"],
+      "answer": 1,
+      "category": "relative",
+      "explain_vi": "Chỗ trống đứng trước danh từ 'contracts' và thể hiện sở hữu (hợp đồng của nhân viên) → 'whose'. 'who' cần động từ ngay sau; 'whom' là tân ngữ.",
+      "translation_vi": "Những nhân viên có hợp đồng hết hạn trong tháng này nên liên hệ phòng Nhân sự."
+    },
+    {
+      "id": "r5-040",
+      "level": 2,
+      "q": "Tickets for the conference are ------- online until March 1.",
+      "options": ["avail", "availability", "available", "availably"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Sau 'be' (are) cần tính từ → 'available' (có sẵn). 'availability' là danh từ; nếu dùng sẽ thành 'Tickets are availability' – sai nghĩa.",
+      "translation_vi": "Vé hội nghị được bán trực tuyến đến ngày 1 tháng Ba."
+    },
+    {
+      "id": "r5-041",
+      "level": 2,
+      "q": "The CEO is considering ------- a new branch in Hanoi.",
+      "options": ["open", "to open", "opening", "opened"],
+      "answer": 2,
+      "category": "gerund-infinitive",
+      "explain_vi": "'consider + V-ing' → 'opening'. Nhóm động từ + V-ing hay gặp: consider, avoid, suggest, recommend, finish, postpone, mind.",
+      "translation_vi": "Giám đốc điều hành đang cân nhắc mở một chi nhánh mới ở Hà Nội."
+    },
+    {
+      "id": "r5-042",
+      "level": 2,
+      "q": "The new policy will take ------- on January 1.",
+      "options": ["effect", "action", "part", "care"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'take effect' = có hiệu lực, dùng cho luật/chính sách. 'take part' = tham gia, 'take action' = hành động, 'take care' = chăm sóc – không hợp chủ ngữ 'policy'.",
+      "translation_vi": "Chính sách mới sẽ có hiệu lực từ ngày 1 tháng Một."
+    },
+    {
+      "id": "r5-043",
+      "level": 2,
+      "q": "Our sales figures improved ------- in the second quarter.",
+      "options": ["significant", "significance", "signify", "significantly"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "'improve' là nội động từ ở đây (không có tân ngữ) → cần trạng từ bổ nghĩa: 'significantly'. Bẫy: 'significant' là tính từ, không đứng sau động từ thường.",
+      "translation_vi": "Doanh số của chúng tôi đã cải thiện đáng kể trong quý hai."
+    },
+    {
+      "id": "r5-044",
+      "level": 2,
+      "q": "The seminar was postponed ------- a scheduling conflict.",
+      "options": ["because", "due to", "although", "so that"],
+      "answer": 1,
+      "category": "preposition",
+      "explain_vi": "Sau chỗ trống là cụm danh từ 'a scheduling conflict' (không có động từ) → cần giới từ 'due to' (do, bởi vì). 'because' là liên từ, phải đi với mệnh đề (hoặc dùng 'because of').",
+      "translation_vi": "Hội thảo bị hoãn do trùng lịch."
+    },
+    {
+      "id": "r5-045",
+      "level": 1,
+      "q": "Mr. Ito and Ms. Park will present ------- findings at the meeting.",
+      "options": ["they", "them", "their", "theirs"],
+      "answer": 2,
+      "category": "pronoun",
+      "explain_vi": "Trước danh từ 'findings' cần tính từ sở hữu → 'their'. 'theirs' là đại từ sở hữu, không đứng trước danh từ.",
+      "translation_vi": "Ông Ito và cô Park sẽ trình bày kết quả nghiên cứu của họ tại cuộc họp."
+    },
+    {
+      "id": "r5-046",
+      "level": 2,
+      "q": "This is the ------- proposal we have received so far.",
+      "options": ["more competitive", "most competitive", "competitive", "competitively"],
+      "answer": 1,
+      "category": "comparison",
+      "explain_vi": "Có 'the' + 'so far' (từ trước tới nay) → so sánh nhất 'the most competitive'. 'more competitive' cần 'than'.",
+      "translation_vi": "Đây là đề xuất cạnh tranh nhất mà chúng tôi nhận được cho đến nay."
+    },
+    {
+      "id": "r5-047",
+      "level": 2,
+      "q": "Due to high demand, the item is temporarily out of -------.",
+      "options": ["store", "supply", "storage", "stock"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "Cụm cố định 'out of stock' = hết hàng. 'out of storage', 'out of store' không dùng; 'supply' đi với 'in short supply'.",
+      "translation_vi": "Do nhu cầu cao, mặt hàng này tạm thời hết hàng."
+    },
+    {
+      "id": "r5-048",
+      "level": 2,
+      "q": "Please keep your receipts as ------- of purchase.",
+      "options": ["prove", "proof", "proven", "provable"],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "Sau giới từ 'as' và trước 'of' cần danh từ → 'proof' (bằng chứng). Cụm quen thuộc: 'proof of purchase'. 'prove' là động từ.",
+      "translation_vi": "Vui lòng giữ hóa đơn làm bằng chứng mua hàng."
+    },
+    {
+      "id": "r5-049",
+      "level": 2,
+      "q": "Ms. Wong ------- for the company since 2015.",
+      "options": ["works", "worked", "has worked", "is working"],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "'since + mốc thời gian' → hiện tại hoàn thành 'has worked' (bắt đầu trong quá khứ, kéo dài đến nay). 'worked' (quá khứ đơn) không đi với 'since'.",
+      "translation_vi": "Cô Wong đã làm việc cho công ty từ năm 2015."
+    },
+    {
+      "id": "r5-050",
+      "level": 2,
+      "q": "Employees may work from home ------- they complete their tasks on time.",
+      "options": ["as long as", "even though", "unless", "so"],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Mệnh đề sau là điều kiện để được làm tại nhà → 'as long as' (miễn là). 'unless' (trừ khi) làm ngược nghĩa; 'even though' chỉ sự tương phản.",
+      "translation_vi": "Nhân viên có thể làm việc tại nhà miễn là họ hoàn thành công việc đúng hạn."
+    },
+    {
+      "id": "r5-051",
+      "level": 2,
+      "q": "The manager asked us to ------- the budget proposal before submitting it.",
+      "options": ["view", "preview", "overview", "review"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'review' = xem xét, rà soát lại (tài liệu trước khi nộp). 'preview' = xem trước (phim, sản phẩm); 'overview' chủ yếu là danh từ (tổng quan); 'view' = xem, ngắm.",
+      "translation_vi": "Người quản lý yêu cầu chúng tôi rà soát đề xuất ngân sách trước khi nộp."
+    },
+    {
+      "id": "r5-052",
+      "level": 2,
+      "q": "The factory's new machinery has increased ------- by 20 percent.",
+      "options": ["produce", "productive", "productivity", "productively"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "'increase' ở đây là ngoại động từ, cần tân ngữ là danh từ → 'productivity' (năng suất). 'productive' là tính từ, 'productively' là trạng từ.",
+      "translation_vi": "Máy móc mới của nhà máy đã tăng năng suất thêm 20 phần trăm."
+    },
+    {
+      "id": "r5-053",
+      "level": 2,
+      "q": "The annual report ------- to shareholders last week.",
+      "options": ["sent", "was sent", "has sent", "is sending"],
+      "answer": 1,
+      "category": "passive",
+      "explain_vi": "Báo cáo 'được gửi' (không tự gửi) + 'last week' → bị động quá khứ 'was sent'. 'sent' là chủ động, câu sẽ thành báo cáo tự gửi.",
+      "translation_vi": "Báo cáo thường niên đã được gửi đến các cổ đông vào tuần trước."
+    },
+    {
+      "id": "r5-054",
+      "level": 2,
+      "q": "The list of approved vendors ------- updated every month.",
+      "options": ["is", "are", "be", "being"],
+      "answer": 0,
+      "category": "subject-verb",
+      "explain_vi": "Chủ ngữ chính là 'The list' (số ít), cụm 'of approved vendors' chỉ bổ nghĩa → động từ số ít 'is'. Bẫy: thấy 'vendors' gần động từ rồi chọn 'are'.",
+      "translation_vi": "Danh sách các nhà cung cấp được phê duyệt được cập nhật hằng tháng."
+    },
+    {
+      "id": "r5-055",
+      "level": 2,
+      "q": "------- of the applicants had relevant experience.",
+      "options": ["Most", "Almost", "Much", "Every"],
+      "answer": 0,
+      "category": "quantifier",
+      "explain_vi": "'Most of the + danh từ số nhiều' = hầu hết. 'Almost' là trạng từ, phải nói 'almost all of'; 'Much' đi với danh từ không đếm được; 'Every' không đi với 'of'.",
+      "translation_vi": "Hầu hết các ứng viên đều có kinh nghiệm liên quan."
+    },
+    {
+      "id": "r5-056",
+      "level": 2,
+      "q": "We appreciate your ------- in this matter.",
+      "options": ["cooperate", "cooperative", "cooperation", "cooperatively"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Sau tính từ sở hữu 'your' cần danh từ → 'cooperation' (sự hợp tác). Đuôi -tion là dấu hiệu danh từ. 'cooperative' là tính từ.",
+      "translation_vi": "Chúng tôi đánh giá cao sự hợp tác của quý vị trong vấn đề này."
+    },
+    {
+      "id": "r5-057",
+      "level": 2,
+      "q": "Staff members are ------- to wear their ID badges at all times.",
+      "options": ["demanded", "insisted", "needed", "required"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'be required to V' = bắt buộc phải làm gì. 'insist' đi với 'on', không dùng bị động kiểu này; 'demand' không dùng 'be demanded to V' cho người; 'be needed to' không mang nghĩa bắt buộc.",
+      "translation_vi": "Nhân viên bắt buộc phải đeo thẻ nhân viên mọi lúc."
+    },
+    {
+      "id": "r5-058",
+      "level": 2,
+      "q": "The shipment has ------- arrived, so we can start processing orders.",
+      "options": ["yet", "already", "still", "ever"],
+      "answer": 1,
+      "category": "adverb",
+      "explain_vi": "Câu khẳng định thì hiện tại hoàn thành, nghĩa 'đã rồi' → 'already' (đứng giữa has và V3). 'yet' dùng trong câu phủ định/nghi vấn và đứng cuối câu.",
+      "translation_vi": "Lô hàng đã đến rồi, vì vậy chúng ta có thể bắt đầu xử lý đơn hàng."
+    },
+    {
+      "id": "r5-059",
+      "level": 2,
+      "q": "Mr. Novak is known for his ------- approach to problem-solving.",
+      "options": ["create", "creativity", "creatively", "creative"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Giữa 'his' và danh từ 'approach' cần tính từ → 'creative'. 'creativity' là danh từ; 'his creativity approach' sai.",
+      "translation_vi": "Ông Novak nổi tiếng với cách tiếp cận sáng tạo trong giải quyết vấn đề."
+    },
+    {
+      "id": "r5-060",
+      "level": 2,
+      "q": "The discount applies only to purchases made ------- the store's website.",
+      "options": ["through", "across", "over", "between"],
+      "answer": 0,
+      "category": "preposition",
+      "explain_vi": "'through' = thông qua (một kênh/phương tiện): through the website. 'across' = băng qua; 'between' cần hai đối tượng.",
+      "translation_vi": "Chương trình giảm giá chỉ áp dụng cho các giao dịch mua qua trang web của cửa hàng."
+    }
+  ]
+}

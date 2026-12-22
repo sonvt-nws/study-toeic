@@ -1,0 +1,152 @@
+{
+  "id": "g04",
+  "title": "Past Simple & Continuous",
+  "title_vi": "Quá khứ đơn & tiếp diễn",
+  "level": 1,
+  "summary_vi": "Quá khứ đơn diễn tả việc đã xảy ra và kết thúc tại thời điểm xác định trong quá khứ (yesterday, last week, ago, in 2020). Quá khứ tiếp diễn diễn tả việc đang diễn ra tại một thời điểm trong quá khứ, thường bị một việc khác 'chen ngang'.",
+  "sections": [
+    {
+      "heading": "1. Cấu trúc quá khứ đơn",
+      "content": "**Quá khứ đơn (Past Simple)** dùng cho hành động **đã xảy ra và đã kết thúc** trong quá khứ.\n\n- Với **be**: *I / He / She / It / danh từ số ít → **was***; *You / We / They / danh từ số nhiều → **were***.\n- Với động từ thường:\n  - Khẳng định: `S + V-ed / V2` (cột 2 bảng động từ bất quy tắc) — **giống nhau cho mọi chủ ngữ**, không thêm -s.\n  - Phủ định: `S + did not (didn't) + V nguyên mẫu`.\n  - Nghi vấn: `Did + S + V nguyên mẫu?`\n\n**Động từ có quy tắc** thêm *-ed*: *work → worked, approve → approved, plan → planned, study → studied*.\n**Động từ bất quy tắc** phải học thuộc. Những từ hay gặp trong TOEIC:\n\n| Nguyên mẫu | Quá khứ (V2) | Nghĩa |\n| buy | bought | mua |\n| send | sent | gửi |\n| meet | met | gặp |\n| hold | held | tổ chức (cuộc họp) |\n| leave | left | rời đi |\n| choose | chose | chọn |\n| rise | rose | tăng |\n| spend | spent | chi tiêu |\n| take | took | lấy, mất (thời gian) |\n| give | gave | đưa |",
+      "examples": [
+        { "en": "The company held its annual meeting last Friday.", "vi": "Công ty đã tổ chức cuộc họp thường niên vào thứ Sáu tuần trước." },
+        { "en": "We didn't receive the shipment yesterday.", "vi": "Hôm qua chúng tôi đã không nhận được lô hàng." },
+        { "en": "Did Ms. Park approve the budget?", "vi": "Bà Park đã phê duyệt ngân sách chưa? (Bà Park có phê duyệt ngân sách không?)" }
+      ]
+    },
+    {
+      "heading": "2. Cách dùng và dấu hiệu của quá khứ đơn",
+      "content": "- **Hành động hoàn tất tại thời điểm xác định trong quá khứ**: *She **joined** the company in 2019.*\n- **Chuỗi hành động nối tiếp nhau**: *He **arrived**, **checked in**, and **went** to the conference room.*\n- **Thói quen trong quá khứ** (nay không còn): *We **used to** hold meetings on Mondays.* (Trước đây chúng tôi thường họp vào thứ Hai.)\n\n**Dấu hiệu nhận biết**:\n- *yesterday, last + week/month/year/Monday, ago (two days ago, a year ago)*\n- *in + năm quá khứ (in 2015), on + ngày đã qua*\n- *previously, formerly, once, recently (đôi khi), earlier today, this morning (khi buổi sáng đã qua)*\n- *when + mệnh đề quá khứ*: *when I was a student…*",
+      "examples": [
+        { "en": "Mr. Lee retired from the firm three years ago.", "vi": "Ông Lee đã nghỉ hưu khỏi công ty ba năm trước." },
+        { "en": "Sales rose by 12 percent last quarter.", "vi": "Doanh số đã tăng 12% trong quý trước." },
+        { "en": "The building was formerly a textile factory.", "vi": "Tòa nhà trước đây từng là một nhà máy dệt." }
+      ]
+    },
+    {
+      "heading": "3. Quá khứ tiếp diễn: cấu trúc và cách dùng",
+      "content": "**Quá khứ tiếp diễn (Past Continuous)**: `S + was/were + V-ing`.\n\nCách dùng:\n- **Đang diễn ra tại một thời điểm cụ thể trong quá khứ**: *At 3 p.m. yesterday, I **was meeting** a client.*\n- **Hành động đang diễn ra thì bị hành động khác xen vào**: hành động dài dùng quá khứ tiếp diễn, hành động ngắn xen vào dùng quá khứ đơn.\n  *I **was preparing** the report **when** the power **went out**.* (Tôi đang chuẩn bị báo cáo thì mất điện.)\n- **Hai hành động cùng diễn ra song song** (thường với *while*): *While she **was talking** on the phone, he **was writing** an email.*\n\n**Dấu hiệu**: *at + giờ + thời gian quá khứ (at 10 a.m. yesterday), at that time, at this time last week, while, when (hành động xen vào)*.",
+      "examples": [
+        { "en": "At 9 o'clock last night, the team was still working on the proposal.", "vi": "Lúc 9 giờ tối qua, nhóm vẫn đang làm bản đề xuất." },
+        { "en": "Mr. Chen was driving to the airport when his flight was canceled.", "vi": "Ông Chen đang lái xe ra sân bay thì chuyến bay bị hủy." },
+        { "en": "While the technicians were installing the new system, the office was closed.", "vi": "Trong khi kỹ thuật viên đang lắp đặt hệ thống mới, văn phòng đóng cửa." }
+      ]
+    },
+    {
+      "heading": "4. 'When' và 'while' – phân biệt nhanh",
+      "content": "| Từ nối | Thường đi với | Ví dụ |\n| while (trong khi) | hành động dài → quá khứ tiếp diễn | While I **was waiting**, I read the brochure. |\n| when (khi) | hành động ngắn xen vào → quá khứ đơn | I was waiting **when** she **called**. |\n| when (khi) | hai hành động nối tiếp → cả hai quá khứ đơn | When the CEO **arrived**, the meeting **started**. |\n\nSo sánh nghĩa:\n- *When the manager **arrived**, we **started** the meeting.* → quản lý đến rồi *mới* bắt đầu họp.\n- *When the manager **arrived**, we **were having** the meeting.* → quản lý đến lúc cuộc họp *đang* diễn ra.",
+      "examples": [
+        { "en": "While she was studying in London, she worked part-time at a bank.", "vi": "Trong thời gian học ở London, cô ấy làm bán thời gian ở một ngân hàng." },
+        { "en": "When the alarm rang, everyone left the building.", "vi": "Khi chuông báo động reo, mọi người rời khỏi tòa nhà. (hai hành động nối tiếp)" },
+        { "en": "The client called while I was having lunch.", "vi": "Khách hàng gọi trong lúc tôi đang ăn trưa." }
+      ]
+    },
+    {
+      "heading": "5. Lỗi thường gặp",
+      "content": "- **Dùng V2 sau did/didn't**: ~~Did you sent~~ → *Did you **send***; ~~didn't went~~ → *didn't **go***.\n- **Nhầm was/were**: *The documents **were** ready.* (documents số nhiều) / *The information **was** helpful.*\n- **Dùng hiện tại hoàn thành với mốc thời gian quá khứ xác định**: ~~has opened last year~~ → *opened last year*. (Có 'ago', 'last', 'in 2020' → quá khứ đơn.)\n- **Viết sai động từ bất quy tắc**: ~~holded, rised, choosed~~ → *held, rose, chose*.\n- **Dùng quá khứ tiếp diễn với động từ trạng thái**: ~~was knowing~~ → *knew*.",
+      "examples": [
+        { "en": "The store opened its second branch last year.", "vi": "Cửa hàng đã mở chi nhánh thứ hai vào năm ngoái. (không dùng 'has opened' với 'last year')" },
+        { "en": "Did the courier deliver the package this morning?", "vi": "Người giao hàng đã giao gói hàng sáng nay chưa? (Did + V nguyên mẫu)" }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Thấy ago, last + thời gian, yesterday, in + năm đã qua → chọn quá khứ đơn ngay; loại hiện tại hoàn thành (has/have + V3).",
+    "Cấu trúc 'was/were + V-ing … when + quá khứ đơn' và 'while + was/were V-ing' xuất hiện rất thường xuyên.",
+    "Sau did / didn't / Did … ? luôn là động từ nguyên mẫu.",
+    "Thì quá khứ đơn của động từ thường không đổi theo chủ ngữ – nếu hai đáp án là 'approved' và 'approves', hãy xem trạng từ thời gian để chọn.",
+    "Trong Part 6, xem ngày tháng của email/thư và các câu xung quanh: nếu sự việc đã diễn ra trước ngày viết thư → dùng quá khứ."
+  ],
+  "exercises": [
+    {
+      "q": "The marketing team ------- the new advertising campaign last week.",
+      "options": ["launches", "launched", "is launching", "launch"],
+      "answer": 1,
+      "explain_vi": "'last week' → quá khứ đơn 'launched'. 'launches' là hiện tại đơn, mâu thuẫn với mốc thời gian quá khứ."
+    },
+    {
+      "q": "The documents you requested ------- on your desk this morning.",
+      "options": ["was", "is", "be", "were"],
+      "answer": 3,
+      "explain_vi": "Chủ ngữ 'The documents' số nhiều, sự việc sáng nay (đã qua) → 'were'. 'was' là bẫy vì 'you requested' đứng ngay trước, nhưng chủ ngữ thật của 'be' là 'documents'."
+    },
+    {
+      "q": "Ms. Kowalski ------- the company as a junior accountant ten years ago.",
+      "options": ["joined", "has joined", "joins", "joining"],
+      "answer": 0,
+      "explain_vi": "'ten years ago' là dấu hiệu quá khứ đơn → 'joined'. 'has joined' (hiện tại hoàn thành) không dùng với 'ago'."
+    },
+    {
+      "q": "I'm sorry, but we didn't ------- your e-mail until this afternoon.",
+      "options": ["received", "receives", "receive", "receiving"],
+      "answer": 2,
+      "explain_vi": "Sau 'didn't' luôn dùng động từ nguyên mẫu → 'receive'. 'received' là bẫy vì câu nói về quá khứ, nhưng 'did' đã mang thì quá khứ rồi."
+    },
+    {
+      "q": "The firm ------- its headquarters to Singapore in 2018.",
+      "options": ["moves", "has moved", "moved", "is moving"],
+      "answer": 2,
+      "explain_vi": "'in 2018' là năm đã qua → quá khứ đơn 'moved'. 'has moved' không dùng với mốc thời gian quá khứ xác định."
+    },
+    {
+      "q": "Mr. Hassan ------- a presentation when the projector suddenly stopped working.",
+      "options": ["was giving", "gives", "has given", "is giving"],
+      "answer": 0,
+      "explain_vi": "Hành động đang diễn ra (thuyết trình) thì bị hành động ngắn xen vào (máy chiếu ngừng – quá khứ đơn) → quá khứ tiếp diễn 'was giving'. 'is giving' là hiện tại tiếp diễn, không khớp với 'stopped'."
+    },
+    {
+      "q": "Last year, the company ------- more than $2 million on research and development.",
+      "options": ["spends", "spent", "spending", "spended"],
+      "answer": 1,
+      "explain_vi": "'Last year' → quá khứ đơn; 'spend' là động từ bất quy tắc: spend – spent – spent → 'spent'. 'spended' là dạng sai do áp dụng quy tắc -ed."
+    },
+    {
+      "q": "While the staff ------- the conference room, the guests waited in the lobby.",
+      "options": ["prepares", "prepare", "is preparing", "were preparing"],
+      "answer": 3,
+      "explain_vi": "'While' + hành động kéo dài trong quá khứ (song song với 'waited') → quá khứ tiếp diễn; 'the staff' ở đây được coi là số nhiều (các nhân viên) → 'were preparing'. 'is preparing' là thì hiện tại, không khớp với 'waited'."
+    },
+    {
+      "q": "Profits ------- sharply after the company introduced its new product line.",
+      "options": ["raised", "rise", "were risen", "rose"],
+      "answer": 3,
+      "explain_vi": "Mệnh đề sau ở quá khứ ('introduced') → quá khứ đơn; lợi nhuận 'tự tăng' không có tân ngữ → nội động từ 'rise' – quá khứ 'rose'. 'raised' cần tân ngữ; 'were risen' sai vì 'rise' không có bị động."
+    },
+    {
+      "q": "At this time last week, we ------- for the trade show in Milan.",
+      "options": ["prepare", "were preparing", "prepared", "are preparing"],
+      "answer": 1,
+      "explain_vi": "'At this time last week' = tại một thời điểm cụ thể trong quá khứ → quá khứ tiếp diễn 'were preparing'. 'prepared' (quá khứ đơn) chỉ hành động hoàn tất, không nhấn mạnh 'đang diễn ra lúc đó'."
+    },
+    {
+      "q": "The board ------- Ms. Silva as the new CEO at yesterday's meeting.",
+      "options": ["chose", "choose", "chosen", "choosed"],
+      "answer": 0,
+      "explain_vi": "'yesterday's meeting' → quá khứ đơn; choose – chose – chosen → 'chose'. 'chosen' là V3, phải đi với have/has/had hoặc be, không đứng một mình làm động từ chính."
+    },
+    {
+      "q": "When the new manager -------, she immediately reorganized the sales department.",
+      "options": ["was arrived", "arrives", "arrived", "arriving"],
+      "answer": 2,
+      "explain_vi": "Hai hành động nối tiếp trong quá khứ (đến rồi tái cơ cấu) → cả hai dùng quá khứ đơn: 'arrived'. 'was arrived' sai vì 'arrive' là nội động từ, không có bị động."
+    },
+    {
+      "q": "The hotel ------- a 20 percent discount to conference attendees until the end of last month.",
+      "options": ["is offering", "offered", "offers", "will offer"],
+      "answer": 1,
+      "explain_vi": "'until the end of last month' – giai đoạn đã kết thúc trong quá khứ → 'offered'. 'is offering' và 'offers' là hiện tại, mâu thuẫn với 'last month'."
+    },
+    {
+      "q": "Several employees reported that the elevator ------- properly when they arrived this morning.",
+      "options": ["was not working", "does not work", "has not worked", "is not working"],
+      "answer": 0,
+      "explain_vi": "Tình trạng đang diễn ra tại thời điểm trong quá khứ (khi họ đến sáng nay – 'arrived') → quá khứ tiếp diễn 'was not working'. 'is not working' là hiện tại, không hòa hợp với 'reported' và 'arrived'."
+    },
+    {
+      "q": "Although the shipment ------- the warehouse on Monday, it did not reach the customer until Friday.",
+      "options": ["leaves", "has left", "was leaving", "left"],
+      "answer": 3,
+      "explain_vi": "Hành động hoàn tất tại thời điểm xác định 'on Monday' trong quá khứ (mệnh đề sau dùng 'did not reach') → quá khứ đơn 'left'. 'was leaving' (quá khứ tiếp diễn) chỉ hành động đang dở dang, không phù hợp với việc rời kho đã xong; 'has left' không dùng với mốc quá khứ."
+    }
+  ]
+}

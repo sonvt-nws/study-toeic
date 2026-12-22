@@ -1,0 +1,273 @@
+{
+  "id": "g16",
+  "title": "Participles & Participle Clauses",
+  "title_vi": "Phân từ & mệnh đề phân từ (-ing/-ed)",
+  "level": 2,
+  "summary_vi": "Phân từ hiện tại (V-ing) mang nghĩa chủ động / gây ra cảm xúc; phân từ quá khứ (V3/V-ed) mang nghĩa bị động / chịu cảm xúc. Chúng dùng làm tính từ, rút gọn mệnh đề quan hệ và tạo mệnh đề phân từ – dạng rất hay ra ở Part 5.",
+  "sections": [
+    {
+      "heading": "1. Hai loại phân từ",
+      "content": "- **Phân từ hiện tại (present participle)**: V-ing → nghĩa **chủ động** (danh từ tự làm hành động) hoặc **gây ra** cảm xúc.\n- **Phân từ quá khứ (past participle)**: V3/V-ed → nghĩa **bị động** (danh từ bị tác động) hoặc **cảm thấy** cảm xúc.\n\nCâu hỏi kiểm tra: danh từ đó TỰ làm hay BỊ làm?\n- `a growing company` = công ty đang phát triển (tự phát triển)\n- `a revised schedule` = lịch trình đã được sửa (bị sửa)\n- `the attached file` = tệp được đính kèm\n- `the remaining items` = các món còn lại (tự 'còn lại')",
+      "examples": [
+        {
+          "en": "Please review the attached document before the meeting.",
+          "vi": "Vui lòng xem tài liệu đính kèm trước cuộc họp."
+        },
+        {
+          "en": "The company is looking for experienced engineers.",
+          "vi": "Công ty đang tìm kỹ sư có kinh nghiệm."
+        },
+        {
+          "en": "Rising fuel costs have affected the airline's profits.",
+          "vi": "Chi phí nhiên liệu tăng đã ảnh hưởng đến lợi nhuận hãng bay."
+        }
+      ]
+    },
+    {
+      "heading": "2. Tính từ cảm xúc: -ing vs -ed",
+      "content": "| -ing (gây cảm xúc – mô tả vật/sự việc) | -ed (cảm thấy – mô tả người) |\n| --- | --- |\n| The results are **disappointing**. (gây thất vọng) | The manager was **disappointed**. (thấy thất vọng) |\n| an **interesting** offer | **interested** customers |\n| a **confusing** manual | **confused** users |\n| **exciting** news | **excited** staff |\n| a **satisfying** result | **satisfied** clients |\n| an **overwhelming** response | **overwhelmed** organizers |\n\nLưu ý: người cũng có thể 'boring' (người nhàm chán – gây chán cho người khác), nhưng TOEIC chủ yếu hỏi theo bảng trên.",
+      "examples": [
+        {
+          "en": "The response to our new product line has been encouraging.",
+          "vi": "Phản hồi đối với dòng sản phẩm mới của chúng tôi rất đáng khích lệ."
+        },
+        {
+          "en": "Satisfied customers often recommend us to their friends.",
+          "vi": "Khách hàng hài lòng thường giới thiệu chúng tôi cho bạn bè."
+        },
+        {
+          "en": "The instructions were so confusing that many users called the help line.",
+          "vi": "Hướng dẫn khó hiểu đến mức nhiều người dùng phải gọi đường dây hỗ trợ."
+        }
+      ]
+    },
+    {
+      "heading": "3. Rút gọn mệnh đề quan hệ bằng phân từ",
+      "content": "Mệnh đề quan hệ (bắt đầu bằng who/which/that) có thể rút gọn:\n- Chủ động → V-ing: `Employees who wish to attend...` → `Employees **wishing** to attend...`\n- Bị động → V3: `The products which were shipped yesterday...` → `The products **shipped** yesterday...`\n\nCách làm bài: chỗ trống ngay sau danh từ, câu đã có động từ chính → điền phân từ. Phía sau chỗ trống có tân ngữ → V-ing; không có tân ngữ (có by, giới từ) → V3.",
+      "examples": [
+        {
+          "en": "Passengers traveling with small children may board first.",
+          "vi": "Hành khách đi cùng trẻ nhỏ có thể lên máy bay trước."
+        },
+        {
+          "en": "The report submitted by the audit team revealed several errors.",
+          "vi": "Báo cáo do nhóm kiểm toán nộp đã chỉ ra nhiều lỗi."
+        },
+        {
+          "en": "Anyone interested in the position should contact Ms. Ng.",
+          "vi": "Bất kỳ ai quan tâm đến vị trí này nên liên hệ cô Ng."
+        }
+      ]
+    },
+    {
+      "heading": "4. Mệnh đề phân từ (participle clause) đầu câu",
+      "content": "Khi hai vế cùng chủ ngữ, có thể rút gọn vế phụ thành cụm phân từ:\n- Chủ động, cùng lúc / nguyên nhân: `Because she wanted to save time, she took a taxi.` → `**Wanting** to save time, she took a taxi.`\n- Bị động: `Because it was designed for beginners, the course is easy.` → `**Designed** for beginners, the course is easy.`\n- Hoàn thành (xảy ra trước): `**Having finished** the report, he left.`\n- Sau liên từ: `when / while / before / after / since + V-ing`; `once / unless / if / as / than / until + V3`: `Once approved, the plan will be implemented.`, `Unless otherwise noted, prices include tax.`, `as mentioned above`, `as requested`.\n\nQuy tắc then chốt: **chủ ngữ ngầm** của cụm phân từ phải là chủ ngữ của mệnh đề chính.",
+      "examples": [
+        {
+          "en": "Founded in 1985, Kessler Foods now operates in twelve countries.",
+          "vi": "Được thành lập năm 1985, Kessler Foods hiện hoạt động ở 12 quốc gia."
+        },
+        {
+          "en": "Having reviewed all the applications, the committee chose three finalists.",
+          "vi": "Sau khi xem xét tất cả đơn, ủy ban đã chọn ra ba ứng viên vào vòng cuối."
+        },
+        {
+          "en": "When completing the form, please use black ink.",
+          "vi": "Khi điền mẫu đơn, vui lòng dùng mực đen."
+        },
+        {
+          "en": "Unless otherwise stated, all prices are in U.S. dollars.",
+          "vi": "Trừ khi có ghi chú khác, tất cả giá đều tính bằng đô la Mỹ."
+        }
+      ]
+    },
+    {
+      "heading": "5. Lỗi thường gặp",
+      "content": "- *The attaching file* → SAI. Tệp bị đính kèm → `the attached file`.\n- *I am interesting in the job* → SAI. Người cảm thấy → `interested`.\n- Chủ ngữ treo (dangling participle): *Walking into the office, the lights were off.* → đèn không tự đi vào! Đúng: `Walking into the office, I noticed the lights were off.`\n- Nhầm động từ chính và phân từ: câu đã có động từ chính thì chỗ trống sau danh từ không thể là động từ chia thì.",
+      "examples": [
+        {
+          "en": "Located near the airport, the hotel is popular with business travelers.",
+          "vi": "Nằm gần sân bay, khách sạn được khách công tác ưa chuộng."
+        },
+        {
+          "en": "The proposed changes will take effect next month.",
+          "vi": "Những thay đổi được đề xuất sẽ có hiệu lực vào tháng tới."
+        }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Chỗ trống giữa mạo từ và danh từ (the ------- schedule) với lựa chọn V-ing/V3: hỏi 'danh từ tự làm hay bị làm?' – lịch bị sửa → revised.",
+    "Chỗ trống ngay sau danh từ, câu đã có động từ chính phía sau: là phân từ rút gọn; còn tân ngữ phía sau → V-ing, có 'by'/giới từ → V3.",
+    "Đầu câu '------- in 1990, the company...' hoặc '------- for beginners, ...' → thường là V3 (bị động), vì công ty 'được thành lập', khóa học 'được thiết kế'.",
+    "Thuộc các cụm 'Once + V3', 'Unless otherwise + V3', 'as + V3' (as requested, as mentioned, as scheduled), 'when/before/after + V-ing'.",
+    "Tính từ cảm xúc: người → -ed, vật/sự việc → -ing. Kiểm tra danh từ được bổ nghĩa trước khi chọn."
+  ],
+  "exercises": [
+    {
+      "q": "Please sign the ------- contract and return it to our office by Friday.",
+      "options": [
+        "enclosing",
+        "enclosed",
+        "encloses",
+        "enclosure"
+      ],
+      "answer": 1,
+      "explain_vi": "Hợp đồng được đính kèm (bị động) → phân từ quá khứ 'enclosed' làm tính từ. 'Enclosing' mang nghĩa chủ động (hợp đồng tự đính kèm) – sai."
+    },
+    {
+      "q": "Many of the workshop participants found the guest speaker's presentation very -------.",
+      "options": [
+        "inspired",
+        "inspire",
+        "inspiring",
+        "inspiration"
+      ],
+      "answer": 2,
+      "explain_vi": "Bài thuyết trình GÂY cảm hứng → '-ing': inspiring. 'Inspired' dùng cho người cảm thấy được truyền cảm hứng."
+    },
+    {
+      "q": "Employees ------- to attend the leadership seminar should register by March 3.",
+      "options": [
+        "wishing",
+        "wished",
+        "wish",
+        "are wishing"
+      ],
+      "answer": 0,
+      "explain_vi": "Câu đã có động từ chính 'should register'. Chỗ trống rút gọn mệnh đề quan hệ chủ động 'who wish' → 'wishing'. 'Wish'/'are wishing' tạo thành hai động từ chính."
+    },
+    {
+      "q": "The new uniforms ------- by Ms. Rivera will be distributed to all store staff next week.",
+      "options": [
+        "designing",
+        "designs",
+        "were designed",
+        "designed"
+      ],
+      "answer": 3,
+      "explain_vi": "Câu đã có động từ chính 'will be distributed'. Đồng phục được thiết kế bởi cô Rivera → rút gọn bị động 'designed'. 'Were designed' tạo thêm một động từ chính – sai."
+    },
+    {
+      "q": "The sales team was ------- with the results of the spring promotional campaign.",
+      "options": [
+        "pleased",
+        "pleasing",
+        "please",
+        "pleasure"
+      ],
+      "answer": 0,
+      "explain_vi": "Nhóm bán hàng (người) cảm thấy hài lòng → 'pleased with'. 'Pleasing' nghĩa là gây hài lòng."
+    },
+    {
+      "q": "------- in 1998, Orchard Bank has grown into one of the largest lenders in the region.",
+      "options": [
+        "Establishing",
+        "Established",
+        "To establish",
+        "Establishes"
+      ],
+      "answer": 1,
+      "explain_vi": "Ngân hàng được thành lập (bị động) → mệnh đề phân từ 'Established in 1998'. 'Establishing' nghĩa là ngân hàng tự thành lập cái gì đó – sai nghĩa, và không có tân ngữ."
+    },
+    {
+      "q": "When ------- the equipment, technicians must wear protective gloves at all times.",
+      "options": [
+        "handled",
+        "handles",
+        "handling",
+        "be handled"
+      ],
+      "answer": 2,
+      "explain_vi": "'When + V-ing' rút gọn từ 'When technicians handle'. Kỹ thuật viên tự xử lý thiết bị và có tân ngữ 'the equipment' → chủ động 'handling'."
+    },
+    {
+      "q": "Once -------, the revised travel policy will apply to all international trips.",
+      "options": [
+        "approving",
+        "approve",
+        "approval",
+        "approved"
+      ],
+      "answer": 3,
+      "explain_vi": "'Once + V3' rút gọn từ 'Once it is approved'. Chính sách được phê duyệt → bị động 'approved'."
+    },
+    {
+      "q": "The number of ------- workers in the manufacturing sector has declined over the past decade.",
+      "options": [
+        "skilled",
+        "skilling",
+        "skill",
+        "skillfully"
+      ],
+      "answer": 0,
+      "explain_vi": "'Skilled workers' = công nhân lành nghề – cụm tính từ cố định dạng V-ed. 'Skilling' không dùng làm tính từ ở đây."
+    },
+    {
+      "q": "Customers ------- a purchase of more than $100 will receive a complimentary gift card.",
+      "options": [
+        "made",
+        "making",
+        "make",
+        "are made"
+      ],
+      "answer": 1,
+      "explain_vi": "Câu có động từ chính 'will receive'. Khách hàng tự thực hiện việc mua và có tân ngữ 'a purchase' → rút gọn chủ động 'making'."
+    },
+    {
+      "q": "Unless otherwise -------, all assignments must be submitted through the online portal.",
+      "options": [
+        "instruct",
+        "instructing",
+        "instructed",
+        "instruction"
+      ],
+      "answer": 2,
+      "explain_vi": "Cụm cố định 'Unless otherwise instructed/noted/stated' = trừ khi có hướng dẫn khác. Dạng rút gọn bị động → V3."
+    },
+    {
+      "q": "------- the quarterly figures, the finance director recommended a hiring freeze.",
+      "options": [
+        "Having analyzed",
+        "Analyzed",
+        "Being analyzed",
+        "To be analyzed"
+      ],
+      "answer": 0,
+      "explain_vi": "Giám đốc tài chính đã phân tích số liệu TRƯỚC rồi mới đề nghị → 'Having + V3' (chủ động, xảy ra trước). 'Analyzed' và 'Being analyzed' mang nghĩa bị động – giám đốc không bị phân tích."
+    },
+    {
+      "q": "The ------- demand for electric vehicles has prompted several automakers to expand production.",
+      "options": [
+        "increased",
+        "increasingly",
+        "increasing",
+        "increase"
+      ],
+      "answer": 2,
+      "explain_vi": "Nhu cầu đang tự tăng (nội động từ) → 'increasing demand'. 'Increased' cũng có thể làm tính từ nhưng ít tự nhiên khi nói về xu hướng đang diễn ra; 'increasingly' là trạng từ không bổ nghĩa cho danh từ."
+    },
+    {
+      "q": "As ------- in last week's memo, the parking garage will be closed for repairs on Saturday.",
+      "options": [
+        "mentioning",
+        "mention",
+        "mentions",
+        "mentioned"
+      ],
+      "answer": 3,
+      "explain_vi": "'As mentioned' = như đã được đề cập – rút gọn của 'As it was mentioned'. Thông tin được đề cập → V3."
+    },
+    {
+      "q": "Any shipment ------- damage during transit must be reported to the carrier within 48 hours of delivery.",
+      "options": [
+        "sustained",
+        "sustaining",
+        "is sustained",
+        "sustains"
+      ],
+      "answer": 1,
+      "explain_vi": "Câu có động từ chính 'must be reported'. Kiện hàng 'chịu' hư hại, và phía sau có tân ngữ 'damage' → dạng chủ động 'sustaining' (= which sustains). 'Sustained' là bẫy vì nghĩa 'bị hư hại' khiến người học nghĩ đến bị động, nhưng sustain là ngoại động từ có tân ngữ."
+    }
+  ]
+}

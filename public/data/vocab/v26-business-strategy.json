@@ -1,0 +1,289 @@
+{
+  "id": "v26",
+  "title": "Business Strategy & Management",
+  "title_vi": "Chiến lược & quản lý",
+  "level": 3,
+  "words": [
+    {
+      "word": "merger",
+      "ipa": "/ˈmɜːrdʒər/",
+      "pos": "n",
+      "meaning_vi": "sự sáp nhập",
+      "example": "The merger of the two airlines was approved by regulators.",
+      "example_vi": "Thương vụ sáp nhập hai hãng hàng không đã được cơ quan quản lý phê duyệt.",
+      "family": "merge (v)",
+      "collocations": ["mergers and acquisitions", "merge with"]
+    },
+    {
+      "word": "acquisition",
+      "ipa": "/ˌækwɪˈzɪʃən/",
+      "pos": "n",
+      "meaning_vi": "sự mua lại, thâu tóm; sự đạt được",
+      "example": "The acquisition of the startup gave us access to new technology.",
+      "example_vi": "Việc mua lại công ty khởi nghiệp giúp chúng tôi tiếp cận công nghệ mới.",
+      "family": "acquire (v)"
+    },
+    {
+      "word": "consolidate",
+      "ipa": "/kənˈsɑːlɪdeɪt/",
+      "pos": "v",
+      "meaning_vi": "hợp nhất; củng cố",
+      "example": "The firm plans to consolidate its three regional offices into one.",
+      "example_vi": "Công ty dự định hợp nhất ba văn phòng khu vực thành một.",
+      "family": "consolidation (n), consolidated (adj)",
+      "collocations": ["consolidate operations", "consolidate one's position"]
+    },
+    {
+      "word": "restructure",
+      "ipa": "/ˌriːˈstrʌktʃər/",
+      "pos": "v",
+      "meaning_vi": "tái cấu trúc",
+      "example": "The company was restructured to reduce costs.",
+      "example_vi": "Công ty đã được tái cấu trúc để giảm chi phí.",
+      "family": "restructuring (n)"
+    },
+    {
+      "word": "diversify",
+      "ipa": "/daɪˈvɜːrsɪfaɪ/",
+      "pos": "v",
+      "meaning_vi": "đa dạng hóa",
+      "example": "We need to diversify our product line to reach younger customers.",
+      "example_vi": "Chúng ta cần đa dạng hóa dòng sản phẩm để tiếp cận khách hàng trẻ.",
+      "family": "diversification (n), diverse (adj), diversity (n)",
+      "collocations": ["diversify into"]
+    },
+    {
+      "word": "leverage",
+      "ipa": "/ˈlevərɪdʒ/",
+      "pos": "v",
+      "meaning_vi": "tận dụng, khai thác; (n) đòn bẩy, lợi thế",
+      "example": "We should leverage our strong brand to enter new markets.",
+      "example_vi": "Chúng ta nên tận dụng thương hiệu mạnh để thâm nhập thị trường mới."
+    },
+    {
+      "word": "benchmark",
+      "ipa": "/ˈbentʃmɑːrk/",
+      "pos": "n",
+      "meaning_vi": "tiêu chuẩn so sánh, chuẩn mực",
+      "example": "Our service has become the benchmark for the industry.",
+      "example_vi": "Dịch vụ của chúng tôi đã trở thành chuẩn mực của ngành.",
+      "collocations": ["set a benchmark", "industry benchmark"]
+    },
+    {
+      "word": "initiative",
+      "ipa": "/ɪˈnɪʃətɪv/",
+      "pos": "n",
+      "meaning_vi": "sáng kiến; sự chủ động",
+      "example": "The recycling initiative was proposed by a junior employee.",
+      "example_vi": "Sáng kiến tái chế do một nhân viên trẻ đề xuất.",
+      "family": "initiate (v), initial (adj), initially (adv)",
+      "collocations": ["take the initiative", "launch an initiative"],
+      "note_vi": "Đuôi -ive nhưng là danh từ — bẫy word-form Part 5."
+    },
+    {
+      "word": "objective",
+      "ipa": "/əbˈdʒektɪv/",
+      "pos": "n",
+      "meaning_vi": "mục tiêu; (adj) khách quan",
+      "example": "Our main objective this year is to expand into Asia.",
+      "example_vi": "Mục tiêu chính năm nay của chúng tôi là mở rộng sang châu Á.",
+      "family": "objectively (adv), objectivity (n)",
+      "note_vi": "Vừa là danh từ (mục tiêu) vừa là tính từ (khách quan)."
+    },
+    {
+      "word": "feasibility",
+      "ipa": "/ˌfiːzəˈbɪləti/",
+      "pos": "n",
+      "meaning_vi": "tính khả thi",
+      "example": "A feasibility study will be completed before any investment.",
+      "example_vi": "Một nghiên cứu khả thi sẽ được hoàn thành trước khi đầu tư.",
+      "family": "feasible (adj)",
+      "collocations": ["feasibility study"]
+    },
+    {
+      "word": "contingency",
+      "ipa": "/kənˈtɪndʒənsi/",
+      "pos": "n",
+      "meaning_vi": "tình huống bất ngờ, dự phòng",
+      "example": "We have a contingency plan in case the supplier fails to deliver.",
+      "example_vi": "Chúng tôi có kế hoạch dự phòng nếu nhà cung cấp không giao hàng.",
+      "family": "contingent (adj)",
+      "collocations": ["contingency plan", "contingent on/upon"],
+      "note_vi": "'contingent upon approval' = tùy thuộc vào sự phê duyệt."
+    },
+    {
+      "word": "delegate",
+      "ipa": "/ˈdelɪɡeɪt/",
+      "pos": "v",
+      "meaning_vi": "ủy thác, giao việc; (n) đại biểu",
+      "example": "Good managers know how to delegate tasks effectively.",
+      "example_vi": "Người quản lý giỏi biết cách giao việc hiệu quả.",
+      "family": "delegation (n)",
+      "note_vi": "Danh từ /ˈdelɪɡət/ = đại biểu hội nghị; động từ /ˈdelɪɡeɪt/."
+    },
+    {
+      "word": "oversee",
+      "ipa": "/ˌoʊvərˈsiː/",
+      "pos": "v",
+      "meaning_vi": "giám sát",
+      "example": "Ms. Wong will oversee the expansion project.",
+      "example_vi": "Cô Wong sẽ giám sát dự án mở rộng.",
+      "family": "overseer (n)",
+      "note_vi": "Bất quy tắc: oversee – oversaw – overseen. Đừng nhầm với overseas (hải ngoại)."
+    },
+    {
+      "word": "implement",
+      "ipa": "/ˈɪmplɪment/",
+      "pos": "v",
+      "meaning_vi": "thực hiện, triển khai",
+      "example": "The new policy will be implemented starting in January.",
+      "example_vi": "Chính sách mới sẽ được thực hiện bắt đầu từ tháng Một.",
+      "family": "implementation (n)",
+      "collocations": ["implement a plan", "implement changes"]
+    },
+    {
+      "word": "synergy",
+      "ipa": "/ˈsɪnərdʒi/",
+      "pos": "n",
+      "meaning_vi": "sức mạnh cộng hưởng",
+      "example": "The merger is expected to create synergies in research and marketing.",
+      "example_vi": "Thương vụ sáp nhập dự kiến tạo ra sức mạnh cộng hưởng trong nghiên cứu và tiếp thị."
+    },
+    {
+      "word": "stakeholder",
+      "ipa": "/ˈsteɪkhoʊldər/",
+      "pos": "n",
+      "meaning_vi": "bên liên quan",
+      "example": "All stakeholders were consulted before the decision was made.",
+      "example_vi": "Tất cả các bên liên quan đã được tham vấn trước khi ra quyết định."
+    },
+    {
+      "word": "viable",
+      "ipa": "/ˈvaɪəbəl/",
+      "pos": "adj",
+      "meaning_vi": "khả thi, có thể tồn tại",
+      "example": "Opening a second branch is not financially viable at this time.",
+      "example_vi": "Mở chi nhánh thứ hai hiện chưa khả thi về mặt tài chính.",
+      "family": "viability (n)",
+      "collocations": ["viable option", "commercially viable"]
+    },
+    {
+      "word": "competitive edge",
+      "ipa": "/kəmˈpetətɪv edʒ/",
+      "pos": "n",
+      "meaning_vi": "lợi thế cạnh tranh",
+      "example": "Fast delivery gives us a competitive edge over our rivals.",
+      "example_vi": "Giao hàng nhanh mang lại cho chúng tôi lợi thế cạnh tranh so với đối thủ.",
+      "family": "compete (v), competition (n), competitor (n), competitive (adj)"
+    },
+    {
+      "word": "outsource",
+      "ipa": "/ˈaʊtsɔːrs/",
+      "pos": "v",
+      "meaning_vi": "thuê ngoài",
+      "example": "We outsource our IT support to a specialized firm.",
+      "example_vi": "Chúng tôi thuê ngoài dịch vụ hỗ trợ IT cho một công ty chuyên môn.",
+      "family": "outsourcing (n)"
+    },
+    {
+      "word": "downsize",
+      "ipa": "/ˈdaʊnsaɪz/",
+      "pos": "v",
+      "meaning_vi": "cắt giảm quy mô (nhân sự)",
+      "example": "The company was forced to downsize after losing its largest client.",
+      "example_vi": "Công ty buộc phải cắt giảm quy mô sau khi mất khách hàng lớn nhất.",
+      "family": "downsizing (n)"
+    },
+    {
+      "word": "spearhead",
+      "ipa": "/ˈspɪrhed/",
+      "pos": "v",
+      "meaning_vi": "dẫn đầu, khởi xướng",
+      "example": "Mr. Kato spearheaded the company's move into online sales.",
+      "example_vi": "Ông Kato đã dẫn đầu việc đưa công ty sang bán hàng trực tuyến."
+    },
+    {
+      "word": "prioritize",
+      "ipa": "/praɪˈɔːrətaɪz/",
+      "pos": "v",
+      "meaning_vi": "ưu tiên",
+      "example": "Please prioritize the client's request over internal tasks.",
+      "example_vi": "Vui lòng ưu tiên yêu cầu của khách hàng hơn các việc nội bộ.",
+      "family": "priority (n)",
+      "collocations": ["top priority", "give priority to"]
+    },
+    {
+      "word": "milestone",
+      "ipa": "/ˈmaɪlstoʊn/",
+      "pos": "n",
+      "meaning_vi": "cột mốc quan trọng",
+      "example": "Reaching one million users was a major milestone for the company.",
+      "example_vi": "Đạt một triệu người dùng là cột mốc quan trọng của công ty.",
+      "collocations": ["reach a milestone", "project milestones"]
+    },
+    {
+      "word": "mission statement",
+      "ipa": "/ˈmɪʃən ˌsteɪtmənt/",
+      "pos": "n",
+      "meaning_vi": "tuyên bố sứ mệnh",
+      "example": "Our mission statement emphasizes quality and sustainability.",
+      "example_vi": "Tuyên bố sứ mệnh của chúng tôi nhấn mạnh chất lượng và tính bền vững."
+    },
+    {
+      "word": "imperative",
+      "ipa": "/ɪmˈperətɪv/",
+      "pos": "adj",
+      "meaning_vi": "cấp bách, bắt buộc; (n) điều bắt buộc",
+      "example": "It is imperative that the report be submitted by Friday.",
+      "example_vi": "Bắt buộc báo cáo phải được nộp trước thứ Sáu.",
+      "note_vi": "Sau 'It is imperative that' dùng động từ nguyên mẫu (giả định): 'that he be / that she submit'."
+    },
+    {
+      "word": "foresee",
+      "ipa": "/fɔːrˈsiː/",
+      "pos": "v",
+      "meaning_vi": "dự đoán trước, lường trước",
+      "example": "We do not foresee any problems with the new schedule.",
+      "example_vi": "Chúng tôi không lường trước vấn đề nào với lịch trình mới.",
+      "family": "foreseeable (adj), unforeseen (adj)",
+      "collocations": ["for the foreseeable future", "unforeseen circumstances"]
+    },
+    {
+      "word": "alliance",
+      "ipa": "/əˈlaɪəns/",
+      "pos": "n",
+      "meaning_vi": "liên minh",
+      "example": "The two firms formed a strategic alliance to share distribution networks.",
+      "example_vi": "Hai công ty đã thành lập liên minh chiến lược để chia sẻ mạng lưới phân phối.",
+      "family": "ally (n, v)",
+      "collocations": ["strategic alliance", "form an alliance"]
+    },
+    {
+      "word": "subsidiary",
+      "ipa": "/səbˈsɪdieri/",
+      "pos": "n",
+      "meaning_vi": "công ty con",
+      "example": "The company operates subsidiaries in five countries.",
+      "example_vi": "Công ty vận hành các công ty con ở năm quốc gia.",
+      "note_vi": "Trái nghĩa: parent company (công ty mẹ)."
+    },
+    {
+      "word": "conglomerate",
+      "ipa": "/kənˈɡlɑːmərət/",
+      "pos": "n",
+      "meaning_vi": "tập đoàn đa ngành",
+      "example": "The brewery was bought by a large media conglomerate.",
+      "example_vi": "Nhà máy bia đã được một tập đoàn truyền thông lớn mua lại."
+    },
+    {
+      "word": "scalable",
+      "ipa": "/ˈskeɪləbəl/",
+      "pos": "adj",
+      "meaning_vi": "có thể mở rộng quy mô",
+      "example": "Investors prefer business models that are easily scalable.",
+      "example_vi": "Nhà đầu tư ưa chuộng mô hình kinh doanh dễ mở rộng quy mô.",
+      "family": "scale (n, v), scalability (n)",
+      "collocations": ["scale up", "on a large scale"]
+    }
+  ]
+}

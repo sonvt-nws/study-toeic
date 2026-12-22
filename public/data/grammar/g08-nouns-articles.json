@@ -1,0 +1,273 @@
+{
+  "id": "g08",
+  "title": "Nouns & Articles",
+  "title_vi": "Danh từ đếm được/không đếm được & mạo từ",
+  "level": 1,
+  "summary_vi": "Danh từ chia làm hai loại: đếm được (có số ít/số nhiều) và không đếm được (không có -s, không đi với a/an). Mạo từ a/an/the và các từ chỉ lượng (many, much, few, little, each, every…) phải khớp với loại danh từ. Đây là nguồn câu hỏi 'quantifier' và 'word-form' rất phổ biến trong Part 5.",
+  "sections": [
+    {
+      "heading": "1. Danh từ đếm được và không đếm được",
+      "content": "**Danh từ đếm được** (countable noun): đếm được bằng số 1, 2, 3… Có dạng **số ít** (*a report*) và **số nhiều** (*two reports*). Danh từ đếm được số ít **không được đứng một mình** — phải có *a/an/the/my/this…* phía trước.\n\n**Danh từ không đếm được** (uncountable noun): không đếm trực tiếp được, **không thêm -s**, **không đi với a/an**, động từ theo sau chia **số ít**.\n\nDanh từ không đếm được hay gặp trong TOEIC (cần thuộc lòng):\n\n| Nhóm | Ví dụ |\n| Đồ vật chung | equipment (thiết bị), furniture (đồ nội thất), machinery (máy móc), luggage/baggage (hành lý), merchandise (hàng hóa), stationery (văn phòng phẩm), clothing (quần áo) |\n| Thông tin, ý kiến | information, advice (lời khuyên), feedback (phản hồi), news, knowledge, evidence, research |\n| Khái niệm | access (quyền truy cập), permission (sự cho phép), approval, assistance, cooperation, attendance, transportation, traffic, employment |\n| Khác | money, cash, work (công việc), weather, software, mail, staff (thường chỉ cả đội ngũ) |\n\nMuốn đếm, dùng **từ chỉ đơn vị**: *a piece of equipment, two pieces of advice, an item of furniture*.",
+      "examples": [
+        {
+          "en": "We need some new office furniture.",
+          "vi": "Chúng ta cần một ít đồ nội thất văn phòng mới. (không nói 'furnitures')"
+        },
+        {
+          "en": "Thank you for your helpful feedback.",
+          "vi": "Cảm ơn phản hồi hữu ích của bạn."
+        },
+        {
+          "en": "Each passenger may bring two pieces of luggage.",
+          "vi": "Mỗi hành khách được mang hai kiện hành lý."
+        }
+      ]
+    },
+    {
+      "heading": "2. Danh từ số nhiều và những danh từ 'hai mặt'",
+      "content": "**Cách tạo số nhiều**: thêm *-s* (*clients*), *-es* sau s/sh/ch/x/o (*boxes, branches*), phụ âm + y → *-ies* (*companies, deliveries*), -f/-fe → *-ves* (*shelves*). Bất quy tắc: *person → people, man → men, woman → women, child → children, analysis → analyses, criterion → criteria*.\n\n**Danh từ vừa đếm được vừa không đếm được, nghĩa khác nhau**:\n- *paper* (giấy – không đếm được) / *a paper* (một tờ báo, bài báo).\n- *experience* (kinh nghiệm – không đếm được) / *an experience* (một trải nghiệm).\n- *room* (chỗ trống, không gian) / *a room* (một căn phòng).\n- *time* (thời gian) / *a time* (một lần).\n\n**Danh từ ghép**: danh từ đứng trước thường ở dạng **số ít** dù nghĩa là nhiều: *a **sales** report* (ngoại lệ 'sales'), *a **customer** service desk*, *a **five-year** contract* (không nói ~~five-years contract~~).",
+      "examples": [
+        {
+          "en": "The position requires at least three years of experience.",
+          "vi": "Vị trí này yêu cầu ít nhất ba năm kinh nghiệm. (experience không đếm được)"
+        },
+        {
+          "en": "Visiting the factory was a great experience.",
+          "vi": "Thăm nhà máy là một trải nghiệm tuyệt vời. (an experience – đếm được)"
+        },
+        {
+          "en": "The company signed a two-year contract with the supplier.",
+          "vi": "Công ty đã ký hợp đồng hai năm với nhà cung cấp. ('two-year' không thêm -s)"
+        }
+      ]
+    },
+    {
+      "heading": "3. Mạo từ a / an / the",
+      "content": "**Mạo từ** (article) là từ nhỏ đứng trước danh từ, cho biết danh từ đó *chung chung* hay *cụ thể*.\n\n**A / An** (một) — chỉ đi với **danh từ đếm được số ít**, khi nhắc tới lần đầu hoặc không xác định:\n- *a* trước **âm** phụ âm: *a report, a university* (/juː/), *a one-day seminar*.\n- *an* trước **âm** nguyên âm: *an invoice, an hour* (h câm), *an MBA*, *an honest answer*.\n\n**The** — dùng với mọi loại danh từ khi **đã xác định** (người nghe biết là cái nào):\n- Đã nhắc đến trước đó: *I ordered a printer. **The** printer arrived today.*\n- Chỉ có một: *the CEO, the Internet, the president of the company*.\n- Có cụm bổ nghĩa xác định phía sau: *the report **that you sent***, *the price **of the ticket***.\n- So sánh nhất, số thứ tự: *the best, the first, the only, the same*.\n\n**Không dùng mạo từ (zero article)**:\n- Danh từ số nhiều/không đếm được nói chung: *Customers expect fast delivery.*\n- Trước tên người, thành phố, quốc gia (đa số), bữa ăn, phương tiện với *by*: *by train, have lunch*.",
+      "examples": [
+        {
+          "en": "Ms. Lee submitted an application for the manager position.",
+          "vi": "Bà Lee đã nộp một đơn ứng tuyển cho vị trí quản lý."
+        },
+        {
+          "en": "The invoice that you sent last week contained an error.",
+          "vi": "Hóa đơn mà bạn gửi tuần trước có một lỗi. (the + cụm xác định)"
+        },
+        {
+          "en": "Most employees travel to work by bus.",
+          "vi": "Hầu hết nhân viên đi làm bằng xe buýt. (không mạo từ với 'by bus')"
+        }
+      ]
+    },
+    {
+      "heading": "4. Từ chỉ số lượng (quantifiers)",
+      "content": "| Chỉ đi với N đếm được số nhiều | Chỉ đi với N không đếm được | Đi với cả hai |\n| many, a few, few, several, a number of, both, numerous, various | much, a little, little, a great deal of, an amount of | some, any, a lot of, lots of, plenty of, most, all, enough, no, more |\n\n| Chỉ đi với N đếm được số ít | Đi với 'of the + N số nhiều' |\n| each, every, another, either, neither, a/an, one | each of, one of, many of, some of, most of, several of |\n\n**Lưu ý nghĩa**:\n- *a few / a little* = một vài, một ít (**tích cực** – đủ dùng).\n- *few / little* = rất ít, hầu như không (**tiêu cực**).\n- *another* + N số ít (một cái khác); *other* + N số nhiều (những cái khác); *the other* (cái còn lại).\n- *most + N* (hầu hết nói chung) — *most of the + N* (hầu hết trong nhóm cụ thể). Không nói ~~most of employees~~.",
+      "examples": [
+        {
+          "en": "Several candidates have applied for the job.",
+          "vi": "Một vài ứng viên đã nộp đơn cho công việc này."
+        },
+        {
+          "en": "We don't have much time before the deadline.",
+          "vi": "Chúng ta không còn nhiều thời gian trước hạn chót."
+        },
+        {
+          "en": "Each department must submit a budget proposal.",
+          "vi": "Mỗi phòng ban phải nộp một đề xuất ngân sách."
+        },
+        {
+          "en": "Most of the attendees found the session helpful.",
+          "vi": "Hầu hết những người tham dự thấy buổi học hữu ích."
+        }
+      ]
+    },
+    {
+      "heading": "5. Lỗi thường gặp",
+      "content": "- **Thêm -s cho danh từ không đếm được**: ~~equipments, informations, advices, furnitures~~.\n- **Dùng a/an với danh từ không đếm được**: ~~an information, an advice~~ → *some information, a piece of advice*.\n- **Danh từ đếm được số ít đứng một mình**: ~~We need manager.~~ → *We need **a** manager.*\n- **Nhầm many/much, few/little**: ~~much customers~~ → *many customers*; ~~a few money~~ → *a little money*.\n- **each/every + số nhiều**: ~~every employees~~ → *every employee*.\n- **Nhầm a/an theo chữ cái thay vì âm**: ~~an university, a hour~~ → *a university, an hour*.",
+      "examples": [
+        {
+          "en": "Could you give me some information about the event?",
+          "vi": "Bạn có thể cho tôi một số thông tin về sự kiện không?"
+        },
+        {
+          "en": "There is little demand for this model, so we stopped producing it.",
+          "vi": "Có rất ít nhu cầu cho mẫu này, nên chúng tôi đã ngừng sản xuất."
+        }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Thuộc lòng nhóm danh từ không đếm được: equipment, furniture, information, advice, luggage, merchandise, feedback, access, permission. Đáp án thêm -s cho các từ này luôn sai.",
+    "Nhìn danh từ sau chỗ trống: số ít đếm được → each/every/another/a; số nhiều → many/several/few/a number of/both; không đếm được → much/little/a great deal of.",
+    "Sau 'one of / each of / many of / some of' phải có 'the/my/these… + N số nhiều'.",
+    "Khi phải chọn giữa danh từ số ít và số nhiều: không có mạo từ phía trước + động từ số nhiều → chọn N số nhiều; có 'a/an/each/every' → chọn số ít.",
+    "Câu có 'the + adj so sánh nhất' hoặc 'the only/the same/the first' → đã có 'the', đừng chọn 'a'."
+  ],
+  "exercises": [
+    {
+      "q": "Please contact our office if you need more -------.",
+      "options": [
+        "informations",
+        "information",
+        "an information",
+        "informing"
+      ],
+      "answer": 1,
+      "explain_vi": "'information' là danh từ không đếm được, không thêm -s, không đi với 'an' → 'information'. 'informations' là lỗi kinh điển."
+    },
+    {
+      "q": "The company purchased new ------- for the conference rooms.",
+      "options": [
+        "furnitures",
+        "a furniture",
+        "furniture",
+        "furnish"
+      ],
+      "answer": 2,
+      "explain_vi": "'furniture' là danh từ không đếm được → không -s, không 'a'. 'furnitures' và 'a furniture' đều sai; 'furnish' là động từ."
+    },
+    {
+      "q": "Ms. Wilson has worked here for ------- hour and is already familiar with the system.",
+      "options": [
+        "an",
+        "a",
+        "the",
+        "much"
+      ],
+      "answer": 0,
+      "explain_vi": "'hour' bắt đầu bằng âm nguyên âm (h câm) → 'an hour'. 'a' là bẫy vì chữ đầu 'h' là phụ âm, nhưng a/an chọn theo âm chứ không theo chữ."
+    },
+    {
+      "q": "------- employee must wear an identification badge at all times.",
+      "options": [
+        "All",
+        "Many",
+        "Several",
+        "Every"
+      ],
+      "answer": 3,
+      "explain_vi": "'employee' là danh từ đếm được số ít → 'Every'. 'All', 'Many', 'Several' đều đi với danh từ số nhiều (all employees, many employees)."
+    },
+    {
+      "q": "There isn't ------- time left before the presentation, so let's hurry.",
+      "options": [
+        "many",
+        "a few",
+        "several",
+        "much"
+      ],
+      "answer": 3,
+      "explain_vi": "'time' (thời gian) là danh từ không đếm được, câu phủ định → 'much'. 'many' chỉ đi với danh từ đếm được số nhiều."
+    },
+    {
+      "q": "The hotel offers free Internet ------- to all guests.",
+      "options": [
+        "accesses",
+        "access",
+        "accessible",
+        "an access"
+      ],
+      "answer": 1,
+      "explain_vi": "'Internet access' (quyền truy cập Internet) – 'access' là danh từ không đếm được → không -s, không 'an'. 'accessible' là tính từ, không làm tân ngữ cho 'offers'."
+    },
+    {
+      "q": "------- of the applicants had experience working overseas.",
+      "options": [
+        "Several",
+        "Every",
+        "Another",
+        "Much"
+      ],
+      "answer": 0,
+      "explain_vi": "'------- of the applicants' + động từ 'had' → 'Several of' (một vài trong số). 'Every' và 'Another' không đứng trước 'of the + N số nhiều' (phải nói 'every one of', 'another of' không dùng); 'Much' dùng cho danh từ không đếm được."
+    },
+    {
+      "q": "We received ------- complaints about the new product, so the launch was considered a success.",
+      "options": [
+        "little",
+        "a little",
+        "few",
+        "much"
+      ],
+      "answer": 2,
+      "explain_vi": "'complaints' đếm được số nhiều → few/a few. Nghĩa 'rất ít khiếu nại, nên ra mắt thành công' (hầu như không có) → 'few'. 'little' và 'a little' dùng cho danh từ không đếm được."
+    },
+    {
+      "q": "The marketing director asked for ------- advice on the new advertising strategy.",
+      "options": [
+        "some",
+        "an",
+        "many",
+        "a few"
+      ],
+      "answer": 0,
+      "explain_vi": "'advice' là danh từ không đếm được → 'some advice'. 'an advice' sai vì không đếm được; 'many', 'a few' chỉ đi với danh từ số nhiều."
+    },
+    {
+      "q": "The CEO is ------- only person who can approve expenses over $10,000.",
+      "options": [
+        "a",
+        "the",
+        "an",
+        "some"
+      ],
+      "answer": 1,
+      "explain_vi": "'only' (duy nhất) xác định một người cụ thể → 'the only person'. 'an only person' sai vì 'the only' là cụm cố định."
+    },
+    {
+      "q": "All new staff members are required to attend a ------- training program.",
+      "options": [
+        "three-days",
+        "three days",
+        "three day's",
+        "three-day"
+      ],
+      "answer": 3,
+      "explain_vi": "Cụm số + danh từ dùng như tính từ đứng trước danh từ thì nối gạch ngang và danh từ ở dạng số ít → 'a three-day training program'. 'three-days' là bẫy vì nghĩ 'ba ngày' phải số nhiều."
+    },
+    {
+      "q": "The warehouse needs ------- storage space to handle the increase in orders.",
+      "options": [
+        "many",
+        "several",
+        "additional",
+        "a number of"
+      ],
+      "answer": 2,
+      "explain_vi": "'storage space' ở đây là danh từ không đếm được (không gian lưu trữ nói chung, không có -s) → 'additional' (thêm) dùng được với mọi loại danh từ. 'many', 'several', 'a number of' đều chỉ đi với danh từ đếm được số nhiều – bẫy vì 'orders' số nhiều xuất hiện cuối câu."
+    },
+    {
+      "q": "Due to a scheduling conflict, the seminar has been moved to ------- room on the fifth floor.",
+      "options": [
+        "another",
+        "other",
+        "others",
+        "the others"
+      ],
+      "answer": 0,
+      "explain_vi": "'room' là danh từ đếm được số ít → 'another room' (một phòng khác). 'other' phải đi với danh từ số nhiều hoặc có 'the' phía trước (the other room); 'others' và 'the others' là đại từ, không đứng trước danh từ."
+    },
+    {
+      "q": "Only a small ------- of the merchandise was damaged during shipping.",
+      "options": [
+        "number",
+        "many",
+        "amount",
+        "few"
+      ],
+      "answer": 2,
+      "explain_vi": "'merchandise' là danh từ không đếm được → 'a small amount of'. 'number' chỉ đi với danh từ đếm được số nhiều (a small number of items) – bẫy phổ biến."
+    },
+    {
+      "q": "Applicants for the position should have a bachelor's degree and ------- in project management.",
+      "options": [
+        "an experience",
+        "experience",
+        "experiences",
+        "experienced"
+      ],
+      "answer": 1,
+      "explain_vi": "'experience' mang nghĩa 'kinh nghiệm' (làm việc) là danh từ không đếm được → 'experience' không mạo từ, không -s. 'experiences' (những trải nghiệm) và 'an experience' (một trải nghiệm) sai nghĩa; 'experienced' là tính từ, không song song với danh từ 'a bachelor's degree'."
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "part": 5,
+  "set": 1,
+  "title": "Set 1 – Basic",
+  "items": [
+    {
+      "id": "r5-001",
+      "level": 1,
+      "q": "The manager asked all staff to submit ------- reports by Friday.",
+      "options": ["they", "their", "them", "theirs"],
+      "answer": 1,
+      "category": "pronoun",
+      "explain_vi": "Trước danh từ 'reports' cần tính từ sở hữu → 'their'. 'they' là chủ ngữ, 'them' là tân ngữ, 'theirs' là đại từ sở hữu (đứng một mình, không đi kèm danh từ).",
+      "translation_vi": "Người quản lý yêu cầu toàn bộ nhân viên nộp báo cáo của họ trước thứ Sáu."
+    },
+    {
+      "id": "r5-002",
+      "level": 1,
+      "q": "Ms. Tanaka gave a very ------- presentation at the sales meeting.",
+      "options": ["inform", "information", "informative", "informatively"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Cấu trúc 'a + very + ___ + danh từ (presentation)' → cần tính từ. 'informative' (-ive là đuôi tính từ) = nhiều thông tin. 'informatively' là trạng từ, không bổ nghĩa cho danh từ.",
+      "translation_vi": "Cô Tanaka đã có một bài thuyết trình rất nhiều thông tin tại cuộc họp bán hàng."
+    },
+    {
+      "id": "r5-003",
+      "level": 1,
+      "q": "Please read the instructions ------- before using the new copier.",
+      "options": ["careful", "care", "caring", "carefully"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Câu đã đủ 'read the instructions' (động từ + tân ngữ) → chỗ trống bổ nghĩa cho động từ 'read' → trạng từ 'carefully'. 'careful' là tính từ, không bổ nghĩa cho động từ.",
+      "translation_vi": "Vui lòng đọc kỹ hướng dẫn trước khi sử dụng máy photocopy mới."
+    },
+    {
+      "id": "r5-004",
+      "level": 1,
+      "q": "Mr. Lopez ------- to Singapore on business last week.",
+      "options": ["travel", "travels", "traveled", "will travel"],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "Dấu hiệu 'last week' → thì quá khứ đơn 'traveled'. 'will travel' là tương lai, mâu thuẫn với 'last week'.",
+      "translation_vi": "Ông Lopez đã đi công tác Singapore vào tuần trước."
+    },
+    {
+      "id": "r5-005",
+      "level": 1,
+      "q": "The quarterly meeting will be held ------- Monday morning.",
+      "options": ["in", "on", "at", "by"],
+      "answer": 1,
+      "category": "preposition",
+      "explain_vi": "Dùng 'on' trước ngày cụ thể (on Monday, on Monday morning, on May 5). 'in the morning' chỉ dùng khi không có ngày đi kèm; 'at' dùng với giờ (at 9 A.M.).",
+      "translation_vi": "Cuộc họp hằng quý sẽ được tổ chức vào sáng thứ Hai."
+    },
+    {
+      "id": "r5-006",
+      "level": 1,
+      "q": "Customers who are not satisfied may ------- the product within 30 days.",
+      "options": ["return", "reply", "remain", "respond"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'return the product' = trả lại sản phẩm, hợp nghĩa với 'not satisfied' và 'within 30 days'. 'reply/respond' phải đi với 'to' và nghĩa là trả lời; 'remain' (vẫn còn) không nhận tân ngữ.",
+      "translation_vi": "Khách hàng không hài lòng có thể trả lại sản phẩm trong vòng 30 ngày."
+    },
+    {
+      "id": "r5-007",
+      "level": 1,
+      "q": "The company plans to hire additional staff because of the ------- in demand.",
+      "options": ["increase", "increased", "increasing", "increasingly"],
+      "answer": 0,
+      "category": "word-form",
+      "explain_vi": "Sau mạo từ 'the' và trước giới từ 'in' cần danh từ → 'increase' (sự gia tăng). Cụm cố định: 'an increase in + N'. 'increasingly' là trạng từ; 'increased' là tính từ/động từ.",
+      "translation_vi": "Công ty dự định tuyển thêm nhân viên vì nhu cầu tăng."
+    },
+    {
+      "id": "r5-008",
+      "level": 1,
+      "q": "The printer is old, ------- it still works well.",
+      "options": ["because", "but", "so", "or"],
+      "answer": 1,
+      "category": "conjunction",
+      "explain_vi": "Hai mệnh đề trái ngược nhau (cũ ↔ vẫn chạy tốt) → dùng 'but'. Tín hiệu: 'still'. 'because' chỉ nguyên nhân, 'so' chỉ kết quả.",
+      "translation_vi": "Máy in đã cũ nhưng vẫn hoạt động tốt."
+    },
+    {
+      "id": "r5-009",
+      "level": 1,
+      "q": "Each employee ------- a parking permit.",
+      "options": ["receive", "receives", "receiving", "are receiving"],
+      "answer": 1,
+      "category": "subject-verb",
+      "explain_vi": "'Each + danh từ số ít' → động từ chia số ít: 'receives'. 'receive' và 'are receiving' dùng cho chủ ngữ số nhiều; 'receiving' không phải động từ chính.",
+      "translation_vi": "Mỗi nhân viên nhận được một thẻ đỗ xe."
+    },
+    {
+      "id": "r5-010",
+      "level": 1,
+      "q": "The ------- of the new branch office is scheduled for May.",
+      "options": ["open", "opened", "opening", "opens"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Cấu trúc 'The ___ of' → cần danh từ. 'opening' = lễ/việc khai trương. 'open' ở đây là động từ/tính từ, 'opened/opens' là động từ.",
+      "translation_vi": "Việc khai trương văn phòng chi nhánh mới được lên lịch vào tháng Năm."
+    },
+    {
+      "id": "r5-011",
+      "level": 1,
+      "q": "Please ------- the attached form and return it to Human Resources.",
+      "options": ["attend", "deliver", "arrive", "complete"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'complete a form' = điền (hoàn tất) mẫu đơn – collocation rất hay gặp. 'attend' đi với meeting/event; 'arrive' không có tân ngữ; 'deliver' (giao) không hợp với 'return it' phía sau.",
+      "translation_vi": "Vui lòng điền vào mẫu đơn đính kèm và gửi lại cho phòng Nhân sự."
+    },
+    {
+      "id": "r5-012",
+      "level": 1,
+      "q": "The packages ------- to customers every morning.",
+      "options": ["deliver", "delivers", "are delivered", "delivering"],
+      "answer": 2,
+      "category": "passive",
+      "explain_vi": "Gói hàng không tự giao được → bị động 'be + V3': 'are delivered'. Phía sau không có tân ngữ, cũng là dấu hiệu bị động. 'deliver' là chủ động.",
+      "translation_vi": "Các gói hàng được giao cho khách mỗi buổi sáng."
+    },
+    {
+      "id": "r5-013",
+      "level": 1,
+      "q": "Employees must arrive ------- 9:00 A.M. for the training session.",
+      "options": ["in", "on", "by", "of"],
+      "answer": 2,
+      "category": "preposition",
+      "explain_vi": "'by + mốc thời gian' = trước hoặc muộn nhất là lúc đó. 'in' dùng với tháng/năm/buổi; 'on' với ngày; 'of' không chỉ thời gian.",
+      "translation_vi": "Nhân viên phải có mặt muộn nhất lúc 9 giờ sáng để dự buổi đào tạo."
+    },
+    {
+      "id": "r5-014",
+      "level": 1,
+      "q": "The hotel staff were very ------- to our needs.",
+      "options": ["attention", "attentive", "attentively", "attend"],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "Sau 'be + very' cần tính từ → 'attentive' (chu đáo, quan tâm). Cụm: 'be attentive to'. 'attention' là danh từ, 'attentively' là trạng từ.",
+      "translation_vi": "Nhân viên khách sạn rất chu đáo với nhu cầu của chúng tôi."
+    },
+    {
+      "id": "r5-015",
+      "level": 1,
+      "q": "The museum is ------- to the public from 9 A.M. to 5 P.M.",
+      "options": ["open", "active", "early", "ready"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "Cụm cố định 'be open to the public' = mở cửa cho công chúng, hợp với khung giờ phía sau. Các từ còn lại không đi với 'to the public' theo nghĩa này.",
+      "translation_vi": "Bảo tàng mở cửa cho công chúng từ 9 giờ sáng đến 5 giờ chiều."
+    },
+    {
+      "id": "r5-016",
+      "level": 1,
+      "q": "This laptop is ------- than the model we bought last year.",
+      "options": ["light", "lighter", "lightest", "lightly"],
+      "answer": 1,
+      "category": "comparison",
+      "explain_vi": "Có 'than' → so sánh hơn: tính từ ngắn + -er = 'lighter'. 'lightest' là so sánh nhất (đi với 'the').",
+      "translation_vi": "Chiếc máy tính xách tay này nhẹ hơn mẫu chúng tôi mua năm ngoái."
+    },
+    {
+      "id": "r5-017",
+      "level": 1,
+      "q": "Ms. Kim prepared the budget report by -------.",
+      "options": ["she", "her", "hers", "herself"],
+      "answer": 3,
+      "category": "pronoun",
+      "explain_vi": "'by + đại từ phản thân' = tự mình làm: 'by herself'. 'her' là tân ngữ thông thường, không mang nghĩa 'một mình'.",
+      "translation_vi": "Cô Kim đã tự mình chuẩn bị báo cáo ngân sách."
+    },
+    {
+      "id": "r5-018",
+      "level": 1,
+      "q": "We ------- the results of the survey next week.",
+      "options": ["announce", "announced", "will announce", "have announced"],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "Dấu hiệu 'next week' → thì tương lai 'will announce'. 'announced' và 'have announced' là quá khứ/hiện tại hoàn thành, không hợp.",
+      "translation_vi": "Chúng tôi sẽ công bố kết quả khảo sát vào tuần tới."
+    },
+    {
+      "id": "r5-019",
+      "level": 1,
+      "q": "The new manager ------- explained the changes to the team.",
+      "options": ["clear", "clearer", "clarity", "clearly"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Vị trí giữa chủ ngữ và động từ 'explained' → trạng từ bổ nghĩa cho động từ: 'clearly'. 'clear' là tính từ, 'clarity' là danh từ.",
+      "translation_vi": "Người quản lý mới đã giải thích rõ ràng những thay đổi cho nhóm."
+    },
+    {
+      "id": "r5-020",
+      "level": 1,
+      "q": "Please ------- me if you have any questions about the schedule.",
+      "options": ["talk", "say", "reply", "contact"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'contact + người' (không cần giới từ) = liên hệ. 'talk to me', 'reply to me' cần giới từ; 'say' không đi trực tiếp với người.",
+      "translation_vi": "Vui lòng liên hệ với tôi nếu bạn có câu hỏi về lịch trình."
+    },
+    {
+      "id": "r5-021",
+      "level": 1,
+      "q": "Mr. Patel decided ------- the job offer from Brenton Corp.",
+      "options": ["accept", "to accept", "accepting", "accepted"],
+      "answer": 1,
+      "category": "gerund-infinitive",
+      "explain_vi": "'decide + to V' → 'to accept'. Các động từ tương tự: plan, want, hope, agree, refuse + to V. 'decide accepting' sai.",
+      "translation_vi": "Ông Patel quyết định nhận lời mời làm việc từ Brenton Corp."
+    },
+    {
+      "id": "r5-022",
+      "level": 1,
+      "q": "The woman ------- is speaking at the podium is our new CEO.",
+      "options": ["who", "which", "whose", "whom"],
+      "answer": 0,
+      "category": "relative",
+      "explain_vi": "Tiền ngữ chỉ người ('The woman') và chỗ trống làm chủ ngữ cho 'is speaking' → 'who'. 'whom' là tân ngữ, 'which' cho vật, 'whose' cần danh từ theo sau.",
+      "translation_vi": "Người phụ nữ đang phát biểu trên bục là giám đốc điều hành mới của chúng tôi."
+    },
+    {
+      "id": "r5-023",
+      "level": 1,
+      "q": "Gorman Industries is a ------- supplier of office furniture.",
+      "options": ["lead", "leader", "leading", "leads"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Giữa 'a' và danh từ 'supplier' cần tính từ → 'leading' (hàng đầu). 'leader' là danh từ; 'a leader supplier' sai vì hai danh từ không ghép theo nghĩa này.",
+      "translation_vi": "Gorman Industries là nhà cung cấp nội thất văn phòng hàng đầu."
+    },
+    {
+      "id": "r5-024",
+      "level": 1,
+      "q": "The bank is located ------- the post office and the library.",
+      "options": ["among", "along", "through", "between"],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "Cấu trúc 'between A and B' = ở giữa hai vật. 'among' dùng cho từ ba đối tượng trở lên và không đi với 'and' theo cặp như vậy.",
+      "translation_vi": "Ngân hàng nằm giữa bưu điện và thư viện."
+    },
+    {
+      "id": "r5-025",
+      "level": 1,
+      "q": "There are ------- seats left for tomorrow's seminar.",
+      "options": ["few", "little", "much", "a little"],
+      "answer": 0,
+      "category": "quantifier",
+      "explain_vi": "'seats' là danh từ đếm được số nhiều và động từ 'are' → dùng 'few' (rất ít). 'little', 'much', 'a little' đi với danh từ không đếm được.",
+      "translation_vi": "Chỉ còn rất ít chỗ ngồi cho hội thảo ngày mai."
+    },
+    {
+      "id": "r5-026",
+      "level": 1,
+      "q": "All visitors must ------- in at the front desk.",
+      "options": ["put", "take", "make", "sign"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "Cụm động từ 'sign in' = ký tên đăng ký khi đến. 'put in', 'take in', 'make in' mang nghĩa khác hoặc không tồn tại trong ngữ cảnh này.",
+      "translation_vi": "Tất cả khách đến thăm phải ký tên tại quầy lễ tân."
+    },
+    {
+      "id": "r5-027",
+      "level": 1,
+      "q": "Our customer service team handles complaints ------- and politely.",
+      "options": ["quick", "quicker", "quickness", "quickly"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "'and' nối hai từ cùng loại: '___ and politely' → 'politely' là trạng từ nên chỗ trống cũng là trạng từ 'quickly'. Cả hai bổ nghĩa cho 'handles'.",
+      "translation_vi": "Đội chăm sóc khách hàng của chúng tôi xử lý khiếu nại nhanh chóng và lịch sự."
+    },
+    {
+      "id": "r5-028",
+      "level": 1,
+      "q": "Please turn off the lights ------- you leave the office.",
+      "options": ["before", "during", "since", "unless"],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Cần liên từ nối mệnh đề, nghĩa 'trước khi' → 'before'. 'during' là giới từ (đi với danh từ, không đi với mệnh đề); 'unless' (trừ khi) không hợp nghĩa.",
+      "translation_vi": "Vui lòng tắt đèn trước khi rời văn phòng."
+    },
+    {
+      "id": "r5-029",
+      "level": 1,
+      "q": "The company's profits ------- by 15 percent this year.",
+      "options": ["rose", "raised", "lifted", "grew up"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'rise' là nội động từ (không có tân ngữ) → 'profits rose by 15%'. 'raise/lift' là ngoại động từ, cần tân ngữ (raise prices). 'grow up' dùng cho người lớn lên.",
+      "translation_vi": "Lợi nhuận của công ty đã tăng 15 phần trăm trong năm nay."
+    },
+    {
+      "id": "r5-030",
+      "level": 1,
+      "q": "Mr. Chen is ------- for training new employees.",
+      "options": ["responsible", "responsibility", "responsibly", "response"],
+      "answer": 0,
+      "category": "word-form",
+      "explain_vi": "Sau 'is' cần tính từ; cụm cố định 'be responsible for' = chịu trách nhiệm về. 'responsibility' là danh từ, 'responsibly' là trạng từ.",
+      "translation_vi": "Ông Chen chịu trách nhiệm đào tạo nhân viên mới."
+    }
+  ]
+}

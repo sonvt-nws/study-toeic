@@ -1,0 +1,159 @@
+{
+  "id": "g17",
+  "title": "Relative Clauses",
+  "title_vi": "Mệnh đề quan hệ",
+  "level": 2,
+  "summary_vi": "Mệnh đề quan hệ (relative clause) bổ sung thông tin cho danh từ đứng trước, bắt đầu bằng đại từ quan hệ who, whom, whose, which, that hoặc trạng từ quan hệ where, when, why. Part 5 thường hỏi chọn đúng đại từ quan hệ.",
+  "sections": [
+    {
+      "heading": "1. Mệnh đề quan hệ là gì?",
+      "content": "**Mệnh đề quan hệ** là một mệnh đề phụ đứng ngay sau danh từ để giải thích danh từ đó. Danh từ được giải thích gọi là **tiền ngữ (antecedent)**.\n\n`The engineer **who designed the bridge** won an award.`\n- Tiền ngữ: *the engineer*\n- Mệnh đề quan hệ: *who designed the bridge*\n- Động từ chính của câu: *won*\n\nĐể chọn đúng từ, xác định 2 điều: (1) tiền ngữ là **người hay vật**; (2) từ quan hệ đóng vai trò **chủ ngữ, tân ngữ hay sở hữu** trong mệnh đề quan hệ.",
+      "examples": [
+        { "en": "The client who called this morning wants a refund.", "vi": "Vị khách đã gọi sáng nay muốn được hoàn tiền." },
+        { "en": "The laptop which I ordered last week has not arrived.", "vi": "Chiếc laptop mà tôi đặt tuần trước vẫn chưa đến." }
+      ]
+    },
+    {
+      "heading": "2. Bảng đại từ quan hệ",
+      "content": "| Vai trò | Người | Vật | Ghi chú |\n| --- | --- | --- | --- |\n| Chủ ngữ | who / that | which / that | theo sau là **động từ** |\n| Tân ngữ | whom / who / that (có thể bỏ) | which / that (có thể bỏ) | theo sau là **S + V** |\n| Sở hữu | whose + N | whose + N / of which | theo sau là **danh từ** (không mạo từ) |\n\nCông thức nhận diện nhanh:\n- `N + ___ + V` → who / which / that (chủ ngữ)\n- `N + ___ + S + V` (thiếu tân ngữ) → whom / which / that\n- `N + ___ + N + V` (danh từ không có mạo từ) → **whose**",
+      "examples": [
+        { "en": "Candidates who have management experience are preferred.", "vi": "Ứng viên có kinh nghiệm quản lý được ưu tiên." },
+        { "en": "The consultant whom we hired last year has opened her own firm.", "vi": "Chuyên gia tư vấn mà chúng tôi thuê năm ngoái đã mở công ty riêng." },
+        { "en": "The author whose book became a bestseller will speak at the event.", "vi": "Tác giả có cuốn sách trở thành sách bán chạy sẽ phát biểu tại sự kiện." }
+      ]
+    },
+    {
+      "heading": "3. Trạng từ quan hệ: where, when, why",
+      "content": "- `where` = in/at which (nơi chốn): `the office where I work`\n- `when` = on/in which (thời gian): `the day when the store opens`\n- `why` = for which (lý do): `the reason why sales fell`\n\nPhân biệt **where** và **which**: sau `where` là mệnh đề ĐẦY ĐỦ (S + V + O), sau `which` là mệnh đề THIẾU chủ ngữ hoặc tân ngữ.\n- `the hotel **where** we stayed` (stay là nội động từ, câu đủ) \n- `the hotel **which** we booked` (book cần tân ngữ → thiếu → which)",
+      "examples": [
+        { "en": "This is the factory where the components are assembled.", "vi": "Đây là nhà máy nơi các linh kiện được lắp ráp." },
+        { "en": "Friday is the day when most orders are shipped.", "vi": "Thứ Sáu là ngày mà hầu hết đơn hàng được gửi đi." },
+        { "en": "The city which we visited last month is hosting the expo.", "vi": "Thành phố mà chúng tôi đến thăm tháng trước đang tổ chức triển lãm." }
+      ]
+    },
+    {
+      "heading": "4. Mệnh đề xác định và không xác định; giới từ + whom/which",
+      "content": "- **Xác định (defining)**: cần thiết để biết đó là ai/cái gì; không có dấu phẩy; dùng được `that`.\n- **Không xác định (non-defining)**: thông tin thêm, có dấu phẩy; **KHÔNG dùng that**. `Mr. Ito, who joined us in May, ...`\n- `, which` có thể thay cho cả mệnh đề phía trước: `Sales doubled, which surprised everyone.`\n\nGiới từ + whom/which (văn trang trọng):\n- `the manager to whom you should report` (report to someone)\n- `the project on which she is working`\n- Sau giới từ KHÔNG dùng `that` hay `who`.\n\nLượng từ + of whom/which: `twenty applicants, **most of whom** have degrees`; `three options, **none of which** is cheap`.",
+      "examples": [
+        { "en": "Our CEO, who founded the company in 2001, will retire next year.", "vi": "CEO của chúng tôi, người sáng lập công ty năm 2001, sẽ nghỉ hưu năm sau." },
+        { "en": "The supplier with whom we signed the contract is based in Busan.", "vi": "Nhà cung cấp mà chúng tôi ký hợp đồng có trụ sở ở Busan." },
+        { "en": "We received 50 applications, many of which were excellent.", "vi": "Chúng tôi nhận được 50 đơn, nhiều đơn trong số đó rất xuất sắc." }
+      ]
+    },
+    {
+      "heading": "5. Đại từ quan hệ 'what' và 'whoever'",
+      "content": "- `what` = the thing(s) which (cái mà) – **không có tiền ngữ** phía trước: `What we need is more time.` Không dùng `the thing what`.\n- `whoever` = bất cứ ai; `whatever` = bất cứ điều gì; `whichever` = bất cứ cái nào (trong số lựa chọn).\n- Nếu trước chỗ trống đã có danh từ → không chọn `what`.",
+      "examples": [
+        { "en": "What impressed the clients most was the speed of delivery.", "vi": "Điều gây ấn tượng nhất với khách hàng là tốc độ giao hàng." },
+        { "en": "Whoever finishes the training first will receive a certificate.", "vi": "Bất cứ ai hoàn thành khóa đào tạo trước sẽ nhận được chứng chỉ." }
+      ]
+    },
+    {
+      "heading": "6. Lỗi thường gặp",
+      "content": "- Thêm đại từ thừa: *The report which I wrote it* → SAI. Bỏ 'it'.\n- Dùng `that` sau dấu phẩy hoặc sau giới từ → SAI.\n- *whose* + mạo từ: *whose the car* → SAI. Đúng: `whose car`.\n- Chia động từ trong mệnh đề quan hệ theo tiền ngữ: `one of the employees who **have**...` (tiền ngữ là employees) nhưng `the only one of the employees who **has**...`.\n- Nhầm `who` (chủ ngữ) với `whom` (tân ngữ): sau whom phải có chủ ngữ mới.",
+      "examples": [
+        { "en": "The proposal that the committee rejected will be revised.", "vi": "Bản đề xuất mà ủy ban bác bỏ sẽ được chỉnh sửa." },
+        { "en": "The manager whose team exceeded its target received a bonus.", "vi": "Người quản lý có nhóm vượt chỉ tiêu đã được thưởng." }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Nhìn NGAY SAU chỗ trống: động từ → who/which/that; S + V → whom/which/that; danh từ không mạo từ + động từ → whose.",
+    "Có dấu phẩy trước chỗ trống → loại 'that' ngay lập tức.",
+    "Có giới từ ngay trước chỗ trống (to ___, with ___, in ___) → chỉ chọn 'whom' (người) hoặc 'which' (vật).",
+    "Trước chỗ trống KHÔNG có danh từ và chỗ trống làm chủ ngữ/tân ngữ của động từ → 'what' hoặc 'whoever'.",
+    "Phân biệt where/which: phía sau đủ thành phần → where; thiếu tân ngữ → which."
+  ],
+  "exercises": [
+    {
+      "q": "The technician ------- repaired the copier said that it needs a new toner cartridge.",
+      "options": ["which", "whose", "who", "whom"],
+      "answer": 2,
+      "explain_vi": "Tiền ngữ là người (the technician), sau chỗ trống là động từ 'repaired' → đại từ quan hệ làm chủ ngữ 'who'. 'Whom' là tân ngữ, cần chủ ngữ phía sau."
+    },
+    {
+      "q": "Ms. Okonkwo, ------- team won the innovation award, will present her findings at the conference.",
+      "options": ["who", "whose", "that", "which"],
+      "answer": 1,
+      "explain_vi": "Sau chỗ trống là danh từ 'team' (không mạo từ) + động từ 'won' → sở hữu 'whose' (nhóm CỦA cô ấy). 'That' bị loại vì có dấu phẩy."
+    },
+    {
+      "q": "The training manual ------- was distributed yesterday contains several errors.",
+      "options": ["that", "who", "where", "what"],
+      "answer": 0,
+      "explain_vi": "Tiền ngữ là vật (the training manual), sau chỗ trống là động từ → 'that' (hoặc which). 'What' không dùng khi đã có tiền ngữ; 'who' chỉ người."
+    },
+    {
+      "q": "The restaurant ------- we held the retirement party has received excellent reviews.",
+      "options": ["which", "where", "when", "whose"],
+      "answer": 1,
+      "explain_vi": "Sau chỗ trống là mệnh đề đầy đủ 'we held the retirement party' (đã có tân ngữ) → trạng từ quan hệ chỉ nơi chốn 'where'. 'Which' cần mệnh đề thiếu thành phần."
+    },
+    {
+      "q": "The candidate ------- the committee interviewed on Monday has accepted the job offer.",
+      "options": ["whose", "which", "what", "whom"],
+      "answer": 3,
+      "explain_vi": "Tiền ngữ là người, sau chỗ trống là S + V 'the committee interviewed' (thiếu tân ngữ) → 'whom'. 'Whose' cần danh từ theo sau."
+    },
+    {
+      "q": "------- the customers appreciate most about our service is the 24-hour support line.",
+      "options": ["That", "Which", "What", "Who"],
+      "answer": 2,
+      "explain_vi": "Không có tiền ngữ, chỗ trống mở đầu cụm làm chủ ngữ và làm tân ngữ cho 'appreciate' → 'What' (điều mà). 'That/Which' cần danh từ đứng trước."
+    },
+    {
+      "q": "The new headquarters, ------- was completed in May, uses solar energy for most of its power needs.",
+      "options": ["which", "that", "where", "it"],
+      "answer": 0,
+      "explain_vi": "Mệnh đề không xác định (có dấu phẩy), tiền ngữ là vật, chỗ trống làm chủ ngữ → 'which'. 'That' không dùng sau dấu phẩy; 'where' cần mệnh đề đủ."
+    },
+    {
+      "q": "Please forward the invoice to Mr. Larsen, to ------- all billing questions should be directed.",
+      "options": ["who", "that", "whom", "him"],
+      "answer": 2,
+      "explain_vi": "Sau giới từ 'to', với tiền ngữ là người → 'whom'. Sau giới từ không dùng 'who' hay 'that'."
+    },
+    {
+      "q": "The firm received over 300 applications, most of ------- came from recent graduates.",
+      "options": ["them", "which", "that", "what"],
+      "answer": 1,
+      "explain_vi": "Cấu trúc 'most of which' nối hai mệnh đề. 'Them' là bẫy: 'most of them' sẽ tạo hai mệnh đề độc lập chỉ nối bằng dấu phẩy – sai ngữ pháp."
+    },
+    {
+      "q": "Employees ------- wish to participate in the volunteer program should notify their supervisors.",
+      "options": ["whose", "whom", "which", "who"],
+      "answer": 3,
+      "explain_vi": "Tiền ngữ là người, sau chỗ trống là động từ 'wish' → 'who'."
+    },
+    {
+      "q": "The marketing team discussed the reasons ------- the spring campaign failed to attract new customers.",
+      "options": ["why", "which", "what", "where"],
+      "answer": 0,
+      "explain_vi": "Sau 'the reasons' + mệnh đề đầy đủ → trạng từ quan hệ 'why' (lý do tại sao). 'Which' cần mệnh đề thiếu thành phần."
+    },
+    {
+      "q": "Kim Logistics is one of the few companies that ------- same-day delivery to rural areas.",
+      "options": ["offers", "offering", "offer", "is offering"],
+      "answer": 2,
+      "explain_vi": "Động từ trong mệnh đề quan hệ chia theo tiền ngữ 'companies' (số nhiều) → 'offer'. 'Offers' là bẫy vì nhìn vào 'one' hay 'Kim Logistics'."
+    },
+    {
+      "q": "The prize will be awarded to ------- submits the most creative design for the new logo.",
+      "options": ["whoever", "whomever", "anyone", "who"],
+      "answer": 0,
+      "explain_vi": "Sau giới từ 'to' cần một cụm danh từ; chỗ trống làm chủ ngữ cho 'submits' → 'whoever' (bất cứ ai). 'Whomever' là tân ngữ, không thể làm chủ ngữ cho 'submits'; 'anyone' cần thêm 'who'."
+    },
+    {
+      "q": "The committee will review the three proposals, none of ------- meets all of the budget requirements.",
+      "options": ["that", "them", "whom", "which"],
+      "answer": 3,
+      "explain_vi": "Tiền ngữ là vật (proposals), sau giới từ 'of' → 'none of which'. 'Whom' chỉ người; 'that' không đứng sau giới từ; 'them' làm câu thiếu từ nối."
+    },
+    {
+      "q": "The software update, the release of ------- had been delayed twice, finally became available on Monday.",
+      "options": ["that", "which", "whose", "it"],
+      "answer": 1,
+      "explain_vi": "Cấu trúc 'the + N + of which' = whose N (việc phát hành của bản cập nhật). Sau giới từ 'of' với tiền ngữ là vật → 'which'. 'Whose' không đứng sau giới từ 'of' như thế này; 'that' không dùng sau giới từ."
+    }
+  ]
+}

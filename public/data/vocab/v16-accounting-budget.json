@@ -1,0 +1,300 @@
+{
+  "id": "v16",
+  "title": "Accounting & Budget",
+  "title_vi": "Kế toán & ngân sách",
+  "level": 2,
+  "words": [
+    {
+      "word": "ledger",
+      "ipa": "/ˈledʒər/",
+      "pos": "n",
+      "meaning_vi": "sổ cái (kế toán)",
+      "example": "All transactions must be recorded in the general ledger by month-end.",
+      "example_vi": "Mọi giao dịch phải được ghi vào sổ cái trước cuối tháng.",
+      "collocations": ["general ledger", "ledger entry"]
+    },
+    {
+      "word": "fiscal",
+      "ipa": "/ˈfɪskəl/",
+      "pos": "adj",
+      "meaning_vi": "thuộc tài chính, tài khóa",
+      "example": "Our fiscal year begins on April 1.",
+      "example_vi": "Năm tài chính của chúng tôi bắt đầu vào ngày 1 tháng 4.",
+      "family": "fiscally (adv)",
+      "collocations": ["fiscal year", "fiscal policy"],
+      "note_vi": "'fiscal year' rất hay gặp trong Part 7 — không nhất thiết trùng năm dương lịch."
+    },
+    {
+      "word": "expenditure",
+      "ipa": "/ɪkˈspendɪtʃər/",
+      "pos": "n",
+      "meaning_vi": "khoản chi tiêu, sự chi tiêu",
+      "example": "The board approved a reduction in capital expenditure for next year.",
+      "example_vi": "Hội đồng quản trị đã phê duyệt việc cắt giảm chi tiêu vốn cho năm tới.",
+      "family": "expend (v), expense (n), expensive (adj)",
+      "collocations": ["capital expenditure", "reduce expenditure"]
+    },
+    {
+      "word": "deficit",
+      "ipa": "/ˈdefɪsɪt/",
+      "pos": "n",
+      "meaning_vi": "sự thâm hụt",
+      "example": "The department ended the quarter with a small budget deficit.",
+      "example_vi": "Phòng ban kết thúc quý với một khoản thâm hụt ngân sách nhỏ.",
+      "collocations": ["budget deficit", "run a deficit"],
+      "note_vi": "Trái nghĩa: surplus (thặng dư)."
+    },
+    {
+      "word": "surplus",
+      "ipa": "/ˈsɜːrpləs/",
+      "pos": "n",
+      "meaning_vi": "thặng dư, phần dư",
+      "example": "The budget surplus will be used to upgrade office equipment.",
+      "example_vi": "Khoản thặng dư ngân sách sẽ được dùng để nâng cấp thiết bị văn phòng.",
+      "collocations": ["budget surplus", "surplus inventory"]
+    },
+    {
+      "word": "reimburse",
+      "ipa": "/ˌriːɪmˈbɜːrs/",
+      "pos": "v",
+      "meaning_vi": "hoàn trả (chi phí)",
+      "example": "Employees will be reimbursed for travel expenses within two weeks.",
+      "example_vi": "Nhân viên sẽ được hoàn trả chi phí đi lại trong vòng hai tuần.",
+      "family": "reimbursement (n), reimbursable (adj)",
+      "collocations": ["reimburse sb for sth", "submit a reimbursement request"],
+      "note_vi": "Cấu trúc: reimburse + người + for + chi phí."
+    },
+    {
+      "word": "allocate",
+      "ipa": "/ˈæləkeɪt/",
+      "pos": "v",
+      "meaning_vi": "phân bổ, cấp phát",
+      "example": "We have allocated $20,000 to the training program.",
+      "example_vi": "Chúng tôi đã phân bổ 20.000 đô la cho chương trình đào tạo.",
+      "family": "allocation (n)",
+      "collocations": ["allocate funds", "allocate resources", "budget allocation"],
+      "note_vi": "allocate sth to/for sth."
+    },
+    {
+      "word": "depreciation",
+      "ipa": "/dɪˌpriːʃiˈeɪʃən/",
+      "pos": "n",
+      "meaning_vi": "sự khấu hao, sự mất giá",
+      "example": "The depreciation of the delivery vans is calculated annually.",
+      "example_vi": "Khấu hao của các xe tải giao hàng được tính hằng năm.",
+      "family": "depreciate (v)",
+      "note_vi": "Trái nghĩa: appreciation (sự tăng giá)."
+    },
+    {
+      "word": "asset",
+      "ipa": "/ˈæset/",
+      "pos": "n",
+      "meaning_vi": "tài sản; người/vật có giá trị",
+      "example": "Ms. Lopez's experience makes her a valuable asset to the team.",
+      "example_vi": "Kinh nghiệm của cô Lopez khiến cô trở thành tài sản quý giá của nhóm.",
+      "collocations": ["valuable asset", "fixed assets"],
+      "note_vi": "Hay dùng nghĩa bóng: 'an asset to the company' = người có giá trị cho công ty."
+    },
+    {
+      "word": "liability",
+      "ipa": "/ˌlaɪəˈbɪləti/",
+      "pos": "n",
+      "meaning_vi": "khoản nợ phải trả; trách nhiệm pháp lý",
+      "example": "The company's liabilities exceeded its assets last year.",
+      "example_vi": "Năm ngoái, nợ phải trả của công ty vượt quá tài sản.",
+      "family": "liable (adj)",
+      "collocations": ["be liable for", "limited liability"]
+    },
+    {
+      "word": "accrue",
+      "ipa": "/əˈkruː/",
+      "pos": "v",
+      "meaning_vi": "tích lũy, dồn lại (lãi, ngày phép)",
+      "example": "Interest accrues on the unpaid balance at 2% per month.",
+      "example_vi": "Lãi được tích lũy trên số dư chưa thanh toán ở mức 2% mỗi tháng.",
+      "family": "accrual (n), accrued (adj)",
+      "collocations": ["accrued interest", "accrue vacation days"]
+    },
+    {
+      "word": "audit",
+      "ipa": "/ˈɔːdɪt/",
+      "pos": "n",
+      "meaning_vi": "cuộc kiểm toán; (v) kiểm toán",
+      "example": "An external audit will be conducted in early March.",
+      "example_vi": "Một cuộc kiểm toán độc lập sẽ được tiến hành vào đầu tháng Ba.",
+      "family": "audit (v), auditor (n)",
+      "collocations": ["conduct an audit", "internal audit"],
+      "note_vi": "auditor = người kiểm toán (danh từ chỉ người) — để ý khi chọn từ loại."
+    },
+    {
+      "word": "bookkeeping",
+      "ipa": "/ˈbʊkkiːpɪŋ/",
+      "pos": "n",
+      "meaning_vi": "công việc ghi sổ sách kế toán",
+      "example": "We hired a part-time assistant to handle bookkeeping.",
+      "example_vi": "Chúng tôi đã thuê một trợ lý bán thời gian để lo việc ghi sổ sách.",
+      "family": "bookkeeper (n)"
+    },
+    {
+      "word": "payable",
+      "ipa": "/ˈpeɪəbəl/",
+      "pos": "adj",
+      "meaning_vi": "phải trả, có thể trả",
+      "example": "The invoice is payable within 30 days of receipt.",
+      "example_vi": "Hóa đơn phải được thanh toán trong vòng 30 ngày kể từ khi nhận.",
+      "family": "pay (v), payment (n)",
+      "collocations": ["accounts payable", "payable to"],
+      "note_vi": "'Make checks payable to ABC Inc.' = Ghi séc trả cho công ty ABC."
+    },
+    {
+      "word": "receivable",
+      "ipa": "/rɪˈsiːvəbəl/",
+      "pos": "adj",
+      "meaning_vi": "phải thu",
+      "example": "Ms. Tan works in accounts receivable and tracks client payments.",
+      "example_vi": "Cô Tan làm ở bộ phận công nợ phải thu và theo dõi các khoản thanh toán của khách hàng.",
+      "family": "receive (v), receipt (n)",
+      "collocations": ["accounts receivable"]
+    },
+    {
+      "word": "itemize",
+      "ipa": "/ˈaɪtəmaɪz/",
+      "pos": "v",
+      "meaning_vi": "liệt kê từng khoản, ghi chi tiết",
+      "example": "Please itemize all expenses on the reimbursement form.",
+      "example_vi": "Vui lòng liệt kê chi tiết mọi khoản chi trên mẫu đề nghị hoàn tiền.",
+      "family": "item (n), itemized (adj)",
+      "collocations": ["itemized receipt", "itemized bill"]
+    },
+    {
+      "word": "overrun",
+      "ipa": "/ˈoʊvərʌn/",
+      "pos": "n",
+      "meaning_vi": "sự vượt quá (chi phí, thời gian)",
+      "example": "Cost overruns delayed the completion of the new headquarters.",
+      "example_vi": "Việc vượt chi phí đã làm chậm tiến độ hoàn thành trụ sở mới.",
+      "collocations": ["cost overrun", "budget overrun"]
+    },
+    {
+      "word": "projection",
+      "ipa": "/prəˈdʒekʃən/",
+      "pos": "n",
+      "meaning_vi": "dự báo, ước tính",
+      "example": "Sales figures for the third quarter exceeded our projections.",
+      "example_vi": "Doanh số quý ba đã vượt dự báo của chúng tôi.",
+      "family": "project (v), projected (adj)",
+      "collocations": ["financial projections", "exceed projections"],
+      "note_vi": "projected (adj): 'projected costs' = chi phí dự kiến."
+    },
+    {
+      "word": "quarterly",
+      "ipa": "/ˈkwɔːrtərli/",
+      "pos": "adj",
+      "meaning_vi": "hằng quý; (adv) theo quý",
+      "example": "The quarterly earnings report will be released on Friday.",
+      "example_vi": "Báo cáo lợi nhuận hằng quý sẽ được công bố vào thứ Sáu.",
+      "family": "quarter (n)",
+      "note_vi": "Đuôi -ly nhưng có thể là tính từ (quarterly, monthly, annually là trạng từ)."
+    },
+    {
+      "word": "reconcile",
+      "ipa": "/ˈrekənsaɪl/",
+      "pos": "v",
+      "meaning_vi": "đối chiếu (sổ sách); hòa giải",
+      "example": "The accountant reconciles the bank statements every month.",
+      "example_vi": "Kế toán viên đối chiếu sao kê ngân hàng hằng tháng.",
+      "family": "reconciliation (n)",
+      "collocations": ["reconcile accounts"]
+    },
+    {
+      "word": "discrepancy",
+      "ipa": "/dɪˈskrepənsi/",
+      "pos": "n",
+      "meaning_vi": "sự chênh lệch, không khớp",
+      "example": "There is a discrepancy between the invoice and the purchase order.",
+      "example_vi": "Có sự chênh lệch giữa hóa đơn và đơn đặt hàng.",
+      "collocations": ["discrepancy between A and B", "notice a discrepancy"]
+    },
+    {
+      "word": "tally",
+      "ipa": "/ˈtæli/",
+      "pos": "v",
+      "meaning_vi": "kiểm đếm, tính tổng; khớp nhau",
+      "example": "We need to tally the receipts before closing the books.",
+      "example_vi": "Chúng ta cần kiểm đếm các biên lai trước khi khóa sổ.",
+      "collocations": ["tally up", "keep a tally"]
+    },
+    {
+      "word": "deductible",
+      "ipa": "/dɪˈdʌktəbəl/",
+      "pos": "adj",
+      "meaning_vi": "được khấu trừ (thuế)",
+      "example": "Some business meals are tax-deductible.",
+      "example_vi": "Một số bữa ăn công tác được khấu trừ thuế.",
+      "family": "deduct (v), deduction (n)",
+      "collocations": ["tax-deductible"]
+    },
+    {
+      "word": "overhead",
+      "ipa": "/ˈoʊvərhed/",
+      "pos": "n",
+      "meaning_vi": "chi phí chung, chi phí hoạt động",
+      "example": "Moving to a smaller office will reduce our overhead.",
+      "example_vi": "Chuyển sang văn phòng nhỏ hơn sẽ giảm chi phí hoạt động của chúng ta.",
+      "collocations": ["overhead costs", "reduce overhead"],
+      "note_vi": "Part 1: 'overhead compartment' = ngăn hành lý phía trên (nghĩa khác)."
+    },
+    {
+      "word": "outlay",
+      "ipa": "/ˈaʊtleɪ/",
+      "pos": "n",
+      "meaning_vi": "khoản chi, vốn bỏ ra",
+      "example": "The new software requires an initial outlay of $5,000.",
+      "example_vi": "Phần mềm mới đòi hỏi khoản chi ban đầu 5.000 đô la.",
+      "collocations": ["initial outlay", "capital outlay"]
+    },
+    {
+      "word": "petty cash",
+      "ipa": "/ˈpeti kæʃ/",
+      "pos": "n",
+      "meaning_vi": "quỹ tiền mặt nhỏ (chi tiêu vặt)",
+      "example": "Small office purchases can be paid for from petty cash.",
+      "example_vi": "Các khoản mua nhỏ cho văn phòng có thể chi từ quỹ tiền mặt."
+    },
+    {
+      "word": "line item",
+      "ipa": "/ˈlaɪn ˌaɪtəm/",
+      "pos": "n",
+      "meaning_vi": "hạng mục (trong ngân sách)",
+      "example": "Marketing is the largest line item in this year's budget.",
+      "example_vi": "Tiếp thị là hạng mục lớn nhất trong ngân sách năm nay."
+    },
+    {
+      "word": "earmark",
+      "ipa": "/ˈɪrmɑːrk/",
+      "pos": "v",
+      "meaning_vi": "dành riêng (tiền) cho mục đích",
+      "example": "The funds have been earmarked for staff training.",
+      "example_vi": "Khoản tiền đã được dành riêng cho đào tạo nhân viên.",
+      "collocations": ["earmark funds for"],
+      "note_vi": "Thường dùng bị động: be earmarked for."
+    },
+    {
+      "word": "spreadsheet",
+      "ipa": "/ˈspredʃiːt/",
+      "pos": "n",
+      "meaning_vi": "bảng tính",
+      "example": "Please update the budget spreadsheet before the meeting.",
+      "example_vi": "Vui lòng cập nhật bảng tính ngân sách trước cuộc họp."
+    },
+    {
+      "word": "cost-effective",
+      "ipa": "/ˌkɔːst ɪˈfektɪv/",
+      "pos": "adj",
+      "meaning_vi": "hiệu quả về chi phí, tiết kiệm",
+      "example": "Outsourcing payroll proved to be more cost-effective.",
+      "example_vi": "Thuê ngoài việc tính lương đã chứng tỏ hiệu quả về chi phí hơn.",
+      "family": "cost-effectiveness (n)"
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "id": "v25",
+  "title": "HR Benefits & Policies",
+  "title_vi": "Phúc lợi & chính sách nhân sự",
+  "level": 3,
+  "words": [
+    {
+      "word": "entitlement",
+      "ipa": "/ɪnˈtaɪtəlmənt/",
+      "pos": "n",
+      "meaning_vi": "quyền được hưởng",
+      "example": "Annual leave entitlement increases with length of service.",
+      "example_vi": "Số ngày phép được hưởng tăng theo thâm niên làm việc.",
+      "family": "entitle (v), entitled (adj)",
+      "collocations": ["leave entitlement"]
+    },
+    {
+      "word": "eligibility",
+      "ipa": "/ˌelɪdʒəˈbɪləti/",
+      "pos": "n",
+      "meaning_vi": "tư cách, đủ điều kiện",
+      "example": "Eligibility for the bonus depends on individual performance.",
+      "example_vi": "Điều kiện nhận thưởng phụ thuộc vào hiệu quả làm việc cá nhân.",
+      "family": "eligible (adj), ineligible (adj)",
+      "collocations": ["eligibility criteria", "eligibility requirements"]
+    },
+    {
+      "word": "pension",
+      "ipa": "/ˈpenʃən/",
+      "pos": "n",
+      "meaning_vi": "lương hưu",
+      "example": "The company contributes 5% of each salary to the pension fund.",
+      "example_vi": "Công ty đóng 5% lương của mỗi người vào quỹ hưu trí.",
+      "collocations": ["pension plan", "pension fund"]
+    },
+    {
+      "word": "retirement",
+      "ipa": "/rɪˈtaɪərmənt/",
+      "pos": "n",
+      "meaning_vi": "sự nghỉ hưu",
+      "example": "Mr. Davis will be honored at a dinner celebrating his retirement.",
+      "example_vi": "Ông Davis sẽ được vinh danh trong bữa tối mừng ông nghỉ hưu.",
+      "family": "retire (v), retiree (n)",
+      "collocations": ["retirement plan", "early retirement"]
+    },
+    {
+      "word": "commensurate",
+      "ipa": "/kəˈmenʃərət/",
+      "pos": "adj",
+      "meaning_vi": "tương xứng",
+      "example": "Salary will be commensurate with experience.",
+      "example_vi": "Mức lương sẽ tương xứng với kinh nghiệm.",
+      "collocations": ["commensurate with"],
+      "note_vi": "Cụm cố định trong tin tuyển dụng: 'commensurate WITH experience'."
+    },
+    {
+      "word": "remuneration",
+      "ipa": "/rɪˌmjuːnəˈreɪʃən/",
+      "pos": "n",
+      "meaning_vi": "thù lao, tiền công",
+      "example": "The position offers attractive remuneration and benefits.",
+      "example_vi": "Vị trí này có mức thù lao và phúc lợi hấp dẫn.",
+      "family": "remunerate (v), remunerative (adj)"
+    },
+    {
+      "word": "incentive",
+      "ipa": "/ɪnˈsentɪv/",
+      "pos": "n",
+      "meaning_vi": "sự khuyến khích, ưu đãi",
+      "example": "Employees who meet their targets receive a financial incentive.",
+      "example_vi": "Nhân viên đạt chỉ tiêu sẽ nhận khoản thưởng khuyến khích.",
+      "family": "incentivize (v)",
+      "collocations": ["incentive program", "tax incentive"]
+    },
+    {
+      "word": "stipend",
+      "ipa": "/ˈstaɪpend/",
+      "pos": "n",
+      "meaning_vi": "khoản trợ cấp cố định",
+      "example": "Interns receive a monthly stipend to cover living costs.",
+      "example_vi": "Thực tập sinh nhận khoản trợ cấp hằng tháng để trang trải sinh hoạt."
+    },
+    {
+      "word": "allowance",
+      "ipa": "/əˈlaʊəns/",
+      "pos": "n",
+      "meaning_vi": "phụ cấp; mức cho phép",
+      "example": "Sales staff receive a monthly travel allowance.",
+      "example_vi": "Nhân viên kinh doanh nhận phụ cấp đi lại hằng tháng.",
+      "family": "allow (v)",
+      "collocations": ["housing allowance", "baggage allowance", "make allowances for"]
+    },
+    {
+      "word": "probation",
+      "ipa": "/proʊˈbeɪʃən/",
+      "pos": "n",
+      "meaning_vi": "thời gian thử việc",
+      "example": "New hires are on probation for the first three months.",
+      "example_vi": "Nhân viên mới trong thời gian thử việc ba tháng đầu.",
+      "family": "probationary (adj)",
+      "collocations": ["probationary period", "on probation"]
+    },
+    {
+      "word": "tenure",
+      "ipa": "/ˈtenjər/",
+      "pos": "n",
+      "meaning_vi": "nhiệm kỳ, thời gian giữ chức",
+      "example": "During her tenure as CEO, profits doubled.",
+      "example_vi": "Trong nhiệm kỳ CEO của bà, lợi nhuận tăng gấp đôi."
+    },
+    {
+      "word": "seniority",
+      "ipa": "/ˌsiːnˈjɔːrəti/",
+      "pos": "n",
+      "meaning_vi": "thâm niên",
+      "example": "Vacation requests are approved based on seniority.",
+      "example_vi": "Đơn xin nghỉ phép được duyệt dựa trên thâm niên.",
+      "family": "senior (adj, n)"
+    },
+    {
+      "word": "severance",
+      "ipa": "/ˈsevərəns/",
+      "pos": "n",
+      "meaning_vi": "trợ cấp thôi việc; sự cắt đứt",
+      "example": "Laid-off workers received three months' severance pay.",
+      "example_vi": "Công nhân bị cho nghỉ việc nhận ba tháng trợ cấp thôi việc.",
+      "family": "sever (v)",
+      "collocations": ["severance pay", "severance package"]
+    },
+    {
+      "word": "disciplinary",
+      "ipa": "/ˈdɪsəplɪneri/",
+      "pos": "adj",
+      "meaning_vi": "thuộc kỷ luật",
+      "example": "Repeated lateness may result in disciplinary action.",
+      "example_vi": "Đi trễ nhiều lần có thể dẫn đến hình thức kỷ luật.",
+      "family": "discipline (n, v)",
+      "collocations": ["disciplinary action", "disciplinary procedure"]
+    },
+    {
+      "word": "harassment",
+      "ipa": "/həˈræsmənt/",
+      "pos": "n",
+      "meaning_vi": "sự quấy rối",
+      "example": "The company has a zero-tolerance policy on workplace harassment.",
+      "example_vi": "Công ty áp dụng chính sách không khoan nhượng với quấy rối nơi làm việc.",
+      "family": "harass (v)"
+    },
+    {
+      "word": "confidentiality",
+      "ipa": "/ˌkɑːnfɪˌdenʃiˈæləti/",
+      "pos": "n",
+      "meaning_vi": "tính bảo mật",
+      "example": "All employees must sign a confidentiality agreement.",
+      "example_vi": "Tất cả nhân viên phải ký thỏa thuận bảo mật.",
+      "family": "confidential (adj), confidentially (adv)",
+      "note_vi": "confidential (bảo mật) ≠ confident (tự tin) — bẫy Part 5."
+    },
+    {
+      "word": "telecommute",
+      "ipa": "/ˈtelɪkəmjuːt/",
+      "pos": "v",
+      "meaning_vi": "làm việc từ xa",
+      "example": "Staff may telecommute up to two days a week.",
+      "example_vi": "Nhân viên có thể làm việc từ xa tối đa hai ngày mỗi tuần.",
+      "family": "telecommuting (n), telecommuter (n)",
+      "note_vi": "Đồng nghĩa: work remotely, work from home."
+    },
+    {
+      "word": "flextime",
+      "ipa": "/ˈflekstaɪm/",
+      "pos": "n",
+      "meaning_vi": "giờ làm việc linh hoạt",
+      "example": "The flextime policy allows employees to start between 7 and 10 A.M.",
+      "example_vi": "Chính sách giờ linh hoạt cho phép nhân viên bắt đầu từ 7 đến 10 giờ sáng.",
+      "family": "flexible (adj), flexibility (n)"
+    },
+    {
+      "word": "parental leave",
+      "ipa": "/pəˈrentəl liːv/",
+      "pos": "n",
+      "meaning_vi": "nghỉ phép chăm con (cho cha/mẹ)",
+      "example": "The firm recently extended paid parental leave to 16 weeks.",
+      "example_vi": "Công ty gần đây đã kéo dài nghỉ phép chăm con có lương lên 16 tuần.",
+      "collocations": ["maternity leave", "paternity leave"]
+    },
+    {
+      "word": "morale",
+      "ipa": "/məˈræl/",
+      "pos": "n",
+      "meaning_vi": "tinh thần (làm việc)",
+      "example": "The team-building retreat greatly improved staff morale.",
+      "example_vi": "Chuyến đi gắn kết đội nhóm đã cải thiện đáng kể tinh thần nhân viên.",
+      "collocations": ["boost morale", "low morale"],
+      "note_vi": "morale /məˈræl/ (tinh thần) ≠ moral /ˈmɔːrəl/ (đạo đức)."
+    },
+    {
+      "word": "attrition",
+      "ipa": "/əˈtrɪʃən/",
+      "pos": "n",
+      "meaning_vi": "sự giảm nhân sự tự nhiên (nghỉ việc, nghỉ hưu)",
+      "example": "The company will reduce its workforce through attrition rather than layoffs.",
+      "example_vi": "Công ty sẽ giảm nhân sự qua việc nghỉ tự nhiên thay vì sa thải.",
+      "collocations": ["attrition rate"]
+    },
+    {
+      "word": "turnover",
+      "ipa": "/ˈtɜːrnoʊvər/",
+      "pos": "n",
+      "meaning_vi": "tỷ lệ nghỉ việc; doanh thu",
+      "example": "High staff turnover has increased our training costs.",
+      "example_vi": "Tỷ lệ nghỉ việc cao đã làm tăng chi phí đào tạo của chúng tôi.",
+      "collocations": ["staff turnover", "annual turnover"],
+      "note_vi": "Đa nghĩa: 'annual turnover of $5 million' = doanh thu hằng năm."
+    },
+    {
+      "word": "mandatory",
+      "ipa": "/ˈmændətɔːri/",
+      "pos": "adj",
+      "meaning_vi": "bắt buộc",
+      "example": "Attendance at the safety training is mandatory for all staff.",
+      "example_vi": "Tham dự khóa đào tạo an toàn là bắt buộc với mọi nhân viên.",
+      "family": "mandate (n, v)",
+      "note_vi": "Đồng nghĩa: compulsory, obligatory; trái nghĩa: optional."
+    },
+    {
+      "word": "stipulate",
+      "ipa": "/ˈstɪpjəleɪt/",
+      "pos": "v",
+      "meaning_vi": "quy định (rõ trong văn bản)",
+      "example": "The contract stipulates that overtime must be approved in advance.",
+      "example_vi": "Hợp đồng quy định rằng làm thêm giờ phải được duyệt trước.",
+      "family": "stipulation (n)"
+    },
+    {
+      "word": "discretion",
+      "ipa": "/dɪˈskreʃən/",
+      "pos": "n",
+      "meaning_vi": "quyền tự quyết; sự kín đáo",
+      "example": "Bonuses are awarded at the manager's discretion.",
+      "example_vi": "Tiền thưởng được trao theo quyết định của người quản lý.",
+      "family": "discretionary (adj), discreet (adj)",
+      "collocations": ["at the discretion of", "use discretion"]
+    },
+    {
+      "word": "perk",
+      "ipa": "/pɜːrk/",
+      "pos": "n",
+      "meaning_vi": "quyền lợi thêm, đặc quyền",
+      "example": "Free gym membership is one of the perks of working here.",
+      "example_vi": "Thẻ tập gym miễn phí là một trong những quyền lợi khi làm việc ở đây.",
+      "note_vi": "Đồng nghĩa (trang trọng hơn): fringe benefit."
+    },
+    {
+      "word": "sabbatical",
+      "ipa": "/səˈbætɪkəl/",
+      "pos": "n",
+      "meaning_vi": "kỳ nghỉ dài hạn (để học, nghiên cứu)",
+      "example": "After ten years of service, employees may take a six-month sabbatical.",
+      "example_vi": "Sau mười năm làm việc, nhân viên có thể nghỉ dài hạn sáu tháng."
+    },
+    {
+      "word": "dress code",
+      "ipa": "/ˈdres koʊd/",
+      "pos": "n",
+      "meaning_vi": "quy định về trang phục",
+      "example": "The dress code is relaxed on Fridays.",
+      "example_vi": "Quy định trang phục được nới lỏng vào thứ Sáu."
+    },
+    {
+      "word": "adhere",
+      "ipa": "/ədˈhɪr/",
+      "pos": "v",
+      "meaning_vi": "tuân thủ, bám sát",
+      "example": "All staff must adhere to the company's safety guidelines.",
+      "example_vi": "Mọi nhân viên phải tuân thủ hướng dẫn an toàn của công ty.",
+      "family": "adherence (n)",
+      "collocations": ["adhere to"],
+      "note_vi": "Luôn đi với 'to': adhere TO rules/schedule."
+    },
+    {
+      "word": "subsidize",
+      "ipa": "/ˈsʌbsɪdaɪz/",
+      "pos": "v",
+      "meaning_vi": "trợ cấp, bao cấp một phần",
+      "example": "The company subsidizes employee meals in the cafeteria.",
+      "example_vi": "Công ty trợ giá bữa ăn cho nhân viên tại căng tin.",
+      "family": "subsidy (n), subsidized (adj)"
+    }
+  ]
+}

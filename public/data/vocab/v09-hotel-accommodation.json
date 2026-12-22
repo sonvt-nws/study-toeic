@@ -1,0 +1,308 @@
+{
+  "id": "v09",
+  "title": "Hotels & Accommodation",
+  "title_vi": "Khách sạn & lưu trú",
+  "level": 1,
+  "words": [
+    {
+      "word": "accommodation",
+      "ipa": "/əˌkɑːməˈdeɪʃn/",
+      "pos": "n",
+      "meaning_vi": "chỗ ở",
+      "example": "The conference fee includes meals and accommodation.",
+      "example_vi": "Phí hội nghị bao gồm bữa ăn và chỗ ở.",
+      "family": "accommodate (v)",
+      "collocations": ["hotel accommodation", "accommodations"],
+      "note_vi": "Chính tả 2 'c', 2 'm'. Anh-Mỹ thường dùng số nhiều: accommodations."
+    },
+    {
+      "word": "reservation",
+      "ipa": "/ˌrezərˈveɪʃn/",
+      "pos": "n",
+      "meaning_vi": "sự đặt chỗ",
+      "example": "I'd like to make a reservation for two nights.",
+      "example_vi": "Tôi muốn đặt phòng hai đêm.",
+      "family": "reserve (v), reserved (adj)",
+      "collocations": ["make a reservation", "confirm a reservation"],
+      "note_vi": "'make a reservation' (không nói 'do a reservation'). reservation còn nghĩa là sự e ngại (have reservations about)."
+    },
+    {
+      "word": "check out",
+      "ipa": "/tʃek ˈaʊt/",
+      "pos": "phrv",
+      "meaning_vi": "trả phòng; xem thử",
+      "example": "Guests must check out by 11 a.m.",
+      "example_vi": "Khách phải trả phòng trước 11 giờ sáng.",
+      "family": "checkout (n)",
+      "collocations": ["late checkout", "checkout time"],
+      "note_vi": "Văn nói: 'check out the new restaurant' = đi thử/xem thử."
+    },
+    {
+      "word": "front desk",
+      "ipa": "/ˌfrʌnt ˈdesk/",
+      "pos": "n",
+      "meaning_vi": "quầy lễ tân",
+      "example": "Please leave your key at the front desk.",
+      "example_vi": "Vui lòng để lại chìa khóa ở quầy lễ tân.",
+      "collocations": ["front desk clerk"],
+      "note_vi": "Đồng nghĩa: reception desk."
+    },
+    {
+      "word": "concierge",
+      "ipa": "/ˌkɑːnsiˈerʒ/",
+      "pos": "n",
+      "meaning_vi": "nhân viên hỗ trợ khách (đặt tour, nhà hàng...)",
+      "example": "The concierge can recommend restaurants nearby.",
+      "example_vi": "Nhân viên hỗ trợ khách có thể giới thiệu nhà hàng gần đây.",
+      "collocations": ["concierge desk", "concierge service"]
+    },
+    {
+      "word": "amenity",
+      "ipa": "/əˈmenəti/",
+      "pos": "n",
+      "meaning_vi": "tiện nghi",
+      "example": "Hotel amenities include a pool, a gym, and free Wi-Fi.",
+      "example_vi": "Tiện nghi khách sạn gồm hồ bơi, phòng gym và Wi-Fi miễn phí.",
+      "collocations": ["hotel amenities", "modern amenities"],
+      "note_vi": "Thường dùng số nhiều. Part 7 hay hỏi 'What amenity is NOT mentioned?'."
+    },
+    {
+      "word": "complimentary",
+      "ipa": "/ˌkɑːmplɪˈmentri/",
+      "pos": "adj",
+      "meaning_vi": "miễn phí (tặng kèm)",
+      "example": "All guests receive a complimentary breakfast.",
+      "example_vi": "Tất cả khách được tặng bữa sáng miễn phí.",
+      "family": "compliment (n, v)",
+      "collocations": ["complimentary breakfast", "complimentary shuttle"],
+      "note_vi": "Paraphrase = free, at no charge. Đừng nhầm complementary (bổ sung cho nhau) và compliment (lời khen)."
+    },
+    {
+      "word": "suite",
+      "ipa": "/swiːt/",
+      "pos": "n",
+      "meaning_vi": "phòng hạng sang (nhiều gian)",
+      "example": "The CEO stayed in the executive suite on the top floor.",
+      "example_vi": "Tổng giám đốc ở trong phòng hạng sang trên tầng cao nhất.",
+      "collocations": ["executive suite", "honeymoon suite"],
+      "note_vi": "Đọc /swiːt/ giống sweet, không đọc như suit /suːt/."
+    },
+    {
+      "word": "housekeeping",
+      "ipa": "/ˈhaʊskiːpɪŋ/",
+      "pos": "n",
+      "meaning_vi": "bộ phận buồng phòng (dọn phòng)",
+      "example": "Please call housekeeping if you need extra towels.",
+      "example_vi": "Vui lòng gọi bộ phận buồng phòng nếu bạn cần thêm khăn.",
+      "family": "housekeeper (n)",
+      "collocations": ["housekeeping staff"]
+    },
+    {
+      "word": "room service",
+      "ipa": "/ˈruːm ˌsɜːrvɪs/",
+      "pos": "n",
+      "meaning_vi": "dịch vụ phục vụ tại phòng",
+      "example": "Room service is available 24 hours a day.",
+      "example_vi": "Dịch vụ phục vụ tại phòng có sẵn 24 giờ mỗi ngày.",
+      "collocations": ["order room service"]
+    },
+    {
+      "word": "occupancy",
+      "ipa": "/ˈɑːkjəpənsi/",
+      "pos": "n",
+      "meaning_vi": "tỷ lệ lấp đầy; sự cư ngụ",
+      "example": "Hotel occupancy rates are highest in summer.",
+      "example_vi": "Tỷ lệ lấp đầy khách sạn cao nhất vào mùa hè.",
+      "family": "occupy (v), occupant (n), occupied (adj)",
+      "collocations": ["occupancy rate", "single occupancy"],
+      "note_vi": "occupied = có người (phòng, ghế). Part 1: 'All the seats are occupied.'"
+    },
+    {
+      "word": "lobby",
+      "ipa": "/ˈlɑːbi/",
+      "pos": "n",
+      "meaning_vi": "sảnh",
+      "example": "Let's meet in the hotel lobby at 7 p.m.",
+      "example_vi": "Hãy gặp nhau ở sảnh khách sạn lúc 7 giờ tối.",
+      "collocations": ["hotel lobby", "in the lobby"]
+    },
+    {
+      "word": "accommodate",
+      "ipa": "/əˈkɑːmədeɪt/",
+      "pos": "v",
+      "meaning_vi": "chứa được; đáp ứng",
+      "example": "The banquet hall can accommodate up to 300 guests.",
+      "example_vi": "Sảnh tiệc có thể chứa tới 300 khách.",
+      "family": "accommodation (n), accommodating (adj)",
+      "collocations": ["accommodate a request", "accommodate up to"],
+      "note_vi": "Hai nghĩa: sức chứa (accommodate 300 people) và đáp ứng nhu cầu (accommodate special requests)."
+    },
+    {
+      "word": "guest",
+      "ipa": "/ɡest/",
+      "pos": "n",
+      "meaning_vi": "khách",
+      "example": "Hotel guests can use the fitness center for free.",
+      "example_vi": "Khách lưu trú có thể dùng phòng gym miễn phí.",
+      "collocations": ["hotel guest", "guest speaker"],
+      "note_vi": "guest speaker = diễn giả khách mời."
+    },
+    {
+      "word": "rate",
+      "ipa": "/reɪt/",
+      "pos": "n",
+      "meaning_vi": "giá (phòng); tỷ lệ",
+      "example": "We offer special rates for groups of ten or more.",
+      "example_vi": "Chúng tôi có giá ưu đãi cho nhóm từ mười người trở lên.",
+      "family": "rate (v), rating (n)",
+      "collocations": ["room rate", "at a rate of", "discounted rate"],
+      "note_vi": "rate (v) = đánh giá (highly rated). 'first-rate' = hạng nhất."
+    },
+    {
+      "word": "spacious",
+      "ipa": "/ˈspeɪʃəs/",
+      "pos": "adj",
+      "meaning_vi": "rộng rãi",
+      "example": "All rooms are spacious and have a view of the sea.",
+      "example_vi": "Tất cả phòng đều rộng rãi và nhìn ra biển.",
+      "family": "space (n)",
+      "collocations": ["spacious room"]
+    },
+    {
+      "word": "luxurious",
+      "ipa": "/lʌɡˈʒʊriəs/",
+      "pos": "adj",
+      "meaning_vi": "sang trọng",
+      "example": "The resort offers luxurious rooms at affordable prices.",
+      "example_vi": "Khu nghỉ dưỡng có phòng sang trọng với giá phải chăng.",
+      "family": "luxury (n)",
+      "collocations": ["luxury hotel", "luxurious suite"]
+    },
+    {
+      "word": "fully booked",
+      "ipa": "/ˈfʊli bʊkt/",
+      "pos": "phr",
+      "meaning_vi": "hết chỗ, kín phòng",
+      "example": "Unfortunately, the hotel is fully booked that weekend.",
+      "example_vi": "Rất tiếc, khách sạn đã kín phòng vào cuối tuần đó.",
+      "collocations": ["be fully booked"],
+      "note_vi": "Paraphrase: no rooms available, sold out, no vacancy."
+    },
+    {
+      "word": "wake-up call",
+      "ipa": "/ˈweɪk ʌp kɔːl/",
+      "pos": "n",
+      "meaning_vi": "cuộc gọi báo thức",
+      "example": "Could I have a wake-up call at 6 a.m., please?",
+      "example_vi": "Cho tôi một cuộc gọi báo thức lúc 6 giờ sáng được không?",
+      "collocations": ["request a wake-up call"]
+    },
+    {
+      "word": "key card",
+      "ipa": "/ˈkiː kɑːrd/",
+      "pos": "n",
+      "meaning_vi": "thẻ khóa phòng",
+      "example": "My key card isn't working, so I can't open the door.",
+      "example_vi": "Thẻ khóa phòng của tôi không hoạt động nên tôi không mở được cửa.",
+      "collocations": ["replace a key card"]
+    },
+    {
+      "word": "banquet",
+      "ipa": "/ˈbæŋkwɪt/",
+      "pos": "n",
+      "meaning_vi": "tiệc lớn, yến tiệc",
+      "example": "The awards banquet will be held in the Grand Ballroom.",
+      "example_vi": "Tiệc trao giải sẽ được tổ chức tại Phòng khiêu vũ lớn.",
+      "collocations": ["banquet hall", "awards banquet"]
+    },
+    {
+      "word": "valet",
+      "ipa": "/væˈleɪ/",
+      "pos": "n",
+      "meaning_vi": "nhân viên đỗ xe hộ",
+      "example": "Valet parking is available at the main entrance.",
+      "example_vi": "Dịch vụ đỗ xe hộ có sẵn tại lối vào chính.",
+      "collocations": ["valet parking"]
+    },
+    {
+      "word": "linen",
+      "ipa": "/ˈlɪnɪn/",
+      "pos": "n",
+      "meaning_vi": "khăn trải giường, đồ vải (ga, gối, khăn)",
+      "example": "Bed linens are changed daily.",
+      "example_vi": "Ga trải giường được thay hằng ngày.",
+      "collocations": ["bed linens", "table linens"]
+    },
+    {
+      "word": "fitness center",
+      "ipa": "/ˈfɪtnəs ˌsentər/",
+      "pos": "n",
+      "meaning_vi": "phòng tập thể dục",
+      "example": "The fitness center is on the second floor.",
+      "example_vi": "Phòng tập thể dục nằm ở tầng hai.",
+      "family": "fit (adj)",
+      "collocations": ["hotel fitness center"]
+    },
+    {
+      "word": "hospitality",
+      "ipa": "/ˌhɑːspɪˈtæləti/",
+      "pos": "n",
+      "meaning_vi": "sự hiếu khách; ngành khách sạn – nhà hàng",
+      "example": "Thank you for your warm hospitality during our visit.",
+      "example_vi": "Cảm ơn sự hiếu khách nồng hậu của bạn trong chuyến thăm của chúng tôi.",
+      "family": "hospitable (adj)",
+      "collocations": ["hospitality industry"]
+    },
+    {
+      "word": "overlook",
+      "ipa": "/ˌoʊvərˈlʊk/",
+      "pos": "v",
+      "meaning_vi": "nhìn ra (quang cảnh); bỏ sót",
+      "example": "Our rooms overlook the harbor.",
+      "example_vi": "Các phòng của chúng tôi nhìn ra bến cảng.",
+      "collocations": ["overlook the ocean", "overlook a mistake"],
+      "note_vi": "Hai nghĩa: nhìn xuống/ra (overlook the park) và bỏ sót (overlook an error)."
+    },
+    {
+      "word": "stay",
+      "ipa": "/steɪ/",
+      "pos": "n",
+      "meaning_vi": "thời gian lưu trú",
+      "example": "We hope you enjoy your stay with us.",
+      "example_vi": "Chúng tôi hy vọng bạn có kỳ lưu trú vui vẻ.",
+      "family": "stay (v)",
+      "collocations": ["enjoy your stay", "extended stay"]
+    },
+    {
+      "word": "inclusive",
+      "ipa": "/ɪnˈkluːsɪv/",
+      "pos": "adj",
+      "meaning_vi": "trọn gói, bao gồm",
+      "example": "The package is all-inclusive, so meals are covered.",
+      "example_vi": "Gói này là trọn gói nên đã bao gồm bữa ăn.",
+      "family": "include (v), inclusion (n)",
+      "collocations": ["all-inclusive", "inclusive of tax"],
+      "note_vi": "'inclusive of' = bao gồm (inclusive of tax)."
+    },
+    {
+      "word": "upscale",
+      "ipa": "/ˌʌpˈskeɪl/",
+      "pos": "adj",
+      "meaning_vi": "cao cấp",
+      "example": "The hotel is located in an upscale neighborhood.",
+      "example_vi": "Khách sạn nằm trong một khu dân cư cao cấp.",
+      "collocations": ["upscale restaurant", "upscale hotel"],
+      "note_vi": "Đồng nghĩa: high-end, luxury."
+    },
+    {
+      "word": "porter",
+      "ipa": "/ˈpɔːrtər/",
+      "pos": "n",
+      "meaning_vi": "nhân viên khuân vác hành lý",
+      "example": "A porter will take your bags to your room.",
+      "example_vi": "Một nhân viên khuân vác sẽ mang túi lên phòng cho bạn.",
+      "collocations": ["hotel porter"],
+      "note_vi": "Anh-Mỹ ở khách sạn còn gọi là bellhop."
+    }
+  ]
+}

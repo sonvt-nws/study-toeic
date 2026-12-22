@@ -1,0 +1,305 @@
+{
+  "id": "g22",
+  "title": "Word Forms in Part 5",
+  "title_vi": "Chiến thuật từ loại trong Part 5",
+  "level": 2,
+  "summary_vi": "Câu hỏi từ loại (word form) chiếm khoảng 25–30% Part 5: 4 đáp án là cùng một gốc từ ở các dạng danh từ, động từ, tính từ, trạng từ. Bí quyết là nhìn VỊ TRÍ chỗ trống, không cần dịch cả câu – thường làm xong trong 10 giây.",
+  "sections": [
+    {
+      "heading": "1. Quy trình 3 bước",
+      "content": "Khi 4 đáp án cùng gốc từ (ví dụ: *competition, compete, competitive, competitively*):\n1. **Nhận diện đuôi từ** để biết mỗi đáp án là loại từ gì.\n2. **Nhìn từ trước và sau chỗ trống** để xác định vị trí cần loại từ nào.\n3. Chỉ khi còn 2 đáp án cùng loại (ví dụ 2 danh từ, hoặc -ing/-ed) mới cần dịch nghĩa.\n\nĐuôi nhận diện:\n| Loại từ | Đuôi thường gặp |\n| --- | --- |\n| Danh từ (n) | -tion, -sion, -ment, -ness, -ity, -ance, -ence, -er/-or (người), -ist, -ant (người), -ship, -ure, -al (approval, arrival, proposal) |\n| Động từ (v) | -ize, -ify, -en, -ate |\n| Tính từ (adj) | -ive, -ful, -less, -able, -ible, -ous, -al, -ic, -ent, -ant, -ary, -ory |\n| Trạng từ (adv) | adj + -ly |\n\nCẩn thận ngoại lệ: *friendly, costly, timely, orderly, likely* là TÍNH TỪ; *approval, proposal, arrival, renewal, rental* là DANH TỪ; *representative, alternative, objective* vừa là danh từ vừa là tính từ.",
+      "examples": [
+        {
+          "en": "The company faces strong competition from overseas manufacturers.",
+          "vi": "Công ty đối mặt với cạnh tranh mạnh từ các nhà sản xuất nước ngoài. (sau tính từ → danh từ)"
+        },
+        {
+          "en": "Our prices are highly competitive.",
+          "vi": "Giá của chúng tôi rất cạnh tranh. (sau be + trạng từ → tính từ)"
+        },
+        {
+          "en": "Please submit the renewal form by June 1.",
+          "vi": "Vui lòng nộp mẫu đơn gia hạn trước ngày 1/6. (renewal là danh từ)"
+        }
+      ]
+    },
+    {
+      "heading": "2. Vị trí của DANH TỪ",
+      "content": "Cần **danh từ** khi chỗ trống ở:\n- Sau mạo từ / từ hạn định: `a / an / the / this / that / these / each / every / some / any / no ___`\n- Sau tính từ sở hữu: `my / your / his / her / its / our / their / ___'s ___`\n- Sau tính từ: `a significant ___`\n- Sau giới từ: `in ___`, `for ___`, `with ___` (nếu không có mạo từ thì vẫn là danh từ, hoặc V-ing nếu có tân ngữ theo sau)\n- Làm chủ ngữ đầu câu, hoặc làm tân ngữ sau ngoại động từ\n- Cuối cụm `the ___ of`: `the ___ of the new plant`\n\nKhi có 2 danh từ (người & vật): dịch xem cần NGƯỜI hay VẬT. `an ___ for the job` → *applicant* (người) chứ không phải *application* (đơn). Danh từ đếm được số ít cần mạo từ: nếu không có a/an/the → chọn danh từ số nhiều hoặc không đếm được.",
+      "examples": [
+        {
+          "en": "The approval of the budget took longer than expected.",
+          "vi": "Việc phê duyệt ngân sách mất nhiều thời gian hơn dự kiến."
+        },
+        {
+          "en": "We received over 200 applicants for the position.",
+          "vi": "Chúng tôi nhận được hơn 200 ứng viên cho vị trí này."
+        },
+        {
+          "en": "Thank you for your participation in the survey.",
+          "vi": "Cảm ơn bạn đã tham gia khảo sát."
+        }
+      ]
+    },
+    {
+      "heading": "3. Vị trí của TÍNH TỪ và TRẠNG TỪ",
+      "content": "**Tính từ** (adjective – bổ nghĩa cho danh từ):\n- Trước danh từ: `a ___ increase`, `the most ___ candidate`\n- Sau động từ liên kết (linking verbs): `be, become, seem, remain, appear, look, sound, stay, prove` + adj: `The results remain ___.`\n- Sau `make / keep / find / consider + O + ___`: `keep the office clean`\n- Sau trạng từ chỉ mức độ: `very / extremely / highly / quite + ___ + (N)`\n\n**Trạng từ** (adverb – bổ nghĩa cho động từ, tính từ, trạng từ khác, cả câu):\n- Giữa trợ động từ và động từ chính: `has ___ improved`, `will ___ announce`, `is ___ located`\n- Giữa be và V3/V-ing: `was ___ designed`\n- Trước tính từ: `___ efficient`\n- Cuối câu khi câu đã đủ thành phần: `He completed the task ___.`\n- Đầu câu trước dấu phẩy: `___, the meeting was postponed.`\n- Giữa chủ ngữ và động từ: `She ___ agreed.`\n\n**Quy tắc vàng**: câu đã đủ chủ ngữ + động từ + tân ngữ → chỗ trống còn lại thường là TRẠNG TỪ.",
+      "examples": [
+        {
+          "en": "The new policy has significantly reduced overtime costs.",
+          "vi": "Chính sách mới đã giảm đáng kể chi phí làm thêm giờ. (giữa has và V3 → trạng từ)"
+        },
+        {
+          "en": "The instructions seem clear, but customers still have questions.",
+          "vi": "Hướng dẫn có vẻ rõ ràng nhưng khách hàng vẫn có thắc mắc. (sau seem → tính từ)"
+        },
+        {
+          "en": "The team worked efficiently to meet the deadline.",
+          "vi": "Nhóm đã làm việc hiệu quả để kịp thời hạn. (sau động từ thường → trạng từ)"
+        }
+      ]
+    },
+    {
+      "heading": "4. Vị trí của ĐỘNG TỪ",
+      "content": "Cần **động từ chia thì** khi câu (hoặc mệnh đề) chưa có động từ chính:\n- `The manager ___ the proposal yesterday.` → chưa có động từ → động từ quá khứ.\n- Sau modal: `will ___`, `must ___` → V nguyên mẫu.\n- Sau `to`: `in order to ___`, `plan to ___` → V nguyên mẫu.\n- Câu mệnh lệnh đầu câu: `___ the form and return it.` → V nguyên mẫu.\n\nMẹo: một mệnh đề chỉ có **một** động từ chính. Nếu câu đã có động từ chính, chỗ trống không thể là động từ chia thì nữa (mà có thể là phân từ, to V, danh từ...).",
+      "examples": [
+        {
+          "en": "Please complete the attached form and return it to Human Resources.",
+          "vi": "Vui lòng điền mẫu đơn đính kèm và gửi lại cho phòng Nhân sự."
+        },
+        {
+          "en": "The firm plans to expand its operations into South America.",
+          "vi": "Công ty dự định mở rộng hoạt động sang Nam Mỹ."
+        }
+      ]
+    },
+    {
+      "heading": "5. Danh từ ghép (compound nouns)",
+      "content": "**Danh từ ghép** = danh từ + danh từ, danh từ đầu đóng vai trò như tính từ. Đây là bẫy lớn: chỗ trống trước danh từ KHÔNG phải lúc nào cũng là tính từ!\n\nCác cụm danh từ ghép hay gặp trong TOEIC (phải thuộc):\n- `safety regulations / safety standards / safety inspection`\n- `customer satisfaction / customer service / customer feedback`\n- `job opening / job performance / job description`\n- `sales figures / sales representative / sales target`\n- `production schedule / production costs`\n- `expiration date / application form / registration fee / admission fee`\n- `retirement party / employee productivity / performance evaluation`\n- `maintenance work / construction site / delivery service / training session`\n- `quality control / budget proposal / account number / travel arrangements`\n\nDanh từ đầu thường ở dạng SỐ ÍT: `a three-day conference` (không phải *three-days*), `sales` là ngoại lệ cố định.",
+      "examples": [
+        {
+          "en": "All visitors must comply with the safety regulations.",
+          "vi": "Tất cả khách tham quan phải tuân thủ các quy định an toàn. (không phải 'safe regulations')"
+        },
+        {
+          "en": "Customer satisfaction is our top priority.",
+          "vi": "Sự hài lòng của khách hàng là ưu tiên hàng đầu của chúng tôi."
+        },
+        {
+          "en": "The registration fee includes lunch and conference materials.",
+          "vi": "Phí đăng ký bao gồm bữa trưa và tài liệu hội nghị."
+        }
+      ]
+    },
+    {
+      "heading": "6. Tính từ -ing / -ed và các cặp tính từ dễ nhầm",
+      "content": "Khi 2 đáp án là V-ing và V-ed cùng làm tính từ:\n- **-ed**: danh từ BỊ tác động / người CẢM THẤY: `a qualified candidate`, `the revised schedule`, `interested parties`, `an experienced engineer`, `limited seating`, `detailed information`, `an attached file`.\n- **-ing**: danh từ TỰ thực hiện / GÂY ra cảm xúc: `a challenging task`, `the leading company`, `the remaining balance`, `existing customers`, `rising costs`, `promising results`, `the following day`.\n\nCặp tính từ cùng gốc khác nghĩa (rất hay ra):\n| Từ | Nghĩa | Từ | Nghĩa |\n| --- | --- | --- | --- |\n| considerable | đáng kể | considerate | chu đáo |\n| economic | thuộc kinh tế | economical | tiết kiệm |\n| reliable | đáng tin cậy | reliant | phụ thuộc |\n| responsible | có trách nhiệm | responsive | phản hồi nhanh |\n| successful | thành công | successive | liên tiếp |\n| comprehensive | toàn diện | comprehensible | dễ hiểu |\n| informative | nhiều thông tin | informed | nắm thông tin |",
+      "examples": [
+        {
+          "en": "We are looking for a highly qualified accountant.",
+          "vi": "Chúng tôi đang tìm một kế toán có trình độ cao."
+        },
+        {
+          "en": "Existing customers will receive a 10 percent discount.",
+          "vi": "Khách hàng hiện tại sẽ được giảm giá 10%."
+        },
+        {
+          "en": "The hotel staff were very responsive to our requests.",
+          "vi": "Nhân viên khách sạn phản hồi rất nhanh các yêu cầu của chúng tôi."
+        },
+        {
+          "en": "Buying in bulk is more economical for small businesses.",
+          "vi": "Mua số lượng lớn tiết kiệm hơn cho doanh nghiệp nhỏ."
+        }
+      ]
+    },
+    {
+      "heading": "7. Lỗi thường gặp",
+      "content": "- Chọn tính từ khi cần trạng từ sau động từ thường: *The team worked efficient* → `efficiently`.\n- Chọn trạng từ sau động từ liên kết: *The results look promisingly* → `promising`.\n- Chọn tính từ trước danh từ khi đó là danh từ ghép: *safe inspection* → `safety inspection`.\n- Chọn danh từ chỉ vật khi cần người (và ngược lại): *an application with five years of experience* → `an applicant`.\n- Quên danh từ đếm được số ít cần mạo từ: *We need approval* (không đếm được – đúng) vs *We need applicant* (sai → an applicant / applicants).",
+      "examples": [
+        {
+          "en": "The new product was well received by consumers.",
+          "vi": "Sản phẩm mới được người tiêu dùng đón nhận nồng nhiệt."
+        },
+        {
+          "en": "The sales representative responded promptly to the complaint.",
+          "vi": "Nhân viên kinh doanh đã phản hồi khiếu nại ngay lập tức."
+        }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Thấy 4 đáp án cùng gốc → KHÔNG dịch câu trước. Nhìn 1 từ trước và 1 từ sau chỗ trống, xác định vị trí (sau mạo từ → N, giữa trợ động từ và V3 → adv, sau be/become/remain → adj).",
+    "Câu đã đủ S + V + O, chỗ trống ở cuối câu hoặc chen giữa → gần như chắc chắn là trạng từ (-ly).",
+    "Chỗ trống trước một danh từ: đầu tiên nghĩ đến tính từ, nhưng nếu đáp án có danh từ tạo thành cụm quen (safety, customer, job, sales, expiration, registration) → chọn danh từ ghép.",
+    "Có 2 danh từ trong đáp án (-tion và -ant/-er/-or): kiểm tra mạo từ và nghĩa – người hay vật, số ít hay số nhiều.",
+    "Sau 'the most / more / very / extremely / highly' + chỗ trống + danh từ → tính từ; + chỗ trống ở cuối mệnh đề sau động từ thường → trạng từ."
+  ],
+  "exercises": [
+    {
+      "q": "The marketing department has ------- increased its social media presence over the past year.",
+      "options": [
+        "significance",
+        "significant",
+        "significantly",
+        "signify"
+      ],
+      "answer": 2,
+      "explain_vi": "Chỗ trống nằm giữa trợ động từ 'has' và V3 'increased' → trạng từ 'significantly'. 'Significant' là tính từ, không bổ nghĩa cho động từ."
+    },
+    {
+      "q": "Please read the ------- carefully before operating the new copy machine.",
+      "options": [
+        "instruct",
+        "instructive",
+        "instructions",
+        "instructively"
+      ],
+      "answer": 2,
+      "explain_vi": "Sau mạo từ 'the' và là tân ngữ của 'read' → danh từ 'instructions'. 'Instructive' là tính từ, cần danh từ theo sau."
+    },
+    {
+      "q": "The results of the customer survey were very ------- to the product development team.",
+      "options": [
+        "inform",
+        "informative",
+        "information",
+        "informatively"
+      ],
+      "answer": 1,
+      "explain_vi": "Sau 'were very' (động từ liên kết be + trạng từ mức độ) → tính từ 'informative' (nhiều thông tin hữu ích)."
+    },
+    {
+      "q": "All employees are required to attend the annual ------- training on Thursday.",
+      "options": [
+        "safely",
+        "safe",
+        "safety",
+        "saves"
+      ],
+      "answer": 2,
+      "explain_vi": "Danh từ ghép 'safety training' (đào tạo an toàn). 'Safe training' nghĩa là 'buổi đào tạo an toàn (không nguy hiểm)' – sai ý. Bẫy kinh điển: trước danh từ không phải lúc nào cũng là tính từ."
+    },
+    {
+      "q": "Mr. Abara was chosen for the position because he was the most ------- candidate.",
+      "options": [
+        "qualify",
+        "qualified",
+        "qualification",
+        "qualifying"
+      ],
+      "answer": 1,
+      "explain_vi": "Sau 'the most' và trước danh từ 'candidate' → tính từ. Ứng viên được đánh giá là đủ trình độ → 'qualified'. 'Qualifying' nghĩa là 'có tính vòng loại' (qualifying round) – sai nghĩa."
+    },
+    {
+      "q": "The new manager responded ------- to every concern raised during the staff meeting.",
+      "options": [
+        "thoughtful",
+        "thought",
+        "thoughtfulness",
+        "thoughtfully"
+      ],
+      "answer": 3,
+      "explain_vi": "Sau động từ thường 'responded' (nội động từ) cần trạng từ bổ nghĩa → 'thoughtfully'. 'Thoughtful' là tính từ."
+    },
+    {
+      "q": "The company received more than 150 ------- for the senior engineer position.",
+      "options": [
+        "applies",
+        "applicants",
+        "applicable",
+        "applicant"
+      ],
+      "answer": 1,
+      "explain_vi": "Sau số lượng '150' cần danh từ số nhiều. 'Applicants' (ứng viên) phù hợp; 'applicant' là số ít không đi với 150; 'applicable' là tính từ."
+    },
+    {
+      "q": "Due to rising fuel prices, many travelers are looking for more ------- ways to commute.",
+      "options": [
+        "economy",
+        "economic",
+        "economical",
+        "economically"
+      ],
+      "answer": 2,
+      "explain_vi": "Trước danh từ 'ways' cần tính từ. 'Economical' (tiết kiệm) hợp nghĩa; 'economic' (thuộc về kinh tế) là bẫy cùng loại từ nhưng sai nghĩa."
+    },
+    {
+      "q": "Ms. Tanaka's ------- to detail makes her an excellent choice for the quality control team.",
+      "options": [
+        "attentive",
+        "attention",
+        "attentively",
+        "attend"
+      ],
+      "answer": 1,
+      "explain_vi": "Sau sở hữu cách 'Ms. Tanaka's' và làm chủ ngữ của 'makes' → danh từ 'attention' (attention to detail = sự chú ý đến chi tiết)."
+    },
+    {
+      "q": "The proposed changes to the parking policy will be ------- discussed at the next board meeting.",
+      "options": [
+        "thorough",
+        "thoroughness",
+        "more thorough",
+        "thoroughly"
+      ],
+      "answer": 3,
+      "explain_vi": "Giữa 'will be' và V3 'discussed' → trạng từ 'thoroughly'."
+    },
+    {
+      "q": "Customers who sign up for a ------- membership will receive free shipping on all orders.",
+      "options": [
+        "premium",
+        "premiums",
+        "premiumly",
+        "premiered"
+      ],
+      "answer": 0,
+      "explain_vi": "Sau mạo từ 'a' và trước danh từ 'membership' → bổ nghĩa cho danh từ. 'Premium' (cao cấp) dùng như tính từ/danh từ ghép 'premium membership'. 'Premiums' số nhiều không đứng sau 'a'."
+    },
+    {
+      "q": "The hotel's ------- location near the convention center makes it popular with business travelers.",
+      "options": [
+        "convenient",
+        "convenience",
+        "conveniently",
+        "convene"
+      ],
+      "answer": 0,
+      "explain_vi": "Giữa sở hữu cách 'The hotel's' và danh từ 'location' → tính từ 'convenient'. 'Convenience location' không phải cụm danh từ ghép đúng; 'conveniently' là trạng từ."
+    },
+    {
+      "q": "The customer service team strives to be as ------- as possible to client inquiries.",
+      "options": [
+        "responsive",
+        "responsible",
+        "response",
+        "responsively"
+      ],
+      "answer": 0,
+      "explain_vi": "Sau 'be as ... as' cần tính từ. 'Responsive to' = phản hồi nhanh với; 'responsible' (có trách nhiệm) là bẫy cùng loại từ nhưng sai nghĩa và đi với 'for'."
+    },
+    {
+      "q": "Although the initial reviews were mixed, the film proved ------- successful at the box office.",
+      "options": [
+        "surprise",
+        "surprised",
+        "surprising",
+        "surprisingly"
+      ],
+      "answer": 3,
+      "explain_vi": "Sau động từ liên kết 'proved' đã có tính từ 'successful'; chỗ trống bổ nghĩa cho tính từ đó → trạng từ 'surprisingly' (thành công một cách bất ngờ)."
+    },
+    {
+      "q": "Increased ------- among the three regional offices has led to faster project completion times.",
+      "options": [
+        "collaborate",
+        "collaborative",
+        "collaboratively",
+        "collaboration"
+      ],
+      "answer": 3,
+      "explain_vi": "Sau tính từ 'Increased' và làm chủ ngữ của 'has led' → danh từ 'collaboration'. Chú ý 'Increased' ở đầu câu là tính từ (phân từ), dễ bị nhầm là động từ chính, khiến người học chọn trạng từ."
+    }
+  ]
+}

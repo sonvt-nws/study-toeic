@@ -1,0 +1,115 @@
+{
+  "id": "email-response",
+  "title": "Respond to a Written Request",
+  "title_vi": "Trả lời email",
+  "questions": "6-7",
+  "minutes": 10,
+  "scoring_vi": [
+    "Chất lượng và sự đa dạng của câu (Quality & variety of sentences)",
+    "Từ vựng (Vocabulary): phù hợp ngữ cảnh công việc, giọng văn lịch sự",
+    "Tổ chức (Organization): có lời chào, mở đầu, thân bài, kết thúc, ký tên",
+    "Hoàn thành ĐÚNG và ĐỦ yêu cầu (ví dụ: 2 câu hỏi + 1 gợi ý) — thiếu một yêu cầu sẽ mất điểm nặng",
+    "Thang điểm mỗi câu 0-4"
+  ],
+  "strategy_vi": [
+    "Đọc phần Directions TRƯỚC, gạch chân số lượng và loại yêu cầu (TWO questions, ONE suggestion, THREE pieces of information...).",
+    "Khung 5 phần: Chào (Dear ...,) → Mở đầu (cảm ơn/lý do viết) → Thân (mỗi yêu cầu 1-2 câu, đánh dấu bằng First/Also/Finally) → Kết (mong phản hồi) → Ký tên.",
+    "Câu hỏi phải là câu hỏi thật (có dấu ?) hoặc câu hỏi gián tiếp rõ ràng ('Could you let me know whether...?').",
+    "Gợi ý dùng: I suggest that... / It might be a good idea to... / Why don't we...?",
+    "Phân bổ 10 phút: 1 phút đọc & lên ý, 7 phút viết, 2 phút kiểm tra lỗi. Độ dài lý tưởng 120-170 từ.",
+    "Dùng chi tiết trong email gốc (tên, ngày, sản phẩm) để chứng tỏ bạn hiểu ngữ cảnh.",
+    "Giữ giọng lịch sự, trang trọng vừa phải; tránh viết tắt kiểu chat (u, pls, gonna)."
+  ],
+  "templates": [
+    { "label_vi": "Lời chào", "en": "Dear Mr./Ms. [Last name]," },
+    { "label_vi": "Mở đầu – cảm ơn", "en": "Thank you for your email regarding ..." },
+    { "label_vi": "Mở đầu – mục đích", "en": "I am writing in response to your message about ..." },
+    { "label_vi": "Đặt câu hỏi", "en": "First, could you tell me ...? / I was also wondering whether ..." },
+    { "label_vi": "Đưa gợi ý", "en": "I would also like to suggest that ... / It might be a good idea to ..." },
+    { "label_vi": "Cung cấp thông tin", "en": "As requested, here is some information about ..." },
+    { "label_vi": "Kết thúc", "en": "I look forward to hearing from you. / Please let me know if you need any further information." },
+    { "label_vi": "Ký tên", "en": "Best regards, / Sincerely, [Name]" }
+  ],
+  "items": [
+    {
+      "id": "w-em-001",
+      "level": 2,
+      "prompt": "From: Rachel Thompson, Office Manager\nTo: All Staff\nSubject: Office relocation\nSent: March 3\n\nDear colleagues,\n\nAs you know, our department will be moving to the new building on Pine Avenue next month. We want the move to go as smoothly as possible. If you have any questions or concerns about the relocation, please reply to this email.\n\nThank you,\nRachel Thompson",
+      "directions": "Respond to the email as if you are an employee in the department. In your email, ask TWO questions and make ONE suggestion.",
+      "samples": ["Dear Ms. Thompson,\n\nThank you for keeping us informed about the move to the new building on Pine Avenue. I have a couple of questions about the relocation.\n\nFirst, could you tell me the exact date of the move? I have several client meetings next month, and I would like to reschedule them if necessary. Second, will we be responsible for packing our own desks, or will a moving company handle everything?\n\nI would also like to make a suggestion. It might be a good idea to organize a short tour of the new building before the move. That way, employees can see where their desks, the meeting rooms, and the kitchen are located, and the first day will be less confusing.\n\nThank you again for organizing this. Please let me know if I can help in any way.\n\nBest regards,\nKevin Nguyen"],
+      "notes_vi": "Đủ 2 câu hỏi (ngày chuyển cụ thể, ai đóng gói) + 1 gợi ý (tour tham quan tòa nhà mới), mỗi ý có lý do. Dùng First/Second và 'It might be a good idea to'."
+    },
+    {
+      "id": "w-em-002",
+      "level": 2,
+      "prompt": "From: customerservice@lumenelectronics.com\nTo: Jordan Bailey\nSubject: Your recent purchase\nSent: July 12\n\nDear Mr. Bailey,\n\nThank you for purchasing the Lumen X5 wireless headphones from our online store. We would like to hear about your experience. Please reply to this email and let us know what you think of our product and service.\n\nSincerely,\nLumen Electronics Customer Service",
+      "directions": "Respond to the email as if you are Jordan Bailey. In your email, describe ONE thing you liked and TWO problems you had.",
+      "samples": ["Dear Customer Service Team,\n\nThank you for following up on my recent purchase of the Lumen X5 wireless headphones. I am happy to share my experience.\n\nTo begin with, I really like the sound quality. The music is clear, and the noise-canceling feature works very well on my daily train commute.\n\nHowever, I had two problems. First, the delivery took almost ten days, even though your website said it would arrive within three business days. Second, the instruction manual was only available in very small print, and I found it difficult to understand how to connect the headphones to my laptop. I had to search online for a video to solve the problem.\n\nI hope this feedback is helpful. If you improve your delivery times and provide a clearer guide, I would be glad to buy from your store again.\n\nSincerely,\nJordan Bailey"],
+      "notes_vi": "Đủ 1 điểm thích (chất lượng âm thanh) + 2 vấn đề (giao hàng chậm, hướng dẫn khó đọc). Dùng 'To begin with', 'However', 'First/Second' để rõ cấu trúc."
+    },
+    {
+      "id": "w-em-003",
+      "level": 2,
+      "prompt": "From: Daniel Ross, Event Coordinator, Harborview Hotel\nTo: Linda Park\nSubject: Your company's annual dinner\nSent: September 8\n\nDear Ms. Park,\n\nThank you for considering Harborview Hotel for your company's annual dinner in December. To help us prepare a proposal, please tell us more about your event.\n\nBest regards,\nDaniel Ross",
+      "directions": "Respond to the email as if you are Linda Park. In your email, give THREE pieces of information about the event.",
+      "samples": ["Dear Mr. Ross,\n\nThank you for your quick reply. I am glad to provide some details about our company's annual dinner.\n\nFirst, the event will take place on Friday, December 12, from 6:30 p.m. to 10:00 p.m. We expect around 120 guests, including employees and some of our key clients.\n\nSecond, we would like a room with a small stage and a sound system, because our CEO will give a speech and we plan to present several employee awards during the evening.\n\nFinally, regarding the meal, we would prefer a buffet with both Western and Asian dishes. Please also note that about fifteen guests are vegetarian, so we will need a few vegetarian options.\n\nCould you send me a proposal with prices by the end of this month? I look forward to hearing from you.\n\nBest regards,\nLinda Park\nHR Manager, Sterling Logistics"],
+      "notes_vi": "3 thông tin: (1) ngày giờ & số khách, (2) yêu cầu phòng có sân khấu & âm thanh, (3) thực đơn buffet + món chay. Thêm 1 yêu cầu ở cuối giúp email tự nhiên hơn."
+    },
+    {
+      "id": "w-em-004",
+      "level": 1,
+      "prompt": "From: Maria Gonzalez\nTo: Alex Kim\nSubject: Welcome to the team!\nSent: Monday, 9:15 a.m.\n\nHi Alex,\n\nWelcome to the marketing team! I'm your team leader, and I'm glad you're joining us next week. If there is anything you'd like to know before your first day, please don't hesitate to ask.\n\nBest,\nMaria",
+      "directions": "Respond to the email as if you are Alex Kim, a new employee. In your email, ask THREE questions about your first day.",
+      "samples": ["Dear Maria,\n\nThank you very much for your warm welcome. I am really excited to join the marketing team next week.\n\nI have a few questions about my first day. First, what time should I arrive, and who should I ask for at the reception desk? Second, is there a dress code in the office? I would like to make sure I dress appropriately. Finally, should I bring any documents, such as my ID card or bank information, for the Human Resources department?\n\nI would also be happy to read any materials about our current projects before I start, if that would be helpful.\n\nThank you again, and I look forward to meeting you and the rest of the team.\n\nBest regards,\nAlex Kim"],
+      "notes_vi": "3 câu hỏi rõ ràng về ngày đầu: giờ đến & gặp ai, quy định trang phục, giấy tờ cần mang. Người viết là nhân viên mới nên giọng lịch sự, nhiệt tình."
+    },
+    {
+      "id": "w-em-005",
+      "level": 3,
+      "prompt": "From: Greenfield Community Center\nTo: Members\nSubject: Ideas for new classes\nSent: January 15\n\nDear Members,\n\nGreenfield Community Center is planning to offer new evening classes this spring. We would like to know what kinds of classes you would be interested in. Please share your thoughts by replying to this email.\n\nThank you,\nProgram Director, Greenfield Community Center",
+      "directions": "Respond to the email as if you are a member of the community center. In your email, make TWO suggestions and ask ONE question.",
+      "samples": ["Dear Program Director,\n\nThank you for asking members for their opinions about the new evening classes. I have enjoyed the yoga class at the center for two years, so I am happy to share some ideas.\n\nFirst, I suggest offering a basic computer skills class. Many older members in our neighborhood would like to learn how to use email, video calls, and online banking safely. Second, it might be a good idea to start a beginner's cooking class focusing on healthy and quick meals. Since most of us work during the day, a class that teaches simple dinners would be very popular.\n\nI also have a question. Will members be able to get a discount if they sign up for more than one class? That would encourage people to try several new activities.\n\nThank you again, and I look forward to seeing the spring schedule.\n\nSincerely,\nHelen Carter"],
+      "notes_vi": "2 gợi ý (lớp máy tính cơ bản, lớp nấu ăn nhanh lành mạnh) có lý do cụ thể + 1 câu hỏi (giảm giá khi đăng ký nhiều lớp)."
+    },
+    {
+      "id": "w-em-006",
+      "level": 2,
+      "prompt": "From: Tom Becker, IT Department\nTo: All Employees\nSubject: New project management software\nSent: May 20\n\nHello everyone,\n\nNext month, we will replace our current task system with new project management software called TaskBridge. Training sessions will be offered. If you have any questions or concerns, please let me know.\n\nRegards,\nTom Becker",
+      "directions": "Respond to the email as if you are an employee at the company. In your email, ask TWO questions and express ONE concern.",
+      "samples": ["Dear Tom,\n\nThank you for letting us know about the change to TaskBridge. I think new software could make our work more efficient, but I have a few questions.\n\nFirst, when and where will the training sessions be held? I often visit clients in the afternoon, so I would like to know whether there will be morning sessions or online options. Second, will the data from our current task system be transferred automatically, or will we need to enter our existing projects again?\n\nI also have one concern. Next month is the busiest period for our sales team because of the end of the quarter. If the switch happens at the same time, some deadlines could be missed while we are learning the new system. Would it be possible to keep the old system available for a few weeks?\n\nThank you for your help.\n\nBest regards,\nSophie Martin"],
+      "notes_vi": "2 câu hỏi (thời gian/địa điểm đào tạo, chuyển dữ liệu) + 1 mối lo ngại (trùng mùa cao điểm cuối quý). 'I also have one concern' báo hiệu rõ cho giám khảo."
+    },
+    {
+      "id": "w-em-007",
+      "level": 3,
+      "prompt": "From: Paul Anderson\nTo: Jenny Wu\nSubject: Business trip to Seoul\nSent: October 2\n\nHi Jenny,\n\nI heard you went to Seoul for a business trip last year. I'm traveling there next month to meet a supplier, and it will be my first time in Korea. Do you have any advice?\n\nThanks,\nPaul",
+      "directions": "Respond to the email as if you are Jenny Wu. In your email, give TWO pieces of advice and ONE piece of information about your trip.",
+      "samples": ["Hi Paul,\n\nThat's great news about your trip to Seoul. I had a wonderful time there last year, so I'm happy to share some tips.\n\nFirst, I recommend getting a transportation card at the airport as soon as you arrive. The subway system is clean, fast, and easy to use, and the card also works on buses and in taxis. Second, I suggest bringing plenty of business cards. In my experience, Korean business partners exchange cards at the beginning of every meeting, and it's polite to give and receive them with both hands.\n\nAs for my own trip, I stayed at a business hotel in the Gangnam area, which was very convenient because many company offices are located nearby. If your supplier is in that area, I can send you the hotel's name.\n\nHave a safe trip, and let me know if you have any other questions.\n\nBest,\nJenny"],
+      "notes_vi": "2 lời khuyên (mua thẻ giao thông, mang danh thiếp) + 1 thông tin chuyến đi của mình (khách sạn ở Gangnam). Giọng thân mật hơn vì là đồng nghiệp."
+    },
+    {
+      "id": "w-em-008",
+      "level": 2,
+      "prompt": "From: Northside Apartments Management\nTo: Residents\nSubject: Building maintenance\nSent: August 4\n\nDear Residents,\n\nWe will be carrying out maintenance work in the building next week, including repairs to the elevators and repainting of the hallways. We apologize for any inconvenience. Please contact us if you have questions.\n\nNorthside Apartments Management",
+      "directions": "Respond to the email as if you are a resident of the building. In your email, ask TWO questions and make ONE request.",
+      "samples": ["Dear Building Management,\n\nThank you for informing residents about the maintenance work next week. I appreciate your efforts to keep our building in good condition.\n\nI have two questions. First, on which days will the elevators be out of service, and for how long each day? I live on the twelfth floor, so it would be very difficult for me to use the stairs. Second, will the paint have a strong smell, and is it safe for small children? I have a three-year-old son at home.\n\nI would also like to make a request. Could you please post a detailed schedule in the lobby and near the elevators? That way, residents can plan their days and avoid carrying heavy items when the elevators are not working.\n\nThank you for your help.\n\nSincerely,\nMinh Tran\nApartment 1204"],
+      "notes_vi": "2 câu hỏi (ngày thang máy ngừng, mùi sơn an toàn không) + 1 yêu cầu (dán lịch chi tiết ở sảnh). Câu yêu cầu dùng 'Could you please...?'."
+    },
+    {
+      "id": "w-em-009",
+      "level": 3,
+      "prompt": "From: Olivia Grant, Brightway Training Solutions\nTo: Samuel Lee\nSubject: Customer service workshop\nSent: February 10\n\nDear Mr. Lee,\n\nThank you for your interest in our customer service workshops. We can design a program for your staff. To do so, we would like to understand your team's needs.\n\nKind regards,\nOlivia Grant",
+      "directions": "Respond to the email as if you are Samuel Lee, a store manager. In your email, describe TWO needs of your team and ask ONE question.",
+      "samples": ["Dear Ms. Grant,\n\nThank you for your prompt reply. I manage a team of eighteen sales staff at our downtown electronics store, and I believe a workshop would be very valuable for them.\n\nOur first need is handling difficult customers. Recently, we have received more complaints about returns and repairs, and some of my younger staff members are not sure how to stay calm and solve the problem politely. Our second need is product explanation skills. Many customers ask detailed questions about laptops and smartphones, so my team needs to learn how to explain technical features in simple language.\n\nI also have a question. Since our store is open seven days a week, would it be possible to hold the workshop in two separate sessions, so that half of the team can attend while the others work?\n\nI look forward to receiving your proposal.\n\nSincerely,\nSamuel Lee\nStore Manager, TechZone"],
+      "notes_vi": "2 nhu cầu (xử lý khách khó tính, giải thích sản phẩm kỹ thuật) + 1 câu hỏi (chia 2 buổi). Nêu bối cảnh ở đoạn mở để email thuyết phục hơn."
+    },
+    {
+      "id": "w-em-010",
+      "level": 1,
+      "prompt": "From: Coastline Fitness Club\nTo: Members\nSubject: Survey about our facilities\nSent: June 1\n\nDear Member,\n\nWe are always looking for ways to improve. Please reply to this email and tell us about your experience at Coastline Fitness Club.\n\nThank you,\nCoastline Fitness Club",
+      "directions": "Respond to the email as if you are a member of the club. In your email, give ONE compliment and make TWO suggestions.",
+      "samples": ["Dear Coastline Fitness Club,\n\nThank you for asking for my opinion. I have been a member for about a year, and I am generally very happy with the club.\n\nFirst, I would like to compliment your trainers. They are friendly and professional, and my personal trainer, Mark, has helped me improve my fitness a lot in just a few months.\n\nHowever, I have two suggestions. First, I suggest opening the club earlier on weekdays. Many members, including me, want to exercise before work, but the club does not open until 7:00 a.m. Opening at 6:00 a.m. would be much more convenient. Second, it might be a good idea to add more lockers in the changing rooms. In the evening, it is often difficult to find an empty one.\n\nThank you for considering my ideas. I look forward to many more workouts at the club.\n\nBest regards,\nAnna Lopez"],
+      "notes_vi": "1 lời khen (huấn luyện viên) + 2 gợi ý (mở cửa sớm hơn, thêm tủ đồ). Chuyển ý bằng 'However' khi từ khen sang góp ý."
+    }
+  ]
+}

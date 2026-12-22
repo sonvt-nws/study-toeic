@@ -1,0 +1,164 @@
+{
+  "id": "g10",
+  "title": "Adjectives & Adverbs",
+  "title_vi": "Tính từ & trạng từ",
+  "level": 1,
+  "summary_vi": "Tính từ miêu tả danh từ; trạng từ bổ nghĩa cho động từ, tính từ, trạng từ khác hoặc cả câu. Bài này đi sâu vào vị trí, tính từ đuôi -ed/-ing, trạng từ chỉ tần suất, các cặp dễ nhầm (hard/hardly, late/lately) và trạng từ đặc biệt trong TOEIC.",
+  "sections": [
+    {
+      "heading": "1. Tính từ: chức năng và vị trí",
+      "content": "**Tính từ** (adjective) trả lời câu hỏi *như thế nào? loại nào?* về danh từ. Tính từ **không thêm -s** dù danh từ số nhiều: *new products* (không ~~news products~~).\n\nVị trí:\n- **Trước danh từ**: *a **reliable** supplier*.\n- **Sau động từ nối** (be, become, seem, remain, look, appear, stay, prove): *The supplier **is reliable**.*\n- **Sau tân ngữ** với make/keep/find/consider/leave: *keep the door **open***.\n- **Sau đại từ bất định** (something, anyone, nothing…): *something **important***.\n\nKhi có nhiều tính từ, thứ tự thường là: ý kiến → kích thước → tuổi → màu → nguồn gốc → chất liệu → mục đích: *a **beautiful large old** wooden desk*. (Trong TOEIC hiếm khi kiểm tra sâu phần này.)\n\nMột số tính từ chỉ đứng **sau** động từ nối: *alive, alone, asleep, aware, afraid* → *Be **aware** of the risks.*",
+      "examples": [
+        { "en": "We are looking for an experienced project manager.", "vi": "Chúng tôi đang tìm một quản lý dự án có kinh nghiệm." },
+        { "en": "The instructions seem clear enough.", "vi": "Hướng dẫn có vẻ đủ rõ ràng. (seem + tính từ)" },
+        { "en": "Is there anything unusual about the invoice?", "vi": "Hóa đơn có điều gì bất thường không? (anything + tính từ)" }
+      ]
+    },
+    {
+      "heading": "2. Tính từ đuôi -ed và -ing",
+      "content": "Đây là cặp TOEIC rất thích hỏi.\n\n- **-ing**: mô tả **bản chất** của sự vật/người – nó *gây ra* cảm xúc cho người khác. *The presentation was **interesting**.* (Bài thuyết trình thú vị – nó làm người nghe thấy hứng thú.)\n- **-ed**: mô tả **cảm xúc** của người – người đó *cảm thấy* như vậy. *The audience was **interested**.* (Khán giả cảm thấy hứng thú.)\n\n| -ing (gây ra cảm xúc) | -ed (cảm thấy) |\n| boring (gây chán) | bored (thấy chán) |\n| exciting (gây hào hứng) | excited (thấy hào hứng) |\n| confusing (gây bối rối) | confused (thấy bối rối) |\n| satisfying (làm hài lòng) | satisfied (thấy hài lòng) |\n| disappointing (gây thất vọng) | disappointed (thấy thất vọng) |\n| overwhelming (choáng ngợp) | overwhelmed (bị choáng ngợp) |\n\nNgoài cảm xúc, nhiều phân từ dùng như tính từ trước danh từ:\n- **-ing** = chủ động, *đang/thường làm*: *a **growing** company* (công ty đang phát triển), *the **existing** system* (hệ thống hiện có), *a **leading** manufacturer* (nhà sản xuất hàng đầu), ***remaining** tickets*.\n- **-ed** = bị động, *đã được làm*: *a **detailed** report* (báo cáo được làm chi tiết), ***attached** file*, ***qualified** candidates*, ***limited** time*, *an **experienced** engineer*.",
+      "examples": [
+        { "en": "The results of the survey were very encouraging.", "vi": "Kết quả khảo sát rất đáng khích lệ. (kết quả gây ra cảm giác khích lệ)" },
+        { "en": "Customers who are dissatisfied may request a refund.", "vi": "Khách hàng không hài lòng có thể yêu cầu hoàn tiền. (khách cảm thấy không hài lòng)" },
+        { "en": "Please review the attached document before the meeting.", "vi": "Vui lòng xem tài liệu đính kèm trước cuộc họp. (tài liệu được đính kèm → -ed)" },
+        { "en": "Only qualified applicants will be contacted.", "vi": "Chỉ những ứng viên đủ tiêu chuẩn mới được liên hệ." }
+      ]
+    },
+    {
+      "heading": "3. Trạng từ: cách tạo và vị trí",
+      "content": "**Trạng từ** (adverb) trả lời câu hỏi *như thế nào? khi nào? ở đâu? mức độ nào? bao lâu một lần?*\n\nCách tạo phổ biến: **tính từ + ly**: *quick → quickly, careful → carefully, easy → easily (y → i), gentle → gently, automatic → automatically*.\n\nVị trí:\n- **Sau động từ (+ tân ngữ)**: *She explained the plan **clearly**.*\n- **Trước động từ chính**: *We **strongly** recommend this option.*\n- **Giữa trợ động từ và động từ chính**: *has **already** finished, will **soon** be released, was **quickly** resolved, is **currently** being reviewed*.\n- **Trước tính từ / trạng từ**: ***highly** qualified, **extremely** busy, **relatively** cheap, **very** quickly*.\n- **Trước cả câu** (bổ nghĩa cho cả câu): ***Unfortunately**, the event was canceled.*\n- **Trước giới từ / cụm số**: ***shortly** after, **just** before, **approximately** 50 people, **nearly** 20 percent*.\n\nTrạng từ chỉ **tần suất** (always, usually, often, sometimes, rarely, seldom, never): đứng **trước động từ thường**, **sau be**: *He **usually** arrives early.* / *He is **usually** on time.*",
+      "examples": [
+        { "en": "The issue was quickly resolved by the IT team.", "vi": "Sự cố đã nhanh chóng được nhóm IT giải quyết. (was + adv + V3)" },
+        { "en": "Our consultants are highly experienced.", "vi": "Các chuyên gia tư vấn của chúng tôi rất giàu kinh nghiệm. (adv + adj)" },
+        { "en": "Approximately 200 guests attended the opening.", "vi": "Khoảng 200 khách đã tham dự buổi khai trương. (adv + số)" },
+        { "en": "The shuttle bus rarely runs late.", "vi": "Xe buýt đưa đón hiếm khi chạy trễ." }
+      ]
+    },
+    {
+      "heading": "4. Các cặp dễ nhầm và từ 'đặc biệt'",
+      "content": "**Từ vừa là tính từ vừa là trạng từ (không thêm -ly)**: *fast, hard, early, late, high, daily, weekly, monthly*.\n- *a **fast** train* (adj) / *He drives **fast**.* (adv)\n- *The report is published **monthly**.* (adv)\n\n**Thêm -ly làm nghĩa thay đổi hoàn toàn**:\n| Từ gốc | Nghĩa | Thêm -ly | Nghĩa |\n| hard | chăm chỉ, khó | hardly | hầu như không |\n| late | muộn | lately | gần đây |\n| high | cao | highly | rất, hết sức (highly recommended) |\n| near | gần | nearly | gần như, suýt |\n| short | ngắn | shortly | sớm, ngay (shortly after) |\n| close | gần | closely | chặt chẽ, sát sao |\n\n**Tính từ đuôi -ly (KHÔNG phải trạng từ)**: *friendly, costly, timely, likely, lively, orderly, elderly*. Muốn dùng như trạng từ phải nói *in a friendly manner, in a timely manner*.\n\n**good (adj) – well (adv)**: *a **good** presentation* / *She presented **well**.* (Ngoại lệ: *well* cũng là tính từ nghĩa 'khỏe'.)",
+      "examples": [
+        { "en": "The team worked hard to finish on time.", "vi": "Nhóm đã làm việc chăm chỉ để hoàn thành đúng hạn. (hard = adv, không phải hardly)" },
+        { "en": "We have hardly any stock left.", "vi": "Chúng tôi hầu như không còn hàng tồn kho." },
+        { "en": "Ms. Ivanova is highly respected in the industry.", "vi": "Bà Ivanova rất được kính trọng trong ngành." },
+        { "en": "Please respond in a timely manner.", "vi": "Vui lòng phản hồi kịp thời. ('timely' là tính từ)" }
+      ]
+    },
+    {
+      "heading": "5. Trạng từ hay gặp trong TOEIC theo nghĩa",
+      "content": "Part 5 còn có dạng **chọn trạng từ theo nghĩa** (4 đáp án đều là trạng từ). Một số trạng từ cần nhớ:\n\n- **Thời gian**: *recently* (gần đây – thường với hiện tại hoàn thành/quá khứ), *currently* (hiện tại – với hiện tại tiếp diễn), *soon / shortly* (sớm – với tương lai), *previously / formerly* (trước đây), *eventually* (cuối cùng), *immediately* (ngay lập tức), *promptly* (nhanh chóng, đúng giờ).\n- **Mức độ**: *extremely, highly, considerably, significantly, substantially, slightly* (một chút), *fairly, relatively, almost, nearly*.\n- **Cách thức**: *carefully, thoroughly* (kỹ lưỡng), *efficiently, accurately, properly* (đúng cách), *separately* (riêng biệt), *exclusively* (độc quyền, duy nhất).\n- **Liên kết/thái độ** (đầu câu): *however, therefore, consequently, otherwise, fortunately, unfortunately, additionally, meanwhile*.\n- **Nhấn mạnh**: *only, even, just, still, already, yet*.\n\nMẹo: *still* (vẫn còn) đứng trước động từ; *yet* (chưa) ở câu phủ định; *already* (đã… rồi) ở câu khẳng định.",
+      "examples": [
+        { "en": "The store recently expanded its hours.", "vi": "Cửa hàng gần đây đã kéo dài giờ mở cửa." },
+        { "en": "Prices have risen slightly since last month.", "vi": "Giá đã tăng nhẹ kể từ tháng trước." },
+        { "en": "Please read the safety guidelines thoroughly.", "vi": "Vui lòng đọc kỹ hướng dẫn an toàn." }
+      ]
+    },
+    {
+      "heading": "6. Lỗi thường gặp",
+      "content": "- **Tính từ sau động từ thường**: ~~She works efficient.~~ → *She works **efficiently**.*\n- **Trạng từ sau động từ nối**: ~~The food tastes deliciously.~~ → *The food tastes **delicious**.*\n- **Nhầm -ed/-ing**: ~~I am interesting in the job.~~ → *I am **interested** in the job.*\n- **Dùng hardly như 'chăm chỉ'**: ~~He works hardly.~~ (nghĩa: hầu như không làm việc) → *He works **hard**.*\n- **Thêm -ly vào tính từ đuôi -ly**: ~~friendlily, timelily~~.",
+      "examples": [
+        { "en": "The new manager handled the situation professionally.", "vi": "Người quản lý mới đã xử lý tình huống một cách chuyên nghiệp." },
+        { "en": "Many employees were confused by the new policy.", "vi": "Nhiều nhân viên cảm thấy bối rối vì chính sách mới." }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Chỗ trống giữa trợ động từ và động từ chính (has ___ improved, will be ___ announced) → trạng từ -ly.",
+    "Chỗ trống trước tính từ (___ qualified, ___ expensive) → trạng từ mức độ (highly, extremely, relatively).",
+    "Người cảm thấy → -ed (interested, satisfied); vật/sự việc gây ra → -ing (interesting, satisfying). Trước danh từ: đang/chủ động → -ing (growing demand), đã được làm → -ed (detailed report).",
+    "Câu đã đủ thành phần (S + V + O) mà chỗ trống ở cuối câu hoặc trước động từ → trạng từ.",
+    "Nhớ cặp nghĩa khác nhau: hard/hardly, late/lately, high/highly, near/nearly, short/shortly; và 'highly recommended', 'shortly after', 'closely monitor' là collocation hay gặp."
+  ],
+  "exercises": [
+    {
+      "q": "The new software is very ------- for small businesses.",
+      "options": ["useful", "usefully", "use", "usefulness"],
+      "answer": 0,
+      "explain_vi": "Sau 'is very' cần tính từ → 'useful'. 'usefully' là trạng từ, không đứng sau 'be' để miêu tả chủ ngữ."
+    },
+    {
+      "q": "Ms. Ortega answered all of the customers' questions -------.",
+      "options": ["patient", "patience", "patients", "patiently"],
+      "answer": 3,
+      "explain_vi": "Câu đã đủ S + V + O ('Ms. Ortega answered … questions'), chỗ trống ở cuối bổ nghĩa cho động từ 'answered' → trạng từ 'patiently'. 'patient' là tính từ, không bổ nghĩa cho động từ."
+    },
+    {
+      "q": "Many visitors were ------- by the size of the new convention center.",
+      "options": ["amazing", "amazed", "amaze", "amazement"],
+      "answer": 1,
+      "explain_vi": "Chủ ngữ là người ('visitors') và họ cảm thấy ngạc nhiên → '-ed': 'amazed'. 'amazing' mô tả vật gây ngạc nhiên – sẽ đúng nếu chủ ngữ là 'the convention center'."
+    },
+    {
+      "q": "The marketing team has ------- completed the first phase of the project.",
+      "options": ["success", "successful", "successfully", "succeed"],
+      "answer": 2,
+      "explain_vi": "Giữa trợ động từ 'has' và động từ chính 'completed' → trạng từ 'successfully'. 'successful' là tính từ, không chen vào giữa has và V3."
+    },
+    {
+      "q": "This hotel is ------- recommended by business travelers for its central location.",
+      "options": ["high", "highly", "higher", "height"],
+      "answer": 1,
+      "explain_vi": "'highly recommended' (rất được khuyên dùng) – trạng từ 'highly' nghĩa là 'hết sức, rất', bổ nghĩa cho phân từ 'recommended'. 'high' là tính từ/trạng từ nghĩa 'cao' (về độ cao) – không hợp."
+    },
+    {
+      "q": "Please read the attached contract ------- before signing it.",
+      "options": ["thoroughly", "thorough", "thoroughness", "more thorough"],
+      "answer": 0,
+      "explain_vi": "Câu mệnh lệnh đã có V + O ('read the attached contract'), chỗ trống bổ nghĩa cho 'read' → trạng từ 'thoroughly' (kỹ lưỡng). 'thorough' là tính từ."
+    },
+    {
+      "q": "The results of the customer survey were rather -------, so we will change our strategy.",
+      "options": ["disappointed", "disappoint", "disappointing", "disappointingly"],
+      "answer": 2,
+      "explain_vi": "Chủ ngữ là vật ('The results') gây ra cảm giác thất vọng → '-ing': 'disappointing'. 'disappointed' là bẫy – chỉ dùng cho người cảm thấy thất vọng."
+    },
+    {
+      "q": "Because of the heavy snow, very few employees arrived at the office -------.",
+      "options": ["timely", "lately", "punctual", "on time"],
+      "answer": 3,
+      "explain_vi": "Cần trạng ngữ bổ nghĩa cho 'arrived' với nghĩa 'đúng giờ' → 'on time'. 'timely' là tính từ dù có đuôi -ly; 'lately' nghĩa là 'gần đây'; 'punctual' là tính từ."
+    },
+    {
+      "q": "The price of fuel has increased ------- over the last three months.",
+      "options": ["steady", "steadiness", "steadied", "steadily"],
+      "answer": 3,
+      "explain_vi": "'has increased' là nội động từ, câu đã đủ; chỗ trống bổ nghĩa cho động từ → trạng từ 'steadily' (đều đặn). 'steady' là tính từ, không bổ nghĩa cho động từ."
+    },
+    {
+      "q": "We have received ------- any complaints since the new policy was introduced.",
+      "options": ["hard", "hardly", "harder", "hardest"],
+      "answer": 1,
+      "explain_vi": "'hardly any' = hầu như không có. 'hard' nghĩa là 'chăm chỉ/khó', không đi với 'any' trong nghĩa này."
+    },
+    {
+      "q": "Only ------- candidates with at least five years of experience will be invited for an interview.",
+      "options": ["qualified", "qualifying", "qualify", "qualification"],
+      "answer": 0,
+      "explain_vi": "Trước danh từ 'candidates' cần tính từ; ứng viên 'đủ tiêu chuẩn' (được công nhận đủ điều kiện) → 'qualified'. 'qualifying' nghĩa là 'mang tính vòng loại' (qualifying round), không hợp với người."
+    },
+    {
+      "q": "The two departments will meet ------- to discuss their budgets.",
+      "options": ["separate", "separation", "separately", "separates"],
+      "answer": 2,
+      "explain_vi": "Chỗ trống bổ nghĩa cho động từ 'will meet' → trạng từ 'separately' (riêng rẽ). 'separate' là tính từ (hoặc động từ), không bổ nghĩa cho động từ 'meet'."
+    },
+    {
+      "q": "Due to ------- demand, the factory will add a second production shift.",
+      "options": ["growing", "grown", "grows", "growth"],
+      "answer": 0,
+      "explain_vi": "Trước danh từ 'demand' cần tính từ; nhu cầu 'đang tăng' (chủ động, đang diễn ra) → 'growing demand'. 'grown' mang nghĩa bị động/đã xong ('đã được trồng/đã trưởng thành'), không hợp với 'demand'."
+    },
+    {
+      "q": "The new manufacturing process is ------- more efficient than the one we used previously.",
+      "options": ["considerable", "consider", "consideration", "considerably"],
+      "answer": 3,
+      "explain_vi": "Chỗ trống đứng trước so sánh hơn 'more efficient' → trạng từ mức độ 'considerably' (đáng kể). 'considerable' là tính từ, chỉ đứng trước danh từ (a considerable amount)."
+    },
+    {
+      "q": "The IT department is monitoring the network ------- after last week's security breach.",
+      "options": ["close", "closely", "closed", "closure"],
+      "answer": 1,
+      "explain_vi": "Bổ nghĩa cho 'is monitoring' với nghĩa 'sát sao, chặt chẽ' → 'closely' (collocation 'monitor closely'). 'close' khi làm trạng từ nghĩa là 'gần' (về khoảng cách: stand close) – không hợp nghĩa giám sát."
+    }
+  ]
+}

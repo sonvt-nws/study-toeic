@@ -1,0 +1,294 @@
+{
+  "id": "v24",
+  "title": "Housing, Real Estate & Maintenance",
+  "title_vi": "Nhà ở, bất động sản & bảo trì",
+  "level": 2,
+  "words": [
+    {
+      "word": "tenant",
+      "ipa": "/ˈtenənt/",
+      "pos": "n",
+      "meaning_vi": "người thuê nhà",
+      "example": "Tenants must give 30 days' notice before moving out.",
+      "example_vi": "Người thuê phải báo trước 30 ngày trước khi chuyển đi.",
+      "family": "tenancy (n)",
+      "note_vi": "tenant (người thuê) vs landlord (chủ nhà)."
+    },
+    {
+      "word": "landlord",
+      "ipa": "/ˈlændlɔːrd/",
+      "pos": "n",
+      "meaning_vi": "chủ nhà (cho thuê)",
+      "example": "The landlord agreed to repair the heating system.",
+      "example_vi": "Chủ nhà đã đồng ý sửa hệ thống sưởi.",
+      "note_vi": "Nữ: landlady."
+    },
+    {
+      "word": "lease",
+      "ipa": "/liːs/",
+      "pos": "n",
+      "meaning_vi": "hợp đồng thuê; (v) cho thuê, thuê",
+      "example": "We signed a five-year lease on the new office space.",
+      "example_vi": "Chúng tôi đã ký hợp đồng thuê 5 năm cho văn phòng mới.",
+      "collocations": ["sign a lease", "renew a lease", "lease agreement"]
+    },
+    {
+      "word": "property",
+      "ipa": "/ˈprɑːpərti/",
+      "pos": "n",
+      "meaning_vi": "bất động sản; tài sản",
+      "example": "The company owns several commercial properties downtown.",
+      "example_vi": "Công ty sở hữu một số bất động sản thương mại ở trung tâm.",
+      "collocations": ["property manager", "property value"]
+    },
+    {
+      "word": "real estate agent",
+      "ipa": "/ˈriːəl ɪˌsteɪt ˌeɪdʒənt/",
+      "pos": "n",
+      "meaning_vi": "người môi giới bất động sản",
+      "example": "A real estate agent showed us three apartments near the station.",
+      "example_vi": "Một môi giới bất động sản đã cho chúng tôi xem ba căn hộ gần nhà ga.",
+      "note_vi": "Đồng nghĩa: realtor."
+    },
+    {
+      "word": "residential",
+      "ipa": "/ˌrezɪˈdenʃəl/",
+      "pos": "adj",
+      "meaning_vi": "thuộc khu dân cư",
+      "example": "The building is located in a quiet residential area.",
+      "example_vi": "Tòa nhà nằm trong một khu dân cư yên tĩnh.",
+      "family": "reside (v), resident (n), residence (n)",
+      "note_vi": "resident (người cư trú) vs residence (nơi ở) vs residential (adj)."
+    },
+    {
+      "word": "commercial",
+      "ipa": "/kəˈmɜːrʃəl/",
+      "pos": "adj",
+      "meaning_vi": "thuộc thương mại; (n) quảng cáo truyền hình",
+      "example": "The ground floor is reserved for commercial use.",
+      "example_vi": "Tầng trệt được dành cho mục đích thương mại.",
+      "family": "commerce (n), commercially (adv)"
+    },
+    {
+      "word": "renovate",
+      "ipa": "/ˈrenəveɪt/",
+      "pos": "v",
+      "meaning_vi": "cải tạo, sửa sang",
+      "example": "The lobby is being renovated and will reopen in May.",
+      "example_vi": "Sảnh đang được cải tạo và sẽ mở lại vào tháng 5.",
+      "family": "renovation (n)",
+      "collocations": ["under renovation"]
+    },
+    {
+      "word": "refurbish",
+      "ipa": "/ˌriːˈfɜːrbɪʃ/",
+      "pos": "v",
+      "meaning_vi": "tân trang",
+      "example": "All the guest rooms were refurbished last year.",
+      "example_vi": "Tất cả phòng khách đã được tân trang vào năm ngoái.",
+      "family": "refurbishment (n), refurbished (adj)",
+      "collocations": ["refurbished laptop"]
+    },
+    {
+      "word": "plumber",
+      "ipa": "/ˈplʌmər/",
+      "pos": "n",
+      "meaning_vi": "thợ sửa ống nước",
+      "example": "We called a plumber to fix the leaking pipe.",
+      "example_vi": "Chúng tôi đã gọi thợ ống nước để sửa đường ống bị rò.",
+      "family": "plumbing (n)",
+      "note_vi": "Chữ b câm: /ˈplʌmər/."
+    },
+    {
+      "word": "leak",
+      "ipa": "/liːk/",
+      "pos": "n",
+      "meaning_vi": "chỗ rò rỉ; (v) rò rỉ",
+      "example": "Please report any water leaks to building maintenance.",
+      "example_vi": "Vui lòng báo mọi chỗ rò nước cho bộ phận bảo trì tòa nhà.",
+      "family": "leakage (n)"
+    },
+    {
+      "word": "maintenance",
+      "ipa": "/ˈmeɪntənəns/",
+      "pos": "n",
+      "meaning_vi": "sự bảo trì, bảo dưỡng",
+      "example": "The elevator will be closed for routine maintenance on Saturday.",
+      "example_vi": "Thang máy sẽ ngừng hoạt động để bảo trì định kỳ vào thứ Bảy.",
+      "family": "maintain (v)",
+      "collocations": ["routine maintenance", "maintenance crew"],
+      "note_vi": "Viết là maintenance, không phải 'maintainance'."
+    },
+    {
+      "word": "utilities",
+      "ipa": "/juːˈtɪlətiz/",
+      "pos": "n",
+      "meaning_vi": "các dịch vụ tiện ích (điện, nước, gas)",
+      "example": "The monthly rent includes all utilities.",
+      "example_vi": "Tiền thuê hằng tháng đã bao gồm điện nước.",
+      "collocations": ["utility bill", "utilities included"]
+    },
+    {
+      "word": "vacancy",
+      "ipa": "/ˈveɪkənsi/",
+      "pos": "n",
+      "meaning_vi": "phòng/căn trống; vị trí còn trống",
+      "example": "The building currently has two vacancies on the third floor.",
+      "example_vi": "Tòa nhà hiện có hai căn trống ở tầng ba.",
+      "family": "vacant (adj)",
+      "note_vi": "Trong tuyển dụng: 'job vacancy' = vị trí còn trống."
+    },
+    {
+      "word": "occupancy",
+      "ipa": "/ˈɑːkjəpənsi/",
+      "pos": "n",
+      "meaning_vi": "sự cư trú, tỷ lệ lấp đầy",
+      "example": "The new apartments will be ready for occupancy in June.",
+      "example_vi": "Các căn hộ mới sẽ sẵn sàng để vào ở vào tháng 6.",
+      "family": "occupy (v), occupant (n), occupied (adj)",
+      "collocations": ["occupancy rate", "maximum occupancy"]
+    },
+    {
+      "word": "spacious",
+      "ipa": "/ˈspeɪʃəs/",
+      "pos": "adj",
+      "meaning_vi": "rộng rãi",
+      "example": "The apartment has a spacious living room and two balconies.",
+      "example_vi": "Căn hộ có phòng khách rộng rãi và hai ban công.",
+      "family": "space (n)"
+    },
+    {
+      "word": "furnished",
+      "ipa": "/ˈfɜːrnɪʃt/",
+      "pos": "adj",
+      "meaning_vi": "có sẵn đồ đạc",
+      "example": "Fully furnished units are available for short-term rental.",
+      "example_vi": "Các căn đầy đủ nội thất có sẵn để thuê ngắn hạn.",
+      "family": "furnish (v), furniture (n)",
+      "note_vi": "furniture là danh từ không đếm được: 'a piece of furniture'."
+    },
+    {
+      "word": "neighborhood",
+      "ipa": "/ˈneɪbərhʊd/",
+      "pos": "n",
+      "meaning_vi": "khu phố, vùng lân cận",
+      "example": "The neighborhood has excellent schools and parks.",
+      "example_vi": "Khu phố có trường học và công viên rất tốt.",
+      "collocations": ["in the neighborhood of"],
+      "note_vi": "'in the neighborhood of $500' = khoảng 500 đô la."
+    },
+    {
+      "word": "premises",
+      "ipa": "/ˈpremɪsɪz/",
+      "pos": "n",
+      "meaning_vi": "khuôn viên, cơ sở (nhà và đất)",
+      "example": "Smoking is not permitted anywhere on the premises.",
+      "example_vi": "Không được hút thuốc ở bất cứ đâu trong khuôn viên.",
+      "collocations": ["on the premises", "off the premises"],
+      "note_vi": "Luôn ở dạng số nhiều với nghĩa này."
+    },
+    {
+      "word": "appraisal",
+      "ipa": "/əˈpreɪzəl/",
+      "pos": "n",
+      "meaning_vi": "sự định giá; sự đánh giá",
+      "example": "The bank requires a property appraisal before approving the loan.",
+      "example_vi": "Ngân hàng yêu cầu định giá bất động sản trước khi duyệt khoản vay.",
+      "family": "appraise (v), appraiser (n)",
+      "collocations": ["performance appraisal"],
+      "note_vi": "'performance appraisal' = đánh giá hiệu quả công việc nhân viên."
+    },
+    {
+      "word": "contractor",
+      "ipa": "/ˈkɑːntræktər/",
+      "pos": "n",
+      "meaning_vi": "nhà thầu",
+      "example": "We hired a local contractor to build the new warehouse.",
+      "example_vi": "Chúng tôi đã thuê một nhà thầu địa phương xây nhà kho mới.",
+      "family": "contract (n, v)",
+      "collocations": ["general contractor"]
+    },
+    {
+      "word": "blueprint",
+      "ipa": "/ˈbluːprɪnt/",
+      "pos": "n",
+      "meaning_vi": "bản thiết kế; kế hoạch chi tiết",
+      "example": "The architect reviewed the blueprints with the clients.",
+      "example_vi": "Kiến trúc sư đã xem lại bản thiết kế cùng khách hàng."
+    },
+    {
+      "word": "floor plan",
+      "ipa": "/ˈflɔːr plæn/",
+      "pos": "n",
+      "meaning_vi": "sơ đồ mặt bằng",
+      "example": "The floor plan shows an open kitchen and three bedrooms.",
+      "example_vi": "Sơ đồ mặt bằng cho thấy bếp mở và ba phòng ngủ.",
+      "note_vi": "Hay xuất hiện dạng graphic trong Part 3/4."
+    },
+    {
+      "word": "relocate",
+      "ipa": "/ˌriːˈloʊkeɪt/",
+      "pos": "v",
+      "meaning_vi": "di dời, chuyển chỗ",
+      "example": "Our headquarters will relocate to the business district next year.",
+      "example_vi": "Trụ sở chính của chúng tôi sẽ chuyển đến khu thương mại vào năm tới.",
+      "family": "relocation (n)",
+      "collocations": ["relocation package", "relocate to"]
+    },
+    {
+      "word": "janitor",
+      "ipa": "/ˈdʒænɪtər/",
+      "pos": "n",
+      "meaning_vi": "người lao công, quản lý vệ sinh tòa nhà",
+      "example": "The janitor is mopping the floor in the hallway.",
+      "example_vi": "Người lao công đang lau sàn ở hành lang.",
+      "family": "janitorial (adj)",
+      "note_vi": "Đồng nghĩa: custodian, cleaning staff."
+    },
+    {
+      "word": "electrician",
+      "ipa": "/ɪˌlekˈtrɪʃən/",
+      "pos": "n",
+      "meaning_vi": "thợ điện",
+      "example": "An electrician is replacing the wiring in the conference room.",
+      "example_vi": "Một thợ điện đang thay hệ thống dây trong phòng họp.",
+      "family": "electric (adj), electrical (adj), electricity (n)"
+    },
+    {
+      "word": "fixture",
+      "ipa": "/ˈfɪkstʃər/",
+      "pos": "n",
+      "meaning_vi": "đồ cố định (đèn, bồn rửa...)",
+      "example": "The light fixtures in the lobby were replaced last week.",
+      "example_vi": "Các bộ đèn ở sảnh đã được thay vào tuần trước.",
+      "family": "fix (v)",
+      "collocations": ["light fixture"]
+    },
+    {
+      "word": "vacate",
+      "ipa": "/ˈveɪkeɪt/",
+      "pos": "v",
+      "meaning_vi": "dọn đi, bỏ trống",
+      "example": "Tenants must vacate the apartment by noon on the last day.",
+      "example_vi": "Người thuê phải dọn khỏi căn hộ trước trưa ngày cuối cùng.",
+      "family": "vacant (adj), vacancy (n)"
+    },
+    {
+      "word": "sublet",
+      "ipa": "/ˌsʌbˈlet/",
+      "pos": "v",
+      "meaning_vi": "cho thuê lại",
+      "example": "Tenants may not sublet the unit without written permission.",
+      "example_vi": "Người thuê không được cho thuê lại căn hộ khi chưa có sự cho phép bằng văn bản."
+    },
+    {
+      "word": "landscaping",
+      "ipa": "/ˈlændskeɪpɪŋ/",
+      "pos": "n",
+      "meaning_vi": "việc thiết kế, chăm sóc cảnh quan sân vườn",
+      "example": "The landscaping around the office park is maintained weekly.",
+      "example_vi": "Cảnh quan xung quanh khu văn phòng được chăm sóc hằng tuần.",
+      "family": "landscape (n, v), landscaper (n)"
+    }
+  ]
+}

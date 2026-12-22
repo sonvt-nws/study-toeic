@@ -1,0 +1,153 @@
+{
+  "id": "g06",
+  "title": "Future Forms",
+  "title_vi": "Tương lai (will, be going to, hiện tại cho tương lai, mệnh đề thời gian)",
+  "level": 1,
+  "summary_vi": "Tiếng Anh có nhiều cách nói về tương lai: will (quyết định tức thì, dự đoán, hứa hẹn), be going to (dự định, dự đoán có căn cứ), hiện tại tiếp diễn (kế hoạch đã sắp xếp), hiện tại đơn (lịch trình). Quy tắc quan trọng nhất cho TOEIC: sau when, before, after, as soon as, until, once, if… dùng hiện tại đơn, KHÔNG dùng will.",
+  "sections": [
+    {
+      "heading": "1. Will + động từ nguyên mẫu",
+      "content": "**Cấu trúc**: `S + will + V nguyên mẫu` (mọi chủ ngữ đều giống nhau). Phủ định: *will not = won't*. Nghi vấn: *Will + S + V?*\n\n**Cách dùng**:\n- **Quyết định ngay lúc nói** (không có kế hoạch trước): *The phone is ringing. I **will** get it.*\n- **Dự đoán** (dựa trên ý kiến, suy nghĩ): *I think sales **will** improve next year.*\n- **Lời hứa, đề nghị, yêu cầu**: *We **will** send you a replacement immediately.* / ***Will** you sign here, please?*\n- **Sự thật/thông báo chính thức trong tương lai**: *The new policy **will take** effect on May 1.*\n\n**Dấu hiệu**: *tomorrow, next week/month/year, soon, in + khoảng thời gian (in two days = hai ngày nữa), later, upcoming, I think / I expect / probably*.",
+      "examples": [
+        { "en": "The new product line will be available next month.", "vi": "Dòng sản phẩm mới sẽ có mặt vào tháng tới." },
+        { "en": "Don't worry, I will call the client right away.", "vi": "Đừng lo, tôi sẽ gọi cho khách hàng ngay." },
+        { "en": "The renovation will take approximately three weeks.", "vi": "Việc sửa chữa sẽ mất khoảng ba tuần." }
+      ]
+    },
+    {
+      "heading": "2. Be going to + động từ nguyên mẫu",
+      "content": "**Cấu trúc**: `S + am/is/are + going to + V nguyên mẫu`.\n\n**Cách dùng**:\n- **Dự định đã có từ trước** (đã quyết định rồi mới nói): *We **are going to** hire two new designers this summer.*\n- **Dự đoán có căn cứ rõ ràng** ở hiện tại: *Look at those dark clouds. It **is going to** rain.* / *The project **is going to** be late—we're already two weeks behind.*\n\n**So sánh will và be going to**:\n| will | be going to |\n| quyết định tức thì | dự định có sẵn |\n| dự đoán theo ý kiến | dự đoán có bằng chứng |\n| I'll help you with that. | I'm going to visit our Tokyo office next week. |\n\nTrong Part 5, hai dạng này thường **không cạnh tranh nhau** — đề sẽ kiểm tra bạn có chia đúng 'be' (am/is/are) và dùng V nguyên mẫu sau 'to' hay không.",
+      "examples": [
+        { "en": "The company is going to launch a new website in October.", "vi": "Công ty dự định ra mắt trang web mới vào tháng Mười." },
+        { "en": "Based on current orders, we are going to need more staff.", "vi": "Dựa trên lượng đơn hàng hiện tại, chúng ta sẽ cần thêm nhân viên." },
+        { "en": "Are you going to attend the workshop on Friday?", "vi": "Bạn có định tham dự buổi hội thảo vào thứ Sáu không?" }
+      ]
+    },
+    {
+      "heading": "3. Dùng thì hiện tại để nói về tương lai",
+      "content": "- **Hiện tại tiếp diễn** (`am/is/are + V-ing`) cho **kế hoạch cá nhân đã sắp xếp** (đã hẹn, đã đặt chỗ): *I **am meeting** the supplier at 2 p.m. tomorrow.* / *Ms. Diaz **is flying** to Paris on Monday.*\n- **Hiện tại đơn** cho **lịch trình, thời gian biểu cố định** (tàu xe, chuyến bay, sự kiện, giờ mở cửa): *The flight **departs** at 6:40 a.m.* / *The exhibition **opens** next Saturday.*\n\nNgoài ra có:\n- **Tương lai tiếp diễn** `will be + V-ing`: việc sẽ **đang diễn ra** tại một thời điểm tương lai: *At 10 a.m. tomorrow, I **will be giving** a presentation.*\n- **Be about to + V**: sắp sửa (rất gần): *The meeting **is about to** begin.*\n- **Be scheduled to / be expected to / be set to + V**: được lên lịch/dự kiến sẽ — rất phổ biến trong TOEIC: *The plant **is scheduled to** open in May.*",
+      "examples": [
+        { "en": "Mr. Kato is visiting our Seoul office next Thursday.", "vi": "Ông Kato sẽ đến thăm văn phòng Seoul của chúng ta vào thứ Năm tới (đã lên lịch)." },
+        { "en": "The seminar starts at 9:00 a.m. on Monday.", "vi": "Buổi hội thảo bắt đầu lúc 9 giờ sáng thứ Hai." },
+        { "en": "The new factory is expected to create 500 jobs.", "vi": "Nhà máy mới dự kiến sẽ tạo ra 500 việc làm." }
+      ]
+    },
+    {
+      "heading": "4. Mệnh đề thời gian & điều kiện: KHÔNG dùng will",
+      "content": "Đây là điểm ngữ pháp xuất hiện **liên tục** trong Part 5.\n\nKhi câu nói về tương lai và có mệnh đề bắt đầu bằng **when, before, after, as soon as, until, once, by the time, while, if, unless, as long as, provided that**, thì:\n- **Mệnh đề chứa các từ này dùng HIỆN TẠI ĐƠN** (hoặc hiện tại hoàn thành).\n- **Mệnh đề còn lại** dùng *will*, câu mệnh lệnh, hoặc *can/should/must*.\n\nCông thức: `When/Before/After/As soon as/If + S + V(hiện tại đơn), S + will + V`\n\n- ~~When the manager will arrive, we will start.~~\n- *When the manager **arrives**, we **will start** the meeting.*\n- *Please call me **as soon as** the shipment **arrives**.*\n- ***Once** you **have completed** the form, submit it to HR.* (hiện tại hoàn thành nhấn mạnh 'đã xong')\n\nMẹo: Hai vế của câu – vế nào có từ nối thời gian/điều kiện thì vế đó **không** có *will*.",
+      "examples": [
+        { "en": "We will process your order as soon as we receive payment.", "vi": "Chúng tôi sẽ xử lý đơn hàng ngay khi nhận được thanh toán." },
+        { "en": "Before you leave the office, please turn off all the lights.", "vi": "Trước khi rời văn phòng, vui lòng tắt hết đèn." },
+        { "en": "If the weather is bad, the outdoor event will be postponed.", "vi": "Nếu thời tiết xấu, sự kiện ngoài trời sẽ bị hoãn." },
+        { "en": "Mr. Green will remain in charge until a new director is appointed.", "vi": "Ông Green sẽ tiếp tục phụ trách cho đến khi một giám đốc mới được bổ nhiệm." }
+      ]
+    },
+    {
+      "heading": "5. Lỗi thường gặp",
+      "content": "- **Dùng will trong mệnh đề thời gian/điều kiện**: ~~after the meeting will end~~ → *after the meeting **ends***.\n- **Thêm -s hoặc to sau will**: ~~will sends, will to send~~ → *will **send***.\n- **Thiếu 'be' trong be going to**: ~~We going to expand.~~ → *We **are** going to expand.*\n- **Dùng V-ing sau going to**: ~~is going to opening~~ → *is going to **open***.\n- **Quên rằng 'in + khoảng thời gian' (in two weeks) = 'sau … nữa' (tương lai)**, không phải 'trong vòng'.",
+      "examples": [
+        { "en": "The store will reopen in two weeks.", "vi": "Cửa hàng sẽ mở cửa lại sau hai tuần nữa." },
+        { "en": "Once the contract is signed, construction will begin.", "vi": "Một khi hợp đồng được ký, việc xây dựng sẽ bắt đầu." }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Thấy when/before/after/as soon as/once/until/if/unless trong câu nói về tương lai → vế chứa từ đó dùng hiện tại đơn, vế còn lại dùng will. Đây là câu 'ăn điểm' rất hay gặp.",
+    "Thấy next week/month, tomorrow, soon, upcoming, in + khoảng thời gian → ưu tiên will + V.",
+    "Sau will, can, should, be going to, be about to, be scheduled to, be expected to → luôn là V nguyên mẫu.",
+    "Lịch trình tàu xe/sự kiện dù ở tương lai có thể dùng hiện tại đơn; đừng loại đáp án hiện tại đơn chỉ vì thấy 'tomorrow'.",
+    "'by the time + hiện tại đơn' → vế còn lại thường là will have + V3 (tương lai hoàn thành)."
+  ],
+  "exercises": [
+    {
+      "q": "The new shopping mall ------- next month.",
+      "options": ["opened", "has opened", "opening", "will open"],
+      "answer": 3,
+      "explain_vi": "'next month' là dấu hiệu tương lai → 'will open'. 'opened' và 'has opened' là quá khứ/hiện tại hoàn thành, mâu thuẫn với 'next month'."
+    },
+    {
+      "q": "We are going to ------- a farewell party for Mr. Jones on Friday.",
+      "options": ["holding", "hold", "held", "holds"],
+      "answer": 1,
+      "explain_vi": "Sau 'be going to' dùng động từ nguyên mẫu → 'hold'. 'holding' là bẫy vì thấy 'going' dạng -ing, nhưng 'to' ở đây là to-infinitive."
+    },
+    {
+      "q": "Please inform the front desk when your guests -------.",
+      "options": ["arrive", "will arrive", "arriving", "arrived"],
+      "answer": 0,
+      "explain_vi": "Sau 'when' (mệnh đề thời gian nói về tương lai) dùng hiện tại đơn → 'arrive'. 'will arrive' là bẫy vì khách đến trong tương lai, nhưng mệnh đề thời gian không dùng 'will'."
+    },
+    {
+      "q": "The CEO ------- a speech at the opening ceremony tomorrow.",
+      "options": ["delivered", "has delivered", "will deliver", "delivering"],
+      "answer": 2,
+      "explain_vi": "'tomorrow' → tương lai 'will deliver'. 'delivering' thiếu trợ động từ 'is' nên không làm động từ chính được."
+    },
+    {
+      "q": "The training session is scheduled to ------- at 1:30 p.m.",
+      "options": ["beginning", "begin", "began", "begins"],
+      "answer": 1,
+      "explain_vi": "Cấu trúc 'be scheduled to + V nguyên mẫu' → 'begin'. 'begins' là động từ chia thì, không đứng sau 'to'."
+    },
+    {
+      "q": "As soon as the director ------- the budget, we will start the project.",
+      "options": ["will approve", "approving", "approved", "approves"],
+      "answer": 3,
+      "explain_vi": "'As soon as' + hành động trong tương lai → hiện tại đơn 'approves' (chủ ngữ số ít). 'will approve' sai vì mệnh đề thời gian không dùng will; 'approved' là quá khứ, không hợp với vế 'we will start'."
+    },
+    {
+      "q": "According to the timetable, the last bus to the airport ------- at 11:45 p.m.",
+      "options": ["leaves", "left", "has left", "leaving"],
+      "answer": 0,
+      "explain_vi": "Lịch trình xe buýt cố định ('According to the timetable') → hiện tại đơn 'leaves'. 'left' là quá khứ – bẫy nếu không nhận ra đây là lịch trình đang áp dụng."
+    },
+    {
+      "q": "If the shipment ------- late, the customer will receive a full refund.",
+      "options": ["will arrive", "arrived", "arrives", "arriving"],
+      "answer": 2,
+      "explain_vi": "Câu điều kiện loại 1: 'If + hiện tại đơn, S + will + V' → 'arrives'. 'will arrive' sai vì mệnh đề 'if' không dùng will."
+    },
+    {
+      "q": "Ms. Ahmed ------- to Chicago on Tuesday to meet with potential investors; her flight is already booked.",
+      "options": ["flew", "has flown", "flies to", "is flying"],
+      "answer": 3,
+      "explain_vi": "Kế hoạch cá nhân đã sắp xếp (vé đã đặt) → hiện tại tiếp diễn mang nghĩa tương lai 'is flying'. 'flew' là quá khứ, mâu thuẫn với 'her flight is already booked'; 'flies to' lặp lại 'to Chicago' nên sai cấu trúc."
+    },
+    {
+      "q": "The road will remain closed ------- the repairs are completed.",
+      "options": ["until", "since", "during", "by"],
+      "answer": 0,
+      "explain_vi": "'until' (cho đến khi) là liên từ, theo sau là mệnh đề 'the repairs are completed' và hợp nghĩa 'đường vẫn đóng cho đến khi sửa xong'. 'since' (kể từ khi) đi với hiện tại hoàn thành, không hợp với 'will remain'; 'during' và 'by' là giới từ, không nối mệnh đề."
+    },
+    {
+      "q": "This time next week, our team ------- the new software at the head office.",
+      "options": ["installs", "will be installing", "installed", "has installed"],
+      "answer": 1,
+      "explain_vi": "'This time next week' = tại một thời điểm cụ thể trong tương lai, việc đang diễn ra → tương lai tiếp diễn 'will be installing'. 'installs' (hiện tại đơn) chỉ dùng cho lịch trình cố định, không nhấn mạnh việc đang diễn ra."
+    },
+    {
+      "q": "Once the new manager ------- her position, she will review all current projects.",
+      "options": ["will take up", "took up", "has taken up", "had taken up"],
+      "answer": 2,
+      "explain_vi": "Sau 'Once' (một khi) nói về tương lai dùng hiện tại đơn hoặc hiện tại hoàn thành (nhấn mạnh việc đã xong trước) → 'has taken up'. 'will take up' sai vì mệnh đề thời gian không dùng will; 'had taken up' là quá khứ hoàn thành."
+    },
+    {
+      "q": "Analysts expect that the merger ------- the company's market share considerably.",
+      "options": ["will increase", "increasing", "to increase", "increased"],
+      "answer": 0,
+      "explain_vi": "Mệnh đề sau 'expect that' cần động từ chia thì, nói về dự đoán tương lai → 'will increase'. 'to increase' không chia thì nên mệnh đề 'that…' thiếu động từ chính (nếu dùng 'to increase' phải là 'expect the merger to increase')."
+    },
+    {
+      "q": "Employees must return their identification badges before they ------- the company.",
+      "options": ["will leave", "left", "leaving", "leave"],
+      "answer": 3,
+      "explain_vi": "'before' + mệnh đề nói về tương lai/quy định chung → hiện tại đơn 'leave'. 'will leave' là bẫy kinh điển: mệnh đề thời gian không dùng will."
+    },
+    {
+      "q": "By the time the conference begins, the organizers ------- all the name tags.",
+      "options": ["prepared", "will have prepared", "had prepared", "are preparing"],
+      "answer": 1,
+      "explain_vi": "'By the time + hiện tại đơn (begins)' nói về tương lai → vế chính dùng tương lai hoàn thành 'will have prepared' (sẽ đã chuẩn bị xong trước đó). 'had prepared' dùng với 'by the time + quá khứ đơn', không khớp với 'begins'."
+    }
+  ]
+}

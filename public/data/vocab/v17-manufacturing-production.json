@@ -1,0 +1,296 @@
+{
+  "id": "v17",
+  "title": "Manufacturing & Production",
+  "title_vi": "Sản xuất",
+  "level": 2,
+  "words": [
+    {
+      "word": "assembly line",
+      "ipa": "/əˈsembli laɪn/",
+      "pos": "n",
+      "meaning_vi": "dây chuyền lắp ráp",
+      "example": "The new assembly line can produce 500 units per hour.",
+      "example_vi": "Dây chuyền lắp ráp mới có thể sản xuất 500 sản phẩm mỗi giờ.",
+      "family": "assemble (v), assembly (n)"
+    },
+    {
+      "word": "facility",
+      "ipa": "/fəˈsɪləti/",
+      "pos": "n",
+      "meaning_vi": "cơ sở, nhà máy; tiện nghi",
+      "example": "The company is opening a new production facility in Da Nang.",
+      "example_vi": "Công ty sắp khai trương một cơ sở sản xuất mới ở Đà Nẵng.",
+      "family": "facilitate (v), facilitator (n)",
+      "collocations": ["production facility", "manufacturing facility"],
+      "note_vi": "Đừng nhầm facility (cơ sở) với facilitate (tạo điều kiện)."
+    },
+    {
+      "word": "plant",
+      "ipa": "/plænt/",
+      "pos": "n",
+      "meaning_vi": "nhà máy, xưởng",
+      "example": "The plant operates around the clock in three shifts.",
+      "example_vi": "Nhà máy hoạt động suốt ngày đêm theo ba ca.",
+      "collocations": ["manufacturing plant", "plant manager"],
+      "note_vi": "Trong TOEIC, 'plant' thường là nhà máy, không phải cây."
+    },
+    {
+      "word": "output",
+      "ipa": "/ˈaʊtpʊt/",
+      "pos": "n",
+      "meaning_vi": "sản lượng, đầu ra",
+      "example": "Factory output rose by 12% after the upgrade.",
+      "example_vi": "Sản lượng nhà máy tăng 12% sau khi nâng cấp.",
+      "collocations": ["increase output", "annual output"]
+    },
+    {
+      "word": "capacity",
+      "ipa": "/kəˈpæsəti/",
+      "pos": "n",
+      "meaning_vi": "công suất; sức chứa; vai trò",
+      "example": "The plant is currently running at full capacity.",
+      "example_vi": "Nhà máy hiện đang chạy hết công suất.",
+      "collocations": ["at full capacity", "production capacity", "in one's capacity as"],
+      "note_vi": "'in her capacity as manager' = với tư cách là quản lý."
+    },
+    {
+      "word": "defective",
+      "ipa": "/dɪˈfektɪv/",
+      "pos": "adj",
+      "meaning_vi": "bị lỗi, có khuyết tật",
+      "example": "All defective products will be replaced free of charge.",
+      "example_vi": "Mọi sản phẩm bị lỗi sẽ được thay thế miễn phí.",
+      "family": "defect (n)",
+      "collocations": ["defective item", "manufacturing defect"]
+    },
+    {
+      "word": "inspection",
+      "ipa": "/ɪnˈspekʃən/",
+      "pos": "n",
+      "meaning_vi": "sự kiểm tra, thanh tra",
+      "example": "Every unit undergoes a thorough inspection before shipping.",
+      "example_vi": "Mỗi sản phẩm đều trải qua kiểm tra kỹ lưỡng trước khi giao.",
+      "family": "inspect (v), inspector (n)",
+      "collocations": ["safety inspection", "undergo an inspection"]
+    },
+    {
+      "word": "raw material",
+      "ipa": "/ˌrɔː məˈtɪriəl/",
+      "pos": "n",
+      "meaning_vi": "nguyên liệu thô",
+      "example": "Rising raw material costs have forced us to raise prices.",
+      "example_vi": "Chi phí nguyên liệu thô tăng đã buộc chúng tôi phải tăng giá."
+    },
+    {
+      "word": "component",
+      "ipa": "/kəmˈpoʊnənt/",
+      "pos": "n",
+      "meaning_vi": "linh kiện, thành phần",
+      "example": "Most of the components are sourced from local suppliers.",
+      "example_vi": "Hầu hết linh kiện được lấy từ các nhà cung cấp địa phương.",
+      "collocations": ["key component", "electronic components"]
+    },
+    {
+      "word": "prototype",
+      "ipa": "/ˈproʊtətaɪp/",
+      "pos": "n",
+      "meaning_vi": "nguyên mẫu, mẫu thử",
+      "example": "Engineers will test the prototype before mass production begins.",
+      "example_vi": "Các kỹ sư sẽ thử nghiệm nguyên mẫu trước khi bắt đầu sản xuất hàng loạt.",
+      "collocations": ["develop a prototype", "working prototype"]
+    },
+    {
+      "word": "specification",
+      "ipa": "/ˌspesɪfɪˈkeɪʃən/",
+      "pos": "n",
+      "meaning_vi": "thông số kỹ thuật, yêu cầu chi tiết",
+      "example": "The parts must be made according to the client's specifications.",
+      "example_vi": "Các bộ phận phải được làm theo đúng thông số kỹ thuật của khách hàng.",
+      "family": "specify (v), specific (adj), specifically (adv)",
+      "collocations": ["meet specifications", "technical specifications"]
+    },
+    {
+      "word": "streamline",
+      "ipa": "/ˈstriːmlaɪn/",
+      "pos": "v",
+      "meaning_vi": "tinh gọn, hợp lý hóa (quy trình)",
+      "example": "The new software will streamline the production process.",
+      "example_vi": "Phần mềm mới sẽ tinh gọn quy trình sản xuất.",
+      "family": "streamlined (adj)",
+      "collocations": ["streamline operations", "streamline the process"]
+    },
+    {
+      "word": "automate",
+      "ipa": "/ˈɔːtəmeɪt/",
+      "pos": "v",
+      "meaning_vi": "tự động hóa",
+      "example": "We plan to automate the packaging stage next year.",
+      "example_vi": "Chúng tôi dự định tự động hóa khâu đóng gói vào năm tới.",
+      "family": "automation (n), automated (adj), automatic (adj), automatically (adv)",
+      "collocations": ["fully automated"]
+    },
+    {
+      "word": "machinery",
+      "ipa": "/məˈʃiːnəri/",
+      "pos": "n",
+      "meaning_vi": "máy móc (nói chung)",
+      "example": "Only trained staff may operate heavy machinery.",
+      "example_vi": "Chỉ nhân viên đã qua đào tạo mới được vận hành máy móc hạng nặng.",
+      "family": "machine (n)",
+      "collocations": ["heavy machinery", "operate machinery"],
+      "note_vi": "Danh từ không đếm được: không dùng 'machineries' hay 'a machinery'."
+    },
+    {
+      "word": "malfunction",
+      "ipa": "/mælˈfʌŋkʃən/",
+      "pos": "n",
+      "meaning_vi": "sự trục trặc; (v) hoạt động sai",
+      "example": "A malfunction in the cooling system halted production for an hour.",
+      "example_vi": "Sự cố ở hệ thống làm mát đã làm ngưng sản xuất một giờ.",
+      "family": "malfunction (v)",
+      "collocations": ["equipment malfunction"]
+    },
+    {
+      "word": "productivity",
+      "ipa": "/ˌproʊdʌkˈtɪvəti/",
+      "pos": "n",
+      "meaning_vi": "năng suất",
+      "example": "The new layout has significantly improved worker productivity.",
+      "example_vi": "Cách bố trí mới đã cải thiện đáng kể năng suất công nhân.",
+      "family": "produce (v), product (n), production (n), productive (adj), productively (adv)",
+      "collocations": ["boost productivity", "increase productivity"],
+      "note_vi": "Part 5 hay hỏi: production (sự sản xuất) vs productivity (năng suất) vs productive (adj)."
+    },
+    {
+      "word": "yield",
+      "ipa": "/jiːld/",
+      "pos": "v",
+      "meaning_vi": "mang lại, sinh ra; (n) sản lượng, lợi suất",
+      "example": "The new method yielded better results than expected.",
+      "example_vi": "Phương pháp mới đã mang lại kết quả tốt hơn mong đợi.",
+      "collocations": ["yield results", "high yield"]
+    },
+    {
+      "word": "batch",
+      "ipa": "/bætʃ/",
+      "pos": "n",
+      "meaning_vi": "mẻ, lô (hàng)",
+      "example": "The first batch of samples will be ready on Monday.",
+      "example_vi": "Lô mẫu đầu tiên sẽ sẵn sàng vào thứ Hai.",
+      "collocations": ["a batch of", "batch number"]
+    },
+    {
+      "word": "manufacture",
+      "ipa": "/ˌmænjəˈfæktʃər/",
+      "pos": "v",
+      "meaning_vi": "sản xuất, chế tạo",
+      "example": "The company manufactures kitchen appliances for export.",
+      "example_vi": "Công ty sản xuất đồ gia dụng nhà bếp để xuất khẩu.",
+      "family": "manufacturer (n), manufacturing (n)",
+      "note_vi": "manufacturer = nhà sản xuất (người/công ty); manufacturing = ngành sản xuất."
+    },
+    {
+      "word": "fabricate",
+      "ipa": "/ˈfæbrɪkeɪt/",
+      "pos": "v",
+      "meaning_vi": "chế tạo, gia công (kim loại...); bịa đặt",
+      "example": "The steel frames are fabricated at our plant in Hai Phong.",
+      "example_vi": "Khung thép được gia công tại nhà máy của chúng tôi ở Hải Phòng.",
+      "family": "fabrication (n)"
+    },
+    {
+      "word": "durable",
+      "ipa": "/ˈdʊrəbəl/",
+      "pos": "adj",
+      "meaning_vi": "bền",
+      "example": "Our backpacks are made from durable, waterproof material.",
+      "example_vi": "Ba lô của chúng tôi được làm từ chất liệu bền, chống nước.",
+      "family": "durability (n)",
+      "collocations": ["durable goods"]
+    },
+    {
+      "word": "assemble",
+      "ipa": "/əˈsembəl/",
+      "pos": "v",
+      "meaning_vi": "lắp ráp; tập hợp",
+      "example": "The furniture is easy to assemble without special tools.",
+      "example_vi": "Đồ nội thất dễ lắp ráp mà không cần dụng cụ đặc biệt.",
+      "family": "assembly (n)",
+      "note_vi": "Cũng có nghĩa 'tập trung' — 'Staff assembled in the lobby.'"
+    },
+    {
+      "word": "operator",
+      "ipa": "/ˈɑːpəreɪtər/",
+      "pos": "n",
+      "meaning_vi": "người vận hành (máy)",
+      "example": "Machine operators must wear safety goggles at all times.",
+      "example_vi": "Người vận hành máy phải luôn đeo kính bảo hộ.",
+      "family": "operate (v), operation (n), operational (adj)"
+    },
+    {
+      "word": "throughput",
+      "ipa": "/ˈθruːpʊt/",
+      "pos": "n",
+      "meaning_vi": "năng suất xử lý, lưu lượng đầu ra",
+      "example": "The upgrade doubled the throughput of the packaging line.",
+      "example_vi": "Việc nâng cấp đã tăng gấp đôi năng suất của dây chuyền đóng gói."
+    },
+    {
+      "word": "calibrate",
+      "ipa": "/ˈkælɪbreɪt/",
+      "pos": "v",
+      "meaning_vi": "hiệu chỉnh, cân chỉnh",
+      "example": "Technicians calibrate the scales every morning.",
+      "example_vi": "Kỹ thuật viên hiệu chỉnh cân mỗi sáng.",
+      "family": "calibration (n)"
+    },
+    {
+      "word": "hazardous",
+      "ipa": "/ˈhæzərdəs/",
+      "pos": "adj",
+      "meaning_vi": "nguy hiểm, độc hại",
+      "example": "Hazardous materials must be stored in a separate area.",
+      "example_vi": "Vật liệu nguy hiểm phải được cất ở khu vực riêng.",
+      "family": "hazard (n)",
+      "collocations": ["hazardous waste", "hazardous materials"]
+    },
+    {
+      "word": "protective",
+      "ipa": "/prəˈtektɪv/",
+      "pos": "adj",
+      "meaning_vi": "bảo hộ, bảo vệ",
+      "example": "Visitors to the factory floor must wear protective gear.",
+      "example_vi": "Khách tham quan xưởng phải mặc đồ bảo hộ.",
+      "family": "protect (v), protection (n)",
+      "collocations": ["protective gear", "protective clothing"]
+    },
+    {
+      "word": "downtime",
+      "ipa": "/ˈdaʊntaɪm/",
+      "pos": "n",
+      "meaning_vi": "thời gian ngừng hoạt động",
+      "example": "Regular maintenance helps minimize equipment downtime.",
+      "example_vi": "Bảo trì thường xuyên giúp giảm thiểu thời gian ngừng máy.",
+      "collocations": ["minimize downtime"]
+    },
+    {
+      "word": "conveyor belt",
+      "ipa": "/kənˈveɪər belt/",
+      "pos": "n",
+      "meaning_vi": "băng chuyền",
+      "example": "Boxes are moving along a conveyor belt.",
+      "example_vi": "Những chiếc hộp đang di chuyển trên băng chuyền.",
+      "note_vi": "Hay xuất hiện trong Part 1 (mô tả tranh nhà máy, sân bay)."
+    },
+    {
+      "word": "precision",
+      "ipa": "/prɪˈsɪʒən/",
+      "pos": "n",
+      "meaning_vi": "sự chính xác",
+      "example": "These parts are cut with great precision by laser machines.",
+      "example_vi": "Những bộ phận này được cắt với độ chính xác cao bằng máy laser.",
+      "family": "precise (adj), precisely (adv)",
+      "collocations": ["with precision", "precision instruments"]
+    }
+  ]
+}

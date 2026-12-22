@@ -1,0 +1,326 @@
+{
+  "id": "v14",
+  "title": "Sales & Contracts",
+  "title_vi": "Bán hàng & hợp đồng",
+  "level": 2,
+  "words": [
+    {
+      "word": "contract",
+      "ipa": "/ˈkɑːntrækt/",
+      "pos": "n",
+      "meaning_vi": "hợp đồng",
+      "example": "Both parties signed the contract on Monday.",
+      "example_vi": "Cả hai bên đã ký hợp đồng vào thứ Hai.",
+      "family": "contract (v) /kənˈtrækt/, contractor (n), contractual (adj)",
+      "collocations": ["sign a contract", "renew a contract", "under contract"],
+      "note_vi": "contractor = nhà thầu. 'award a contract to' = trao hợp đồng cho."
+    },
+    {
+      "word": "negotiate",
+      "ipa": "/nɪˈɡoʊʃieɪt/",
+      "pos": "v",
+      "meaning_vi": "đàm phán, thương lượng",
+      "example": "We negotiated a lower price with the supplier.",
+      "example_vi": "Chúng tôi đã thương lượng được giá thấp hơn với nhà cung cấp.",
+      "family": "negotiation (n), negotiator (n), negotiable (adj)",
+      "collocations": ["negotiate a deal", "under negotiation", "salary is negotiable"],
+      "note_vi": "negotiate WITH sb. 'negotiable' = có thể thương lượng (hay gặp trong tin tuyển dụng)."
+    },
+    {
+      "word": "terms",
+      "ipa": "/tɜːrmz/",
+      "pos": "n",
+      "meaning_vi": "điều khoản",
+      "example": "Please read the terms and conditions carefully.",
+      "example_vi": "Vui lòng đọc kỹ các điều khoản và điều kiện.",
+      "collocations": ["terms and conditions", "payment terms", "in terms of"],
+      "note_vi": "Nghĩa điều khoản luôn số nhiều. 'in terms of' = xét về mặt."
+    },
+    {
+      "word": "clause",
+      "ipa": "/klɔːz/",
+      "pos": "n",
+      "meaning_vi": "điều khoản (cụ thể trong hợp đồng)",
+      "example": "The contract includes a clause about late delivery.",
+      "example_vi": "Hợp đồng có một điều khoản về giao hàng trễ.",
+      "collocations": ["cancellation clause", "add a clause"]
+    },
+    {
+      "word": "renew",
+      "ipa": "/rɪˈnuː/",
+      "pos": "v",
+      "meaning_vi": "gia hạn, làm mới",
+      "example": "We decided to renew our contract for another year.",
+      "example_vi": "Chúng tôi quyết định gia hạn hợp đồng thêm một năm.",
+      "family": "renewal (n), renewable (adj)",
+      "collocations": ["renew a subscription", "contract renewal"],
+      "note_vi": "Danh từ renewal (-al). renewable energy = năng lượng tái tạo."
+    },
+    {
+      "word": "signature",
+      "ipa": "/ˈsɪɡnətʃər/",
+      "pos": "n",
+      "meaning_vi": "chữ ký",
+      "example": "The form requires your signature at the bottom.",
+      "example_vi": "Mẫu đơn yêu cầu chữ ký của bạn ở cuối trang.",
+      "family": "sign (v)",
+      "collocations": ["require a signature", "signature line"],
+      "note_vi": "sign (v) → signature (n), không có 'signation'."
+    },
+    {
+      "word": "obligation",
+      "ipa": "/ˌɑːblɪˈɡeɪʃn/",
+      "pos": "n",
+      "meaning_vi": "nghĩa vụ",
+      "example": "There is no obligation to buy after the free trial.",
+      "example_vi": "Không có nghĩa vụ phải mua sau thời gian dùng thử miễn phí.",
+      "family": "oblige (v), obligated (adj), obligatory (adj)",
+      "collocations": ["no obligation", "contractual obligation"],
+      "note_vi": "'be obligated to do' = có nghĩa vụ làm. 'free, no obligation' hay gặp trong quảng cáo."
+    },
+    {
+      "word": "binding",
+      "ipa": "/ˈbaɪndɪŋ/",
+      "pos": "adj",
+      "meaning_vi": "có tính ràng buộc",
+      "example": "Once signed, the agreement is legally binding.",
+      "example_vi": "Một khi đã ký, thỏa thuận có tính ràng buộc pháp lý.",
+      "family": "bind (v)",
+      "collocations": ["legally binding", "binding agreement"]
+    },
+    {
+      "word": "revise",
+      "ipa": "/rɪˈvaɪz/",
+      "pos": "v",
+      "meaning_vi": "sửa đổi, điều chỉnh",
+      "example": "The sales team revised its forecast for next year.",
+      "example_vi": "Nhóm bán hàng đã điều chỉnh dự báo cho năm tới.",
+      "family": "revision (n), revised (adj)",
+      "collocations": ["revised version", "make revisions"],
+      "note_vi": "'the revised schedule/budget' rất hay gặp. Phân biệt revise (sửa) và review (xem lại)."
+    },
+    {
+      "word": "quote",
+      "ipa": "/kwoʊt/",
+      "pos": "n",
+      "meaning_vi": "bảng báo giá",
+      "example": "Could you send us a quote for 500 units?",
+      "example_vi": "Bạn có thể gửi chúng tôi báo giá cho 500 sản phẩm không?",
+      "family": "quote (v), quotation (n)",
+      "collocations": ["price quote", "request a quote"],
+      "note_vi": "quote (v) = báo giá / trích dẫn. quotation = bảng báo giá (trang trọng) hoặc câu trích dẫn."
+    },
+    {
+      "word": "client",
+      "ipa": "/ˈklaɪənt/",
+      "pos": "n",
+      "meaning_vi": "khách hàng (dịch vụ chuyên nghiệp)",
+      "example": "Ms. Allen is meeting a client this afternoon.",
+      "example_vi": "Cô Allen sẽ gặp khách hàng chiều nay.",
+      "family": "clientele (n)",
+      "collocations": ["potential client", "client base"],
+      "note_vi": "client dùng cho dịch vụ (luật, tư vấn, ngân hàng); customer cho mua hàng. clientele = tập khách hàng."
+    },
+    {
+      "word": "supplier",
+      "ipa": "/səˈplaɪər/",
+      "pos": "n",
+      "meaning_vi": "nhà cung cấp",
+      "example": "We are looking for a new supplier of packaging materials.",
+      "example_vi": "Chúng tôi đang tìm nhà cung cấp vật liệu đóng gói mới.",
+      "family": "supply (v, n)",
+      "collocations": ["main supplier", "supply sb with sth"],
+      "note_vi": "supply sb WITH sth / supply sth TO sb (giống provide)."
+    },
+    {
+      "word": "bid",
+      "ipa": "/bɪd/",
+      "pos": "n",
+      "meaning_vi": "sự đấu thầu, giá thầu",
+      "example": "Three companies submitted bids for the construction project.",
+      "example_vi": "Ba công ty đã nộp hồ sơ thầu cho dự án xây dựng.",
+      "family": "bid (v), bidder (n)",
+      "collocations": ["submit a bid", "winning bid", "bid for"]
+    },
+    {
+      "word": "deal",
+      "ipa": "/diːl/",
+      "pos": "n",
+      "meaning_vi": "thỏa thuận, giao dịch",
+      "example": "The two companies finally closed the deal.",
+      "example_vi": "Hai công ty cuối cùng đã chốt thỏa thuận.",
+      "family": "deal (v), dealer (n), dealership (n)",
+      "collocations": ["close a deal", "deal with", "a great deal of"],
+      "note_vi": "'deal with' = giải quyết/xử lý. 'a great deal of + N không đếm được' = rất nhiều."
+    },
+    {
+      "word": "commission",
+      "ipa": "/kəˈmɪʃn/",
+      "pos": "n",
+      "meaning_vi": "tiền hoa hồng",
+      "example": "Sales staff earn a 5 percent commission on each sale.",
+      "example_vi": "Nhân viên bán hàng nhận 5 phần trăm hoa hồng mỗi đơn hàng.",
+      "family": "commission (v)",
+      "collocations": ["on commission", "earn a commission"],
+      "note_vi": "commission (v) = đặt làm (commission an artist to paint...)."
+    },
+    {
+      "word": "sales representative",
+      "ipa": "/ˈseɪlz ˌreprɪˈzentətɪv/",
+      "pos": "n",
+      "meaning_vi": "đại diện bán hàng",
+      "example": "A sales representative will contact you within 24 hours.",
+      "example_vi": "Một đại diện bán hàng sẽ liên hệ với bạn trong vòng 24 giờ.",
+      "family": "represent (v), representation (n)",
+      "collocations": ["customer service representative", "sales rep"],
+      "note_vi": "representative là danh từ (người đại diện) dù có đuôi -ive. Viết tắt: rep."
+    },
+    {
+      "word": "prospective",
+      "ipa": "/prəˈspektɪv/",
+      "pos": "adj",
+      "meaning_vi": "tiềm năng, triển vọng",
+      "example": "We are meeting with prospective clients next week.",
+      "example_vi": "Chúng tôi sẽ gặp các khách hàng tiềm năng vào tuần tới.",
+      "family": "prospect (n)",
+      "collocations": ["prospective buyer", "prospective employee"],
+      "note_vi": "Đồng nghĩa: potential. Đừng nhầm với perspective (góc nhìn)."
+    },
+    {
+      "word": "terminate",
+      "ipa": "/ˈtɜːrmɪneɪt/",
+      "pos": "v",
+      "meaning_vi": "chấm dứt",
+      "example": "Either party may terminate the agreement with 30 days' notice.",
+      "example_vi": "Mỗi bên có thể chấm dứt thỏa thuận với thông báo trước 30 ngày.",
+      "family": "termination (n)",
+      "collocations": ["terminate a contract", "early termination"]
+    },
+    {
+      "word": "comply",
+      "ipa": "/kəmˈplaɪ/",
+      "pos": "v",
+      "meaning_vi": "tuân thủ",
+      "example": "All products must comply with safety regulations.",
+      "example_vi": "Tất cả sản phẩm phải tuân thủ quy định an toàn.",
+      "family": "compliance (n), compliant (adj)",
+      "collocations": ["comply with", "in compliance with"],
+      "note_vi": "comply WITH (bắt buộc có WITH). Đồng nghĩa: adhere to, abide by, follow."
+    },
+    {
+      "word": "specify",
+      "ipa": "/ˈspesɪfaɪ/",
+      "pos": "v",
+      "meaning_vi": "nêu rõ, ghi cụ thể",
+      "example": "Please specify the size and color when ordering.",
+      "example_vi": "Vui lòng ghi rõ kích cỡ và màu sắc khi đặt hàng.",
+      "family": "specific (adj), specifically (adv), specification (n)",
+      "collocations": ["unless otherwise specified", "technical specifications"],
+      "note_vi": "'specifications' (specs) = thông số kỹ thuật."
+    },
+    {
+      "word": "consent",
+      "ipa": "/kənˈsent/",
+      "pos": "n",
+      "meaning_vi": "sự đồng ý, chấp thuận",
+      "example": "No changes can be made without the client's written consent.",
+      "example_vi": "Không được thay đổi gì nếu không có sự đồng ý bằng văn bản của khách hàng.",
+      "family": "consent (v)",
+      "collocations": ["written consent", "consent to"],
+      "note_vi": "consent TO sth. Đừng nhầm với consensus (đồng thuận tập thể)."
+    },
+    {
+      "word": "breach",
+      "ipa": "/briːtʃ/",
+      "pos": "n",
+      "meaning_vi": "sự vi phạm",
+      "example": "Late delivery would be a breach of contract.",
+      "example_vi": "Giao hàng trễ sẽ là hành vi vi phạm hợp đồng.",
+      "family": "breach (v)",
+      "collocations": ["breach of contract", "security breach"]
+    },
+    {
+      "word": "amendment",
+      "ipa": "/əˈmendmənt/",
+      "pos": "n",
+      "meaning_vi": "sự sửa đổi, bản bổ sung",
+      "example": "Both sides agreed to an amendment to the contract.",
+      "example_vi": "Hai bên đã đồng ý sửa đổi hợp đồng.",
+      "family": "amend (v)",
+      "collocations": ["amendment to", "make an amendment"]
+    },
+    {
+      "word": "valid",
+      "ipa": "/ˈvælɪd/",
+      "pos": "adj",
+      "meaning_vi": "có hiệu lực, hợp lệ",
+      "example": "This offer is valid until the end of the month.",
+      "example_vi": "Ưu đãi này có hiệu lực đến cuối tháng.",
+      "family": "validity (n), validate (v), invalid (adj)",
+      "collocations": ["valid for", "valid ID"],
+      "note_vi": "Paraphrase Part 7: 'The coupon expires on...' ↔ 'valid until...'."
+    },
+    {
+      "word": "follow up",
+      "ipa": "/ˌfɑːloʊ ˈʌp/",
+      "pos": "phrv",
+      "meaning_vi": "theo dõi tiếp, liên hệ lại",
+      "example": "I'll follow up with the client after the meeting.",
+      "example_vi": "Tôi sẽ liên hệ lại với khách hàng sau cuộc họp.",
+      "family": "follow-up (n, adj)",
+      "collocations": ["follow up on", "follow-up call"],
+      "note_vi": "Động từ tách rời 'follow up'; danh từ/tính từ có gạch nối 'follow-up'."
+    },
+    {
+      "word": "on behalf of",
+      "ipa": "/ɑːn bɪˈhæf əv/",
+      "pos": "phr",
+      "meaning_vi": "thay mặt cho",
+      "example": "On behalf of the company, I would like to thank you.",
+      "example_vi": "Thay mặt công ty, tôi xin cảm ơn quý vị.",
+      "collocations": ["on behalf of the team", "on sb's behalf"]
+    },
+    {
+      "word": "satisfaction",
+      "ipa": "/ˌsætɪsˈfækʃn/",
+      "pos": "n",
+      "meaning_vi": "sự hài lòng",
+      "example": "Customer satisfaction is our top priority.",
+      "example_vi": "Sự hài lòng của khách hàng là ưu tiên hàng đầu của chúng tôi.",
+      "family": "satisfy (v), satisfied (adj), satisfactory (adj), satisfying (adj)",
+      "collocations": ["customer satisfaction", "satisfaction guaranteed"],
+      "note_vi": "satisfied WITH (người cảm thấy hài lòng) vs satisfactory (đạt yêu cầu — dùng cho vật/kết quả)."
+    },
+    {
+      "word": "guarantee",
+      "ipa": "/ˌɡærənˈtiː/",
+      "pos": "v",
+      "meaning_vi": "đảm bảo, cam kết",
+      "example": "We guarantee delivery within three business days.",
+      "example_vi": "Chúng tôi cam kết giao hàng trong vòng ba ngày làm việc.",
+      "family": "guarantee (n), guaranteed (adj)",
+      "collocations": ["money-back guarantee", "guaranteed delivery"]
+    },
+    {
+      "word": "in bulk",
+      "ipa": "/ɪn ˈbʌlk/",
+      "pos": "phr",
+      "meaning_vi": "số lượng lớn",
+      "example": "Customers who buy in bulk receive a special discount.",
+      "example_vi": "Khách mua số lượng lớn được giảm giá đặc biệt.",
+      "family": "bulk (n, adj), bulky (adj)",
+      "collocations": ["bulk order", "buy in bulk"],
+      "note_vi": "bulky = cồng kềnh (bulky items)."
+    },
+    {
+      "word": "dispute",
+      "ipa": "/dɪˈspjuːt/",
+      "pos": "n",
+      "meaning_vi": "tranh chấp",
+      "example": "The two firms settled their dispute out of court.",
+      "example_vi": "Hai công ty đã giải quyết tranh chấp ngoài tòa án.",
+      "family": "dispute (v)",
+      "collocations": ["settle a dispute", "contract dispute"]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "g19",
+  "title": "Conditionals",
+  "title_vi": "Câu điều kiện (0,1,2,3, unless, provided that, đảo ngữ Should/Had)",
+  "level": 2,
+  "summary_vi": "Câu điều kiện gồm mệnh đề 'if' (điều kiện) và mệnh đề chính (kết quả). Có 4 loại chính (0, 1, 2, 3), các từ thay thế if (unless, provided that, as long as, in case) và dạng đảo ngữ Should/Were/Had rất hay ra ở mức 800+.",
+  "sections": [
+    {
+      "heading": "1. Bốn loại câu điều kiện",
+      "content": "| Loại | Dùng khi | Mệnh đề If | Mệnh đề chính |\n| --- | --- | --- | --- |\n| 0 | sự thật, quy luật | hiện tại đơn | hiện tại đơn |\n| 1 | có thể xảy ra ở hiện tại/tương lai | hiện tại đơn | will / can / may / must + V, hoặc mệnh lệnh |\n| 2 | trái với hiện tại, giả định | quá khứ đơn (be → **were**) | would / could / might + V |\n| 3 | trái với quá khứ | quá khứ hoàn thành (had + V3) | would / could / might + have + V3 |\n\nLưu ý quan trọng nhất: mệnh đề **If loại 1 KHÔNG dùng will**: *If it will rain* → SAI.",
+      "examples": [
+        { "en": "If you press this button, the machine stops.", "vi": "Nếu bạn nhấn nút này, máy sẽ dừng. (loại 0)" },
+        { "en": "If the client approves the design, we will start production next week.", "vi": "Nếu khách hàng duyệt thiết kế, chúng tôi sẽ bắt đầu sản xuất tuần sau. (loại 1)" },
+        { "en": "If we had more staff, we could open on weekends.", "vi": "Nếu có thêm nhân viên, chúng tôi đã có thể mở cửa cuối tuần. (loại 2 – thực tế không đủ nhân viên)" },
+        { "en": "If the order had been placed earlier, it would have arrived on time.", "vi": "Nếu đơn hàng được đặt sớm hơn thì nó đã đến đúng hạn. (loại 3 – thực tế đặt muộn)" }
+      ]
+    },
+    {
+      "heading": "2. Câu điều kiện hỗn hợp",
+      "content": "**Hỗn hợp (mixed conditional)**: điều kiện trong quá khứ → kết quả ở hiện tại.\n- `If + had + V3, S + would + V (now)`\n- `If she had accepted the offer, she would be living in Paris now.` (Nếu hồi đó cô ấy nhận lời, giờ cô ấy đã đang sống ở Paris.)\n\nDấu hiệu: mệnh đề chính có từ chỉ hiện tại như *now, today, currently*.",
+      "examples": [
+        { "en": "If we had invested in that technology, we would be the market leader today.", "vi": "Nếu chúng tôi đã đầu tư vào công nghệ đó, hôm nay chúng tôi đã dẫn đầu thị trường." },
+        { "en": "If Mr. Park had not missed the flight, he would be at the meeting now.", "vi": "Nếu ông Park không lỡ chuyến bay, giờ ông ấy đã có mặt tại cuộc họp." }
+      ]
+    },
+    {
+      "heading": "3. Từ thay thế 'if'",
+      "content": "- `unless` = if... not (trừ khi): `Unless you register, you cannot attend.` (sau unless dùng động từ khẳng định)\n- `provided (that) / providing (that) / as long as / on condition that` = miễn là, với điều kiện là\n- `in case` = phòng khi (+ mệnh đề); `in case of` + N\n- `in the event that` + mệnh đề / `in the event of` + N = trong trường hợp\n- `otherwise` = nếu không thì (trạng từ, đứng đầu vế sau): `Submit it today; otherwise, it will be late.`\n- `without + N` / `but for + N` = nếu không có (dùng với loại 2, 3)\n- `suppose / supposing (that)`, `assuming (that)` = giả sử",
+      "examples": [
+        { "en": "You can return the item provided that you keep the receipt.", "vi": "Bạn có thể trả hàng miễn là bạn giữ hóa đơn." },
+        { "en": "In the event of a fire, use the stairs instead of the elevator.", "vi": "Trong trường hợp có hỏa hoạn, hãy dùng cầu thang bộ thay vì thang máy." },
+        { "en": "Without your support, the project would have failed.", "vi": "Nếu không có sự hỗ trợ của anh, dự án đã thất bại." }
+      ]
+    },
+    {
+      "heading": "4. Đảo ngữ câu điều kiện (Should / Were / Had)",
+      "content": "Bỏ **if**, đưa trợ động từ lên đầu câu. Đây là dạng 'ăn điểm' ở mức 800+:\n- **Loại 1**: `If you have any questions,...` → `**Should** you have any questions, please contact us.` (Should + S + V nguyên mẫu)\n- **Loại 2**: `If I were the manager,...` → `**Were** I the manager,...`; `If he were to resign,...` → `**Were** he to resign,...`\n- **Loại 3**: `If we had known,...` → `**Had** we known, we would have acted sooner.`\n- Phủ định: `Had it not been for your help,...` (không viết *Hadn't it been*)\n\nNhận diện: câu bắt đầu bằng chỗ trống + chủ ngữ + động từ nguyên mẫu/V3, mệnh đề sau có please/would → đảo ngữ.",
+      "examples": [
+        { "en": "Should you need further assistance, please call our customer service line.", "vi": "Nếu quý khách cần hỗ trợ thêm, vui lòng gọi đường dây chăm sóc khách hàng." },
+        { "en": "Had the weather been better, more people would have attended the festival.", "vi": "Nếu thời tiết tốt hơn, đã có nhiều người tham dự lễ hội hơn." },
+        { "en": "Were the company to relocate, many employees would have to move.", "vi": "Nếu công ty chuyển trụ sở, nhiều nhân viên sẽ phải chuyển nhà." }
+      ]
+    },
+    {
+      "heading": "5. Lỗi thường gặp",
+      "content": "- *If it will be sunny tomorrow,...* → SAI. Dùng `If it is sunny tomorrow`.\n- *Unless you don't pay...* → SAI (phủ định kép). Dùng `Unless you pay` hoặc `If you don't pay`.\n- Lệch thì: *If I knew, I would have told you.* → phải là loại 3 `If I had known, I would have told you.` (hoặc hỗn hợp có lý do rõ ràng).\n- *Should you will need...* → sau Should dùng V nguyên mẫu: `Should you need`.",
+      "examples": [
+        { "en": "If the package arrives today, I will let you know.", "vi": "Nếu gói hàng đến hôm nay, tôi sẽ báo cho bạn." },
+        { "en": "Unless the weather improves, the outdoor event will be canceled.", "vi": "Trừ khi thời tiết khá hơn, sự kiện ngoài trời sẽ bị hủy." }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Xác định loại câu điều kiện bằng động từ ở vế CÒN LẠI: will → loại 1; would + V → loại 2; would have + V3 → loại 3. Rồi chọn thì tương ứng cho chỗ trống.",
+    "Câu bắt đầu bằng '------- you have any questions/concerns, please...' → đáp án gần như luôn là 'Should'.",
+    "Câu bắt đầu bằng '------- + S + V3..., S + would have V3' → 'Had' (đảo ngữ loại 3).",
+    "Khi 4 đáp án là if/unless/provided that/otherwise: dịch nghĩa – vế điều kiện mang ý 'trừ khi' → unless; 'miễn là' → provided that; nối hai câu sau dấu chấm phẩy → otherwise.",
+    "Nhớ: mệnh đề if/unless/as long as/once loại 1 dùng hiện tại đơn dù nói về tương lai."
+  ],
+  "exercises": [
+    {
+      "q": "If the client ------- the revised proposal, we will begin the project next Monday.",
+      "options": ["will accept", "accepts", "accepted", "would accept"],
+      "answer": 1,
+      "explain_vi": "Mệnh đề chính có 'will begin' → câu điều kiện loại 1, mệnh đề If dùng hiện tại đơn 'accepts'. 'Will accept' sai vì mệnh đề If không dùng will."
+    },
+    {
+      "q": "------- you have any questions about your invoice, please contact our billing department.",
+      "options": ["Unless", "Had", "Should", "Were"],
+      "answer": 2,
+      "explain_vi": "Đảo ngữ câu điều kiện loại 1: 'Should + S + V nguyên mẫu' = If you have. 'Had' dùng với V3 (loại 3); 'Unless' sai nghĩa (trừ khi bạn có câu hỏi)."
+    },
+    {
+      "q": "If our company had more storage space, we ------- larger quantities at a discount.",
+      "options": ["could order", "can order", "could have ordered", "ordered"],
+      "answer": 0,
+      "explain_vi": "Mệnh đề If dùng quá khứ đơn 'had' → loại 2 (giả định trái hiện tại) → 'could + V'. 'Could have ordered' dành cho loại 3."
+    },
+    {
+      "q": "Employees may not access the server room ------- they have received written authorization.",
+      "options": ["if", "provided", "unless", "as long as"],
+      "answer": 2,
+      "explain_vi": "Không được vào TRỪ KHI có giấy phép → 'unless'. 'If', 'provided', 'as long as' đều làm câu mâu thuẫn (không được vào nếu/miễn là có giấy phép)."
+    },
+    {
+      "q": "If Ms. Novak had known about the traffic, she ------- an earlier train.",
+      "options": ["would take", "will take", "takes", "would have taken"],
+      "answer": 3,
+      "explain_vi": "Mệnh đề If dùng quá khứ hoàn thành 'had known' → loại 3 → 'would have + V3'."
+    },
+    {
+      "q": "The warranty remains valid ------- the product is used according to the manufacturer's instructions.",
+      "options": ["provided that", "unless", "otherwise", "in case of"],
+      "answer": 0,
+      "explain_vi": "Bảo hành còn hiệu lực MIỄN LÀ sử dụng đúng hướng dẫn → 'provided that'. 'In case of' là giới từ + N; 'otherwise' là trạng từ không nối mệnh đề như vậy."
+    },
+    {
+      "q": "Please back up your files regularly; -------, you may lose important data if the system crashes.",
+      "options": ["unless", "otherwise", "provided", "even if"],
+      "answer": 1,
+      "explain_vi": "Sau dấu chấm phẩy và trước dấu phẩy → trạng từ nối 'otherwise' (nếu không thì). 'Unless', 'provided', 'even if' là liên từ."
+    },
+    {
+      "q": "------- the shipment been inspected more carefully, the defect would have been detected.",
+      "options": ["If", "Should", "Were", "Had"],
+      "answer": 3,
+      "explain_vi": "Mệnh đề chính 'would have been detected' → loại 3. Đảo ngữ: 'Had + S + V3' (= If the shipment had been inspected). 'If' sai vì thiếu 'had' trong mệnh đề."
+    },
+    {
+      "q": "Bring an umbrella ------- it rains during the outdoor product demonstration.",
+      "options": ["in case", "in case of", "unless", "so that"],
+      "answer": 0,
+      "explain_vi": "'In case + mệnh đề' = phòng khi trời mưa. 'In case of' phải đi với danh từ (in case of rain); 'unless' sai nghĩa."
+    },
+    {
+      "q": "If the marketing team ------- the survey results earlier, the campaign would be running smoothly now.",
+      "options": ["analyzes", "would analyze", "had analyzed", "has analyzed"],
+      "answer": 2,
+      "explain_vi": "Câu hỗn hợp: điều kiện quá khứ (earlier) → kết quả hiện tại (would be running now). Mệnh đề If dùng quá khứ hoàn thành 'had analyzed'."
+    },
+    {
+      "q": "------- the CEO to step down, the vice president would most likely replace her.",
+      "options": ["Should", "Were", "Had", "If"],
+      "answer": 1,
+      "explain_vi": "Cấu trúc đảo ngữ loại 2 'Were + S + to V' = If the CEO were to step down. 'Had' cần V3; 'If' cần thêm 'were'."
+    },
+    {
+      "q": "All passengers must remain seated ------- the seat belt sign is switched off.",
+      "options": ["unless", "until", "provided", "in the event of"],
+      "answer": 1,
+      "explain_vi": "Câu hỏi về liên từ thời gian lẫn trong bài điều kiện: phải ngồi yên CHO ĐẾN KHI đèn tắt → 'until'. 'Unless' (trừ khi) sai nghĩa; 'in the event of' cần danh từ."
+    },
+    {
+      "q": "------- the generous donation from the Haley Foundation, the community center would have closed last year.",
+      "options": ["Without", "Unless", "Had", "Provided"],
+      "answer": 0,
+      "explain_vi": "Sau chỗ trống là cụm danh từ, mệnh đề chính loại 3 → 'Without + N' (nếu không có). 'Unless' và 'Provided' cần mệnh đề; 'Had' cần S + V3."
+    },
+    {
+      "q": "Had it not ------- for the quick response of the maintenance crew, the flooding could have damaged the entire warehouse.",
+      "options": ["be", "being", "had been", "been"],
+      "answer": 3,
+      "explain_vi": "Cấu trúc cố định 'Had it not been for + N' = If it had not been for (nếu không nhờ có). Sau 'Had' dùng V3 'been'."
+    },
+    {
+      "q": "Assuming that demand ------- at current levels, the factory will need to add a third shift by spring.",
+      "options": ["will remain", "remained", "remains", "would remain"],
+      "answer": 2,
+      "explain_vi": "'Assuming that' (giả sử) hoạt động như 'if'; mệnh đề chính có 'will need' → loại 1 → hiện tại đơn 'remains'. 'Will remain' sai vì mệnh đề điều kiện không dùng will."
+    }
+  ]
+}

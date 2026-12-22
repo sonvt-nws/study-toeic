@@ -1,0 +1,287 @@
+{
+  "id": "g11",
+  "title": "Comparisons",
+  "title_vi": "So sánh",
+  "level": 2,
+  "summary_vi": "So sánh bằng (as … as), so sánh hơn (-er / more … than), so sánh nhất (the -est / the most) và các cấu trúc nâng cao (the + so sánh hơn, the + so sánh hơn; trạng từ nhấn mạnh much/far/by far). Trong Part 5, từ khóa than, as, the, of all, ever, by far quyết định ngay dạng cần chọn.",
+  "sections": [
+    {
+      "heading": "1. So sánh là gì? Tính từ ngắn và dài",
+      "content": "**So sánh** (comparison) dùng tính từ hoặc trạng từ để so hai hay nhiều người/vật. Cách tạo dạng so sánh phụ thuộc vào **độ dài** của từ.\n\n- **Tính từ ngắn**: 1 âm tiết (*cheap, fast, large*) hoặc 2 âm tiết tận cùng bằng *-y* (*easy, busy*) → thêm *-er / -est*.\n- **Tính từ dài**: từ 2 âm tiết trở lên (*expensive, efficient, convenient*) → dùng *more / most*.\n- **Trạng từ đuôi -ly** → luôn dùng *more / most*: *more quickly, most efficiently*.\n\n| Gốc | So sánh hơn | So sánh nhất |\n| cheap | cheaper | the cheapest |\n| large | larger | the largest |\n| big | bigger (nhân đôi phụ âm) | the biggest |\n| busy | busier (y → i) | the busiest |\n| expensive | more expensive | the most expensive |\n| carefully | more carefully | the most carefully |\n\n**Bất quy tắc (phải thuộc)**:\n| Gốc | So sánh hơn | So sánh nhất |\n| good / well | better | the best |\n| bad / badly | worse | the worst |\n| many / much | more | the most |\n| little | less | the least |\n| far | farther / further | the farthest / furthest |",
+      "examples": [
+        {
+          "en": "This laptop is lighter than the old model.",
+          "vi": "Chiếc laptop này nhẹ hơn mẫu cũ."
+        },
+        {
+          "en": "The new office is more spacious than the previous one.",
+          "vi": "Văn phòng mới rộng rãi hơn văn phòng trước."
+        },
+        {
+          "en": "Our third-quarter results were better than expected.",
+          "vi": "Kết quả quý ba của chúng tôi tốt hơn dự kiến."
+        }
+      ]
+    },
+    {
+      "heading": "2. So sánh bằng: as … as",
+      "content": "**Cấu trúc**: `as + adj/adv (dạng gốc) + as` = bằng, như.\n- *This model is **as reliable as** the more expensive one.*\n- Phủ định: *not as/so + adj + as* = không bằng: *The hotel was **not as comfortable as** we expected.*\n\nCác dạng mở rộng:\n- `as + many/much + N + as`: *We received **as many orders as** last year.*\n- `the same + N + as`: *She has **the same job title as** her predecessor.*\n- `as + adj/adv + as possible` = càng… càng tốt: *Please reply **as soon as possible**.*\n- **Gấp bao nhiêu lần**: *twice / three times + as + adj + as*: *Sales this year are **twice as high as** last year's.*\n\n**Lưu ý**: giữa hai chữ *as* luôn là **dạng gốc** (không có -er, more): ~~as cheaper as~~.",
+      "examples": [
+        {
+          "en": "The new printer works as quickly as the old one.",
+          "vi": "Máy in mới chạy nhanh bằng máy cũ."
+        },
+        {
+          "en": "Please submit your application as early as possible.",
+          "vi": "Vui lòng nộp đơn càng sớm càng tốt."
+        },
+        {
+          "en": "Rent in the city center is three times as expensive as in the suburbs.",
+          "vi": "Tiền thuê ở trung tâm thành phố đắt gấp ba lần ở ngoại ô."
+        }
+      ]
+    },
+    {
+      "heading": "3. So sánh hơn: -er / more … than",
+      "content": "**Cấu trúc**: `adj-er + than` hoặc `more + adj + than`.\n- *Train tickets are **cheaper than** plane tickets.*\n- *This route is **more convenient than** that one.*\n\n**Kém hơn**: `less + adj + than`: *The new model is **less expensive than** the old one.* (rẻ hơn = kém đắt hơn)\n\n**Nhấn mạnh so sánh hơn** (hơn nhiều / hơn một chút): đặt trước so sánh hơn:\n- *much, far, a lot, significantly, considerably, substantially, even, still* → hơn nhiều: *This year's profits are **much higher** than last year's.*\n- *slightly, a little, a bit* → hơn một chút.\n- **KHÔNG dùng *very*** trước so sánh hơn: ~~very cheaper~~ → *much cheaper*.\n\n**Thiếu 'than'** vẫn có thể dùng so sánh hơn nếu ngữ cảnh đã rõ: *We need a **larger** venue.* (lớn hơn địa điểm hiện tại).\n\n**More / fewer / less + danh từ**: *more customers, fewer errors* (đếm được), *less time* (không đếm được).",
+      "examples": [
+        {
+          "en": "Online sales were significantly higher than in-store sales.",
+          "vi": "Doanh số trực tuyến cao hơn đáng kể so với doanh số tại cửa hàng."
+        },
+        {
+          "en": "The revised schedule is less demanding than the original.",
+          "vi": "Lịch trình sửa đổi ít căng thẳng hơn lịch ban đầu."
+        },
+        {
+          "en": "We made fewer errors this quarter thanks to the new software.",
+          "vi": "Nhờ phần mềm mới, quý này chúng tôi mắc ít lỗi hơn."
+        }
+      ]
+    },
+    {
+      "heading": "4. So sánh nhất: the -est / the most",
+      "content": "**Cấu trúc**: `the + adj-est` hoặc `the + most + adj` (so trong nhóm từ 3 trở lên).\n- *This is **the cheapest** option.*\n- *Ms. Ali is **the most experienced** member of the team.*\n- **Kém nhất**: *the least + adj*: *the least expensive* (rẻ nhất).\n\n**Dấu hiệu so sánh nhất**:\n- *of all, of the + N số nhiều, in the company/world/region*: *the largest **in the region***.\n- *ever* với hiện tại hoàn thành: *the best results we **have ever** had*.\n- *one of the + so sánh nhất + N số nhiều*: *one of **the most popular** destinations*.\n- Tính từ sở hữu thay cho *the*: *our **best** seller, the company's **largest** client*.\n\n**Nhấn mạnh so sánh nhất**: *by far, easily* (đứng trước *the*), hoặc *very* (đứng sau *the*): *This is **by far the best** proposal.* / *the **very** best*.",
+      "examples": [
+        {
+          "en": "This is the most efficient model on the market.",
+          "vi": "Đây là mẫu hiệu quả nhất trên thị trường."
+        },
+        {
+          "en": "Mr. Diaz is one of the most respected architects in the country.",
+          "vi": "Ông Diaz là một trong những kiến trúc sư được kính trọng nhất cả nước."
+        },
+        {
+          "en": "This was by far the most successful product launch we have ever had.",
+          "vi": "Đây là lần ra mắt sản phẩm thành công nhất từ trước đến nay của chúng tôi, hơn hẳn những lần khác."
+        }
+      ]
+    },
+    {
+      "heading": "5. Cấu trúc nâng cao hay gặp trong TOEIC",
+      "content": "- **Càng… càng…**: `The + so sánh hơn + S + V, the + so sánh hơn + S + V`\n  *The **earlier** you book, the **cheaper** the tickets are.* (Đặt càng sớm, vé càng rẻ.)\n  *The **more** customers we have, the **more** staff we need.*\n- **Ngày càng…**: `so sánh hơn + and + so sánh hơn`: *Prices are getting **higher and higher**.* / *The market is becoming **more and more competitive**.*\n- **Hơn bất kỳ… nào khác**: *than any other + N số ít*: *Our store sells more shoes **than any other store** in the city.*\n- **Prefer A to B / would rather A than B**: thích A hơn B.\n- **Superior / inferior / prior + to** (không dùng *than*): *This product is **superior to** its competitors.*\n\n| Từ khóa thấy trong câu | Chọn dạng |\n| than | so sánh hơn (-er / more / less) |\n| as … as | dạng gốc |\n| the … of / in / ever | so sánh nhất |\n| much / far / even / still + ___ + than | so sánh hơn |\n| by far + the ___ | so sánh nhất |\n| The ___, the ___ | so sánh hơn ở cả hai vế |",
+      "examples": [
+        {
+          "en": "The more training employees receive, the more productive they become.",
+          "vi": "Nhân viên càng được đào tạo nhiều, họ càng làm việc năng suất hơn."
+        },
+        {
+          "en": "Online advertising is becoming more and more important.",
+          "vi": "Quảng cáo trực tuyến ngày càng trở nên quan trọng."
+        },
+        {
+          "en": "The new material is superior to plastic in durability.",
+          "vi": "Vật liệu mới vượt trội hơn nhựa về độ bền."
+        }
+      ]
+    },
+    {
+      "heading": "6. Lỗi thường gặp",
+      "content": "- **So sánh kép**: ~~more cheaper, most fastest~~ → *cheaper, fastest*.\n- **Dùng very trước so sánh hơn**: ~~very better~~ → *much better*.\n- **Thiếu 'the' ở so sánh nhất**: ~~She is most qualified candidate.~~ → *She is **the** most qualified candidate.*\n- **Dùng 'than' với superior/inferior/prefer**: ~~superior than~~ → *superior **to***.\n- **Dùng dạng so sánh giữa hai chữ 'as'**: ~~as faster as~~ → *as fast as*.\n- **Nhầm fewer/less**: *fewer employees* (đếm được), *less money* (không đếm được).",
+      "examples": [
+        {
+          "en": "Ms. Kwan is the most qualified candidate for the job.",
+          "vi": "Bà Kwan là ứng viên đủ tiêu chuẩn nhất cho công việc này."
+        },
+        {
+          "en": "The second proposal was much better than the first.",
+          "vi": "Bản đề xuất thứ hai tốt hơn nhiều so với bản đầu tiên."
+        }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Quét câu tìm 'than' → chọn so sánh hơn; tìm 'as … as' → chọn dạng gốc; tìm 'the … of/in/ever' hoặc 'one of the' → chọn so sánh nhất.",
+    "Trước so sánh hơn chỉ dùng much/far/even/still/significantly/considerably/slightly, không dùng 'very'. 'by far' đi với so sánh nhất.",
+    "Cấu trúc 'The + so sánh hơn …, the + so sánh hơn …' – thấy 'The' đầu câu và dấu phẩy ở giữa thì nghĩ ngay đến cấu trúc càng… càng.",
+    "Với trạng từ đuôi -ly, so sánh hơn là 'more + adv' (more quickly), không phải 'quicklier'. Xác định chỗ trống cần adj hay adv trước, rồi mới chọn dạng so sánh.",
+    "'superior to', 'prior to', 'prefer A to B' dùng 'to' chứ không dùng 'than'."
+  ],
+  "exercises": [
+    {
+      "q": "The new model is ------- than the previous version.",
+      "options": [
+        "light",
+        "lighter",
+        "lightest",
+        "more lighter"
+      ],
+      "answer": 1,
+      "explain_vi": "Có 'than' → so sánh hơn; 'light' là tính từ ngắn → 'lighter'. 'more lighter' là lỗi so sánh kép."
+    },
+    {
+      "q": "This is the ------- restaurant in the downtown area.",
+      "options": [
+        "most popular",
+        "more popular",
+        "popular",
+        "popularity"
+      ],
+      "answer": 0,
+      "explain_vi": "Có 'the' + 'in the downtown area' → so sánh nhất; 'popular' là tính từ dài → 'the most popular'. 'more popular' là so sánh hơn, cần 'than'."
+    },
+    {
+      "q": "The training room is not as ------- as the main conference hall.",
+      "options": [
+        "larger",
+        "largest",
+        "more large",
+        "large"
+      ],
+      "answer": 3,
+      "explain_vi": "Giữa 'as … as' dùng dạng gốc → 'large'. 'larger' là bẫy – không dùng so sánh hơn trong cấu trúc so sánh bằng."
+    },
+    {
+      "q": "Our new delivery service is ------- faster than the old one.",
+      "options": [
+        "very",
+        "most",
+        "much",
+        "more"
+      ],
+      "answer": 2,
+      "explain_vi": "Nhấn mạnh so sánh hơn 'faster' dùng 'much'. 'very' không đứng trước so sánh hơn; 'more faster' là so sánh kép."
+    },
+    {
+      "q": "Ms. Patel is one of the ------- employees in the accounting department.",
+      "options": [
+        "most reliable",
+        "more reliable",
+        "reliably",
+        "reliable than"
+      ],
+      "answer": 0,
+      "explain_vi": "Cấu trúc 'one of the + so sánh nhất + N số nhiều' → 'most reliable'. 'more reliable' là so sánh hơn, không đi sau 'one of the'."
+    },
+    {
+      "q": "Please complete the survey as ------- as possible.",
+      "options": [
+        "more quickly",
+        "quicker",
+        "quickly",
+        "quickest"
+      ],
+      "answer": 2,
+      "explain_vi": "'as … as possible' dùng dạng gốc; chỗ trống bổ nghĩa cho động từ 'complete' → trạng từ 'quickly'. 'quicker' là dạng so sánh hơn, không đứng giữa 'as … as'."
+    },
+    {
+      "q": "This year, the company hired ------- temporary workers than it did last year.",
+      "options": [
+        "less",
+        "fewer",
+        "few",
+        "little"
+      ],
+      "answer": 1,
+      "explain_vi": "Có 'than' → so sánh hơn; 'workers' là danh từ đếm được số nhiều → 'fewer'. 'less' dùng cho danh từ không đếm được – bẫy phổ biến."
+    },
+    {
+      "q": "Customers say that our products are ------- to those of our competitors.",
+      "options": [
+        "better",
+        "more superior",
+        "higher",
+        "superior"
+      ],
+      "answer": 3,
+      "explain_vi": "Sau chỗ trống là 'to' → 'superior to' (vượt trội hơn). 'better' và 'higher' phải đi với 'than'; 'more superior' sai vì 'superior' đã mang nghĩa so sánh."
+    },
+    {
+      "q": "The ------- you register for the conference, the lower the fee will be.",
+      "options": [
+        "early",
+        "earlier",
+        "earliest",
+        "more early"
+      ],
+      "answer": 1,
+      "explain_vi": "Cấu trúc 'The + so sánh hơn …, the + so sánh hơn …' (vế sau có 'the lower') → 'earlier'. 'earliest' là so sánh nhất, không dùng trong cấu trúc càng… càng."
+    },
+    {
+      "q": "Of all the proposals we received, Mr. Lee's was the ------- detailed.",
+      "options": [
+        "most",
+        "more",
+        "much",
+        "very"
+      ],
+      "answer": 0,
+      "explain_vi": "'Of all the proposals' + 'the' → so sánh nhất 'the most detailed'. 'more' là so sánh hơn, không đi với 'of all'."
+    },
+    {
+      "q": "The new assembly line operates ------- than the old one, reducing production time by 30 percent.",
+      "options": [
+        "efficient",
+        "more efficient",
+        "most efficiently",
+        "more efficiently"
+      ],
+      "answer": 3,
+      "explain_vi": "Có 'than' → so sánh hơn; chỗ trống bổ nghĩa cho động từ 'operates' → trạng từ 'more efficiently'. 'more efficient' là bẫy: đúng dạng so sánh hơn nhưng là tính từ, không bổ nghĩa cho động từ."
+    },
+    {
+      "q": "Sales of electric vehicles in the region were nearly twice as ------- as they were two years ago.",
+      "options": [
+        "higher",
+        "highest",
+        "high",
+        "highly"
+      ],
+      "answer": 2,
+      "explain_vi": "Cấu trúc gấp bao nhiêu lần 'twice as + dạng gốc + as' → 'high'. 'highly' là trạng từ mức độ ('rất'), không miêu tả mức doanh số; 'higher' là so sánh hơn, không nằm giữa 'as … as'."
+    },
+    {
+      "q": "The Riverside branch has attracted more new customers than ------- branch in the city.",
+      "options": [
+        "all other",
+        "other",
+        "any other",
+        "others"
+      ],
+      "answer": 2,
+      "explain_vi": "Cấu trúc 'so sánh hơn + than any other + N số ít' = hơn bất kỳ… nào khác → 'any other branch'. 'all other' phải đi với danh từ số nhiều (all other branches); 'other branch' thiếu từ hạn định."
+    },
+    {
+      "q": "This quarter's profits were ------- the highest in the company's twenty-year history.",
+      "options": [
+        "by far",
+        "much",
+        "very",
+        "more"
+      ],
+      "answer": 0,
+      "explain_vi": "Nhấn mạnh so sánh nhất 'the highest' dùng 'by far' đứng trước 'the'. 'much' dùng để nhấn mạnh so sánh hơn; 'very' nếu dùng phải đứng sau 'the' (the very highest)."
+    },
+    {
+      "q": "As the market becomes ------- competitive, small retailers must find new ways to attract shoppers.",
+      "options": [
+        "most and most",
+        "so much",
+        "the more",
+        "more and more"
+      ],
+      "answer": 3,
+      "explain_vi": "'becomes more and more competitive' = ngày càng cạnh tranh (cấu trúc so sánh hơn + and + so sánh hơn với tính từ dài). 'so much competitive' sai vì 'much' không bổ nghĩa trực tiếp cho tính từ ở dạng gốc; 'the more' chỉ dùng trong cấu trúc 'The more …, the more …'; 'most and most' không tồn tại."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "note": "Danh sách ảnh minh họa cố định trong assets/images/scenes/. Nội dung (Listening Part 1, Speaking describe-picture, Writing picture-sentence) chỉ tham chiếu các file này. Mô tả là thứ CHẮC CHẮN có trong ảnh.",
+  "scenes": [
+    { "file": "office-typing.svg", "desc": "Office. A man sitting at a desk typing on a laptop keyboard. A coffee mug and a stack of papers on the desk. A potted plant next to the desk. A window behind him." },
+    { "file": "meeting-room.svg", "desc": "Meeting room. Four people seated around an oval table. A woman standing at the front pointing at a chart on a screen (bar chart). Notebooks and water glasses on the table." },
+    { "file": "woman-phone-window.svg", "desc": "A woman standing by a large window talking on a mobile phone, holding a folder in her other hand. City buildings visible outside." },
+    { "file": "photocopier.svg", "desc": "A man in a shirt and tie making copies at a photocopier/printer. Paper tray open, a stack of paper next to the machine on a cabinet." },
+    { "file": "warehouse-boxes.svg", "desc": "Warehouse. A worker wearing a hard hat pushing a hand truck loaded with cardboard boxes. Shelves stacked with boxes in the background. A forklift parked on the side." },
+    { "file": "construction-ladder.svg", "desc": "Outdoor. A worker climbing a ladder leaning against a house wall. Another worker holding the ladder at the bottom. A toolbox on the ground." },
+    { "file": "restaurant-waiter.svg", "desc": "Restaurant. A waiter pouring water into a glass for a couple seated at a table. Menus on the table. Hanging lamps above." },
+    { "file": "cafe-outdoor.svg", "desc": "Outdoor cafe. Empty tables and chairs under umbrellas along a sidewalk. A chalkboard menu sign standing near the entrance. No people." },
+    { "file": "kitchen-chef.svg", "desc": "Commercial kitchen. A chef in a white hat chopping vegetables on a cutting board. Pots on a stove behind him. Utensils hanging on the wall." },
+    { "file": "grocery-shelves.svg", "desc": "Supermarket. A woman pushing a shopping cart down an aisle, reaching for a product on a shelf. Shelves fully stocked with cans and boxes." },
+    { "file": "store-cashier.svg", "desc": "Store checkout. A cashier handing a shopping bag to a customer across a counter. A cash register and card reader on the counter." },
+    { "file": "train-platform.svg", "desc": "Train station platform. Passengers waiting, one man looking at a departure board, a woman with a rolling suitcase. A train arriving on the track." },
+    { "file": "airport-checkin.svg", "desc": "Airport check-in counter. A traveler placing a suitcase on a scale. An airline agent behind the counter looking at a computer screen. Departure sign above." },
+    { "file": "bus-stop.svg", "desc": "Street. People lined up at a bus stop with a shelter. A bus pulling up to the curb. Trees along the street." },
+    { "file": "parking-lot.svg", "desc": "Parking lot. Several cars parked in a row. One parking space empty. A man loading a bag into the trunk of a car." },
+    { "file": "park-bench.svg", "desc": "Park. An elderly man reading a newspaper on a bench. A woman jogging on a path. Trees and a fountain in the background." },
+    { "file": "library-reading.svg", "desc": "Library. Bookshelves full of books. A student sitting at a table reading a book with a laptop open. A woman returning a book at the front desk." },
+    { "file": "doctor-clinic.svg", "desc": "Medical clinic. A doctor in a white coat examining a patient seated on an examination table, using a stethoscope. A clipboard on the counter." },
+    { "file": "hotel-lobby.svg", "desc": "Hotel lobby. A receptionist handing a key card to a guest at the front desk. Luggage cart with suitcases nearby. Sofa and a large plant." },
+    { "file": "gardening.svg", "desc": "Garden. A woman kneeling and planting flowers in a flower bed, wearing gloves. A watering can and a wheelbarrow beside her." },
+    { "file": "dock-boats.svg", "desc": "Harbor. Several boats tied up at a dock. A man coiling a rope on the pier. Buildings on the hill behind. Calm water." },
+    { "file": "lab-scientist.svg", "desc": "Laboratory. A woman in a lab coat and safety goggles looking into a microscope. Test tubes in a rack on the bench." },
+    { "file": "presentation-audience.svg", "desc": "Conference hall. A man speaking at a podium with a microphone. Rows of audience members seated, some taking notes. A banner above the stage." },
+    { "file": "bike-street.svg", "desc": "City street. A man riding a bicycle in a bike lane. Bicycles parked in a rack in front of a shop. Pedestrians crossing at a crosswalk." }
+  ]
+}

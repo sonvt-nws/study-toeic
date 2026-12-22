@@ -1,0 +1,295 @@
+{
+  "id": "g24",
+  "title": "Quantifiers & Determiners",
+  "title_vi": "Từ chỉ lượng (each, every, all, most, a few, little, another, other)",
+  "level": 2,
+  "summary_vi": "Từ chỉ lượng (quantifier) và từ hạn định (determiner) đứng trước danh từ để chỉ số lượng hoặc xác định danh từ. Mỗi từ chỉ đi với một loại danh từ nhất định (số ít, số nhiều, không đếm được). Part 5 kiểm tra sự kết hợp này rất thường xuyên.",
+  "sections": [
+    {
+      "heading": "1. Danh từ đếm được và không đếm được",
+      "content": "Trước khi chọn từ chỉ lượng, phải biết danh từ thuộc loại nào:\n- **Danh từ đếm được (countable noun)**: có số ít / số nhiều: *a client – clients, an employee – employees*.\n- **Danh từ không đếm được (uncountable noun)**: không có dạng số nhiều, không đi với a/an, động từ chia số ít.\n\nDanh từ không đếm được hay gặp trong TOEIC (dễ nhầm): **information, equipment, furniture, advice, luggage / baggage, merchandise (hàng hóa), machinery, feedback, research, access, permission, staff (tập hợp), clothing, software, money, mail, traffic, work, news** (news là số ít).\n\n- `a piece of equipment`, `an item of furniture`, `a piece of advice`",
+      "examples": [
+        {
+          "en": "We need more information about the new policy.",
+          "vi": "Chúng tôi cần thêm thông tin về chính sách mới. (không nói 'informations')"
+        },
+        {
+          "en": "All office equipment must be turned off at night.",
+          "vi": "Tất cả thiết bị văn phòng phải được tắt vào ban đêm."
+        },
+        {
+          "en": "The news about the merger was announced yesterday.",
+          "vi": "Tin về vụ sáp nhập đã được công bố hôm qua."
+        }
+      ]
+    },
+    {
+      "heading": "2. Bảng kết hợp từ chỉ lượng",
+      "content": "| Từ chỉ lượng | + N đếm được số ít | + N đếm được số nhiều | + N không đếm được |\n| --- | --- | --- | --- |\n| each, every, another, either, neither | ✔ | | |\n| many, a few, few, several, a number of, both, various, numerous, a variety of | | ✔ | |\n| much, a little, little, a great deal of, an amount of | | | ✔ |\n| all, most, some, any, a lot of, lots of, plenty of, more, other, no | | ✔ | ✔ |\n| the other | ✔ | ✔ | ✔ |\n\nGhi nhớ:\n- `every / each + N số ít + V số ít`: `Every employee **has** a locker.`\n- `a number of + N số nhiều + V số nhiều` (nhiều); `the number of + N số nhiều + V **số ít**` (số lượng).\n- `a few / a little` = một vài, một chút (tích cực – đủ dùng); `few / little` = rất ít (tiêu cực – gần như không).",
+      "examples": [
+        {
+          "en": "Each applicant is required to submit two references.",
+          "vi": "Mỗi ứng viên được yêu cầu nộp hai thư giới thiệu."
+        },
+        {
+          "en": "A number of customers have requested a refund.",
+          "vi": "Một số khách hàng đã yêu cầu hoàn tiền."
+        },
+        {
+          "en": "The number of complaints has decreased this year.",
+          "vi": "Số lượng khiếu nại đã giảm trong năm nay."
+        },
+        {
+          "en": "Few people attended the session because of the snowstorm.",
+          "vi": "Rất ít người tham dự buổi họp vì bão tuyết."
+        }
+      ]
+    },
+    {
+      "heading": "3. All / Most / Some / None + of",
+      "content": "- `most + N` (nói chung): `Most employees prefer flexible hours.`\n- `most of + the/my/these + N` (một nhóm xác định): `Most of **the** employees in this office...`\n  → SAI: *most of employees*, *almost employees* (almost là trạng từ, phải dùng `almost all employees`).\n- Tương tự: `all (of) the`, `some of the`, `many of the`, `each of the + N số nhiều` (+ V số ít), `one of the + N số nhiều` (+ V số ít), `none of the`, `neither of the`.\n- Động từ sau `most of / some of / all of / none of` chia theo danh từ sau 'of': `Most of the **money** is...`, `Most of the **files** are...`\n- `each` có thể đứng sau chủ ngữ số nhiều: `The rooms **each** have a balcony.`",
+      "examples": [
+        {
+          "en": "Most of the participants found the workshop useful.",
+          "vi": "Hầu hết những người tham gia thấy buổi hội thảo hữu ích."
+        },
+        {
+          "en": "Almost all of our products are made locally.",
+          "vi": "Hầu như tất cả sản phẩm của chúng tôi được sản xuất trong nước."
+        },
+        {
+          "en": "Each of the candidates has a strong background in finance.",
+          "vi": "Mỗi ứng viên đều có nền tảng vững về tài chính."
+        }
+      ]
+    },
+    {
+      "heading": "4. Another / Other / The other / Others",
+      "content": "| Từ | Dùng với | Nghĩa | Ví dụ |\n| --- | --- | --- | --- |\n| another | + N số ít (hoặc another + số + N số nhiều) | một cái khác (bất kỳ), thêm một | another option; another three weeks |\n| other | + N số nhiều / không đếm được | những cái khác | other options |\n| the other | + N số ít / số nhiều | cái/những cái còn lại (xác định) | the other branch (trong 2 chi nhánh) |\n| others | đại từ, không có N theo sau | những người/cái khác | Some prefer tea; others prefer coffee. |\n| the others | đại từ | những người/cái còn lại | |\n| each other / one another | đại từ | lẫn nhau | |\n\nMẹo: chỗ trống + danh từ số ít → another / the other; + danh từ số nhiều → other / the other; không có danh từ phía sau → others / another / the others.",
+      "examples": [
+        {
+          "en": "If this time doesn't work, we can schedule another meeting.",
+          "vi": "Nếu giờ này không tiện, chúng ta có thể sắp xếp một cuộc họp khác."
+        },
+        {
+          "en": "The company has two warehouses: one is in Hanoi, and the other is in Da Nang.",
+          "vi": "Công ty có hai kho hàng: một ở Hà Nội và cái còn lại ở Đà Nẵng."
+        },
+        {
+          "en": "Some employees take the bus, while others drive to work.",
+          "vi": "Một số nhân viên đi xe buýt, trong khi những người khác lái xe đi làm."
+        },
+        {
+          "en": "The project will take another two months to complete.",
+          "vi": "Dự án sẽ cần thêm hai tháng nữa để hoàn thành."
+        }
+      ]
+    },
+    {
+      "heading": "5. Both / Either / Neither và từ hạn định khác",
+      "content": "Dùng cho **hai** người/vật:\n- `both + N số nhiều` (cả hai): `Both candidates are qualified.`\n- `either + N số ít` (một trong hai, cái nào cũng được): `You can park on either side.`\n- `neither + N số ít` (không cái nào trong hai): `Neither proposal was accepted.`\n- `both of / either of / neither of + the + N số nhiều`.\n\nCho **ba** trở lên: `all, any, none`.\n- `any + N`: bất kỳ (câu khẳng định) / nào (câu phủ định, nghi vấn): `Call us at any time.`\n- `no + N` = not any: `There is no parking available.`\n- `whole + N số ít` (the whole day) ≠ `all + the + N`.",
+      "examples": [
+        {
+          "en": "Neither option is ideal, but we must choose one.",
+          "vi": "Không phương án nào lý tưởng, nhưng chúng ta phải chọn một."
+        },
+        {
+          "en": "Both branches will be closed on the national holiday.",
+          "vi": "Cả hai chi nhánh sẽ đóng cửa vào ngày lễ quốc gia."
+        },
+        {
+          "en": "Please feel free to contact me if you have any questions.",
+          "vi": "Vui lòng liên hệ tôi nếu bạn có bất kỳ câu hỏi nào."
+        }
+      ]
+    },
+    {
+      "heading": "6. Lỗi thường gặp",
+      "content": "- *every employees* → SAI. `every employee`.\n- *much clients* → SAI. `many clients`.\n- *informations, equipments, furnitures, advices* → SAI. Các danh từ này không có số nhiều.\n- *most of employees* → SAI. `most employees` hoặc `most of the employees`.\n- *another options* → SAI. `other options` hoặc `another option`.\n- *Each of the employees have* → SAI. `Each of the employees has`.",
+      "examples": [
+        {
+          "en": "Every room in the hotel is equipped with a coffee maker.",
+          "vi": "Mọi phòng trong khách sạn đều được trang bị máy pha cà phê."
+        },
+        {
+          "en": "We received a great deal of positive feedback from customers.",
+          "vi": "Chúng tôi nhận được rất nhiều phản hồi tích cực từ khách hàng."
+        }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Nhìn danh từ ngay SAU chỗ trống: số ít → each/every/another/either; số nhiều → many/few/several/other/both; không đếm được → much/little/a great deal of.",
+    "Thấy 'of the + N' sau chỗ trống → chọn từ có thể đi với 'of' (most, each, one, some, all, none); loại 'every', 'almost', 'other'.",
+    "Không có danh từ phía sau chỗ trống → chọn đại từ: others, the others, another, each other.",
+    "Ghi nhớ danh sách danh từ không đếm được (equipment, information, merchandise, feedback, advice, luggage) – TOEIC hay dùng chúng để bẫy 'many' hay 'a few'.",
+    "'a number of' + V số nhiều; 'the number of' + V số ít – phân biệt bằng mạo từ."
+  ],
+  "exercises": [
+    {
+      "q": "------- employee must complete the online ethics training by the end of the month.",
+      "options": [
+        "All",
+        "Every",
+        "Most",
+        "Many"
+      ],
+      "answer": 1,
+      "explain_vi": "Danh từ sau chỗ trống là 'employee' số ít, động từ 'must' → 'Every + N số ít'. 'All/Most/Many' đều cần danh từ số nhiều (employees)."
+    },
+    {
+      "q": "The new warehouse has enough space to store ------- equipment as the old one.",
+      "options": [
+        "twice as much",
+        "twice as many",
+        "a few",
+        "several"
+      ],
+      "answer": 0,
+      "explain_vi": "'Equipment' là danh từ không đếm được → 'much'. 'Many', 'a few', 'several' chỉ đi với danh từ đếm được số nhiều."
+    },
+    {
+      "q": "------- of the applicants for the design position had experience with 3D modeling software.",
+      "options": [
+        "Every",
+        "Almost",
+        "Most",
+        "Each other"
+      ],
+      "answer": 2,
+      "explain_vi": "Cấu trúc 'Most of the + N số nhiều'. 'Every' không đi với 'of'; 'Almost' là trạng từ, phải là 'Almost all of'; 'Each other' là đại từ 'lẫn nhau'."
+    },
+    {
+      "q": "Unfortunately, very ------- people signed up for the weekend workshop, so it was canceled.",
+      "options": [
+        "little",
+        "much",
+        "a few",
+        "few"
+      ],
+      "answer": 3,
+      "explain_vi": "'People' là danh từ đếm được số nhiều; nghĩa tiêu cực (rất ít → bị hủy) → 'few'. 'A few' nghĩa tích cực (vài người – đủ); 'little' dùng với không đếm được."
+    },
+    {
+      "q": "If you are not satisfied with this model, we can show you ------- one with more features.",
+      "options": [
+        "other",
+        "another",
+        "others",
+        "the others"
+      ],
+      "answer": 1,
+      "explain_vi": "Sau chỗ trống là 'one' (số ít, không xác định) → 'another' (một cái khác). 'Other' đi với số nhiều; 'others/the others' là đại từ, không có danh từ theo sau."
+    },
+    {
+      "q": "Our company has two offices in Asia: one is in Tokyo, and ------- is in Singapore.",
+      "options": [
+        "another",
+        "other",
+        "the other",
+        "others"
+      ],
+      "answer": 2,
+      "explain_vi": "Chỉ có hai văn phòng, đã nhắc một → cái còn lại xác định → 'the other'. 'Another' dùng khi còn nhiều lựa chọn không xác định."
+    },
+    {
+      "q": "The customer service team received ------- of positive feedback after the system upgrade.",
+      "options": [
+        "a great deal",
+        "a large number",
+        "many",
+        "several"
+      ],
+      "answer": 0,
+      "explain_vi": "'Feedback' là danh từ không đếm được → 'a great deal of'. 'A large number of' chỉ đi với danh từ đếm được số nhiều."
+    },
+    {
+      "q": "------- of the two proposals was approved, so the committee will meet again next week.",
+      "options": [
+        "Both",
+        "Neither",
+        "None",
+        "All"
+      ],
+      "answer": 1,
+      "explain_vi": "'Two proposals' (hai đề xuất) + động từ số ít 'was' + nghĩa phải họp lại → 'Neither' (không cái nào trong hai). 'Both' cần động từ số nhiều; 'None/All' dùng cho ba trở lên."
+    },
+    {
+      "q": "The number of tourists visiting the city ------- steadily over the past five years.",
+      "options": [
+        "have increased",
+        "are increasing",
+        "has increased",
+        "increase"
+      ],
+      "answer": 2,
+      "explain_vi": "'The number of + N số nhiều' → động từ chia số ít → 'has increased'. Bẫy: 'tourists' ngay trước động từ khiến người học chọn số nhiều."
+    },
+    {
+      "q": "Some staff members prefer to work in the morning, while ------- work better in the afternoon.",
+      "options": [
+        "other",
+        "another",
+        "the other",
+        "others"
+      ],
+      "answer": 3,
+      "explain_vi": "Không có danh từ theo sau chỗ trống, đi với 'Some...' → đại từ 'others' (những người khác). 'Other' và 'the other' cần danh từ theo sau trong câu này."
+    },
+    {
+      "q": "Each of the conference rooms ------- a projector and a video-conferencing system.",
+      "options": [
+        "have",
+        "having",
+        "has",
+        "are had"
+      ],
+      "answer": 2,
+      "explain_vi": "'Each of the + N số nhiều' → động từ số ít 'has'. 'Have' là bẫy vì 'rooms' đứng ngay trước."
+    },
+    {
+      "q": "The renovation of the lobby will take ------- three weeks because the new flooring has not yet arrived.",
+      "options": [
+        "other",
+        "another",
+        "more than one",
+        "the others"
+      ],
+      "answer": 1,
+      "explain_vi": "'Another + số + N số nhiều' = thêm... nữa (thêm ba tuần nữa). 'Other three weeks' sai; 'more than one three weeks' sai cấu trúc."
+    },
+    {
+      "q": "There is ------- merchandise left in the warehouse, so we should place a new order soon.",
+      "options": [
+        "little",
+        "a few",
+        "few",
+        "many"
+      ],
+      "answer": 0,
+      "explain_vi": "'Merchandise' (hàng hóa) là danh từ không đếm được; nghĩa tiêu cực (còn rất ít → cần đặt hàng) → 'little'. 'Few/a few/many' đi với danh từ đếm được."
+    },
+    {
+      "q": "Customers may return the item to ------- of our 25 locations nationwide for a full refund.",
+      "options": [
+        "either",
+        "each other",
+        "every",
+        "any"
+      ],
+      "answer": 3,
+      "explain_vi": "Có 25 cửa hàng (nhiều hơn hai), nghĩa 'bất kỳ cửa hàng nào' → 'any of'. 'Either' chỉ dùng cho hai; 'every' không đi với 'of'."
+    },
+    {
+      "q": "Although the two firms compete in several markets, they have collaborated with ------- on a number of research projects.",
+      "options": [
+        "one another",
+        "another",
+        "the other",
+        "others"
+      ],
+      "answer": 0,
+      "explain_vi": "Nghĩa 'hợp tác với nhau' → đại từ hỗ tương 'one another' (= each other). 'The other' và 'another' chỉ một bên, không mang nghĩa 'lẫn nhau'."
+    }
+  ]
+}

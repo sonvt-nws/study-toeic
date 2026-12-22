@@ -1,0 +1,316 @@
+{
+  "id": "v12",
+  "title": "Transportation & Commuting",
+  "title_vi": "Giao thông & đi lại",
+  "level": 1,
+  "words": [
+    {
+      "word": "commute",
+      "ipa": "/kəˈmjuːt/",
+      "pos": "v",
+      "meaning_vi": "đi lại (giữa nhà và nơi làm việc)",
+      "example": "Many employees commute to work by train.",
+      "example_vi": "Nhiều nhân viên đi làm bằng tàu hỏa.",
+      "family": "commute (n), commuter (n)",
+      "collocations": ["daily commute", "commuter train"],
+      "note_vi": "commute (n): 'My commute takes an hour.' commuter = người đi làm hằng ngày bằng phương tiện."
+    },
+    {
+      "word": "public transportation",
+      "ipa": "/ˌpʌblɪk ˌtrænspərˈteɪʃn/",
+      "pos": "n",
+      "meaning_vi": "phương tiện giao thông công cộng",
+      "example": "The office is easily accessible by public transportation.",
+      "example_vi": "Văn phòng dễ dàng đến được bằng phương tiện công cộng.",
+      "family": "transport (v), transportation (n)",
+      "collocations": ["take public transportation"],
+      "note_vi": "Không đếm được. Anh-Anh: public transport."
+    },
+    {
+      "word": "congestion",
+      "ipa": "/kənˈdʒestʃən/",
+      "pos": "n",
+      "meaning_vi": "sự tắc nghẽn",
+      "example": "The new subway line will reduce traffic congestion downtown.",
+      "example_vi": "Tuyến tàu điện ngầm mới sẽ giảm ùn tắc giao thông ở trung tâm.",
+      "family": "congested (adj)",
+      "collocations": ["traffic congestion", "heavily congested"]
+    },
+    {
+      "word": "detour",
+      "ipa": "/ˈdiːtʊr/",
+      "pos": "n",
+      "meaning_vi": "đường vòng",
+      "example": "Drivers should take a detour because Main Street is closed.",
+      "example_vi": "Tài xế nên đi đường vòng vì đường Main bị đóng.",
+      "family": "detour (v)",
+      "collocations": ["take a detour"],
+      "note_vi": "Thông báo giao thông Part 4 rất hay dùng detour / alternate route."
+    },
+    {
+      "word": "route",
+      "ipa": "/ruːt/",
+      "pos": "n",
+      "meaning_vi": "tuyến đường",
+      "example": "Bus Route 12 now stops at the airport.",
+      "example_vi": "Tuyến xe buýt số 12 giờ dừng ở sân bay.",
+      "family": "route (v), routing (n)",
+      "collocations": ["bus route", "alternate route"],
+      "note_vi": "Anh-Mỹ đọc /ruːt/ hoặc /raʊt/. Đừng nhầm với root (rễ) hay routine."
+    },
+    {
+      "word": "intersection",
+      "ipa": "/ˌɪntərˈsekʃn/",
+      "pos": "n",
+      "meaning_vi": "giao lộ, ngã tư",
+      "example": "Turn left at the next intersection.",
+      "example_vi": "Rẽ trái ở giao lộ tiếp theo.",
+      "family": "intersect (v)",
+      "collocations": ["busy intersection", "at the intersection of"]
+    },
+    {
+      "word": "pedestrian",
+      "ipa": "/pəˈdestriən/",
+      "pos": "n",
+      "meaning_vi": "người đi bộ",
+      "example": "Pedestrians are crossing the street at the crosswalk.",
+      "example_vi": "Người đi bộ đang băng qua đường ở vạch kẻ đường.",
+      "family": "pedestrian (adj)",
+      "collocations": ["pedestrian crossing", "pedestrian walkway"]
+    },
+    {
+      "word": "vehicle",
+      "ipa": "/ˈviːəkl/",
+      "pos": "n",
+      "meaning_vi": "phương tiện, xe cộ",
+      "example": "Vehicles parked in this area will be towed.",
+      "example_vi": "Phương tiện đỗ ở khu vực này sẽ bị kéo đi.",
+      "family": "vehicular (adj)",
+      "collocations": ["motor vehicle", "rental vehicle"],
+      "note_vi": "Chữ h câm: /ˈviːəkl/. Part 1: 'Vehicles are stopped at a traffic light.'"
+    },
+    {
+      "word": "parking lot",
+      "ipa": "/ˈpɑːrkɪŋ lɑːt/",
+      "pos": "n",
+      "meaning_vi": "bãi đỗ xe",
+      "example": "The parking lot will be repaved this weekend.",
+      "example_vi": "Bãi đỗ xe sẽ được trải nhựa lại vào cuối tuần này.",
+      "family": "park (v), parking (n)",
+      "collocations": ["parking space", "parking permit"],
+      "note_vi": "parking (n) không đếm được; chỗ đỗ = a parking space/spot."
+    },
+    {
+      "word": "shuttle",
+      "ipa": "/ˈʃʌtl/",
+      "pos": "n",
+      "meaning_vi": "xe đưa đón",
+      "example": "A free shuttle runs between the hotel and the airport.",
+      "example_vi": "Có xe đưa đón miễn phí giữa khách sạn và sân bay.",
+      "collocations": ["shuttle bus", "shuttle service"]
+    },
+    {
+      "word": "transit",
+      "ipa": "/ˈtrænzɪt/",
+      "pos": "n",
+      "meaning_vi": "giao thông công cộng; sự vận chuyển, quá cảnh",
+      "example": "The city is investing in its public transit system.",
+      "example_vi": "Thành phố đang đầu tư vào hệ thống giao thông công cộng.",
+      "collocations": ["in transit", "mass transit"],
+      "note_vi": "'in transit' = đang trên đường vận chuyển (hàng hóa)."
+    },
+    {
+      "word": "platform",
+      "ipa": "/ˈplætfɔːrm/",
+      "pos": "n",
+      "meaning_vi": "sân ga",
+      "example": "The train to Boston departs from Platform 3.",
+      "example_vi": "Tàu đi Boston khởi hành từ sân ga số 3.",
+      "collocations": ["train platform", "on the platform"],
+      "note_vi": "Part 1: 'Passengers are waiting on the platform.'"
+    },
+    {
+      "word": "subway",
+      "ipa": "/ˈsʌbweɪ/",
+      "pos": "n",
+      "meaning_vi": "tàu điện ngầm",
+      "example": "It takes 20 minutes to get downtown by subway.",
+      "example_vi": "Mất 20 phút để đến trung tâm bằng tàu điện ngầm.",
+      "collocations": ["subway station", "subway line"],
+      "note_vi": "Anh-Anh: underground / tube."
+    },
+    {
+      "word": "ferry",
+      "ipa": "/ˈferi/",
+      "pos": "n",
+      "meaning_vi": "phà",
+      "example": "The ferry to the island leaves every hour.",
+      "example_vi": "Phà ra đảo khởi hành mỗi giờ.",
+      "collocations": ["ferry terminal", "take the ferry"]
+    },
+    {
+      "word": "toll",
+      "ipa": "/toʊl/",
+      "pos": "n",
+      "meaning_vi": "phí cầu đường",
+      "example": "Drivers must pay a toll to use the bridge.",
+      "example_vi": "Tài xế phải trả phí để đi qua cầu.",
+      "collocations": ["toll road", "toll-free number"],
+      "note_vi": "'toll-free number' = số điện thoại miễn phí."
+    },
+    {
+      "word": "carpool",
+      "ipa": "/ˈkɑːrpuːl/",
+      "pos": "v",
+      "meaning_vi": "đi chung xe",
+      "example": "Several employees carpool to save on gas.",
+      "example_vi": "Một số nhân viên đi chung xe để tiết kiệm xăng.",
+      "family": "carpool (n)",
+      "collocations": ["carpool lane"]
+    },
+    {
+      "word": "rush hour",
+      "ipa": "/ˈrʌʃ aʊər/",
+      "pos": "n",
+      "meaning_vi": "giờ cao điểm",
+      "example": "Traffic is heavy during rush hour.",
+      "example_vi": "Giao thông đông đúc vào giờ cao điểm.",
+      "collocations": ["morning rush hour", "avoid rush hour"],
+      "note_vi": "Đồng nghĩa: peak hours."
+    },
+    {
+      "word": "lane",
+      "ipa": "/leɪn/",
+      "pos": "n",
+      "meaning_vi": "làn đường",
+      "example": "One lane of the highway is closed for repairs.",
+      "example_vi": "Một làn đường cao tốc bị đóng để sửa chữa.",
+      "collocations": ["bike lane", "left lane"]
+    },
+    {
+      "word": "crosswalk",
+      "ipa": "/ˈkrɔːswɔːk/",
+      "pos": "n",
+      "meaning_vi": "vạch kẻ cho người đi bộ",
+      "example": "Please use the crosswalk when crossing the street.",
+      "example_vi": "Vui lòng đi trên vạch kẻ khi băng qua đường.",
+      "collocations": ["at the crosswalk"]
+    },
+    {
+      "word": "timetable",
+      "ipa": "/ˈtaɪmteɪbl/",
+      "pos": "n",
+      "meaning_vi": "lịch chạy (tàu, xe); thời gian biểu",
+      "example": "Check the timetable for the next train to the airport.",
+      "example_vi": "Kiểm tra lịch chạy để biết chuyến tàu tiếp theo ra sân bay.",
+      "collocations": ["train timetable", "revised timetable"],
+      "note_vi": "Part 7 hay có dạng bảng giờ tàu kèm email (double passage)."
+    },
+    {
+      "word": "traffic jam",
+      "ipa": "/ˈtræfɪk dʒæm/",
+      "pos": "n",
+      "meaning_vi": "kẹt xe",
+      "example": "Sorry I'm late. I was stuck in a traffic jam.",
+      "example_vi": "Xin lỗi tôi đến muộn. Tôi bị kẹt xe.",
+      "collocations": ["stuck in traffic", "heavy traffic"],
+      "note_vi": "Lý do đến muộn kinh điển trong Part 2, 3."
+    },
+    {
+      "word": "under construction",
+      "ipa": "/ˌʌndər kənˈstrʌkʃn/",
+      "pos": "phr",
+      "meaning_vi": "đang được xây dựng / thi công",
+      "example": "The bridge is under construction until September.",
+      "example_vi": "Cây cầu đang được thi công đến tháng Chín.",
+      "family": "construct (v), construction (n)",
+      "collocations": ["road construction", "construction site"]
+    },
+    {
+      "word": "dock",
+      "ipa": "/dɑːk/",
+      "pos": "n",
+      "meaning_vi": "bến tàu; bến bốc dỡ hàng",
+      "example": "Boats are tied up at the dock.",
+      "example_vi": "Những chiếc thuyền được buộc ở bến tàu.",
+      "family": "dock (v)",
+      "collocations": ["loading dock"],
+      "note_vi": "Part 1: 'A boat is docked at a pier.' Đồng nghĩa: pier, harbor."
+    },
+    {
+      "word": "load",
+      "ipa": "/loʊd/",
+      "pos": "v",
+      "meaning_vi": "chất (hàng) lên",
+      "example": "Workers are loading boxes onto a truck.",
+      "example_vi": "Công nhân đang chất thùng hàng lên xe tải.",
+      "family": "unload (v), load (n)",
+      "collocations": ["load onto", "unload from"],
+      "note_vi": "Part 1 hay gài: loading (chất lên) vs unloading (dỡ xuống) — nghe kỹ tiền tố un-."
+    },
+    {
+      "word": "fuel",
+      "ipa": "/ˈfjuːəl/",
+      "pos": "n",
+      "meaning_vi": "nhiên liệu",
+      "example": "Rising fuel costs have increased shipping prices.",
+      "example_vi": "Chi phí nhiên liệu tăng đã làm tăng giá vận chuyển.",
+      "family": "fuel (v)",
+      "collocations": ["fuel efficiency", "fuel costs"],
+      "note_vi": "'fuel-efficient car' = xe tiết kiệm nhiên liệu."
+    },
+    {
+      "word": "mechanic",
+      "ipa": "/məˈkænɪk/",
+      "pos": "n",
+      "meaning_vi": "thợ máy",
+      "example": "The mechanic said the car will be ready tomorrow.",
+      "example_vi": "Thợ máy nói xe sẽ sửa xong vào ngày mai.",
+      "family": "mechanical (adj), mechanism (n)",
+      "collocations": ["auto mechanic", "mechanical problem"]
+    },
+    {
+      "word": "drop off",
+      "ipa": "/drɑːp ˈɔːf/",
+      "pos": "phrv",
+      "meaning_vi": "thả (ai) xuống; để lại, gửi (đồ)",
+      "example": "I can drop you off at the station on my way.",
+      "example_vi": "Tôi có thể thả bạn ở nhà ga trên đường đi.",
+      "family": "drop-off (n)",
+      "collocations": ["drop off a package", "drop-off point"]
+    },
+    {
+      "word": "pick up",
+      "ipa": "/pɪk ˈʌp/",
+      "pos": "phrv",
+      "meaning_vi": "đón (ai); lấy (đồ)",
+      "example": "A driver will pick you up at the airport.",
+      "example_vi": "Một tài xế sẽ đón bạn ở sân bay.",
+      "family": "pickup (n)",
+      "collocations": ["pick up a client", "pick up an order"],
+      "note_vi": "Part 1: 'picking up' (đang nhặt/cầm lên) vs 'holding' (đang cầm) — khác hành động."
+    },
+    {
+      "word": "head",
+      "ipa": "/hed/",
+      "pos": "v",
+      "meaning_vi": "đi về phía, hướng tới",
+      "example": "Traffic heading north is moving slowly.",
+      "example_vi": "Xe cộ đi về hướng bắc đang di chuyển chậm.",
+      "family": "head (n)",
+      "collocations": ["head to", "head toward"],
+      "note_vi": "'be headed for/to' = đang đi đến. head (v) còn nghĩa là đứng đầu (head a team)."
+    },
+    {
+      "word": "alternate",
+      "ipa": "/ˈɔːltərnət/",
+      "pos": "adj",
+      "meaning_vi": "thay thế, khác",
+      "example": "Commuters are advised to use an alternate route.",
+      "example_vi": "Người đi làm được khuyên dùng tuyến đường khác.",
+      "family": "alternate (v) /ˈɔːltərneɪt/, alternative (n, adj)",
+      "collocations": ["alternate route", "alternative plan"],
+      "note_vi": "alternate/alternative (adj) đều có nghĩa 'thay thế' trong TOEIC. Động từ alternate = luân phiên."
+    }
+  ]
+}

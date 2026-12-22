@@ -1,0 +1,320 @@
+{
+  "id": "v13",
+  "title": "Marketing & Advertising",
+  "title_vi": "Marketing & quảng cáo",
+  "level": 2,
+  "words": [
+    {
+      "word": "advertisement",
+      "ipa": "/ˌædvərˈtaɪzmənt/",
+      "pos": "n",
+      "meaning_vi": "quảng cáo, mẩu quảng cáo",
+      "example": "The company placed an advertisement in the local newspaper.",
+      "example_vi": "Công ty đã đăng một quảng cáo trên báo địa phương.",
+      "family": "advertise (v), advertising (n), advertiser (n)",
+      "collocations": ["place an advertisement", "job advertisement"],
+      "note_vi": "advertisement (đếm được, một mẩu QC) vs advertising (không đếm được, ngành/hoạt động QC). Anh-Mỹ đọc /ˌædvərˈtaɪzmənt/."
+    },
+    {
+      "word": "campaign",
+      "ipa": "/kæmˈpeɪn/",
+      "pos": "n",
+      "meaning_vi": "chiến dịch",
+      "example": "The new advertising campaign targets young professionals.",
+      "example_vi": "Chiến dịch quảng cáo mới nhắm đến người trẻ đi làm.",
+      "collocations": ["advertising campaign", "launch a campaign"],
+      "note_vi": "Chữ g câm: /kæmˈpeɪn/."
+    },
+    {
+      "word": "target",
+      "ipa": "/ˈtɑːrɡɪt/",
+      "pos": "v",
+      "meaning_vi": "nhắm vào, hướng đến",
+      "example": "The product is targeted at busy parents.",
+      "example_vi": "Sản phẩm này hướng đến các bậc cha mẹ bận rộn.",
+      "family": "target (n)",
+      "collocations": ["target audience", "sales target", "be targeted at"],
+      "note_vi": "be targeted AT/TOWARD sb. target (n) = mục tiêu (meet the sales target)."
+    },
+    {
+      "word": "consumer",
+      "ipa": "/kənˈsuːmər/",
+      "pos": "n",
+      "meaning_vi": "người tiêu dùng",
+      "example": "Consumers are spending more money online.",
+      "example_vi": "Người tiêu dùng đang chi tiêu nhiều hơn trực tuyến.",
+      "family": "consume (v), consumption (n)",
+      "collocations": ["consumer demand", "energy consumption"],
+      "note_vi": "Danh từ consumption (không phải 'consumation')."
+    },
+    {
+      "word": "survey",
+      "ipa": "/ˈsɜːrveɪ/",
+      "pos": "n",
+      "meaning_vi": "cuộc khảo sát",
+      "example": "According to a recent survey, most customers prefer online shopping.",
+      "example_vi": "Theo một khảo sát gần đây, hầu hết khách hàng thích mua sắm trực tuyến.",
+      "family": "survey (v) /sərˈveɪ/",
+      "collocations": ["conduct a survey", "customer survey", "complete a survey"],
+      "note_vi": "Danh từ trọng âm đầu, động từ có thể trọng âm sau. 'conduct a survey' = tiến hành khảo sát."
+    },
+    {
+      "word": "market research",
+      "ipa": "/ˌmɑːrkɪt ˈriːsɜːrtʃ/",
+      "pos": "n",
+      "meaning_vi": "nghiên cứu thị trường",
+      "example": "Market research shows strong demand for electric bikes.",
+      "example_vi": "Nghiên cứu thị trường cho thấy nhu cầu cao về xe đạp điện.",
+      "family": "researcher (n)",
+      "collocations": ["conduct market research", "market research firm"],
+      "note_vi": "research không đếm được: không nói 'a research' hay 'researches'."
+    },
+    {
+      "word": "brochure",
+      "ipa": "/broʊˈʃʊr/",
+      "pos": "n",
+      "meaning_vi": "tờ quảng cáo, sách giới thiệu",
+      "example": "Please take a brochure for more details about our services.",
+      "example_vi": "Vui lòng lấy một tờ giới thiệu để biết thêm chi tiết về dịch vụ.",
+      "collocations": ["travel brochure", "product brochure"]
+    },
+    {
+      "word": "launch",
+      "ipa": "/lɔːntʃ/",
+      "pos": "v",
+      "meaning_vi": "ra mắt, khởi động",
+      "example": "The company will launch its new smartphone in October.",
+      "example_vi": "Công ty sẽ ra mắt điện thoại thông minh mới vào tháng Mười.",
+      "family": "launch (n)",
+      "collocations": ["product launch", "launch a campaign"]
+    },
+    {
+      "word": "publicity",
+      "ipa": "/pʌbˈlɪsəti/",
+      "pos": "n",
+      "meaning_vi": "sự quảng bá, sự chú ý của công chúng",
+      "example": "The charity event generated a lot of positive publicity.",
+      "example_vi": "Sự kiện từ thiện đã tạo ra nhiều sự chú ý tích cực.",
+      "family": "publicize (v), public (adj)",
+      "collocations": ["positive publicity", "publicity campaign"]
+    },
+    {
+      "word": "endorse",
+      "ipa": "/ɪnˈdɔːrs/",
+      "pos": "v",
+      "meaning_vi": "quảng bá (người nổi tiếng); tán thành",
+      "example": "A famous athlete endorses the company's running shoes.",
+      "example_vi": "Một vận động viên nổi tiếng quảng bá giày chạy của công ty.",
+      "family": "endorsement (n)",
+      "collocations": ["celebrity endorsement", "endorse a product"]
+    },
+    {
+      "word": "competitor",
+      "ipa": "/kəmˈpetɪtər/",
+      "pos": "n",
+      "meaning_vi": "đối thủ cạnh tranh",
+      "example": "Our prices are lower than those of our competitors.",
+      "example_vi": "Giá của chúng tôi thấp hơn giá của các đối thủ.",
+      "family": "compete (v), competition (n), competitive (adj), competitively (adv)",
+      "collocations": ["main competitor", "competitive price", "competitively priced"],
+      "note_vi": "Word family rất hay ra Part 5: competitive (adj, cạnh tranh), competition (n, sự cạnh tranh / cuộc thi), compete WITH sb FOR sth."
+    },
+    {
+      "word": "strategy",
+      "ipa": "/ˈstrætədʒi/",
+      "pos": "n",
+      "meaning_vi": "chiến lược",
+      "example": "We need a new marketing strategy to attract younger buyers.",
+      "example_vi": "Chúng ta cần chiến lược marketing mới để thu hút người mua trẻ.",
+      "family": "strategic (adj), strategically (adv)",
+      "collocations": ["marketing strategy", "strategically located"]
+    },
+    {
+      "word": "demand",
+      "ipa": "/dɪˈmænd/",
+      "pos": "n",
+      "meaning_vi": "nhu cầu",
+      "example": "Demand for organic food has grown rapidly.",
+      "example_vi": "Nhu cầu về thực phẩm hữu cơ đã tăng nhanh.",
+      "family": "demand (v), demanding (adj)",
+      "collocations": ["demand for", "in high demand", "supply and demand"],
+      "note_vi": "demand FOR sth. 'in high demand' = được săn đón. demanding = khắt khe, đòi hỏi cao."
+    },
+    {
+      "word": "trend",
+      "ipa": "/trend/",
+      "pos": "n",
+      "meaning_vi": "xu hướng",
+      "example": "The report analyzes current trends in consumer spending.",
+      "example_vi": "Báo cáo phân tích các xu hướng hiện tại trong chi tiêu tiêu dùng.",
+      "family": "trendy (adj)",
+      "collocations": ["market trends", "follow a trend"]
+    },
+    {
+      "word": "promotional",
+      "ipa": "/prəˈmoʊʃənl/",
+      "pos": "adj",
+      "meaning_vi": "mang tính quảng bá, khuyến mãi",
+      "example": "Promotional materials will be distributed at the trade show.",
+      "example_vi": "Tài liệu quảng bá sẽ được phát tại triển lãm thương mại.",
+      "family": "promote (v), promotion (n)",
+      "collocations": ["promotional materials", "promotional offer"],
+      "note_vi": "Part 5: '------- materials' → tính từ promotional đứng trước danh từ."
+    },
+    {
+      "word": "sponsor",
+      "ipa": "/ˈspɑːnsər/",
+      "pos": "v",
+      "meaning_vi": "tài trợ",
+      "example": "The bank is sponsoring the city marathon this year.",
+      "example_vi": "Ngân hàng tài trợ cho cuộc thi marathon thành phố năm nay.",
+      "family": "sponsor (n), sponsorship (n)",
+      "collocations": ["corporate sponsor", "sponsored by"]
+    },
+    {
+      "word": "attract",
+      "ipa": "/əˈtrækt/",
+      "pos": "v",
+      "meaning_vi": "thu hút",
+      "example": "The sale attracted hundreds of shoppers.",
+      "example_vi": "Đợt giảm giá đã thu hút hàng trăm người mua sắm.",
+      "family": "attraction (n), attractive (adj), attractively (adv)",
+      "collocations": ["attract customers", "tourist attraction"],
+      "note_vi": "attraction = điểm thu hút (tourist attraction); attractive = hấp dẫn."
+    },
+    {
+      "word": "reputation",
+      "ipa": "/ˌrepjuˈteɪʃn/",
+      "pos": "n",
+      "meaning_vi": "danh tiếng",
+      "example": "The firm has a reputation for excellent customer service.",
+      "example_vi": "Công ty nổi tiếng về dịch vụ khách hàng xuất sắc.",
+      "family": "reputable (adj), reputed (adj)",
+      "collocations": ["a reputation for", "build a reputation"],
+      "note_vi": "reputation FOR sth. reputable = có uy tín (a reputable company)."
+    },
+    {
+      "word": "commercial",
+      "ipa": "/kəˈmɜːrʃl/",
+      "pos": "n",
+      "meaning_vi": "quảng cáo trên TV/radio",
+      "example": "The commercial will air during the championship game.",
+      "example_vi": "Đoạn quảng cáo sẽ được phát trong trận chung kết.",
+      "family": "commercial (adj), commerce (n), commercially (adv)",
+      "collocations": ["TV commercial", "commercial building"],
+      "note_vi": "commercial (adj) = thương mại (commercial district)."
+    },
+    {
+      "word": "slogan",
+      "ipa": "/ˈsloʊɡən/",
+      "pos": "n",
+      "meaning_vi": "khẩu hiệu",
+      "example": "The team came up with a catchy new slogan.",
+      "example_vi": "Nhóm đã nghĩ ra một khẩu hiệu mới dễ nhớ.",
+      "collocations": ["catchy slogan", "advertising slogan"]
+    },
+    {
+      "word": "audience",
+      "ipa": "/ˈɔːdiəns/",
+      "pos": "n",
+      "meaning_vi": "khán giả, đối tượng",
+      "example": "The ad was designed to reach a wider audience.",
+      "example_vi": "Quảng cáo được thiết kế để tiếp cận đối tượng rộng hơn.",
+      "collocations": ["target audience", "wide audience"],
+      "note_vi": "Danh từ tập hợp: 'a large audience' (không nói 'many audiences' để chỉ nhiều người)."
+    },
+    {
+      "word": "feature",
+      "ipa": "/ˈfiːtʃər/",
+      "pos": "n",
+      "meaning_vi": "tính năng, đặc điểm",
+      "example": "The new model has several innovative features.",
+      "example_vi": "Mẫu mới có một số tính năng đổi mới.",
+      "family": "feature (v)",
+      "collocations": ["key features", "be featured in"],
+      "note_vi": "Động từ feature = giới thiệu nổi bật / có (The magazine features an interview with...)."
+    },
+    {
+      "word": "appeal",
+      "ipa": "/əˈpiːl/",
+      "pos": "v",
+      "meaning_vi": "hấp dẫn, lôi cuốn",
+      "example": "The design appeals to customers of all ages.",
+      "example_vi": "Thiết kế hấp dẫn khách hàng mọi lứa tuổi.",
+      "family": "appeal (n), appealing (adj)",
+      "collocations": ["appeal to", "broad appeal"],
+      "note_vi": "appeal TO sb (bắt buộc có TO)."
+    },
+    {
+      "word": "analyze",
+      "ipa": "/ˈænəlaɪz/",
+      "pos": "v",
+      "meaning_vi": "phân tích",
+      "example": "Our team analyzed the results of the customer survey.",
+      "example_vi": "Nhóm của chúng tôi đã phân tích kết quả khảo sát khách hàng.",
+      "family": "analysis (n), analyst (n), analytical (adj)",
+      "collocations": ["analyze data", "market analyst"],
+      "note_vi": "analysis (n, số nhiều analyses) vs analyst (người phân tích)."
+    },
+    {
+      "word": "persuade",
+      "ipa": "/pərˈsweɪd/",
+      "pos": "v",
+      "meaning_vi": "thuyết phục",
+      "example": "The ad aims to persuade viewers to try the product.",
+      "example_vi": "Quảng cáo nhằm thuyết phục người xem dùng thử sản phẩm.",
+      "family": "persuasion (n), persuasive (adj)",
+      "collocations": ["persuade sb to do", "persuasive argument"]
+    },
+    {
+      "word": "exposure",
+      "ipa": "/ɪkˈspoʊʒər/",
+      "pos": "n",
+      "meaning_vi": "sự xuất hiện trước công chúng, độ phủ",
+      "example": "Sponsoring the festival gave our brand great exposure.",
+      "example_vi": "Tài trợ lễ hội đã giúp thương hiệu chúng tôi được biết đến rộng rãi.",
+      "family": "expose (v)",
+      "collocations": ["media exposure", "gain exposure"]
+    },
+    {
+      "word": "testimonial",
+      "ipa": "/ˌtestɪˈmoʊniəl/",
+      "pos": "n",
+      "meaning_vi": "lời chứng thực (của khách hàng)",
+      "example": "Our Web site features testimonials from satisfied clients.",
+      "example_vi": "Trang web của chúng tôi có lời chứng thực từ các khách hàng hài lòng.",
+      "collocations": ["customer testimonial"]
+    },
+    {
+      "word": "flyer",
+      "ipa": "/ˈflaɪər/",
+      "pos": "n",
+      "meaning_vi": "tờ rơi",
+      "example": "We handed out flyers to promote the grand opening.",
+      "example_vi": "Chúng tôi phát tờ rơi để quảng bá lễ khai trương.",
+      "collocations": ["distribute flyers", "post a flyer"],
+      "note_vi": "Cũng viết flier. Đồng nghĩa: leaflet."
+    },
+    {
+      "word": "innovative",
+      "ipa": "/ˈɪnəveɪtɪv/",
+      "pos": "adj",
+      "meaning_vi": "đổi mới, sáng tạo",
+      "example": "The company is known for its innovative designs.",
+      "example_vi": "Công ty nổi tiếng với những thiết kế sáng tạo.",
+      "family": "innovate (v), innovation (n)",
+      "collocations": ["innovative product", "technological innovation"]
+    },
+    {
+      "word": "boost",
+      "ipa": "/buːst/",
+      "pos": "v",
+      "meaning_vi": "thúc đẩy, làm tăng",
+      "example": "The holiday promotion helped boost sales by 30 percent.",
+      "example_vi": "Chương trình khuyến mãi dịp lễ đã giúp tăng doanh số 30 phần trăm.",
+      "family": "boost (n)",
+      "collocations": ["boost sales", "a boost in"],
+      "note_vi": "Đồng nghĩa paraphrase: increase, raise, improve."
+    }
+  ]
+}

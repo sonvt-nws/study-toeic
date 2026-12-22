@@ -1,0 +1,300 @@
+{
+  "id": "v20",
+  "title": "Customer Service",
+  "title_vi": "Dịch vụ khách hàng",
+  "level": 2,
+  "words": [
+    {
+      "word": "inquiry",
+      "ipa": "/ˈɪŋkwəri/",
+      "pos": "n",
+      "meaning_vi": "câu hỏi, yêu cầu thông tin",
+      "example": "We respond to all customer inquiries within one business day.",
+      "example_vi": "Chúng tôi trả lời mọi thắc mắc của khách trong vòng một ngày làm việc.",
+      "family": "inquire (v)",
+      "collocations": ["make an inquiry", "in response to your inquiry"],
+      "note_vi": "inquire about sth = hỏi về điều gì."
+    },
+    {
+      "word": "complaint",
+      "ipa": "/kəmˈpleɪnt/",
+      "pos": "n",
+      "meaning_vi": "lời phàn nàn, khiếu nại",
+      "example": "The manager handled the customer's complaint professionally.",
+      "example_vi": "Người quản lý đã xử lý lời phàn nàn của khách một cách chuyên nghiệp.",
+      "family": "complain (v)",
+      "collocations": ["file a complaint", "handle complaints"],
+      "note_vi": "complain about sth / complain to sb."
+    },
+    {
+      "word": "feedback",
+      "ipa": "/ˈfiːdbæk/",
+      "pos": "n",
+      "meaning_vi": "ý kiến phản hồi",
+      "example": "We welcome your feedback on our new service.",
+      "example_vi": "Chúng tôi hoan nghênh ý kiến phản hồi của bạn về dịch vụ mới.",
+      "collocations": ["positive feedback", "provide feedback"],
+      "note_vi": "Không đếm được: không nói 'a feedback' hay 'feedbacks'."
+    },
+    {
+      "word": "satisfaction",
+      "ipa": "/ˌsætɪsˈfækʃən/",
+      "pos": "n",
+      "meaning_vi": "sự hài lòng",
+      "example": "Customer satisfaction is our top priority.",
+      "example_vi": "Sự hài lòng của khách hàng là ưu tiên hàng đầu của chúng tôi.",
+      "family": "satisfy (v), satisfied (adj), satisfactory (adj), satisfying (adj)",
+      "note_vi": "satisfied (người cảm thấy hài lòng) vs satisfactory (đạt yêu cầu)."
+    },
+    {
+      "word": "warranty",
+      "ipa": "/ˈwɔːrənti/",
+      "pos": "n",
+      "meaning_vi": "giấy bảo hành, sự bảo hành",
+      "example": "The repair is covered under warranty.",
+      "example_vi": "Việc sửa chữa được bảo hành chi trả.",
+      "collocations": ["under warranty", "extended warranty", "warranty period"]
+    },
+    {
+      "word": "replacement",
+      "ipa": "/rɪˈpleɪsmənt/",
+      "pos": "n",
+      "meaning_vi": "sự thay thế; vật/người thay thế",
+      "example": "We will send you a replacement at no additional cost.",
+      "example_vi": "Chúng tôi sẽ gửi cho bạn sản phẩm thay thế mà không tính thêm phí.",
+      "family": "replace (v), replaceable (adj)",
+      "note_vi": "replace A with B = thay A bằng B."
+    },
+    {
+      "word": "inconvenience",
+      "ipa": "/ˌɪnkənˈviːniəns/",
+      "pos": "n",
+      "meaning_vi": "sự bất tiện",
+      "example": "We apologize for any inconvenience this may cause.",
+      "example_vi": "Chúng tôi xin lỗi vì mọi bất tiện có thể gây ra.",
+      "family": "inconvenient (adj), convenience (n)",
+      "note_vi": "Câu xin lỗi kinh điển trong thông báo Part 4/7."
+    },
+    {
+      "word": "resolve",
+      "ipa": "/rɪˈzɑːlv/",
+      "pos": "v",
+      "meaning_vi": "giải quyết",
+      "example": "Our team resolved the billing issue within an hour.",
+      "example_vi": "Đội của chúng tôi đã giải quyết vấn đề thanh toán trong vòng một giờ.",
+      "family": "resolution (n)",
+      "collocations": ["resolve an issue", "resolve a dispute"]
+    },
+    {
+      "word": "escalate",
+      "ipa": "/ˈeskəleɪt/",
+      "pos": "v",
+      "meaning_vi": "chuyển lên cấp cao hơn; leo thang",
+      "example": "If the problem continues, I will escalate it to my supervisor.",
+      "example_vi": "Nếu vấn đề vẫn tiếp diễn, tôi sẽ chuyển nó lên cấp trên của tôi.",
+      "family": "escalation (n)"
+    },
+    {
+      "word": "representative",
+      "ipa": "/ˌreprɪˈzentətɪv/",
+      "pos": "n",
+      "meaning_vi": "người đại diện, nhân viên",
+      "example": "Please hold, and a customer service representative will assist you.",
+      "example_vi": "Vui lòng giữ máy, nhân viên chăm sóc khách hàng sẽ hỗ trợ bạn.",
+      "family": "represent (v), representation (n)",
+      "note_vi": "Đuôi -ive nhưng là danh từ chỉ người — bẫy Part 5 (thường 'a representative')."
+    },
+    {
+      "word": "courteous",
+      "ipa": "/ˈkɜːrtiəs/",
+      "pos": "adj",
+      "meaning_vi": "lịch sự, nhã nhặn",
+      "example": "The staff at the front desk were courteous and helpful.",
+      "example_vi": "Nhân viên quầy lễ tân rất lịch sự và nhiệt tình.",
+      "family": "courtesy (n), courteously (adv)",
+      "collocations": ["courtesy call", "courtesy shuttle"]
+    },
+    {
+      "word": "compensate",
+      "ipa": "/ˈkɑːmpənseɪt/",
+      "pos": "v",
+      "meaning_vi": "bồi thường, đền bù",
+      "example": "Passengers will be compensated for the delay.",
+      "example_vi": "Hành khách sẽ được bồi thường cho sự chậm trễ.",
+      "family": "compensation (n)",
+      "collocations": ["compensate sb for sth", "compensation package"]
+    },
+    {
+      "word": "loyalty",
+      "ipa": "/ˈlɔɪəlti/",
+      "pos": "n",
+      "meaning_vi": "lòng trung thành",
+      "example": "Members of our loyalty program receive exclusive discounts.",
+      "example_vi": "Thành viên chương trình khách hàng thân thiết được giảm giá độc quyền.",
+      "family": "loyal (adj)",
+      "collocations": ["loyalty program", "customer loyalty"]
+    },
+    {
+      "word": "retention",
+      "ipa": "/rɪˈtenʃən/",
+      "pos": "n",
+      "meaning_vi": "sự giữ chân (khách, nhân viên)",
+      "example": "Improving service quality is key to customer retention.",
+      "example_vi": "Nâng cao chất lượng dịch vụ là chìa khóa để giữ chân khách hàng.",
+      "family": "retain (v)",
+      "collocations": ["customer retention", "employee retention"]
+    },
+    {
+      "word": "survey",
+      "ipa": "/ˈsɜːrveɪ/",
+      "pos": "n",
+      "meaning_vi": "khảo sát; (v) khảo sát",
+      "example": "Please take a few minutes to complete our online survey.",
+      "example_vi": "Vui lòng dành vài phút để hoàn thành khảo sát trực tuyến của chúng tôi.",
+      "collocations": ["conduct a survey", "complete a survey"],
+      "note_vi": "Danh từ nhấn âm 1 /ˈsɜːr-/, động từ thường nhấn âm 2 /sərˈveɪ/."
+    },
+    {
+      "word": "toll-free",
+      "ipa": "/ˌtoʊl ˈfriː/",
+      "pos": "adj",
+      "meaning_vi": "miễn phí cuộc gọi",
+      "example": "Call our toll-free number for 24-hour support.",
+      "example_vi": "Gọi số miễn phí của chúng tôi để được hỗ trợ 24 giờ."
+    },
+    {
+      "word": "accommodate",
+      "ipa": "/əˈkɑːmədeɪt/",
+      "pos": "v",
+      "meaning_vi": "đáp ứng; chứa được",
+      "example": "We will do our best to accommodate your request.",
+      "example_vi": "Chúng tôi sẽ cố gắng hết sức để đáp ứng yêu cầu của bạn.",
+      "family": "accommodation (n), accommodating (adj)",
+      "collocations": ["accommodate a request", "accommodate up to 200 guests"]
+    },
+    {
+      "word": "dissatisfied",
+      "ipa": "/dɪsˈsætɪsfaɪd/",
+      "pos": "adj",
+      "meaning_vi": "không hài lòng",
+      "example": "Dissatisfied customers may return items within 30 days.",
+      "example_vi": "Khách hàng không hài lòng có thể trả hàng trong vòng 30 ngày.",
+      "family": "dissatisfaction (n)",
+      "collocations": ["dissatisfied with"]
+    },
+    {
+      "word": "follow-up",
+      "ipa": "/ˈfɑːloʊ ʌp/",
+      "pos": "n",
+      "meaning_vi": "sự theo dõi tiếp; (adj) tiếp theo",
+      "example": "A representative will make a follow-up call next week.",
+      "example_vi": "Một nhân viên sẽ gọi lại để theo dõi vào tuần tới.",
+      "family": "follow up (phrv)",
+      "note_vi": "follow-up (n/adj, có gạch nối) vs follow up (động từ, không gạch nối)."
+    },
+    {
+      "word": "voucher",
+      "ipa": "/ˈvaʊtʃər/",
+      "pos": "n",
+      "meaning_vi": "phiếu mua hàng, phiếu giảm giá",
+      "example": "As an apology, we are sending you a $20 voucher.",
+      "example_vi": "Để xin lỗi, chúng tôi gửi bạn một phiếu mua hàng trị giá 20 đô la.",
+      "collocations": ["gift voucher", "meal voucher"]
+    },
+    {
+      "word": "complimentary",
+      "ipa": "/ˌkɑːmplɪˈmentəri/",
+      "pos": "adj",
+      "meaning_vi": "miễn phí, tặng kèm",
+      "example": "All guests receive a complimentary breakfast.",
+      "example_vi": "Tất cả khách đều được tặng bữa sáng miễn phí.",
+      "family": "compliment (n, v)",
+      "note_vi": "Đừng nhầm với complementary (bổ sung cho nhau)."
+    },
+    {
+      "word": "sincere",
+      "ipa": "/sɪnˈsɪr/",
+      "pos": "adj",
+      "meaning_vi": "chân thành",
+      "example": "Please accept our sincere apologies for the error.",
+      "example_vi": "Xin vui lòng nhận lời xin lỗi chân thành của chúng tôi vì sai sót.",
+      "family": "sincerely (adv), sincerity (n)",
+      "collocations": ["sincere apologies", "Sincerely yours"]
+    },
+    {
+      "word": "address",
+      "ipa": "/əˈdres/",
+      "pos": "v",
+      "meaning_vi": "giải quyết (vấn đề); phát biểu trước",
+      "example": "We are working quickly to address your concerns.",
+      "example_vi": "Chúng tôi đang nhanh chóng giải quyết những mối lo ngại của bạn.",
+      "collocations": ["address an issue", "address the audience"],
+      "note_vi": "Bẫy: động từ 'address' = giải quyết/xử lý, không phải 'địa chỉ'."
+    },
+    {
+      "word": "patronage",
+      "ipa": "/ˈpætrənɪdʒ/",
+      "pos": "n",
+      "meaning_vi": "sự ủng hộ, lui tới (của khách)",
+      "example": "Thank you for your continued patronage.",
+      "example_vi": "Cảm ơn quý khách đã tiếp tục ủng hộ.",
+      "family": "patron (n), patronize (v)",
+      "note_vi": "patron = khách quen (không phải 'người bảo trợ' trong ngữ cảnh nhà hàng/cửa hàng)."
+    },
+    {
+      "word": "attentive",
+      "ipa": "/əˈtentɪv/",
+      "pos": "adj",
+      "meaning_vi": "chu đáo, ân cần",
+      "example": "The waiters were attentive without being intrusive.",
+      "example_vi": "Những người phục vụ rất chu đáo mà không gây phiền.",
+      "family": "attention (n), attend (v), attentively (adv)"
+    },
+    {
+      "word": "responsive",
+      "ipa": "/rɪˈspɑːnsɪv/",
+      "pos": "adj",
+      "meaning_vi": "phản hồi nhanh, nhạy bén",
+      "example": "Our support team is highly responsive to customer needs.",
+      "example_vi": "Đội hỗ trợ của chúng tôi phản hồi rất nhanh trước nhu cầu khách hàng.",
+      "family": "respond (v), response (n), responsiveness (n)",
+      "collocations": ["responsive to"]
+    },
+    {
+      "word": "grievance",
+      "ipa": "/ˈɡriːvəns/",
+      "pos": "n",
+      "meaning_vi": "sự bất bình, khiếu nại",
+      "example": "Customers can submit grievances through our online portal.",
+      "example_vi": "Khách hàng có thể gửi khiếu nại qua cổng trực tuyến của chúng tôi.",
+      "collocations": ["file a grievance", "grievance procedure"]
+    },
+    {
+      "word": "exchange",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "pos": "v",
+      "meaning_vi": "đổi (hàng); (n) sự trao đổi",
+      "example": "You may exchange the item for a different size.",
+      "example_vi": "Bạn có thể đổi món hàng lấy cỡ khác.",
+      "collocations": ["exchange A for B", "in exchange for"]
+    },
+    {
+      "word": "store credit",
+      "ipa": "/ˈstɔːr ˌkredɪt/",
+      "pos": "n",
+      "meaning_vi": "tín dụng mua hàng tại cửa hàng (thay vì hoàn tiền)",
+      "example": "Returns without a receipt will receive store credit only.",
+      "example_vi": "Hàng trả lại không có hóa đơn chỉ được nhận tín dụng mua hàng."
+    },
+    {
+      "word": "on hold",
+      "ipa": "/ɑːn hoʊld/",
+      "pos": "phr",
+      "meaning_vi": "giữ máy chờ; tạm hoãn",
+      "example": "I was put on hold for twenty minutes.",
+      "example_vi": "Tôi đã phải giữ máy chờ suốt hai mươi phút.",
+      "collocations": ["put sb on hold", "put a project on hold"],
+      "note_vi": "'The project is on hold' = dự án tạm dừng."
+    }
+  ]
+}

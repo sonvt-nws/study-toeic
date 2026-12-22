@@ -1,0 +1,287 @@
+{
+  "id": "v19",
+  "title": "Purchasing & Orders",
+  "title_vi": "Mua hàng & đơn đặt hàng",
+  "level": 2,
+  "words": [
+    {
+      "word": "procurement",
+      "ipa": "/proʊˈkjʊrmənt/",
+      "pos": "n",
+      "meaning_vi": "việc mua sắm, thu mua",
+      "example": "All procurement requests must be approved by the department head.",
+      "example_vi": "Mọi yêu cầu mua sắm phải được trưởng phòng phê duyệt.",
+      "family": "procure (v)",
+      "collocations": ["procurement department"]
+    },
+    {
+      "word": "vendor",
+      "ipa": "/ˈvendər/",
+      "pos": "n",
+      "meaning_vi": "nhà cung cấp, người bán",
+      "example": "We are comparing quotes from three vendors.",
+      "example_vi": "Chúng tôi đang so sánh báo giá từ ba nhà cung cấp.",
+      "family": "vend (v)",
+      "collocations": ["approved vendor", "street vendor"]
+    },
+    {
+      "word": "supplier",
+      "ipa": "/səˈplaɪər/",
+      "pos": "n",
+      "meaning_vi": "nhà cung cấp",
+      "example": "Our main supplier has raised its prices by 5%.",
+      "example_vi": "Nhà cung cấp chính của chúng tôi đã tăng giá 5%.",
+      "family": "supply (v, n)",
+      "note_vi": "supplies (n, số nhiều) = đồ dùng, vật tư: office supplies."
+    },
+    {
+      "word": "quotation",
+      "ipa": "/kwoʊˈteɪʃən/",
+      "pos": "n",
+      "meaning_vi": "bản báo giá",
+      "example": "Please send us a quotation for 200 desk chairs.",
+      "example_vi": "Vui lòng gửi cho chúng tôi báo giá cho 200 ghế văn phòng.",
+      "family": "quote (v, n)",
+      "collocations": ["request a quotation", "price quotation"]
+    },
+    {
+      "word": "in bulk",
+      "ipa": "/ɪn bʌlk/",
+      "pos": "phr",
+      "meaning_vi": "với số lượng lớn",
+      "example": "Buying paper in bulk saves the company money.",
+      "example_vi": "Mua giấy với số lượng lớn giúp công ty tiết kiệm tiền.",
+      "collocations": ["bulk order", "bulk discount"]
+    },
+    {
+      "word": "backorder",
+      "ipa": "/ˈbækɔːrdər/",
+      "pos": "n",
+      "meaning_vi": "đơn hàng chờ (do hết hàng)",
+      "example": "The printer you ordered is on backorder until next month.",
+      "example_vi": "Máy in bạn đặt đang trong tình trạng chờ hàng đến tháng sau.",
+      "collocations": ["on backorder"]
+    },
+    {
+      "word": "out of stock",
+      "ipa": "/ˌaʊt əv ˈstɑːk/",
+      "pos": "phr",
+      "meaning_vi": "hết hàng",
+      "example": "The blue model is currently out of stock.",
+      "example_vi": "Mẫu màu xanh hiện đang hết hàng.",
+      "note_vi": "Trái nghĩa: in stock (còn hàng)."
+    },
+    {
+      "word": "inventory",
+      "ipa": "/ˈɪnvəntɔːri/",
+      "pos": "n",
+      "meaning_vi": "hàng tồn kho; việc kiểm kê",
+      "example": "The store will close early on Sunday to take inventory.",
+      "example_vi": "Cửa hàng sẽ đóng cửa sớm vào Chủ nhật để kiểm kê.",
+      "collocations": ["take inventory", "inventory control"]
+    },
+    {
+      "word": "requisition",
+      "ipa": "/ˌrekwɪˈzɪʃən/",
+      "pos": "n",
+      "meaning_vi": "phiếu yêu cầu (vật tư)",
+      "example": "Fill out a requisition form to order new supplies.",
+      "example_vi": "Điền phiếu yêu cầu để đặt vật tư mới.",
+      "collocations": ["requisition form", "purchase requisition"]
+    },
+    {
+      "word": "purchase order",
+      "ipa": "/ˈpɜːrtʃəs ˌɔːrdər/",
+      "pos": "n",
+      "meaning_vi": "đơn đặt hàng (PO)",
+      "example": "Please include the purchase order number on your invoice.",
+      "example_vi": "Vui lòng ghi số đơn đặt hàng trên hóa đơn của bạn."
+    },
+    {
+      "word": "wholesale",
+      "ipa": "/ˈhoʊlseɪl/",
+      "pos": "adj",
+      "meaning_vi": "bán buôn, bán sỉ",
+      "example": "Registered businesses can buy at wholesale prices.",
+      "example_vi": "Doanh nghiệp đã đăng ký có thể mua với giá sỉ.",
+      "family": "wholesaler (n)",
+      "note_vi": "Trái nghĩa: retail (bán lẻ)."
+    },
+    {
+      "word": "place an order",
+      "ipa": "/ˌpleɪs ən ˈɔːrdər/",
+      "pos": "phr",
+      "meaning_vi": "đặt hàng",
+      "example": "To place an order, call our sales team or visit our website.",
+      "example_vi": "Để đặt hàng, hãy gọi cho đội bán hàng hoặc truy cập trang web của chúng tôi.",
+      "note_vi": "Động từ đi với order là 'place', không dùng 'make an order' trong văn trang trọng."
+    },
+    {
+      "word": "unit price",
+      "ipa": "/ˈjuːnɪt praɪs/",
+      "pos": "n",
+      "meaning_vi": "đơn giá",
+      "example": "The unit price drops when you order more than 100 pieces.",
+      "example_vi": "Đơn giá giảm khi bạn đặt hơn 100 chiếc."
+    },
+    {
+      "word": "minimum order",
+      "ipa": "/ˈmɪnɪməm ˌɔːrdər/",
+      "pos": "n",
+      "meaning_vi": "đơn hàng tối thiểu",
+      "example": "Free delivery applies to a minimum order of $50.",
+      "example_vi": "Miễn phí giao hàng cho đơn hàng tối thiểu 50 đô la.",
+      "family": "minimize (v), minimal (adj)"
+    },
+    {
+      "word": "restock",
+      "ipa": "/ˌriːˈstɑːk/",
+      "pos": "v",
+      "meaning_vi": "bổ sung hàng (lên kệ)",
+      "example": "The shelves are restocked every morning before opening.",
+      "example_vi": "Các kệ hàng được bổ sung mỗi sáng trước giờ mở cửa."
+    },
+    {
+      "word": "replenish",
+      "ipa": "/rɪˈplenɪʃ/",
+      "pos": "v",
+      "meaning_vi": "bổ sung, làm đầy lại",
+      "example": "We need to replenish our supply of printer ink.",
+      "example_vi": "Chúng ta cần bổ sung lượng mực in.",
+      "family": "replenishment (n)"
+    },
+    {
+      "word": "shortage",
+      "ipa": "/ˈʃɔːrtɪdʒ/",
+      "pos": "n",
+      "meaning_vi": "sự thiếu hụt",
+      "example": "A shortage of parts has delayed several orders.",
+      "example_vi": "Sự thiếu hụt linh kiện đã làm chậm nhiều đơn hàng.",
+      "family": "short (adj), shortly (adv)",
+      "collocations": ["a shortage of", "staff shortage"],
+      "note_vi": "shortly = sớm, ngay (không phải 'một cách ngắn')."
+    },
+    {
+      "word": "merchandise",
+      "ipa": "/ˈmɜːrtʃəndaɪs/",
+      "pos": "n",
+      "meaning_vi": "hàng hóa (để bán)",
+      "example": "All merchandise is inspected before it leaves the warehouse.",
+      "example_vi": "Mọi hàng hóa đều được kiểm tra trước khi rời kho.",
+      "family": "merchant (n), merchandising (n)",
+      "note_vi": "Danh từ không đếm được: không thêm -s."
+    },
+    {
+      "word": "catalog",
+      "ipa": "/ˈkætəlɔːɡ/",
+      "pos": "n",
+      "meaning_vi": "danh mục sản phẩm",
+      "example": "Our new spring catalog is now available online.",
+      "example_vi": "Danh mục sản phẩm mùa xuân mới hiện đã có trên mạng."
+    },
+    {
+      "word": "order form",
+      "ipa": "/ˈɔːrdər fɔːrm/",
+      "pos": "n",
+      "meaning_vi": "mẫu đơn đặt hàng",
+      "example": "Please complete the order form and fax it to us.",
+      "example_vi": "Vui lòng điền mẫu đặt hàng và fax cho chúng tôi."
+    },
+    {
+      "word": "cancellation",
+      "ipa": "/ˌkænsəˈleɪʃən/",
+      "pos": "n",
+      "meaning_vi": "sự hủy bỏ",
+      "example": "Cancellations must be made at least 48 hours in advance.",
+      "example_vi": "Việc hủy phải được thực hiện trước ít nhất 48 giờ.",
+      "family": "cancel (v)",
+      "collocations": ["cancellation fee", "cancellation policy"]
+    },
+    {
+      "word": "prompt",
+      "ipa": "/prɑːmpt/",
+      "pos": "adj",
+      "meaning_vi": "nhanh chóng, kịp thời; (v) thúc đẩy",
+      "example": "Thank you for your prompt payment.",
+      "example_vi": "Cảm ơn quý khách đã thanh toán kịp thời.",
+      "family": "promptly (adv), promptness (n)",
+      "collocations": ["prompt reply", "promptly at 9 A.M."],
+      "note_vi": "'promptly at 9' = đúng 9 giờ. Động từ: 'prompted by' = được thúc đẩy bởi."
+    },
+    {
+      "word": "outstanding",
+      "ipa": "/aʊtˈstændɪŋ/",
+      "pos": "adj",
+      "meaning_vi": "chưa thanh toán, tồn đọng; xuất sắc",
+      "example": "Please pay the outstanding balance by the end of the month.",
+      "example_vi": "Vui lòng thanh toán số dư còn nợ trước cuối tháng.",
+      "collocations": ["outstanding balance", "outstanding orders"],
+      "note_vi": "Bẫy đa nghĩa: 'outstanding performance' = xuất sắc; 'outstanding invoice' = chưa trả."
+    },
+    {
+      "word": "discontinue",
+      "ipa": "/ˌdɪskənˈtɪnjuː/",
+      "pos": "v",
+      "meaning_vi": "ngừng sản xuất, ngừng cung cấp",
+      "example": "This model has been discontinued and is no longer available.",
+      "example_vi": "Mẫu này đã ngừng sản xuất và không còn bán nữa.",
+      "family": "discontinuation (n)"
+    },
+    {
+      "word": "substitute",
+      "ipa": "/ˈsʌbstɪtuːt/",
+      "pos": "n",
+      "meaning_vi": "vật thay thế; (v) thay thế",
+      "example": "If an item is unavailable, we will send a similar substitute.",
+      "example_vi": "Nếu món hàng không có sẵn, chúng tôi sẽ gửi món thay thế tương tự.",
+      "family": "substitution (n)",
+      "note_vi": "substitute A for B = dùng A thay cho B."
+    },
+    {
+      "word": "bid",
+      "ipa": "/bɪd/",
+      "pos": "n",
+      "meaning_vi": "sự đấu thầu, giá thầu; (v) đặt giá",
+      "example": "Five companies submitted bids for the construction contract.",
+      "example_vi": "Năm công ty đã nộp hồ sơ thầu cho hợp đồng xây dựng.",
+      "family": "bidder (n)",
+      "collocations": ["submit a bid", "winning bid"]
+    },
+    {
+      "word": "lead time",
+      "ipa": "/ˈliːd taɪm/",
+      "pos": "n",
+      "meaning_vi": "thời gian chờ (từ lúc đặt đến lúc giao)",
+      "example": "Custom orders require a lead time of four weeks.",
+      "example_vi": "Đơn hàng đặt riêng cần thời gian chờ bốn tuần."
+    },
+    {
+      "word": "sourcing",
+      "ipa": "/ˈsɔːrsɪŋ/",
+      "pos": "n",
+      "meaning_vi": "việc tìm nguồn cung ứng",
+      "example": "Ethical sourcing is a priority for our purchasing team.",
+      "example_vi": "Tìm nguồn cung ứng có đạo đức là ưu tiên của đội mua hàng.",
+      "family": "source (v, n)"
+    },
+    {
+      "word": "authorize",
+      "ipa": "/ˈɔːθəraɪz/",
+      "pos": "v",
+      "meaning_vi": "ủy quyền, cho phép",
+      "example": "Only managers can authorize purchases over $1,000.",
+      "example_vi": "Chỉ quản lý mới được phê duyệt các khoản mua trên 1.000 đô la.",
+      "family": "authorization (n), authority (n), authorized (adj)",
+      "collocations": ["authorized dealer", "unauthorized access"]
+    },
+    {
+      "word": "consumables",
+      "ipa": "/kənˈsuːməbəlz/",
+      "pos": "n",
+      "meaning_vi": "vật tư tiêu hao",
+      "example": "Printer toner and paper are listed as office consumables.",
+      "example_vi": "Mực in và giấy được xếp vào vật tư tiêu hao văn phòng.",
+      "family": "consume (v), consumer (n), consumption (n)"
+    }
+  ]
+}

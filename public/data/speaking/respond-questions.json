@@ -1,0 +1,136 @@
+{
+  "id": "respond-questions",
+  "title": "Respond to Questions",
+  "title_vi": "Trả lời câu hỏi",
+  "questions": "5-7",
+  "prep_seconds": 3,
+  "response_seconds": [15, 15, 30],
+  "timings": { "prep_seconds": 3, "q5_seconds": 15, "q6_seconds": 15, "q7_seconds": 30 },
+  "scoring_vi": [
+    "Phát âm, ngữ điệu và trọng âm",
+    "Ngữ pháp và từ vựng",
+    "Tính mạch lạc (Cohesion)",
+    "Tính phù hợp của nội dung (Relevance) và tính đầy đủ (Completeness): trả lời đúng và đủ mọi ý được hỏi",
+    "Thang điểm mỗi câu 0-3"
+  ],
+  "strategy_vi": [
+    "Đọc kỹ câu giới thiệu tình huống (chủ đề khảo sát) — cả 3 câu hỏi đều xoay quanh chủ đề đó.",
+    "Chỉ có 3 giây chuẩn bị: bắt đầu bằng cách lặp lại/diễn đạt lại câu hỏi để có thêm thời gian suy nghĩ ('The last time I went to a bookstore was...').",
+    "Q5-6 (15 giây): 2 câu — một câu trả lời trực tiếp + một câu thêm lý do/chi tiết. Trả lời ĐỦ nếu câu hỏi có 2 ý (VD: 'how often and with whom').",
+    "Q7 (30 giây): trả lời theo khung ý chính → 2 lý do (First, ... Second, ...) → câu kết. Thường hỏi ý kiến/ưu tiên/lời khuyên.",
+    "Không cần nói sự thật — chọn câu trả lời dễ diễn đạt nhất bằng từ vựng bạn chắc chắn.",
+    "Dùng đúng thì: câu hỏi 'When was the last time...' → quá khứ đơn; 'How often do you...' → hiện tại đơn + trạng từ tần suất.",
+    "Nói liên tục đến gần hết giờ; nếu còn thời gian ở Q7, thêm ví dụ cá nhân ngắn."
+  ],
+  "templates": [
+    { "label_vi": "Lặp lại câu hỏi để mua thời gian", "en": "The last time I ... was about two weeks ago." },
+    { "label_vi": "Tần suất", "en": "I ... about two or three times a month, usually on weekends." },
+    { "label_vi": "Đưa lý do", "en": "That's mainly because ... / The main reason is that ..." },
+    { "label_vi": "Ưu tiên", "en": "I'd rather ... because ... / I prefer ... to ..." },
+    { "label_vi": "Q7 – mở ý", "en": "In my opinion, the most important factor is ... for two reasons." },
+    { "label_vi": "Q7 – liệt kê lý do", "en": "First of all, ... In addition, ..." },
+    { "label_vi": "Q7 – kết", "en": "So, for these reasons, I think ..." }
+  ],
+  "items": [
+    {
+      "id": "s-rq-001",
+      "level": 1,
+      "prompt": "Imagine that a marketing firm is doing research in your country. You have agreed to participate in a telephone interview about bookstores.",
+      "sub_questions": [
+        { "q": "When was the last time you went to a bookstore, and what did you buy?", "prep_seconds": 3, "response_seconds": 15, "sample": "The last time I went to a bookstore was about two weeks ago. I bought an English grammar book and a novel by a Japanese writer." },
+        { "q": "Do you usually go to bookstores alone or with other people? Why?", "prep_seconds": 3, "response_seconds": 15, "sample": "I usually go to bookstores alone, because I like to take my time and look at many books without hurrying anyone." },
+        { "q": "Would you prefer to buy books at a bookstore or online? Why?", "prep_seconds": 3, "response_seconds": 30, "sample": "I'd prefer to buy books at a bookstore for two reasons. First of all, I can look through a book before I buy it, so I can check whether the content and the level are right for me. In addition, bookstores often have staff who can recommend good books. For example, last month a clerk suggested a great history book that I never would have found online. So, I prefer physical bookstores." }
+      ]
+    },
+    {
+      "id": "s-rq-002",
+      "level": 1,
+      "prompt": "Imagine that a marketing firm is doing research in your country. You have agreed to participate in a telephone interview about exercise and fitness.",
+      "sub_questions": [
+        { "q": "How often do you exercise, and what kind of exercise do you do?", "prep_seconds": 3, "response_seconds": 15, "sample": "I exercise about three times a week. I usually go jogging in the park near my house, and sometimes I play badminton with my friends." },
+        { "q": "What time of day do you usually exercise? Why?", "prep_seconds": 3, "response_seconds": 15, "sample": "I usually exercise early in the morning, because the air is cooler and it gives me energy for the whole day at work." },
+        { "q": "If a new fitness center opened in your area, what would make you want to join it?", "prep_seconds": 3, "response_seconds": 30, "sample": "If a new fitness center opened near me, two things would make me want to join. First, the price should be reasonable, for example a monthly membership with no long contract. Second, I'd like it to offer group classes such as yoga or dance, because exercising with other people keeps me motivated. If the center also had flexible opening hours, like from five a.m. to eleven p.m., I would definitely sign up." }
+      ]
+    },
+    {
+      "id": "s-rq-003",
+      "level": 2,
+      "prompt": "Imagine that a technology company is doing research in your country. You have agreed to participate in a telephone interview about mobile phone use.",
+      "sub_questions": [
+        { "q": "How many hours a day do you spend on your mobile phone?", "prep_seconds": 3, "response_seconds": 15, "sample": "I spend about four hours a day on my mobile phone. Most of that time, I'm reading messages, checking email, or watching short videos." },
+        { "q": "What do you use your phone for most often, and why?", "prep_seconds": 3, "response_seconds": 15, "sample": "I use my phone most often for messaging apps, because that's how I keep in touch with my coworkers and my family during the day." },
+        { "q": "What features are most important to you when you buy a new phone? Why?", "prep_seconds": 3, "response_seconds": 30, "sample": "When I buy a new phone, the two most important features are battery life and the camera. First, I use my phone all day for work, so I need a battery that lasts at least until the evening without charging. Second, I love taking photos when I travel, so a high-quality camera really matters to me. Price is also a factor, but I'm willing to pay a little more for these two features." }
+      ]
+    },
+    {
+      "id": "s-rq-004",
+      "level": 2,
+      "prompt": "Imagine that a travel magazine is doing research in your country. You have agreed to participate in a telephone interview about vacations.",
+      "sub_questions": [
+        { "q": "Where did you go on your last vacation, and who did you go with?", "prep_seconds": 3, "response_seconds": 15, "sample": "On my last vacation, I went to Da Nang with my family. We stayed there for four days and spent most of our time at the beach." },
+        { "q": "How do you usually find information when you plan a trip?", "prep_seconds": 3, "response_seconds": 15, "sample": "I usually find information online. I read reviews on travel websites and watch videos to see what the hotels and restaurants are really like." },
+        { "q": "Do you prefer to travel with a tour group or plan the trip yourself? Why?", "prep_seconds": 3, "response_seconds": 30, "sample": "I prefer to plan my trips myself. The main reason is flexibility. When I travel independently, I can decide how long to stay in each place, and I don't have to follow a strict schedule. Also, it's often cheaper, because I can compare prices and choose the hotels and flights that suit my budget. For example, on my last trip I saved a lot by booking a small guesthouse instead of a package hotel. That's why I like to plan on my own." }
+      ]
+    },
+    {
+      "id": "s-rq-005",
+      "level": 2,
+      "prompt": "Imagine that a marketing firm is doing research in your country. You have agreed to participate in a telephone interview about restaurants and eating out.",
+      "sub_questions": [
+        { "q": "How often do you eat at restaurants, and what type of food do you usually order?", "prep_seconds": 3, "response_seconds": 15, "sample": "I eat at restaurants about once a week, usually on Friday evenings. I often order Korean or Japanese food, because I love grilled meat and sushi." },
+        { "q": "Do you think it's important for a restaurant to have a website? Why or why not?", "prep_seconds": 3, "response_seconds": 15, "sample": "Yes, I think it's important. Before I visit a new restaurant, I like to check the menu, the prices, and the opening hours online." },
+        { "q": "Besides food, what is the most important thing when you choose a restaurant? Why?", "prep_seconds": 3, "response_seconds": 30, "sample": "Besides food, the most important thing for me is good service. First, friendly and attentive staff make the meal much more enjoyable, especially when I take clients or my family out. Second, fast service matters, because during my lunch break I only have about an hour. For example, there's a noodle restaurant near my office that I visit often, not because it's the best, but because the staff are quick and always remember my order." }
+      ]
+    },
+    {
+      "id": "s-rq-006",
+      "level": 2,
+      "prompt": "Imagine that a local newspaper is doing research in your area. You have agreed to participate in a telephone interview about public transportation.",
+      "sub_questions": [
+        { "q": "What kind of transportation do you use to get to work or school?", "prep_seconds": 3, "response_seconds": 15, "sample": "I usually ride my motorbike to work. It takes about twenty minutes, and it's convenient because I can avoid waiting for buses." },
+        { "q": "How often do you take public transportation, such as buses or trains?", "prep_seconds": 3, "response_seconds": 15, "sample": "I take public transportation about twice a month, mostly the bus or the metro when I go downtown and parking is difficult." },
+        { "q": "What could your city do to encourage more people to use public transportation?", "prep_seconds": 3, "response_seconds": 30, "sample": "I think my city could do two things to encourage more people to use public transportation. First, it should increase the number of buses during rush hour, because right now people often have to wait a long time and the buses are very crowded. Second, the city could build more covered bus stops and park-and-ride areas near metro stations. If public transportation were faster and more comfortable, I'm sure many people, including me, would leave their motorbikes at home." }
+      ]
+    },
+    {
+      "id": "s-rq-007",
+      "level": 3,
+      "prompt": "Imagine that a business research firm is doing research in your country. You have agreed to participate in a telephone interview about working from home.",
+      "sub_questions": [
+        { "q": "Have you ever worked or studied from home? How did you like it?", "prep_seconds": 3, "response_seconds": 15, "sample": "Yes, I worked from home for about six months. I liked it because I saved time on commuting, but sometimes I felt a little isolated." },
+        { "q": "What equipment do you think is necessary to work from home effectively?", "prep_seconds": 3, "response_seconds": 15, "sample": "I think a fast internet connection and a good laptop are essential. A comfortable chair and a headset for video calls are also very helpful." },
+        { "q": "What are the disadvantages of working from home? Explain.", "prep_seconds": 3, "response_seconds": 30, "sample": "In my opinion, working from home has two main disadvantages. First, communication with coworkers becomes more difficult. A quick question that takes one minute in the office might take an hour by email or chat. Second, it's hard to separate work from personal life. When I worked from home, I often checked emails late at night because my laptop was always in front of me. So, although it's convenient, working from home requires a lot of self-discipline." }
+      ]
+    },
+    {
+      "id": "s-rq-008",
+      "level": 1,
+      "prompt": "Imagine that a marketing firm is doing research in your country. You have agreed to participate in a telephone interview about shopping for clothes.",
+      "sub_questions": [
+        { "q": "When was the last time you bought clothes, and what did you buy?", "prep_seconds": 3, "response_seconds": 15, "sample": "The last time I bought clothes was last weekend. I bought two shirts and a pair of trousers for work at a shopping mall." },
+        { "q": "Where do you usually buy your clothes? Why?", "prep_seconds": 3, "response_seconds": 15, "sample": "I usually buy my clothes at department stores, because I can try them on and make sure they fit before I pay." },
+        { "q": "When you buy clothes, which is more important to you: price, quality, or brand? Why?", "prep_seconds": 3, "response_seconds": 30, "sample": "For me, quality is the most important factor. First, good-quality clothes last much longer, so even if they are a little expensive, I save money in the long run. For example, I bought a jacket five years ago, and it still looks almost new. Second, high-quality fabric is more comfortable, which matters because I wear my work clothes for nine or ten hours a day. Brand is the least important for me, because a famous name doesn't always mean good quality." }
+      ]
+    },
+    {
+      "id": "s-rq-009",
+      "level": 3,
+      "prompt": "Imagine that an education company is doing research in your country. You have agreed to participate in a telephone interview about learning new skills.",
+      "sub_questions": [
+        { "q": "What is a skill you would like to learn in the future, and why?", "prep_seconds": 3, "response_seconds": 15, "sample": "I'd like to learn data analysis in the future, because many companies need people who can understand numbers and make decisions based on data." },
+        { "q": "Have you ever taken an online course? What was it about?", "prep_seconds": 3, "response_seconds": 15, "sample": "Yes, I have. Last year I took an online course about project management. It lasted eight weeks, and I received a certificate at the end." },
+        { "q": "Do you think it is better to learn a new skill in a classroom or online? Why?", "prep_seconds": 3, "response_seconds": 30, "sample": "I think it's better to learn a new skill online, for two reasons. First, online courses are flexible. I work full-time, so I can study at night or on weekends whenever I have free time. Second, there are many more choices online, and many courses are taught by experts from top universities, often at a lower price. Of course, a classroom is good for asking questions directly, but most online courses now have forums and live sessions, so that problem is mostly solved." }
+      ]
+    },
+    {
+      "id": "s-rq-010",
+      "level": 3,
+      "prompt": "Imagine that a Canadian marketing firm is doing research in your country. You have agreed to participate in a telephone interview about movie theaters.",
+      "sub_questions": [
+        { "q": "How often do you go to the movie theater, and who do you usually go with?", "prep_seconds": 3, "response_seconds": 15, "sample": "I go to the movie theater about once a month, and I usually go with my close friends on Saturday nights." },
+        { "q": "What kind of movies do you enjoy watching at a theater? Why?", "prep_seconds": 3, "response_seconds": 15, "sample": "I enjoy watching action and science fiction movies at a theater, because the big screen and the sound system make the special effects much more exciting." },
+        { "q": "Some people say that movie theaters will disappear because of streaming services. Do you agree? Why or why not?", "prep_seconds": 3, "response_seconds": 30, "sample": "I don't agree that movie theaters will disappear. It's true that streaming services are cheap and convenient, but watching a film in a theater is a completely different experience. First, the huge screen and surround sound can't be copied at home. Second, going to the movies is a social activity. People go on dates or celebrate with friends at the theater. For example, when a big superhero movie comes out, theaters in my city are still sold out. So I think theaters will change, but they won't disappear." }
+      ]
+    }
+  ]
+}

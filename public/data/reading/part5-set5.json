@@ -1,0 +1,307 @@
+{
+  "part": 5,
+  "set": 5,
+  "title": "Set 5 – Mixed real-test",
+  "items": [
+    {
+      "id": "r5-121",
+      "level": 2,
+      "q": "Please submit your travel expense report ------- after returning from your trip.",
+      "options": ["prompt", "promptness", "prompted", "promptly"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Câu đã đủ (submit + O); chỗ trống đứng trước 'after...' bổ nghĩa cho động từ → trạng từ 'promptly' (ngay, kịp thời). 'promptly after' = ngay sau khi.",
+      "translation_vi": "Vui lòng nộp báo cáo chi phí công tác ngay sau khi trở về."
+    },
+    {
+      "id": "r5-122",
+      "level": 2,
+      "q": "The hotel's conference facilities can ------- up to 300 guests.",
+      "options": ["contain", "include", "involve", "accommodate"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'accommodate + số người' = có sức chứa, đáp ứng chỗ cho. 'contain' dùng cho vật chứa đồ vật; 'include' = bao gồm; 'involve' = liên quan.",
+      "translation_vi": "Cơ sở hội nghị của khách sạn có thể chứa tới 300 khách."
+    },
+    {
+      "id": "r5-123",
+      "level": 1,
+      "q": "The new employee orientation will take place ------- 10:00 A.M. and noon.",
+      "options": ["between", "from", "during", "among"],
+      "answer": 0,
+      "category": "preposition",
+      "explain_vi": "'between A and B' (có 'and') = trong khoảng từ A đến B. 'from' phải đi với 'to' (from 10 to noon); 'during' đi với khoảng thời gian dạng danh từ.",
+      "translation_vi": "Buổi định hướng cho nhân viên mới sẽ diễn ra trong khoảng từ 10 giờ sáng đến trưa."
+    },
+    {
+      "id": "r5-124",
+      "level": 2,
+      "q": "Haley Electronics announced record profits, ------- due to strong overseas sales.",
+      "options": ["large", "larger", "largest", "largely"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Chỗ trống bổ nghĩa cho cụm 'due to strong overseas sales' → trạng từ 'largely' (phần lớn, chủ yếu). 'largely due to' là cụm rất quen thuộc.",
+      "translation_vi": "Haley Electronics công bố lợi nhuận kỷ lục, phần lớn nhờ doanh số mạnh ở nước ngoài."
+    },
+    {
+      "id": "r5-125",
+      "level": 1,
+      "q": "The finance department ------- the annual budget at the moment.",
+      "options": ["prepares", "is preparing", "prepared", "has been prepared"],
+      "answer": 1,
+      "category": "verb-tense",
+      "explain_vi": "Dấu hiệu 'at the moment' → hiện tại tiếp diễn 'is preparing'. 'has been prepared' là bị động, sai vì phòng tài chính là người thực hiện và có tân ngữ.",
+      "translation_vi": "Phòng tài chính hiện đang chuẩn bị ngân sách hằng năm."
+    },
+    {
+      "id": "r5-126",
+      "level": 1,
+      "q": "Participants should bring ------- own laptops to the workshop.",
+      "options": ["they", "their", "them", "themselves"],
+      "answer": 1,
+      "category": "pronoun",
+      "explain_vi": "Cấu trúc 'tính từ sở hữu + own + N' → 'their own laptops'. 'themselves' là đại từ phản thân, không đứng trước 'own'.",
+      "translation_vi": "Người tham gia nên mang theo máy tính xách tay riêng đến hội thảo."
+    },
+    {
+      "id": "r5-127",
+      "level": 1,
+      "q": "Ms. Ruiz was asked to ------- the new interns around the office.",
+      "options": ["tell", "explain", "introduce", "show"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'show sb around (a place)' = dẫn ai đi tham quan. 'introduce' đi với 'to' (giới thiệu ai với ai); 'explain' không có tân ngữ chỉ người kiểu này; 'tell' không đi với 'around'.",
+      "translation_vi": "Cô Ruiz được yêu cầu dẫn các thực tập sinh mới đi tham quan văn phòng."
+    },
+    {
+      "id": "r5-128",
+      "level": 2,
+      "q": "The survey results were more ------- than we had expected.",
+      "options": ["encourage", "encouraged", "encouraging", "encouragement"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Tính từ đuôi -ing mô tả bản chất của sự vật gây ra cảm xúc (kết quả đáng khích lệ); đuôi -ed mô tả cảm xúc của người (we were encouraged). Chủ ngữ là 'results' → 'encouraging'.",
+      "translation_vi": "Kết quả khảo sát đáng khích lệ hơn chúng tôi mong đợi."
+    },
+    {
+      "id": "r5-129",
+      "level": 2,
+      "q": "------- Mr. Holt was on vacation, his assistant handled all client inquiries.",
+      "options": ["While", "During", "Despite", "Unless"],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Sau chỗ trống là mệnh đề (Mr. Holt was on vacation) nghĩa 'trong khi' → liên từ 'While'. 'During' là giới từ, chỉ đi với danh từ (during his vacation).",
+      "translation_vi": "Trong khi ông Holt đi nghỉ, trợ lý của ông đã xử lý mọi yêu cầu của khách hàng."
+    },
+    {
+      "id": "r5-130",
+      "level": 1,
+      "q": "The parking lot ------- repaved over the weekend.",
+      "options": ["will", "will be", "will being", "will have"],
+      "answer": 1,
+      "category": "passive",
+      "explain_vi": "Bãi đỗ xe 'được' trải lại nhựa → bị động tương lai 'will be + V3'. 'will repaved' và 'will have repaved' sai cấu trúc; 'will being' không tồn tại.",
+      "translation_vi": "Bãi đỗ xe sẽ được trải nhựa lại vào cuối tuần."
+    },
+    {
+      "id": "r5-131",
+      "level": 1,
+      "q": "Garner Tech is seeking an ------- sales representative with at least five years of experience.",
+      "options": ["experience", "experiencing", "experiences", "experienced"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Giữa 'an' và cụm danh từ 'sales representative' cần tính từ → 'experienced' (có kinh nghiệm). 'experience' là danh từ/động từ.",
+      "translation_vi": "Garner Tech đang tìm một nhân viên kinh doanh có kinh nghiệm, tối thiểu năm năm."
+    },
+    {
+      "id": "r5-132",
+      "level": 2,
+      "q": "To ------- for the discount, customers must spend at least $100.",
+      "options": ["qualify", "entitle", "deserve", "enable"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'qualify for' = đủ điều kiện để nhận. 'entitle' cần tân ngữ (entitle sb to sth); 'deserve' không đi với 'for'; 'enable' = giúp cho có thể.",
+      "translation_vi": "Để đủ điều kiện được giảm giá, khách hàng phải chi tiêu ít nhất 100 đô la."
+    },
+    {
+      "id": "r5-133",
+      "level": 2,
+      "q": "Ms. Fisher, ------- team won the sales award, will be promoted next month.",
+      "options": ["who", "whose", "whom", "which"],
+      "answer": 1,
+      "category": "relative",
+      "explain_vi": "Chỗ trống + danh từ 'team' (đội của cô ấy) → đại từ quan hệ sở hữu 'whose'. 'who' cần động từ ngay sau; 'which' dùng cho vật.",
+      "translation_vi": "Cô Fisher, người có đội giành giải thưởng doanh số, sẽ được thăng chức vào tháng tới."
+    },
+    {
+      "id": "r5-134",
+      "level": 1,
+      "q": "The purpose of the meeting is ------- the new marketing strategy.",
+      "options": ["discuss", "discussed", "to discuss", "discusses"],
+      "answer": 2,
+      "category": "gerund-infinitive",
+      "explain_vi": "'The purpose/goal/aim ... is + to V' – to V chỉ mục đích làm bổ ngữ. Sau 'is' không dùng động từ nguyên mẫu trần hay động từ chia.",
+      "translation_vi": "Mục đích của cuộc họp là thảo luận về chiến lược marketing mới."
+    },
+    {
+      "id": "r5-135",
+      "level": 2,
+      "q": "The repairs to the elevator were completed ------- than expected.",
+      "options": ["quick", "quickly", "more quickly", "quickest"],
+      "answer": 2,
+      "category": "comparison",
+      "explain_vi": "Có 'than' → so sánh hơn; bổ nghĩa cho động từ 'were completed' → dùng trạng từ ở dạng so sánh: 'more quickly'. 'quickly' thiếu dạng so sánh.",
+      "translation_vi": "Việc sửa chữa thang máy đã hoàn thành nhanh hơn dự kiến."
+    },
+    {
+      "id": "r5-136",
+      "level": 2,
+      "q": "Please ------- that all doors are locked before leaving the building.",
+      "options": ["assure", "insure", "secure", "ensure"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'ensure that + mệnh đề' = đảm bảo rằng. 'assure' cần tân ngữ chỉ người (assure sb that); 'insure' = mua bảo hiểm; 'secure' = giành được/bảo đảm an toàn cho vật.",
+      "translation_vi": "Vui lòng đảm bảo tất cả các cửa đã được khóa trước khi rời tòa nhà."
+    },
+    {
+      "id": "r5-137",
+      "level": 2,
+      "q": "------- for the marketing manager position must be submitted by April 5.",
+      "options": ["Apply", "Applicants", "Applications", "Applying"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Cần danh từ làm chủ ngữ của 'must be submitted' (được nộp) → 'Applications' (hồ sơ). Bẫy: 'Applicants' cũng là danh từ nhưng chỉ người – người không 'được nộp'.",
+      "translation_vi": "Hồ sơ ứng tuyển vị trí quản lý marketing phải được nộp trước ngày 5 tháng Tư."
+    },
+    {
+      "id": "r5-138",
+      "level": 1,
+      "q": "Ms. Carter has worked as an accountant ------- over ten years.",
+      "options": ["for", "since", "during", "while"],
+      "answer": 0,
+      "category": "preposition",
+      "explain_vi": "'for + khoảng thời gian' (over ten years) với thì hoàn thành. 'since + mốc thời gian' (since 2015); 'while' là liên từ.",
+      "translation_vi": "Cô Carter đã làm kế toán hơn mười năm."
+    },
+    {
+      "id": "r5-139",
+      "level": 2,
+      "q": "When the fire alarm rang, the employees ------- a meeting.",
+      "options": ["have", "were having", "have had", "will have"],
+      "answer": 1,
+      "category": "verb-tense",
+      "explain_vi": "Hành động đang diễn ra (quá khứ tiếp diễn 'were having') thì bị hành động khác xen vào (quá khứ đơn 'rang'). Thì hiện tại/tương lai không hợp với 'rang'.",
+      "translation_vi": "Khi chuông báo cháy reo, các nhân viên đang họp."
+    },
+    {
+      "id": "r5-140",
+      "level": 2,
+      "q": "The new ------- requires all employees to wear safety helmets in the warehouse.",
+      "options": ["regulation", "regularity", "regard", "register"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'regulation' = quy định – thứ có thể 'require' nhân viên làm gì. 'regularity' = tính đều đặn; 'regard' = sự quan tâm; 'register' = sổ đăng ký.",
+      "translation_vi": "Quy định mới yêu cầu tất cả nhân viên đội mũ bảo hộ trong nhà kho."
+    },
+    {
+      "id": "r5-141",
+      "level": 1,
+      "q": "The director spoke ------- about the company's plans for expansion.",
+      "options": ["enthusiasm", "enthusiastic", "enthusiastically", "enthusiast"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Sau nội động từ 'spoke' cần trạng từ → 'enthusiastically' (một cách nhiệt tình). 'enthusiastic' là tính từ.",
+      "translation_vi": "Giám đốc đã nói một cách nhiệt tình về kế hoạch mở rộng của công ty."
+    },
+    {
+      "id": "r5-142",
+      "level": 1,
+      "q": "The seminar was canceled ------- too few people had registered.",
+      "options": ["because", "because of", "despite", "so that"],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Sau chỗ trống là mệnh đề có chủ ngữ + động từ (too few people had registered) → liên từ 'because'. 'because of' và 'despite' là giới từ, đi với danh từ.",
+      "translation_vi": "Hội thảo bị hủy vì có quá ít người đăng ký."
+    },
+    {
+      "id": "r5-143",
+      "level": 1,
+      "q": "------- employee is required to attend the safety workshop.",
+      "options": ["All", "Every", "Many", "Both"],
+      "answer": 1,
+      "category": "quantifier",
+      "explain_vi": "Danh từ số ít 'employee' + động từ 'is' → 'Every'. 'All/Many/Both' đi với danh từ số nhiều (all employees are).",
+      "translation_vi": "Mọi nhân viên đều bắt buộc tham dự buổi hội thảo về an toàn."
+    },
+    {
+      "id": "r5-144",
+      "level": 2,
+      "q": "The company's ------- to environmental protection is reflected in its packaging.",
+      "options": ["commit", "committed", "commitment", "committing"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Sau sở hữu cách 'The company's' cần danh từ làm chủ ngữ → 'commitment' (sự cam kết). Cụm 'commitment to + N'.",
+      "translation_vi": "Cam kết bảo vệ môi trường của công ty được thể hiện qua bao bì sản phẩm."
+    },
+    {
+      "id": "r5-145",
+      "level": 2,
+      "q": "Mr. Silva has ------- experience in international trade.",
+      "options": ["expensive", "expansive", "excessive", "extensive"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'extensive experience' = kinh nghiệm dày dặn – collocation chuẩn. Các từ gần giống hình thức: 'expensive' (đắt), 'expansive' (rộng lớn, cởi mở), 'excessive' (quá mức).",
+      "translation_vi": "Ông Silva có kinh nghiệm dày dặn trong lĩnh vực thương mại quốc tế."
+    },
+    {
+      "id": "r5-146",
+      "level": 3,
+      "q": "Neither the manager nor the employees ------- aware of the change.",
+      "options": ["was", "were", "is", "has been"],
+      "answer": 1,
+      "category": "subject-verb",
+      "explain_vi": "'Neither A nor B' → động từ chia theo B (chủ ngữ gần nhất). B = 'the employees' (số nhiều) → 'were'. Quy tắc tương tự với 'either...or', 'not only...but also'.",
+      "translation_vi": "Cả người quản lý lẫn các nhân viên đều không biết về sự thay đổi này."
+    },
+    {
+      "id": "r5-147",
+      "level": 3,
+      "q": "The new printer is more ------- than the old one, so it will save us money.",
+      "options": ["economy", "economic", "economical", "economically"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "'economical' = tiết kiệm (chi phí) – hợp với 'save us money'. 'economic' = thuộc về kinh tế (economic growth). Đây là cặp từ dễ nhầm hay gặp ở mức 900.",
+      "translation_vi": "Máy in mới tiết kiệm hơn máy cũ, nên sẽ giúp chúng ta tiết kiệm tiền."
+    },
+    {
+      "id": "r5-148",
+      "level": 1,
+      "q": "The quarterly sales report has not been finished -------.",
+      "options": ["yet", "already", "still", "ever"],
+      "answer": 0,
+      "category": "adverb",
+      "explain_vi": "Câu phủ định hiện tại hoàn thành, đứng cuối câu → 'yet' (vẫn chưa). 'already' dùng trong câu khẳng định; 'still' đứng trước 'has not'.",
+      "translation_vi": "Báo cáo doanh số quý vẫn chưa được hoàn thành."
+    },
+    {
+      "id": "r5-149",
+      "level": 1,
+      "q": "The director will ------- a decision about the budget by Friday.",
+      "options": ["do", "take place", "give", "make"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "Collocation 'make a decision' = đưa ra quyết định. Không nói 'do a decision'. 'take place' (diễn ra) không có tân ngữ.",
+      "translation_vi": "Giám đốc sẽ đưa ra quyết định về ngân sách trước thứ Sáu."
+    },
+    {
+      "id": "r5-150",
+      "level": 1,
+      "q": "Customers can contact the help desk ------- e-mail or telephone.",
+      "options": ["by", "with", "at", "in"],
+      "answer": 0,
+      "category": "preposition",
+      "explain_vi": "'by + phương tiện liên lạc/đi lại' (không mạo từ): by e-mail, by phone, by car. 'with' dùng cho công cụ cụ thể (with a pen).",
+      "translation_vi": "Khách hàng có thể liên hệ bộ phận hỗ trợ qua e-mail hoặc điện thoại."
+    }
+  ]
+}

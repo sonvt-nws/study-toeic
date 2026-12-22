@@ -1,0 +1,344 @@
+{
+  "part": 1,
+  "title": "Photographs",
+  "title_vi": "Mô tả tranh",
+  "directions_vi": "Mỗi câu có một bức tranh và bạn sẽ nghe bốn câu mô tả (A), (B), (C), (D). Các câu này không in trong đề. Chọn câu mô tả ĐÚNG NHẤT những gì thấy trong tranh. Mẹo: xác định trước người/vật chính và hành động; cẩn thận với bẫy đúng vật – sai hành động, từ phát âm gần giống, và cấu trúc 'is being + V3' khi không có ai đang làm.",
+  "items": [
+    {
+      "id": "l1-001",
+      "level": 1,
+      "image": "assets/images/scenes/office-typing.svg",
+      "accent": "US",
+      "options": [
+        "A man is drinking from a mug.",
+        "A man is typing on a keyboard.",
+        "A man is watering a plant.",
+        "A man is closing the window."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Người đàn ông đang gõ bàn phím laptop — đúng hành động chính trong tranh. (A) sai: có cái cốc trên bàn nhưng anh ấy không uống (đúng vật, sai hành động). (C) sai: có chậu cây nhưng không ai tưới (đúng vật, sai hành động). (D) sai: cửa sổ ở phía sau, anh ấy không đóng cửa sổ (sai hành động)."
+    },
+    {
+      "id": "l1-002",
+      "level": 2,
+      "image": "assets/images/scenes/meeting-room.svg",
+      "accent": "UK",
+      "options": [
+        "A woman is pointing at a chart.",
+        "Some people are pouring water into glasses.",
+        "A woman is drawing a chart on a board.",
+        "The people are standing around a table."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Người phụ nữ đứng phía trước đang chỉ vào biểu đồ trên màn hình. (B) sai: có ly nước trên bàn nhưng không ai đang rót (đúng vật, sai hành động). (C) sai: có biểu đồ nhưng cô ấy chỉ vào chứ không vẽ (sai hành động). (D) sai: mọi người đang ngồi quanh bàn, chỉ một người đứng (sai tư thế)."
+    },
+    {
+      "id": "l1-003",
+      "level": 1,
+      "image": "assets/images/scenes/woman-phone-window.svg",
+      "accent": "AU",
+      "options": [
+        "A woman is washing the window.",
+        "A woman is opening a window.",
+        "A woman is talking on the phone.",
+        "A woman is putting a folder on a shelf."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Người phụ nữ đứng cạnh cửa sổ đang nói chuyện điện thoại. (A) sai: cô ấy đứng cạnh cửa sổ nhưng không lau (đúng vật, sai hành động). (B) sai: không có hành động mở cửa sổ. (D) sai: cô ấy đang cầm tập hồ sơ, không đặt lên kệ (đúng vật, sai hành động)."
+    },
+    {
+      "id": "l1-004",
+      "level": 2,
+      "image": "assets/images/scenes/photocopier.svg",
+      "accent": "CA",
+      "options": [
+        "A man is making copies.",
+        "A man is making coffee.",
+        "A man is loosening his tie.",
+        "A man is repairing the machine."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Người đàn ông mặc sơ mi thắt cà vạt đang photo tài liệu. (B) sai: bẫy âm gần: coffee nghe giống copies. (C) sai: anh ấy có đeo cà vạt nhưng không nới cà vạt (đúng vật, sai hành động). (D) sai: khay giấy mở nhưng anh ấy đang photo, không sửa máy (sai hành động)."
+    },
+    {
+      "id": "l1-005",
+      "level": 2,
+      "image": "assets/images/scenes/warehouse-boxes.svg",
+      "accent": "US",
+      "options": [
+        "A worker is driving a forklift.",
+        "Some boxes are being unloaded from a truck.",
+        "A worker is pushing a hand truck.",
+        "A worker is taking off his hard hat."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Công nhân đội mũ bảo hộ đang đẩy xe đẩy tay chở thùng các-tông. (A) sai: xe nâng đang đỗ bên cạnh, không ai lái (đúng vật, sai hành động). (B) sai: bẫy âm gần: truck giống hand truck; trong tranh không có xe tải. (D) sai: anh ấy đang đội mũ, không tháo mũ (sai hành động)."
+    },
+    {
+      "id": "l1-006",
+      "level": 3,
+      "image": "assets/images/scenes/construction-ladder.svg",
+      "accent": "UK",
+      "options": [
+        "A ladder is being carried across the yard.",
+        "Some tools are being taken out of a toolbox.",
+        "A ladder has been propped against a wall.",
+        "Both workers are climbing up the ladder."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Cái thang đang dựa vào tường nhà — câu bị động hoàn thành (has been propped) mô tả trạng thái, đúng. (A) sai: thang đang dựa vào tường, không ai khiêng thang (being + p.p. sai). (B) sai: hộp đồ nghề nằm dưới đất, không ai đang lấy đồ ra (being + p.p. khi không ai làm). (D) sai: chỉ một người leo, người kia giữ thang ở dưới."
+    },
+    {
+      "id": "l1-007",
+      "level": 1,
+      "image": "assets/images/scenes/restaurant-waiter.svg",
+      "accent": "AU",
+      "options": [
+        "A waiter is pouring water into a glass.",
+        "A waiter is handing out menus.",
+        "The couple is leaving the restaurant.",
+        "A waiter is turning on the lamps."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Người phục vụ đang rót nước vào ly cho cặp đôi. (B) sai: thực đơn đã nằm trên bàn, anh ấy không phát thực đơn (đúng vật, sai hành động). (C) sai: cặp đôi đang ngồi tại bàn, không rời đi. (D) sai: có đèn treo phía trên nhưng không ai bật đèn (đúng vật, sai hành động)."
+    },
+    {
+      "id": "l1-008",
+      "level": 3,
+      "image": "assets/images/scenes/cafe-outdoor.svg",
+      "accent": "CA",
+      "options": [
+        "Some chairs are being stacked.",
+        "Tables and chairs have been arranged along a sidewalk.",
+        "Customers are dining outdoors.",
+        "A sign is being written on a chalkboard."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Bàn ghế đã được sắp xếp dọc vỉa hè — has been + p.p. mô tả trạng thái, không cần có người. (A) sai: bẫy being + p.p.: không có ai trong tranh nên không thể có người đang xếp ghế. (C) sai: tranh không có người nào (vật không có trong ảnh). (D) sai: bảng phấn đứng gần lối vào nhưng không ai đang viết (being + p.p. khi không ai làm)."
+    },
+    {
+      "id": "l1-009",
+      "level": 1,
+      "image": "assets/images/scenes/kitchen-chef.svg",
+      "accent": "US",
+      "options": [
+        "A chef is washing some pots.",
+        "A chef is hanging utensils on the wall.",
+        "A chef is taking off his hat.",
+        "A chef is chopping vegetables."
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án (D): Đầu bếp đội mũ trắng đang thái rau trên thớt. (A) sai: nồi đặt trên bếp, không ai rửa (đúng vật, sai hành động). (B) sai: dụng cụ đã treo sẵn trên tường, anh ấy không treo (sai hành động). (C) sai: anh ấy đang đội mũ, không tháo ra (sai hành động)."
+    },
+    {
+      "id": "l1-010",
+      "level": 2,
+      "image": "assets/images/scenes/grocery-shelves.svg",
+      "accent": "UK",
+      "options": [
+        "A woman is stocking the shelves.",
+        "The shelves are stocked with products.",
+        "A woman is paying for her groceries.",
+        "A woman is parking her car."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Kệ hàng chất đầy đồ hộp và hộp giấy — câu mô tả vật, đúng. (A) sai: bẫy lặp từ stock: cô ấy là khách đang lấy hàng, không phải người xếp hàng lên kệ. (C) sai: cô ấy đang ở lối đi, không thanh toán. (D) sai: bẫy âm gần: car nghe giống cart (xe đẩy)."
+    },
+    {
+      "id": "l1-011",
+      "level": 1,
+      "image": "assets/images/scenes/store-cashier.svg",
+      "accent": "AU",
+      "options": [
+        "A cashier is wiping the counter.",
+        "A cashier is repairing a cash register.",
+        "A cashier is handing a bag to a customer.",
+        "A customer is pushing a shopping cart."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Thu ngân đang đưa túi đồ cho khách qua quầy. (A) sai: có quầy nhưng thu ngân không lau (đúng vật, sai hành động). (B) sai: có máy tính tiền nhưng không ai sửa (đúng vật, sai hành động). (D) sai: tranh không có xe đẩy (vật không có trong ảnh)."
+    },
+    {
+      "id": "l1-012",
+      "level": 2,
+      "image": "assets/images/scenes/train-platform.svg",
+      "accent": "CA",
+      "options": [
+        "Passengers are boarding the train.",
+        "A train is pulling into the station.",
+        "A woman is lifting her suitcase onto a rack.",
+        "A man is posting a sign on a board."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Tàu đang tiến vào ga (pull into = vào ga), hành khách đang chờ. (A) sai: tàu mới đang đến, hành khách vẫn chờ, chưa lên tàu (sai thời điểm hành động). (C) sai: cô ấy kéo vali có bánh xe, không nhấc lên giá (đúng vật, sai hành động). (D) sai: người đàn ông nhìn bảng giờ tàu chứ không dán thông báo (đúng vật, sai hành động)."
+    },
+    {
+      "id": "l1-013",
+      "level": 2,
+      "image": "assets/images/scenes/airport-checkin.svg",
+      "accent": "US",
+      "options": [
+        "A traveler is placing a suitcase on a scale.",
+        "A traveler is unpacking a suitcase.",
+        "An agent is hanging up a sign.",
+        "Passengers are boarding a plane."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hành khách đang đặt vali lên cân tại quầy làm thủ tục. (B) sai: có vali nhưng không ai mở đồ ra (đúng vật, sai hành động). (C) sai: bảng khởi hành đã treo sẵn, nhân viên đang nhìn màn hình máy tính (sai hành động). (D) sai: tranh là quầy làm thủ tục, không có máy bay (vật không có trong ảnh)."
+    },
+    {
+      "id": "l1-014",
+      "level": 1,
+      "image": "assets/images/scenes/bus-stop.svg",
+      "accent": "UK",
+      "options": [
+        "People are getting off the bus.",
+        "A bus is parked in a garage.",
+        "People are waiting at a bus stop.",
+        "Some trees are being planted."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Mọi người đang xếp hàng chờ ở trạm xe buýt. (A) sai: xe buýt đang tấp vào lề, mọi người đang chờ chứ chưa ai xuống xe. (B) sai: xe buýt ở trên đường, không phải trong gara. (D) sai: cây đã có sẵn dọc đường, không ai đang trồng (being + p.p. khi không ai làm)."
+    },
+    {
+      "id": "l1-015",
+      "level": 2,
+      "image": "assets/images/scenes/parking-lot.svg",
+      "accent": "AU",
+      "options": [
+        "A man is unloading a bag from a car.",
+        "All the parking spaces are full.",
+        "One of the parking spaces is unoccupied.",
+        "Some cars are being washed."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Có một chỗ đỗ xe còn trống (unoccupied = không có ai/xe dùng). (A) sai: bẫy âm gần: unloading (dỡ ra) ngược với loading (chất vào) — anh ấy đang cho túi vào cốp. (B) sai: có một chỗ trống nên không phải tất cả đều kín. (D) sai: không ai đang rửa xe (being + p.p. khi không ai làm)."
+    },
+    {
+      "id": "l1-016",
+      "level": 1,
+      "image": "assets/images/scenes/park-bench.svg",
+      "accent": "CA",
+      "options": [
+        "A woman is sitting on a bench.",
+        "A man is jogging along a path.",
+        "A man is drinking from a fountain.",
+        "A man is reading a newspaper."
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án (D): Ông cụ đang đọc báo trên ghế băng. (A) sai: người phụ nữ đang chạy bộ, người ngồi ghế là ông cụ (đổi chủ thể). (B) sai: người chạy bộ là phụ nữ, không phải người đàn ông (đổi chủ thể). (C) sai: đài phun nước chỉ ở phía sau, không ai uống nước (đúng vật, sai hành động)."
+    },
+    {
+      "id": "l1-017",
+      "level": 3,
+      "image": "assets/images/scenes/library-reading.svg",
+      "accent": "US",
+      "options": [
+        "A student is closing a laptop.",
+        "Some books are being stacked on the floor.",
+        "Some bookshelves are being assembled.",
+        "A book is being returned at the front desk."
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án (D): Có người phụ nữ đang trả sách tại quầy — đây là trường hợp being + p.p. ĐÚNG vì thực sự có người đang làm. (A) sai: laptop đang mở, sinh viên đang đọc sách (sai hành động). (B) sai: sách nằm trên kệ, không ai xếp sách dưới sàn (being + p.p. khi không ai làm). (C) sai: kệ sách đã đầy sách, không ai đang lắp ráp kệ (being + p.p. sai)."
+    },
+    {
+      "id": "l1-018",
+      "level": 2,
+      "image": "assets/images/scenes/doctor-clinic.svg",
+      "accent": "UK",
+      "options": [
+        "A patient is lying on a bed.",
+        "A doctor is writing on a clipboard.",
+        "A doctor is taking off his coat.",
+        "A doctor is examining a patient."
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án (D): Bác sĩ mặc áo blouse trắng đang khám bệnh nhân bằng ống nghe. (A) sai: bệnh nhân đang ngồi trên bàn khám, không nằm (sai tư thế). (B) sai: bìa kẹp hồ sơ nằm trên kệ, bác sĩ không viết (đúng vật, sai hành động). (C) sai: bác sĩ đang mặc áo, không cởi ra (sai hành động)."
+    },
+    {
+      "id": "l1-019",
+      "level": 2,
+      "image": "assets/images/scenes/hotel-lobby.svg",
+      "accent": "AU",
+      "options": [
+        "A receptionist is handing a key card to a guest.",
+        "A guest is pushing a luggage cart.",
+        "A guest is resting on a sofa.",
+        "A plant is being watered."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Lễ tân đang đưa thẻ phòng cho khách tại quầy. (B) sai: xe đẩy hành lý chỉ đặt gần đó, không ai đẩy (đúng vật, sai hành động). (C) sai: có ghế sofa nhưng khách đang đứng ở quầy (đúng vật, sai hành động). (D) sai: có chậu cây lớn nhưng không ai tưới (being + p.p. khi không ai làm)."
+    },
+    {
+      "id": "l1-020",
+      "level": 1,
+      "image": "assets/images/scenes/gardening.svg",
+      "accent": "CA",
+      "options": [
+        "A woman is pushing a wheelbarrow.",
+        "A woman is planting flowers.",
+        "A woman is filling a watering can.",
+        "A woman is taking off her gloves."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Người phụ nữ quỳ gối trồng hoa trong luống hoa. (A) sai: xe cút kít đặt bên cạnh, không ai đẩy (đúng vật, sai hành động). (C) sai: bình tưới để bên cạnh, cô ấy không đổ nước vào (đúng vật, sai hành động). (D) sai: cô ấy đang đeo găng tay, không tháo ra (sai hành động)."
+    },
+    {
+      "id": "l1-021",
+      "level": 3,
+      "image": "assets/images/scenes/dock-boats.svg",
+      "accent": "US",
+      "options": [
+        "Some boats have been secured to a pier.",
+        "Some boats are sailing out of the harbor.",
+        "Waves are crashing against the pier.",
+        "A man is throwing a rope into the water."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Thuyền đã được buộc vào bến — have been secured = đã được cột chắc, mô tả trạng thái. (B) sai: thuyền đang neo đậu, không ra khơi. (C) sai: mặt nước phẳng lặng, không có sóng đập. (D) sai: người đàn ông đang cuộn dây thừng, không ném xuống nước (đúng vật, sai hành động)."
+    },
+    {
+      "id": "l1-022",
+      "level": 2,
+      "image": "assets/images/scenes/lab-scientist.svg",
+      "accent": "UK",
+      "options": [
+        "A woman is putting on her safety goggles.",
+        "A woman is looking into a microscope.",
+        "Some test tubes are being washed.",
+        "A woman is pouring liquid into a test tube."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Người phụ nữ mặc áo blouse, đeo kính bảo hộ đang nhìn vào kính hiển vi. (A) sai: bẫy wearing vs putting on: cô ấy ĐANG ĐEO kính (trạng thái), không phải đang đeo vào (hành động). (C) sai: ống nghiệm nằm trên giá, không ai rửa (being + p.p. khi không ai làm). (D) sai: cô ấy đang nhìn kính hiển vi, không rót chất lỏng (đúng vật, sai hành động)."
+    },
+    {
+      "id": "l1-023",
+      "level": 3,
+      "image": "assets/images/scenes/presentation-audience.svg",
+      "accent": "AU",
+      "options": [
+        "A banner is being hung above the stage.",
+        "The audience is standing up to applaud.",
+        "A man is stepping down from the podium.",
+        "Some audience members are writing something down."
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án (D): Một số khán giả đang ghi chép (taking notes = writing something down) — đáp án diễn đạt lại bằng từ khác. (A) sai: băng rôn đã treo sẵn, không ai đang treo (being + p.p. khi không ai làm). (B) sai: khán giả đang ngồi, không đứng vỗ tay. (C) sai: người đàn ông đang phát biểu tại bục, không bước xuống."
+    },
+    {
+      "id": "l1-024",
+      "level": 3,
+      "image": "assets/images/scenes/bike-street.svg",
+      "accent": "CA",
+      "options": [
+        "A man is locking his bicycle to a rack.",
+        "Some bicycles are being repaired in front of a shop.",
+        "A man is walking his bicycle across the street.",
+        "Some bicycles have been left in a rack."
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án (D): Một số xe đạp được để trong giá đỗ trước cửa hàng — has/have been + p.p. mô tả trạng thái. (A) sai: người đàn ông đang đạp xe trên làn đường, không khóa xe (đúng vật, sai hành động). (B) sai: xe đạp chỉ đỗ trước cửa hàng, không ai sửa (being + p.p. khi không ai làm). (C) sai: anh ấy đang đạp xe trên làn xe đạp, không dắt xe qua đường; người qua đường là người đi bộ."
+    }
+  ]
+}

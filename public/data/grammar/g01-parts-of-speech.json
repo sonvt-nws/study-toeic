@@ -1,0 +1,291 @@
+{
+  "id": "g01",
+  "title": "Parts of Speech",
+  "title_vi": "Từ loại: danh, động, tính, trạng từ",
+  "level": 1,
+  "summary_vi": "Mỗi từ tiếng Anh thuộc một 'loại' (danh từ, động từ, tính từ, trạng từ) và mỗi loại có vị trí riêng trong câu. Nắm được đuôi từ và vị trí là giải nhanh được khoảng 25–30% câu Part 5 (dạng word-form).",
+  "sections": [
+    {
+      "heading": "1. Từ loại là gì? Bốn loại quan trọng nhất",
+      "content": "**Từ loại** (part of speech) là 'vai trò' của một từ trong câu. Giống như trong một công ty có giám đốc, nhân viên, kế toán…, trong câu cũng có các 'vai' khác nhau. Bốn vai quan trọng nhất cho TOEIC:\n\n- **Danh từ (noun – n)**: chỉ người, vật, sự việc, khái niệm. Ví dụ: *manager* (quản lý), *report* (báo cáo), *success* (sự thành công).\n- **Động từ (verb – v)**: chỉ hành động hoặc trạng thái. Ví dụ: *sign* (ký), *increase* (tăng), *be* (thì, là, ở).\n- **Tính từ (adjective – adj)**: miêu tả, bổ nghĩa cho danh từ (nói danh từ đó *như thế nào*). Ví dụ: *new* (mới), *successful* (thành công), *careful* (cẩn thận).\n- **Trạng từ (adverb – adv)**: bổ nghĩa cho động từ, tính từ, hoặc cả câu (nói hành động diễn ra *ra sao*, *mức độ* thế nào). Ví dụ: *quickly* (nhanh chóng), *very* (rất), *carefully* (một cách cẩn thận).\n\nMột 'gia đình từ' (word family) thường có đủ 4 loại: *success* (n) – *succeed* (v) – *successful* (adj) – *successfully* (adv). Part 5 rất hay cho 4 đáp án là 4 thành viên của cùng một gia đình từ, và bạn phải chọn đúng loại.",
+      "examples": [
+        {
+          "en": "The manager approved the budget.",
+          "vi": "Người quản lý (danh từ) đã phê duyệt (động từ) ngân sách (danh từ)."
+        },
+        {
+          "en": "We hired a creative designer.",
+          "vi": "Chúng tôi đã thuê một nhà thiết kế sáng tạo (tính từ 'creative' miêu tả 'designer')."
+        },
+        {
+          "en": "The team worked efficiently.",
+          "vi": "Nhóm đã làm việc một cách hiệu quả (trạng từ 'efficiently' bổ nghĩa cho 'worked')."
+        }
+      ]
+    },
+    {
+      "heading": "2. Nhận diện từ loại qua đuôi từ (hậu tố)",
+      "content": "**Hậu tố** (suffix) là phần đuôi gắn vào cuối từ. Nhìn đuôi là đoán được từ loại mà không cần biết nghĩa — đây là 'vũ khí' số 1 khi làm Part 5.\n\n| Từ loại | Đuôi thường gặp | Ví dụ |\n| Danh từ (vật/việc) | -tion, -sion, -ment, -ness, -ity, -ance, -ence, -al, -ure, -ship | information, decision, management, effectiveness, ability, performance, reference, approval, departure, partnership |\n| Danh từ (người) | -er, -or, -ee, -ant, -ent, -ist | employer, supervisor, employee, applicant, resident, specialist |\n| Động từ | -ize, -ise, -ify, -ate, -en | organize, notify, evaluate, widen |\n| Tính từ | -ive, -ful, -less, -able, -ible, -ous, -al, -ic, -ent, -ant, -ary | effective, helpful, careless, available, responsible, various, financial, economic, efficient, significant, temporary |\n| Trạng từ | -ly (phần lớn = tính từ + ly) | effectively, carefully, recently, significantly |\n\n**Lưu ý bẫy:**\n- Một số từ đuôi *-ly* lại là **tính từ**: *friendly, costly, timely, likely, lovely, weekly, monthly*.\n- Đuôi *-al* có thể là danh từ (*approval, proposal, arrival, rental*) hoặc tính từ (*financial, additional, annual*).\n- Đuôi *-ive* thường là tính từ, nhưng *representative, executive, alternative, objective* còn là danh từ chỉ người/vật.",
+      "examples": [
+        {
+          "en": "The decision was announced yesterday.",
+          "vi": "Quyết định đã được thông báo hôm qua. ('decision' đuôi -sion → danh từ)"
+        },
+        {
+          "en": "Our new software is very effective.",
+          "vi": "Phần mềm mới của chúng tôi rất hiệu quả. ('effective' đuôi -ive → tính từ)"
+        },
+        {
+          "en": "Please submit your report in a timely manner.",
+          "vi": "Vui lòng nộp báo cáo đúng hạn. ('timely' đuôi -ly nhưng là tính từ, đứng trước danh từ 'manner')"
+        }
+      ]
+    },
+    {
+      "heading": "3. Vị trí của danh từ",
+      "content": "Danh từ thường đứng ở các vị trí sau:\n\n- **Sau mạo từ** *a, an, the*: *the **decision***.\n- **Sau tính từ sở hữu** *my, your, his, her, its, our, their* hoặc sở hữu cách *'s*: *our **performance***, *the company's **growth***.\n- **Sau tính từ**: *a significant **increase***.\n- **Sau từ chỉ số lượng** *some, many, much, several, each, every, this, that*: *several **applicants***.\n- **Làm chủ ngữ** (đứng đầu câu, trước động từ) hoặc **tân ngữ** (đứng sau động từ): ***Attendance** is required.* / *We need **approval**.*\n- **Sau giới từ** *in, on, of, for, with…*: *for your **cooperation***.\n\nCông thức nhớ nhanh: `a/the/my/our… + (adj) + NOUN`.",
+      "examples": [
+        {
+          "en": "Thank you for your cooperation.",
+          "vi": "Cảm ơn sự hợp tác của bạn. ('your' + danh từ 'cooperation')"
+        },
+        {
+          "en": "The company reported a significant increase in sales.",
+          "vi": "Công ty báo cáo một sự tăng trưởng đáng kể về doanh số. (a + adj + danh từ 'increase')"
+        },
+        {
+          "en": "Several applicants were invited for an interview.",
+          "vi": "Một vài ứng viên đã được mời phỏng vấn. ('several' + danh từ số nhiều)"
+        }
+      ]
+    },
+    {
+      "heading": "4. Vị trí của tính từ và trạng từ",
+      "content": "**Tính từ** đứng ở 2 chỗ chính:\n- **Trước danh từ**: *an **important** meeting* (một cuộc họp quan trọng).\n- **Sau động từ 'to be' và các động từ nối** (*become, seem, remain, look, appear, stay, sound, feel*): *The price **is reasonable**. / Sales **remained stable**.*\n\n**Trạng từ** linh hoạt hơn:\n- **Trước hoặc sau động từ thường**: *She **quickly** replied.* / *She replied **quickly**.*\n- **Trước tính từ**: *an **extremely** busy week* (một tuần cực kỳ bận).\n- **Trước một trạng từ khác**: *very carefully*.\n- **Giữa trợ động từ và động từ chính**: *has **recently** opened*, *will **soon** announce*, *is **currently** reviewing*.\n- **Đầu câu, có dấu phẩy**: ***Unfortunately**, the flight was canceled.*\n\nCông thức: `adj + N` | `be/become/seem + adj` | `adv + V` | `adv + adj` | `trợ động từ + adv + V`.",
+      "examples": [
+        {
+          "en": "The new policy is beneficial for all employees.",
+          "vi": "Chính sách mới có lợi cho tất cả nhân viên. (is + tính từ)"
+        },
+        {
+          "en": "The store has recently expanded its product line.",
+          "vi": "Cửa hàng gần đây đã mở rộng dòng sản phẩm. (has + trạng từ + V3)"
+        },
+        {
+          "en": "The conference room is unusually quiet today.",
+          "vi": "Phòng hội nghị hôm nay yên tĩnh một cách bất thường. (trạng từ + tính từ)"
+        },
+        {
+          "en": "Fortunately, the shipment arrived on time.",
+          "vi": "May mắn thay, lô hàng đã đến đúng giờ. (trạng từ đầu câu)"
+        }
+      ]
+    },
+    {
+      "heading": "5. Vị trí của động từ",
+      "content": "**Động từ** là 'trái tim' của câu — mỗi câu (mỗi mệnh đề) phải có ít nhất một động từ được chia thì.\n\n- **Sau chủ ngữ**: *The manager **signed** the contract.*\n- **Sau trợ động từ / động từ khuyết thiếu** *will, can, should, must, may, do, does, did* → dùng **động từ nguyên mẫu** (không thêm -s, -ed): *will **attend**, must **submit**.*\n- **Sau 'to'** (dạng to-infinitive): *We plan **to expand**.*\n- **Đầu câu mệnh lệnh**: ***Submit** the form by Friday.*\n\nMẹo: Nếu câu đã có chủ ngữ nhưng **chưa có động từ chính**, chỗ trống gần như chắc chắn cần một động từ chia thì.",
+      "examples": [
+        {
+          "en": "All staff must complete the safety training.",
+          "vi": "Tất cả nhân viên phải hoàn thành khóa đào tạo an toàn. (must + V nguyên mẫu)"
+        },
+        {
+          "en": "The board decided to postpone the merger.",
+          "vi": "Hội đồng quản trị quyết định hoãn việc sáp nhập. (to + V)"
+        },
+        {
+          "en": "Please notify the front desk of any changes.",
+          "vi": "Vui lòng báo cho quầy lễ tân về mọi thay đổi. (câu mệnh lệnh bắt đầu bằng động từ)"
+        }
+      ]
+    },
+    {
+      "heading": "6. Lỗi thường gặp",
+      "content": "- **Dùng tính từ thay cho trạng từ** sau động từ thường: ~~She speaks *fluent*.~~ → *She speaks **fluently**.*\n- **Dùng trạng từ sau 'to be'**: ~~The plan is *successfully*.~~ → *The plan is **successful**.*\n- **Dùng động từ sau mạo từ/tính từ sở hữu**: ~~our *decide*~~ → *our **decision***.\n- **Chọn nhầm danh từ chỉ người với danh từ chỉ vật**: *an **applicant*** (người nộp đơn) khác *an **application*** (lá đơn). Đọc nghĩa cả câu để chọn: *Each ------- must submit a résumé* → người → *applicant*.\n- **Quên rằng danh từ đếm được số ít cần mạo từ**: nếu trước chỗ trống không có *a/the/my…* và sau là động từ số ít, thường danh từ đó là không đếm được hoặc số nhiều cần kiểm tra lại.",
+      "examples": [
+        {
+          "en": "The presentation was extremely informative.",
+          "vi": "Bài thuyết trình cực kỳ nhiều thông tin. (was + tính từ 'informative', không dùng 'informatively')"
+        },
+        {
+          "en": "Each applicant must submit two references.",
+          "vi": "Mỗi ứng viên phải nộp hai thư giới thiệu. (người nộp → 'applicant', không phải 'application')"
+        }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Khi 4 đáp án là cùng một gốc từ (success, succeed, successful, successfully), KHÔNG cần dịch cả câu: chỉ nhìn 1–2 từ ngay trước và sau chỗ trống để xác định vị trí cần loại từ nào.",
+    "Sau a/an/the/my/our/their/'s → cần danh từ (có thể có tính từ chen giữa). Trước danh từ, sau mạo từ → cần tính từ.",
+    "Giữa trợ động từ và động từ chính (has ___ improved, will ___ announce, is ___ reviewing) → gần như luôn là trạng từ đuôi -ly.",
+    "Sau be/become/remain/seem → chọn tính từ, không chọn trạng từ. Câu đã đủ thành phần (S + V + O) mà còn chỗ trống → chọn trạng từ.",
+    "Nếu có hai danh từ (người và vật), đọc động từ đi kèm để chọn: người thì 'apply, attend, sign', vật thì 'be reviewed, be processed'."
+  ],
+  "exercises": [
+    {
+      "q": "Thank you for your ------- during the office renovation.",
+      "options": [
+        "patient",
+        "patience",
+        "patiently",
+        "patients"
+      ],
+      "answer": 1,
+      "explain_vi": "Sau tính từ sở hữu 'your' cần danh từ. 'patience' (sự kiên nhẫn) là danh từ không đếm được, đúng nghĩa. 'patients' cũng là danh từ nhưng nghĩa là 'bệnh nhân' – sai nghĩa; 'patient' (adj) và 'patiently' (adv) không đứng sau 'your' được."
+    },
+    {
+      "q": "The new copier is very ------- and easy to use.",
+      "options": [
+        "rely",
+        "reliably",
+        "reliable",
+        "reliability"
+      ],
+      "answer": 2,
+      "explain_vi": "Sau 'is very' cần tính từ → 'reliable' (đáng tin cậy, đuôi -able). 'reliably' là trạng từ, không đứng sau 'be' để miêu tả chủ ngữ; 'reliability' là danh từ, không đi với 'very'."
+    },
+    {
+      "q": "Ms. Tran ------- reviewed the contract before signing it.",
+      "options": [
+        "careful",
+        "care",
+        "caring",
+        "carefully"
+      ],
+      "answer": 3,
+      "explain_vi": "Câu đã có chủ ngữ 'Ms. Tran' và động từ 'reviewed'; chỗ trống đứng trước động từ để bổ nghĩa → trạng từ 'carefully'. 'careful' là tính từ, chỉ đứng trước danh từ hoặc sau 'be', không bổ nghĩa cho động từ."
+    },
+    {
+      "q": "The company plans to ------- its operations to Southeast Asia next year.",
+      "options": [
+        "expand",
+        "expansion",
+        "expansive",
+        "expanded"
+      ],
+      "answer": 0,
+      "explain_vi": "Sau 'to' (trong 'plans to') cần động từ nguyên mẫu → 'expand'. 'expansion' là danh từ (đuôi -sion), không đứng sau 'to' trong cấu trúc 'plan to do'; 'expanded' là quá khứ, không dùng sau 'to'."
+    },
+    {
+      "q": "Each ------- must bring a photo ID to the interview.",
+      "options": [
+        "applicant",
+        "application",
+        "apply",
+        "applied"
+      ],
+      "answer": 0,
+      "explain_vi": "Sau 'Each' cần danh từ số ít; người 'mang theo giấy tờ tùy thân' phải là người → 'applicant' (ứng viên). 'application' cũng là danh từ nhưng chỉ lá đơn (vật), không thể 'bring a photo ID'."
+    },
+    {
+      "q": "Sales of the new smartphone have been ------- higher than expected.",
+      "options": [
+        "significant",
+        "significance",
+        "significantly",
+        "signify"
+      ],
+      "answer": 2,
+      "explain_vi": "Chỗ trống đứng trước tính từ so sánh 'higher' → cần trạng từ bổ nghĩa cho tính từ: 'significantly'. 'significant' là tính từ, không bổ nghĩa cho một tính từ khác."
+    },
+    {
+      "q": "The hotel offers ------- rooms at reasonable prices.",
+      "options": [
+        "comfort",
+        "comfortable",
+        "comfortably",
+        "comforts"
+      ],
+      "answer": 1,
+      "explain_vi": "Chỗ trống đứng trước danh từ 'rooms' → cần tính từ 'comfortable'. 'comfort' là danh từ; dù tiếng Anh có danh từ ghép, 'comfort rooms' không mang nghĩa 'phòng thoải mái' trong ngữ cảnh này."
+    },
+    {
+      "q": "All employees are required to attend the ------- session on Monday.",
+      "options": [
+        "orientation",
+        "orient",
+        "oriented",
+        "orientate"
+      ],
+      "answer": 0,
+      "explain_vi": "'the ------- session': đây là danh từ ghép 'orientation session' (buổi định hướng cho nhân viên mới) – cụm cố định rất hay gặp trong TOEIC. 'oriented' (adj) có nghĩa 'hướng về…' (customer-oriented), không hợp nghĩa ở đây; 'orient' là động từ."
+    },
+    {
+      "q": "The marketing team worked ------- to meet the deadline.",
+      "options": [
+        "tireless",
+        "tirelessly",
+        "tiredness",
+        "tire"
+      ],
+      "answer": 1,
+      "explain_vi": "'worked' là động từ thường, câu đã đủ nghĩa → cần trạng từ bổ nghĩa: 'tirelessly' (không mệt mỏi). 'tireless' là tính từ – lỗi phổ biến là dùng tính từ sau động từ thường."
+    },
+    {
+      "q": "Customer ------- is our highest priority.",
+      "options": [
+        "satisfied",
+        "satisfying",
+        "satisfy",
+        "satisfaction"
+      ],
+      "answer": 3,
+      "explain_vi": "Chỗ trống cùng 'Customer' tạo thành chủ ngữ trước động từ 'is' → cần danh từ: 'customer satisfaction' (sự hài lòng của khách hàng). 'satisfied' là tính từ, không thể làm chủ ngữ sau một danh từ như vậy."
+    },
+    {
+      "q": "The proposal was rejected because it was not financially -------.",
+      "options": [
+        "feasibility",
+        "feasibly",
+        "feasible",
+        "feasibleness"
+      ],
+      "answer": 2,
+      "explain_vi": "Sau 'was not' + trạng từ 'financially' cần tính từ (trạng từ bổ nghĩa cho tính từ) → 'feasible' (khả thi). 'feasibility' là danh từ; nếu dùng danh từ thì không thể có trạng từ 'financially' đứng trước."
+    },
+    {
+      "q": "Mr. Lopez has ------- accepted the position of regional director.",
+      "options": [
+        "officially",
+        "official",
+        "officiate",
+        "office"
+      ],
+      "answer": 0,
+      "explain_vi": "Giữa trợ động từ 'has' và động từ chính 'accepted' → trạng từ 'officially' (chính thức). 'official' là tính từ (hoặc danh từ 'viên chức'), không chen giữa has và V3 được."
+    },
+    {
+      "q": "Please direct all ------- about the new benefits package to the human resources department.",
+      "options": [
+        "inquire",
+        "inquiring",
+        "inquiries",
+        "inquired"
+      ],
+      "answer": 2,
+      "explain_vi": "Sau 'all' và làm tân ngữ của 'direct' cần danh từ số nhiều → 'inquiries' (các câu hỏi, thắc mắc). 'inquiring' là V-ing; tuy có thể làm tính từ nhưng 'all inquiring' không có danh từ theo sau nên sai."
+    },
+    {
+      "q": "The new design is both attractive and -------, so it should appeal to many customers.",
+      "options": [
+        "afford",
+        "affordably",
+        "affordability",
+        "affordable"
+      ],
+      "answer": 3,
+      "explain_vi": "Cấu trúc 'both A and B' yêu cầu A và B cùng loại từ. A = 'attractive' (tính từ) nên B cũng là tính từ: 'affordable' (giá phải chăng). 'affordability' là danh từ – không song song với tính từ 'attractive'."
+    },
+    {
+      "q": "The CEO praised the staff for their ------- to the company's long-term goals.",
+      "options": [
+        "commit",
+        "committed",
+        "committing",
+        "commitment"
+      ],
+      "answer": 3,
+      "explain_vi": "Sau tính từ sở hữu 'their' và trước giới từ 'to' cần danh từ → 'commitment' (sự cống hiến, cam kết) – cụm 'commitment to something'. 'committed' là tính từ (be committed to); 'their committed' thiếu danh từ phía sau nên sai."
+    }
+  ]
+}

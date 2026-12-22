@@ -1,0 +1,307 @@
+{
+  "part": 5,
+  "set": 3,
+  "title": "Set 3 – Upper-intermediate",
+  "items": [
+    {
+      "id": "r5-061",
+      "level": 3,
+      "q": "The contract must be signed by both parties to become legally -------.",
+      "options": ["bind", "bound", "binder", "binding"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Sau 'become' (linking verb) + trạng từ 'legally' cần tính từ. 'legally binding' = có giá trị ràng buộc pháp lý – dùng cho hợp đồng. 'legally bound' dùng cho người (bị ràng buộc), không cho hợp đồng.",
+      "translation_vi": "Hợp đồng phải được cả hai bên ký để có giá trị ràng buộc về mặt pháp lý."
+    },
+    {
+      "id": "r5-062",
+      "level": 3,
+      "q": "Ms. Ahmed has been ------- with overseeing the merger negotiations.",
+      "options": ["entrusted", "assigned", "appointed", "designated"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'be entrusted with + N/V-ing' = được giao phó. Giới từ 'with' là dấu hiệu quyết định: 'assigned to', 'appointed as/to', 'designated as' – không đi với 'with'.",
+      "translation_vi": "Cô Ahmed được giao phó giám sát các cuộc đàm phán sáp nhập."
+    },
+    {
+      "id": "r5-063",
+      "level": 2,
+      "q": "If the shipment had arrived on time, we ------- the order last Friday.",
+      "options": ["would complete", "would have completed", "will complete", "had completed"],
+      "answer": 1,
+      "category": "verb-tense",
+      "explain_vi": "Câu điều kiện loại 3 (giả định trái quá khứ): If + had V3, S + would have V3. Dấu hiệu: 'had arrived', 'last Friday'. 'would complete' là loại 2.",
+      "translation_vi": "Nếu lô hàng đến đúng hạn, chúng tôi đã hoàn tất đơn hàng vào thứ Sáu tuần trước."
+    },
+    {
+      "id": "r5-064",
+      "level": 2,
+      "q": "The project will be completed on schedule ------- no further problems arise.",
+      "options": ["in case of", "regardless", "provided that", "so as"],
+      "answer": 2,
+      "category": "conjunction",
+      "explain_vi": "Sau chỗ trống là mệnh đề (no further problems arise) + nghĩa điều kiện → 'provided that' (miễn là, với điều kiện). 'in case of' là giới từ + danh từ; 'so as' phải đi với 'to V'.",
+      "translation_vi": "Dự án sẽ hoàn thành đúng tiến độ với điều kiện không phát sinh thêm vấn đề nào."
+    },
+    {
+      "id": "r5-065",
+      "level": 2,
+      "q": "The new software is ------- with most operating systems.",
+      "options": ["compatibility", "compatibly", "compete", "compatible"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Sau 'is' cần tính từ; cụm 'be compatible with' = tương thích với. 'compatibility' là danh từ (sự tương thích).",
+      "translation_vi": "Phần mềm mới tương thích với hầu hết các hệ điều hành."
+    },
+    {
+      "id": "r5-066",
+      "level": 2,
+      "q": "------- the recent decline in sales, the company remains optimistic.",
+      "options": ["Although", "Even", "Despite", "However"],
+      "answer": 2,
+      "category": "preposition",
+      "explain_vi": "Sau chỗ trống là cụm danh từ 'the recent decline in sales' → giới từ nhượng bộ 'Despite'. 'Although' là liên từ, cần mệnh đề có động từ.",
+      "translation_vi": "Bất chấp doanh số sụt giảm gần đây, công ty vẫn lạc quan."
+    },
+    {
+      "id": "r5-067",
+      "level": 2,
+      "q": "The conference room, ------- was renovated last month, can seat 50 people.",
+      "options": ["that", "which", "where", "what"],
+      "answer": 1,
+      "category": "relative",
+      "explain_vi": "Mệnh đề quan hệ không xác định (có dấu phẩy) chỉ vật → 'which'. 'that' KHÔNG dùng sau dấu phẩy; 'where' cần mệnh đề đầy đủ phía sau (ở đây thiếu chủ ngữ).",
+      "translation_vi": "Phòng hội nghị, vốn được cải tạo tháng trước, có thể chứa 50 người."
+    },
+    {
+      "id": "r5-068",
+      "level": 2,
+      "q": "The marketing campaign was ------- successful, exceeding all sales targets.",
+      "options": ["highly", "greatly", "deeply", "strongly"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "Collocation 'highly successful' = cực kỳ thành công (highly + tính từ đánh giá: highly effective, highly recommended). 'greatly' thường bổ nghĩa động từ (greatly appreciate); 'deeply' đi với cảm xúc.",
+      "translation_vi": "Chiến dịch marketing cực kỳ thành công, vượt mọi chỉ tiêu doanh số."
+    },
+    {
+      "id": "r5-069",
+      "level": 3,
+      "q": "The renovation of the lobby ------- by the time the guests arrive next month.",
+      "options": ["will complete", "will have been completed", "has completed", "is completing"],
+      "answer": 1,
+      "category": "passive",
+      "explain_vi": "'by the time + hiện tại đơn (tương lai)' → tương lai hoàn thành; việc cải tạo 'được hoàn thành' → bị động: 'will have been completed'. 'will complete' là chủ động, sai vì không có tân ngữ.",
+      "translation_vi": "Việc cải tạo sảnh sẽ được hoàn tất trước khi khách đến vào tháng tới."
+    },
+    {
+      "id": "r5-070",
+      "level": 2,
+      "q": "Employees are encouraged to participate ------- in the planning process.",
+      "options": ["act", "active", "actively", "activity"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "'participate' là nội động từ → cần trạng từ bổ nghĩa: 'participate actively in'. 'active' là tính từ, không bổ nghĩa cho động từ.",
+      "translation_vi": "Nhân viên được khuyến khích tham gia tích cực vào quá trình lập kế hoạch."
+    },
+    {
+      "id": "r5-071",
+      "level": 2,
+      "q": "The company has decided to ------- its operations to Southeast Asia.",
+      "options": ["expand", "enlarge", "magnify", "raise"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'expand operations (to a region)' = mở rộng hoạt động sang khu vực mới. 'enlarge' dùng cho kích thước vật lý (ảnh, phòng); 'magnify' = phóng đại; 'raise' = nâng lên.",
+      "translation_vi": "Công ty đã quyết định mở rộng hoạt động sang Đông Nam Á."
+    },
+    {
+      "id": "r5-072",
+      "level": 2,
+      "q": "The manager is looking forward to ------- with the new clients.",
+      "options": ["meet", "meeting", "met", "be met"],
+      "answer": 1,
+      "category": "gerund-infinitive",
+      "explain_vi": "'look forward to + V-ing' – 'to' ở đây là giới từ nên theo sau là V-ing. Bẫy kinh điển: chọn 'meet' vì tưởng 'to V'. Tương tự: be committed to, be used to, object to + V-ing.",
+      "translation_vi": "Người quản lý đang mong được gặp các khách hàng mới."
+    },
+    {
+      "id": "r5-073",
+      "level": 2,
+      "q": "Due to ------- weather conditions, the flight was delayed.",
+      "options": ["adversely", "adversity", "adverse", "adversary"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Trước cụm danh từ 'weather conditions' cần tính từ → 'adverse' (bất lợi). 'adversity' (nghịch cảnh) và 'adversary' (đối thủ) là danh từ; 'adversely' là trạng từ.",
+      "translation_vi": "Do điều kiện thời tiết bất lợi, chuyến bay đã bị hoãn."
+    },
+    {
+      "id": "r5-074",
+      "level": 2,
+      "q": "Ms. Diaz reviewed the proposal ------- before sending it to the client.",
+      "options": ["she", "her", "herself", "hers"],
+      "answer": 2,
+      "category": "pronoun",
+      "explain_vi": "Câu đã đủ thành phần; đại từ phản thân 'herself' đứng cuối để nhấn mạnh 'chính cô ấy tự làm'. 'her' sẽ thành tân ngữ thứ hai – thừa; 'she' là chủ ngữ.",
+      "translation_vi": "Cô Diaz đã tự mình xem lại đề xuất trước khi gửi cho khách hàng."
+    },
+    {
+      "id": "r5-075",
+      "level": 2,
+      "q": "Since the new manager joined the team, productivity ------- steadily.",
+      "options": ["rises", "rose", "has risen", "had risen"],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "'Since + mệnh đề quá khứ đơn' → mệnh đề chính dùng hiện tại hoàn thành 'has risen'. 'had risen' là quá khứ hoàn thành, cần mốc quá khứ khác làm chuẩn.",
+      "translation_vi": "Kể từ khi người quản lý mới gia nhập nhóm, năng suất đã tăng đều đặn."
+    },
+    {
+      "id": "r5-076",
+      "level": 2,
+      "q": "Please ------- from using mobile phones during the presentation.",
+      "options": ["avoid", "prevent", "stop", "refrain"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "Giới từ 'from' là chìa khóa: 'refrain from + V-ing' = kiềm chế, không làm. 'avoid + V-ing' (không có from); 'prevent sb from' cần tân ngữ; 'stop from' cũng cần tân ngữ.",
+      "translation_vi": "Vui lòng không sử dụng điện thoại di động trong suốt bài thuyết trình."
+    },
+    {
+      "id": "r5-077",
+      "level": 2,
+      "q": "The report provides a ------- overview of the company's finances.",
+      "options": ["comprehend", "comprehensively", "comprehension", "comprehensive"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Giữa 'a' và danh từ 'overview' cần tính từ → 'comprehensive' (toàn diện). 'comprehension' là danh từ (sự hiểu); 'comprehensively' là trạng từ.",
+      "translation_vi": "Báo cáo cung cấp cái nhìn tổng quan toàn diện về tình hình tài chính của công ty."
+    },
+    {
+      "id": "r5-078",
+      "level": 3,
+      "q": "------- you need further assistance, please do not hesitate to contact us.",
+      "options": ["Should", "Unless", "Whether", "Despite"],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Đảo ngữ câu điều kiện loại 1: 'Should + S + V nguyên mẫu' = 'If you need...'. Rất hay gặp trong thư thương mại. 'Unless' làm ngược nghĩa; 'Despite' là giới từ.",
+      "translation_vi": "Nếu quý khách cần hỗ trợ thêm, xin đừng ngần ngại liên hệ với chúng tôi."
+    },
+    {
+      "id": "r5-079",
+      "level": 2,
+      "q": "The new model is ------- more energy-efficient than its predecessor.",
+      "options": ["very", "much", "many", "so"],
+      "answer": 1,
+      "category": "comparison",
+      "explain_vi": "Nhấn mạnh so sánh hơn dùng 'much / far / significantly / even + more...'. 'very' KHÔNG đứng trước so sánh hơn; 'many' đi với danh từ đếm được.",
+      "translation_vi": "Mẫu mới tiết kiệm năng lượng hơn nhiều so với mẫu trước."
+    },
+    {
+      "id": "r5-080",
+      "level": 2,
+      "q": "The new policy is designed to ------- employee turnover.",
+      "options": ["decline", "fall", "reduce", "drop off"],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "Chỗ trống cần ngoại động từ có tân ngữ 'employee turnover' → 'reduce' (giảm bớt). 'fall', 'drop off' là nội động từ; 'decline' với nghĩa giảm là nội động từ (decline + O = từ chối).",
+      "translation_vi": "Chính sách mới được thiết kế để giảm tỷ lệ nghỉ việc của nhân viên."
+    },
+    {
+      "id": "r5-081",
+      "level": 2,
+      "q": "All applicants must provide ------- of their previous employment.",
+      "options": ["verify", "verifiable", "verifiably", "verification"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Sau động từ 'provide' cần tân ngữ danh từ, và trước 'of' → 'verification' (giấy xác nhận). 'verifiable' là tính từ, không đứng một mình làm tân ngữ.",
+      "translation_vi": "Tất cả ứng viên phải cung cấp xác nhận về công việc trước đây."
+    },
+    {
+      "id": "r5-082",
+      "level": 2,
+      "q": "Mr. Grant will be in charge of the department ------- Ms. Shaw's absence.",
+      "options": ["during", "while", "when", "meanwhile"],
+      "answer": 0,
+      "category": "preposition",
+      "explain_vi": "Sau chỗ trống là cụm danh từ 'Ms. Shaw's absence' → giới từ 'during' (trong suốt). 'while/when' là liên từ, cần mệnh đề; 'meanwhile' là trạng từ.",
+      "translation_vi": "Ông Grant sẽ phụ trách phòng ban trong thời gian cô Shaw vắng mặt."
+    },
+    {
+      "id": "r5-083",
+      "level": 2,
+      "q": "The number of customer complaints ------- decreased since the new system was introduced.",
+      "options": ["have", "has", "having", "are"],
+      "answer": 1,
+      "category": "subject-verb",
+      "explain_vi": "'The number of + N số nhiều' → động từ số ít ('has'). Phân biệt: 'A number of + N' → động từ số nhiều. 'since' → hiện tại hoàn thành.",
+      "translation_vi": "Số lượng khiếu nại của khách hàng đã giảm kể từ khi hệ thống mới được đưa vào sử dụng."
+    },
+    {
+      "id": "r5-084",
+      "level": 3,
+      "q": "The proposal was rejected because it was not financially -------.",
+      "options": ["feasibility", "feasibly", "feasibleness", "feasible"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Sau 'was not' + trạng từ 'financially' cần tính từ → 'feasible' (khả thi). Trạng từ bổ nghĩa cho tính từ theo sau nó: financially feasible.",
+      "translation_vi": "Đề xuất bị từ chối vì không khả thi về mặt tài chính."
+    },
+    {
+      "id": "r5-085",
+      "level": 2,
+      "q": "The manager has ------- time to review all the applications this week.",
+      "options": ["little", "few", "many", "a few"],
+      "answer": 0,
+      "category": "quantifier",
+      "explain_vi": "'time' là danh từ không đếm được → dùng 'little' (rất ít). 'few/a few/many' đi với danh từ đếm được số nhiều.",
+      "translation_vi": "Người quản lý có rất ít thời gian để xem xét tất cả hồ sơ trong tuần này."
+    },
+    {
+      "id": "r5-086",
+      "level": 2,
+      "q": "The supplier failed to meet the delivery -------, so we canceled the order.",
+      "options": ["deadline", "timeline", "period", "limit"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "Collocation 'meet the deadline' = kịp hạn chót. 'meet' không đi với 'period/limit' theo nghĩa này; 'timeline' là tiến trình, không dùng 'meet'.",
+      "translation_vi": "Nhà cung cấp không kịp hạn giao hàng, vì vậy chúng tôi đã hủy đơn."
+    },
+    {
+      "id": "r5-087",
+      "level": 2,
+      "q": "The ------- of the two companies is expected to be completed by June.",
+      "options": ["merge", "merger", "merged", "merges"],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "Cấu trúc 'The ___ of' → danh từ: 'merger' (vụ sáp nhập). 'merge' là động từ; 'merged/merges' là dạng chia động từ.",
+      "translation_vi": "Việc sáp nhập hai công ty dự kiến hoàn tất trước tháng Sáu."
+    },
+    {
+      "id": "r5-088",
+      "level": 3,
+      "q": "The supplier ------- we usually order paper from has raised its prices.",
+      "options": ["whose", "what", "where", "which"],
+      "answer": 3,
+      "category": "relative",
+      "explain_vi": "Mệnh đề 'we usually order paper from ___' thiếu tân ngữ của giới từ 'from' → đại từ quan hệ 'which'. 'where' đã bao hàm giới từ nên không dùng khi còn 'from'; 'whose' cần danh từ theo sau.",
+      "translation_vi": "Nhà cung cấp mà chúng tôi thường đặt giấy đã tăng giá."
+    },
+    {
+      "id": "r5-089",
+      "level": 3,
+      "q": "The office will be closed for renovation; -------, employees will work remotely.",
+      "options": ["therefore", "otherwise", "nevertheless", "although"],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Cấu trúc '; ___ ,' cần trạng từ liên kết. Quan hệ nguyên nhân → kết quả (đóng cửa → làm từ xa) → 'therefore'. 'nevertheless' chỉ tương phản; 'although' là liên từ, không đứng sau dấu chấm phẩy kèm dấu phẩy.",
+      "translation_vi": "Văn phòng sẽ đóng cửa để cải tạo; do đó, nhân viên sẽ làm việc từ xa."
+    },
+    {
+      "id": "r5-090",
+      "level": 2,
+      "q": "Customer satisfaction is our top -------.",
+      "options": ["prior", "prioritize", "prioritized", "priority"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Sau tính từ 'top' cần danh từ → 'priority' (ưu tiên). 'top priority' là collocation quen thuộc. 'prior' là tính từ (trước đó), 'prioritize' là động từ.",
+      "translation_vi": "Sự hài lòng của khách hàng là ưu tiên hàng đầu của chúng tôi."
+    }
+  ]
+}

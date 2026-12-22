@@ -1,0 +1,21 @@
+{
+  "name": "study-toeic",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/build-manifest.mjs && vite",
+    "build": "node tools/build-roadmap.mjs && node tools/build-manifest.mjs && node tools/validate.mjs && vite build",
+    "preview": "vite preview",
+    "validate": "node tools/validate.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^5.4.21"
+  }
+}

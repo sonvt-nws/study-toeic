@@ -1,0 +1,161 @@
+{
+  "id": "g18",
+  "title": "Noun Clauses",
+  "title_vi": "Mệnh đề danh ngữ (that, whether, what, wh-)",
+  "level": 3,
+  "summary_vi": "Mệnh đề danh ngữ (noun clause) là một mệnh đề đóng vai trò như một danh từ: làm chủ ngữ, tân ngữ hoặc bổ ngữ. Nó bắt đầu bằng that, whether/if, what, hoặc các từ để hỏi (who, when, where, why, how). Part 5 hỏi chọn đúng từ mở đầu.",
+  "sections": [
+    {
+      "heading": "1. Mệnh đề danh ngữ là gì?",
+      "content": "So sánh:\n- `I know **the answer**.` (danh từ làm tân ngữ)\n- `I know **that the meeting was canceled**.` (cả mệnh đề làm tân ngữ → mệnh đề danh ngữ)\n\nMệnh đề danh ngữ có thể đứng ở vị trí:\n- **Chủ ngữ**: `What the client wants is a lower price.` (động từ chính chia số ít)\n- **Tân ngữ** của động từ: `We confirmed that the order had shipped.`\n- **Tân ngữ của giới từ**: `We talked about **how** we could cut costs.`\n- **Bổ ngữ** sau be: `The problem is **that** we lack staff.`\n- **Sau tính từ**: `I'm sure **that**...`, `be aware **that**...`",
+      "examples": [
+        { "en": "The survey shows that most customers prefer online ordering.", "vi": "Khảo sát cho thấy rằng hầu hết khách hàng thích đặt hàng trực tuyến." },
+        { "en": "How the company handled the recall impressed investors.", "vi": "Cách công ty xử lý vụ thu hồi đã gây ấn tượng với nhà đầu tư." },
+        { "en": "The main concern is that the deadline is too tight.", "vi": "Mối lo chính là thời hạn quá gấp." }
+      ]
+    },
+    {
+      "heading": "2. That – 'rằng'",
+      "content": "- `that` + mệnh đề **đầy đủ** (S + V + O), bản thân 'that' không đóng vai trò gì trong mệnh đề.\n- Khi làm tân ngữ, 'that' thường được lược bỏ: `She said (that) she would call.`\n- Khi mệnh đề làm **chủ ngữ** đầu câu, KHÔNG bỏ that: `That the CEO resigned surprised everyone.` (thường viết lại: `It surprised everyone that the CEO resigned.`)\n- Động từ hay đi với that: say, announce, confirm, indicate, suggest, report, ensure, explain, notice, realize, believe, agree, inform someone that.\n- **Không** dùng 'that' sau giới từ: *about that* → sai (dùng `about the fact that`).",
+      "examples": [
+        { "en": "Please ensure that all doors are locked at night.", "vi": "Vui lòng đảm bảo rằng tất cả các cửa đều được khóa vào ban đêm." },
+        { "en": "It is essential that the data be backed up daily.", "vi": "Điều thiết yếu là dữ liệu phải được sao lưu hằng ngày." },
+        { "en": "Mr. Diaz informed us that the shipment would arrive late.", "vi": "Ông Diaz thông báo với chúng tôi rằng lô hàng sẽ đến muộn." }
+      ]
+    },
+    {
+      "heading": "3. Whether / if – 'liệu có... hay không'",
+      "content": "- Dùng khi chuyển câu hỏi Yes/No thành mệnh đề: `Is the room available?` → `I'll check **whether** the room is available.`\n- `whether... or not`, `whether A or B`.\n- `whether` dùng được ở MỌI vị trí; `if` chỉ dùng sau động từ làm tân ngữ.\n  - Sau giới từ: `depends on **whether**` (không dùng if)\n  - Đầu câu làm chủ ngữ: `**Whether** the plan succeeds depends on funding.`\n  - Trước to V: `decide **whether** to accept`\n- Động từ hay đi với whether: ask, wonder, decide, determine, check, confirm, know, doubt.",
+      "examples": [
+        { "en": "The manager has not decided whether to extend the contract.", "vi": "Quản lý chưa quyết định có gia hạn hợp đồng hay không." },
+        { "en": "Whether the product launch will be delayed remains unclear.", "vi": "Việc ra mắt sản phẩm có bị hoãn hay không vẫn chưa rõ." },
+        { "en": "Could you tell me if the shuttle stops at the airport?", "vi": "Bạn có thể cho tôi biết xe đưa đón có dừng ở sân bay không?" }
+      ]
+    },
+    {
+      "heading": "4. What và các từ hỏi (who, where, when, why, how)",
+      "content": "- `what` = cái mà / điều mà – mệnh đề sau what **THIẾU** chủ ngữ hoặc tân ngữ: `We don't know what caused the delay.` (thiếu chủ ngữ cho caused)\n- `who / whom` = ai; `which + N` = cái nào; `where`, `when`, `why`, `how` + mệnh đề **đầy đủ**.\n- `how + adj/adv`: `how long`, `how much`, `how often`.\n- **Trật tự từ**: trong mệnh đề danh ngữ dùng trật tự CÂU KHẲNG ĐỊNH (S + V), không đảo như câu hỏi.\n  - *Can you tell me where is the office?* → SAI\n  - `Can you tell me where the office is?` → ĐÚNG\n- Rút gọn: `wh- + to V`: `The guide explains how to install the software.`",
+      "examples": [
+        { "en": "The report explains why sales dropped in the third quarter.", "vi": "Báo cáo giải thích tại sao doanh số giảm trong quý ba." },
+        { "en": "We need to find out who is responsible for the error.", "vi": "Chúng ta cần tìm ra ai chịu trách nhiệm cho lỗi này." },
+        { "en": "The instructions show how to reset the password.", "vi": "Hướng dẫn chỉ cách đặt lại mật khẩu." }
+      ]
+    },
+    {
+      "heading": "5. Phân biệt that / what / whether",
+      "content": "| Từ | Mệnh đề phía sau | Nghĩa |\n| --- | --- | --- |\n| that | đầy đủ | rằng (sự thật, khẳng định) |\n| what | thiếu S hoặc O | cái mà, điều mà |\n| whether / if | đầy đủ | liệu có... hay không (chưa chắc chắn) |\n| how / why / when / where | đầy đủ | cách / lý do / lúc / nơi |\n\nMẹo: nghĩa có 'không chắc chắn' (decide, wonder, ask, depend on, unclear) → whether. Nghĩa khẳng định (confirm, announce, show) → that.",
+      "examples": [
+        { "en": "The client asked whether the price included shipping.", "vi": "Khách hàng hỏi liệu giá đã bao gồm phí vận chuyển chưa." },
+        { "en": "The client confirmed that the price included shipping.", "vi": "Khách hàng xác nhận rằng giá đã bao gồm phí vận chuyển." },
+        { "en": "The client accepted what we offered.", "vi": "Khách hàng chấp nhận điều chúng tôi đề nghị." }
+      ]
+    },
+    {
+      "heading": "6. Lỗi thường gặp",
+      "content": "- *What the manager said it was important* → thừa 'it'. Đúng: `What the manager said was important.`\n- *The thing what...* → SAI. 'What' đã bao gồm 'the thing'.\n- Dùng `if` sau giới từ hoặc đầu câu → SAI, dùng `whether`.\n- Mệnh đề danh ngữ làm chủ ngữ → động từ chính chia **số ít**: `What they need is / Whether we hire more staff depends...`",
+      "examples": [
+        { "en": "Whether we expand overseas depends on next year's profits.", "vi": "Việc chúng tôi có mở rộng ra nước ngoài hay không phụ thuộc vào lợi nhuận năm tới." },
+        { "en": "What our customers value is reliability.", "vi": "Điều khách hàng của chúng tôi coi trọng là sự đáng tin cậy." }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Phân tích mệnh đề sau chỗ trống: thiếu chủ ngữ/tân ngữ → what; đầy đủ → that, whether hoặc wh-.",
+    "Chỗ trống sau giới từ (on, about, of) hoặc trước 'to V' với nghĩa 'có... hay không' → whether (không bao giờ if, không bao giờ that).",
+    "Câu có 'or not' ở cuối hoặc 'A or B' → gần như chắc chắn là whether.",
+    "Đầu câu '------- + S + V + V(chính)...': cả cụm là chủ ngữ → What / Whether / That / How; chọn theo việc mệnh đề thiếu hay đủ và theo nghĩa.",
+    "Phân biệt với mệnh đề quan hệ: nếu ngay trước chỗ trống là một danh từ cần giải thích → mệnh đề quan hệ (which/who); nếu trước là động từ/giới từ → mệnh đề danh ngữ."
+  ],
+  "exercises": [
+    {
+      "q": "The sales figures indicate ------- the new advertising campaign has been highly effective.",
+      "options": ["what", "that", "whether", "which"],
+      "answer": 1,
+      "explain_vi": "Sau 'indicate' là mệnh đề đầy đủ mang nghĩa khẳng định → 'that'. 'What' cần mệnh đề thiếu thành phần; 'whether' mang nghĩa không chắc chắn, không hợp với 'indicate'."
+    },
+    {
+      "q": "Ms. Choi has not yet decided ------- she will attend the conference in Toronto.",
+      "options": ["that", "what", "whether", "which"],
+      "answer": 2,
+      "explain_vi": "'Decide' + nghĩa chưa chắc chắn (có tham dự hay không) → 'whether'. 'That' không đi với 'decide' khi chưa có quyết định."
+    },
+    {
+      "q": "------- impressed the judges most was the team's attention to detail.",
+      "options": ["What", "That", "Which", "It"],
+      "answer": 0,
+      "explain_vi": "Mệnh đề làm chủ ngữ và thiếu chủ ngữ cho 'impressed' → 'What' (điều mà). 'That' cần mệnh đề đầy đủ; 'Which' cần tiền ngữ."
+    },
+    {
+      "q": "Please let us know ------- you would like your order delivered.",
+      "options": ["what", "which", "that", "when"],
+      "answer": 3,
+      "explain_vi": "Mệnh đề 'you would like your order delivered' đầy đủ; nghĩa phù hợp là 'khi nào' → 'when'. 'What' cần mệnh đề thiếu tân ngữ."
+    },
+    {
+      "q": "The success of the merger will depend on ------- the two companies can integrate their computer systems.",
+      "options": ["if", "whether", "that", "what"],
+      "answer": 1,
+      "explain_vi": "Sau giới từ 'on' → dùng 'whether', không dùng 'if' hay 'that'. Mệnh đề phía sau đầy đủ nên không dùng 'what'."
+    },
+    {
+      "q": "The training video explains ------- to operate the new inventory scanners safely.",
+      "options": ["how", "what", "that", "whether"],
+      "answer": 0,
+      "explain_vi": "'How + to V' = cách làm gì. 'What to operate' không hợp vì 'operate' đã có tân ngữ 'the new inventory scanners'. 'That' không đi với to V."
+    },
+    {
+      "q": "The client wants to know ------- caused the delay in the shipment.",
+      "options": ["that", "whether", "what", "how"],
+      "answer": 2,
+      "explain_vi": "Mệnh đề thiếu chủ ngữ cho động từ 'caused' → 'what' (cái gì đã gây ra). 'That, whether, how' đều cần mệnh đề đầy đủ."
+    },
+    {
+      "q": "Could you tell me where ------- for the orientation session on Monday?",
+      "options": ["should I go", "I should go", "do I go", "going I should"],
+      "answer": 1,
+      "explain_vi": "Trong mệnh đề danh ngữ dùng trật tự câu khẳng định S + V: 'where I should go'. 'Should I go' là trật tự câu hỏi – sai khi đứng trong câu hỏi gián tiếp."
+    },
+    {
+      "q": "------- the project will be finished on schedule is still uncertain.",
+      "options": ["If", "What", "That", "Whether"],
+      "answer": 3,
+      "explain_vi": "Mệnh đề làm chủ ngữ đầu câu, nghĩa không chắc chắn ('is still uncertain') → 'Whether'. 'If' không dùng làm chủ ngữ đầu câu; 'That' mang nghĩa khẳng định, mâu thuẫn với 'uncertain'."
+    },
+    {
+      "q": "The committee is reviewing ------- applicant has the most relevant experience.",
+      "options": ["which", "what", "whose", "that"],
+      "answer": 0,
+      "explain_vi": "'Which + danh từ' = ứng viên nào (trong số các ứng viên). 'Whose applicant' sai nghĩa (ứng viên của ai); 'that applicant' không tạo được mệnh đề danh ngữ làm tân ngữ cho reviewing."
+    },
+    {
+      "q": "Management is aware ------- many employees would prefer more flexible working hours.",
+      "options": ["of", "what", "that", "whether"],
+      "answer": 2,
+      "explain_vi": "'Be aware that + mệnh đề' = biết rằng. 'Of' là giới từ, cần danh từ chứ không phải mệnh đề; 'what' cần mệnh đề thiếu thành phần."
+    },
+    {
+      "q": "The CEO's speech focused on ------- the company plans to achieve carbon neutrality by 2035.",
+      "options": ["that", "how", "if", "what"],
+      "answer": 1,
+      "explain_vi": "Sau giới từ 'on' không dùng 'that' hay 'if'. Mệnh đề phía sau đầy đủ ('plans to achieve carbon neutrality') nên không dùng 'what' → 'how' (cách công ty dự định đạt...)."
+    },
+    {
+      "q": "------- the board approved the budget so quickly surprised many of the department heads.",
+      "options": ["What", "Whether", "That", "Which"],
+      "answer": 2,
+      "explain_vi": "Mệnh đề làm chủ ngữ, đầy đủ thành phần, nói về một sự thật đã xảy ra (ban giám đốc đã duyệt) → 'That'. 'Whether' mang nghĩa chưa chắc chắn; 'What' cần mệnh đề thiếu thành phần."
+    },
+    {
+      "q": "Visitors may choose ------- tour best suits their interests: the historical walk or the modern architecture route.",
+      "options": ["whichever", "whatever", "whoever", "wherever"],
+      "answer": 0,
+      "explain_vi": "Có hai lựa chọn cụ thể được liệt kê → 'whichever + danh từ' (bất cứ cái nào trong số đó). 'Whatever' dùng khi lựa chọn không giới hạn; 'whoever' chỉ người."
+    },
+    {
+      "q": "Analysts are divided over ------- the recent rise in interest rates will slow consumer spending or merely delay it.",
+      "options": ["that", "if", "what", "whether"],
+      "answer": 3,
+      "explain_vi": "Sau giới từ 'over' và có cấu trúc 'A or B' → 'whether'. 'If' không đứng sau giới từ; 'that' không có nghĩa lựa chọn; 'what' cần mệnh đề thiếu thành phần."
+    }
+  ]
+}

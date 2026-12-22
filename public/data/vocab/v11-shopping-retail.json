@@ -1,0 +1,322 @@
+{
+  "id": "v11",
+  "title": "Shopping & Retail",
+  "title_vi": "Mua sắm & bán lẻ",
+  "level": 1,
+  "words": [
+    {
+      "word": "merchandise",
+      "ipa": "/ˈmɜːrtʃəndaɪz/",
+      "pos": "n",
+      "meaning_vi": "hàng hóa",
+      "example": "All merchandise is 20 percent off this weekend.",
+      "example_vi": "Tất cả hàng hóa giảm 20 phần trăm vào cuối tuần này.",
+      "family": "merchant (n), merchandising (n)",
+      "collocations": ["return merchandise", "damaged merchandise"],
+      "note_vi": "Danh từ KHÔNG đếm được: không có 'merchandises'. Đi với động từ số ít."
+    },
+    {
+      "word": "discount",
+      "ipa": "/ˈdɪskaʊnt/",
+      "pos": "n",
+      "meaning_vi": "sự giảm giá",
+      "example": "Members receive a 10 percent discount on all purchases.",
+      "example_vi": "Thành viên được giảm 10 phần trăm cho mọi lần mua hàng.",
+      "family": "discount (v), discounted (adj)",
+      "collocations": ["discount on", "at a discount", "discounted price"],
+      "note_vi": "a discount ON + sản phẩm. 'at a discounted rate' = với giá ưu đãi."
+    },
+    {
+      "word": "refund",
+      "ipa": "/ˈriːfʌnd/",
+      "pos": "n",
+      "meaning_vi": "tiền hoàn lại",
+      "example": "You can get a full refund within 30 days of purchase.",
+      "example_vi": "Bạn có thể được hoàn tiền đầy đủ trong vòng 30 ngày kể từ khi mua.",
+      "family": "refund (v) /rɪˈfʌnd/, refundable (adj)",
+      "collocations": ["full refund", "non-refundable"],
+      "note_vi": "'non-refundable deposit' = tiền cọc không hoàn lại. Phân biệt refund (hoàn tiền) và exchange (đổi hàng)."
+    },
+    {
+      "word": "receipt",
+      "ipa": "/rɪˈsiːt/",
+      "pos": "n",
+      "meaning_vi": "biên lai, hóa đơn",
+      "example": "Please keep your receipt as proof of purchase.",
+      "example_vi": "Vui lòng giữ biên lai làm bằng chứng mua hàng.",
+      "family": "receive (v)",
+      "collocations": ["original receipt", "upon receipt"],
+      "note_vi": "Chữ p câm: /rɪˈsiːt/. 'upon receipt of' = khi nhận được."
+    },
+    {
+      "word": "exchange",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "pos": "v",
+      "meaning_vi": "đổi (hàng)",
+      "example": "Can I exchange this shirt for a larger size?",
+      "example_vi": "Tôi có thể đổi chiếc áo này lấy cỡ lớn hơn không?",
+      "family": "exchange (n), exchangeable (adj)",
+      "collocations": ["exchange A for B", "in exchange for"],
+      "note_vi": "exchange A FOR B. 'in exchange for' = để đổi lấy."
+    },
+    {
+      "word": "warranty",
+      "ipa": "/ˈwɔːrənti/",
+      "pos": "n",
+      "meaning_vi": "bảo hành",
+      "example": "This laptop comes with a two-year warranty.",
+      "example_vi": "Máy tính xách tay này được bảo hành hai năm.",
+      "collocations": ["under warranty", "extended warranty"],
+      "note_vi": "'under warranty' = còn bảo hành. Đồng nghĩa: guarantee."
+    },
+    {
+      "word": "out of stock",
+      "ipa": "/aʊt əv ˈstɑːk/",
+      "pos": "phr",
+      "meaning_vi": "hết hàng",
+      "example": "The blue model is currently out of stock.",
+      "example_vi": "Mẫu màu xanh hiện đang hết hàng.",
+      "collocations": ["in stock", "temporarily out of stock"],
+      "note_vi": "Trái nghĩa: in stock. Paraphrase: sold out, unavailable."
+    },
+    {
+      "word": "inventory",
+      "ipa": "/ˈɪnvəntɔːri/",
+      "pos": "n",
+      "meaning_vi": "hàng tồn kho; kiểm kê",
+      "example": "The store will close early on Friday to take inventory.",
+      "example_vi": "Cửa hàng sẽ đóng cửa sớm vào thứ Sáu để kiểm kê.",
+      "collocations": ["take inventory", "inventory control"],
+      "note_vi": "'take/do inventory' = kiểm kê hàng — lý do đóng cửa hay gặp trong thông báo."
+    },
+    {
+      "word": "retailer",
+      "ipa": "/ˈriːteɪlər/",
+      "pos": "n",
+      "meaning_vi": "nhà bán lẻ",
+      "example": "The product is available from major retailers nationwide.",
+      "example_vi": "Sản phẩm có bán tại các nhà bán lẻ lớn trên toàn quốc.",
+      "family": "retail (n, adj), retail (v)",
+      "collocations": ["online retailer", "retail store"],
+      "note_vi": "retail (bán lẻ) ≠ wholesale (bán buôn). retail price = giá bán lẻ."
+    },
+    {
+      "word": "cashier",
+      "ipa": "/kæˈʃɪr/",
+      "pos": "n",
+      "meaning_vi": "thu ngân",
+      "example": "Please pay the cashier at the front of the store.",
+      "example_vi": "Vui lòng thanh toán với thu ngân ở phía trước cửa hàng.",
+      "family": "cash (n, v)",
+      "collocations": ["cashier's desk", "pay in cash"]
+    },
+    {
+      "word": "browse",
+      "ipa": "/braʊz/",
+      "pos": "v",
+      "meaning_vi": "xem lướt (hàng hóa)",
+      "example": "Customers are browsing the new arrivals.",
+      "example_vi": "Khách hàng đang xem lướt các mặt hàng mới về.",
+      "family": "browser (n)",
+      "collocations": ["browse through", "just browsing"],
+      "note_vi": "Part 1 hay mô tả: 'A woman is browsing in a store.' 'I'm just browsing' = tôi chỉ xem thôi."
+    },
+    {
+      "word": "bargain",
+      "ipa": "/ˈbɑːrɡən/",
+      "pos": "n",
+      "meaning_vi": "món hời; sự mặc cả",
+      "example": "At $20, this jacket is a real bargain.",
+      "example_vi": "Với giá 20 đô la, chiếc áo khoác này thật là món hời.",
+      "family": "bargain (v)",
+      "collocations": ["a real bargain", "bargain price"]
+    },
+    {
+      "word": "clearance",
+      "ipa": "/ˈklɪrəns/",
+      "pos": "n",
+      "meaning_vi": "sự thanh lý (xả hàng); sự cho phép",
+      "example": "Winter coats are on sale during our clearance event.",
+      "example_vi": "Áo khoác mùa đông được giảm giá trong đợt xả hàng của chúng tôi.",
+      "family": "clear (v, adj)",
+      "collocations": ["clearance sale", "security clearance"]
+    },
+    {
+      "word": "item",
+      "ipa": "/ˈaɪtəm/",
+      "pos": "n",
+      "meaning_vi": "món hàng, mục",
+      "example": "Sale items cannot be returned.",
+      "example_vi": "Hàng giảm giá không được trả lại.",
+      "family": "itemize (v), itemized (adj)",
+      "collocations": ["sale item", "itemized receipt"],
+      "note_vi": "'itemized bill' = hóa đơn ghi chi tiết từng món."
+    },
+    {
+      "word": "coupon",
+      "ipa": "/ˈkuːpɑːn/",
+      "pos": "n",
+      "meaning_vi": "phiếu giảm giá",
+      "example": "Present this coupon at checkout to save $5.",
+      "example_vi": "Xuất trình phiếu này khi thanh toán để được giảm 5 đô la.",
+      "collocations": ["redeem a coupon", "discount coupon"],
+      "note_vi": "redeem = đổi/sử dụng (phiếu, điểm)."
+    },
+    {
+      "word": "voucher",
+      "ipa": "/ˈvaʊtʃər/",
+      "pos": "n",
+      "meaning_vi": "phiếu quà tặng, phiếu mua hàng",
+      "example": "Customers who complete the survey will receive a $10 voucher.",
+      "example_vi": "Khách hàng hoàn thành khảo sát sẽ nhận phiếu mua hàng 10 đô la.",
+      "collocations": ["gift voucher", "meal voucher"]
+    },
+    {
+      "word": "defective",
+      "ipa": "/dɪˈfektɪv/",
+      "pos": "adj",
+      "meaning_vi": "bị lỗi",
+      "example": "Defective items can be returned for a full refund.",
+      "example_vi": "Hàng bị lỗi có thể trả lại để được hoàn tiền đầy đủ.",
+      "family": "defect (n)",
+      "collocations": ["defective product", "manufacturing defect"],
+      "note_vi": "Paraphrase: faulty, damaged, not working properly."
+    },
+    {
+      "word": "loyalty",
+      "ipa": "/ˈlɔɪəlti/",
+      "pos": "n",
+      "meaning_vi": "sự trung thành",
+      "example": "Join our loyalty program to earn points on every purchase.",
+      "example_vi": "Tham gia chương trình khách hàng thân thiết để tích điểm mỗi lần mua.",
+      "family": "loyal (adj)",
+      "collocations": ["loyalty program", "customer loyalty"]
+    },
+    {
+      "word": "display",
+      "ipa": "/dɪˈspleɪ/",
+      "pos": "v",
+      "meaning_vi": "trưng bày",
+      "example": "New products are displayed near the entrance.",
+      "example_vi": "Sản phẩm mới được trưng bày gần lối vào.",
+      "family": "display (n)",
+      "collocations": ["on display", "window display"],
+      "note_vi": "'on display' = đang được trưng bày — rất hay gặp trong Part 1."
+    },
+    {
+      "word": "shelf",
+      "ipa": "/ʃelf/",
+      "pos": "n",
+      "meaning_vi": "kệ, giá",
+      "example": "A clerk is stocking the shelves with canned goods.",
+      "example_vi": "Một nhân viên đang xếp đồ hộp lên kệ.",
+      "family": "shelve (v)",
+      "collocations": ["top shelf", "stock the shelves"],
+      "note_vi": "Số nhiều bất quy tắc: shelves."
+    },
+    {
+      "word": "stock",
+      "ipa": "/stɑːk/",
+      "pos": "v",
+      "meaning_vi": "chất hàng, có hàng để bán",
+      "example": "We stock a wide range of office furniture.",
+      "example_vi": "Chúng tôi có sẵn nhiều loại nội thất văn phòng.",
+      "family": "stock (n)",
+      "collocations": ["well stocked", "stock up on"],
+      "note_vi": "stock (n) còn nghĩa là cổ phiếu (stock market)."
+    },
+    {
+      "word": "affordable",
+      "ipa": "/əˈfɔːrdəbl/",
+      "pos": "adj",
+      "meaning_vi": "giá phải chăng",
+      "example": "We offer high-quality furniture at affordable prices.",
+      "example_vi": "Chúng tôi cung cấp nội thất chất lượng cao với giá phải chăng.",
+      "family": "afford (v), affordability (n)",
+      "collocations": ["affordable price", "can afford to"],
+      "note_vi": "afford thường đi với can/could: can afford TO + V."
+    },
+    {
+      "word": "wholesale",
+      "ipa": "/ˈhoʊlseɪl/",
+      "pos": "adj",
+      "meaning_vi": "bán buôn, bán sỉ",
+      "example": "We buy our supplies at wholesale prices.",
+      "example_vi": "Chúng tôi mua vật tư với giá sỉ.",
+      "family": "wholesaler (n)",
+      "collocations": ["wholesale price", "wholesale distributor"]
+    },
+    {
+      "word": "vendor",
+      "ipa": "/ˈvendər/",
+      "pos": "n",
+      "meaning_vi": "người bán, nhà cung cấp",
+      "example": "Street vendors sell food near the station.",
+      "example_vi": "Người bán hàng rong bán đồ ăn gần nhà ga.",
+      "family": "vend (v)",
+      "collocations": ["street vendor", "approved vendor"],
+      "note_vi": "Trong kinh doanh, vendor = nhà cung cấp (supplier)."
+    },
+    {
+      "word": "outlet",
+      "ipa": "/ˈaʊtlet/",
+      "pos": "n",
+      "meaning_vi": "cửa hàng (bán lẻ / giảm giá); ổ cắm điện",
+      "example": "The brand has opened a new outlet in the shopping mall.",
+      "example_vi": "Thương hiệu đã mở một cửa hàng mới trong trung tâm thương mại.",
+      "collocations": ["retail outlet", "electrical outlet"],
+      "note_vi": "Part 1: outlet còn là ổ cắm điện (plug into an outlet)."
+    },
+    {
+      "word": "brand",
+      "ipa": "/brænd/",
+      "pos": "n",
+      "meaning_vi": "thương hiệu",
+      "example": "This brand is popular with young customers.",
+      "example_vi": "Thương hiệu này được khách hàng trẻ ưa chuộng.",
+      "family": "branding (n), brand-new (adj)",
+      "collocations": ["brand name", "brand awareness"],
+      "note_vi": "brand-new = mới tinh. 'brand awareness' = mức độ nhận biết thương hiệu."
+    },
+    {
+      "word": "try on",
+      "ipa": "/traɪ ˈɑːn/",
+      "pos": "phrv",
+      "meaning_vi": "mặc thử",
+      "example": "She is trying on a pair of shoes.",
+      "example_vi": "Cô ấy đang thử một đôi giày.",
+      "collocations": ["try on clothes"],
+      "note_vi": "Tân ngữ đại từ đứng giữa: try it on (không nói 'try on it')."
+    },
+    {
+      "word": "apparel",
+      "ipa": "/əˈpærəl/",
+      "pos": "n",
+      "meaning_vi": "quần áo, trang phục",
+      "example": "The store sells outdoor apparel and equipment.",
+      "example_vi": "Cửa hàng bán quần áo và thiết bị dã ngoại.",
+      "collocations": ["sports apparel", "apparel industry"],
+      "note_vi": "Không đếm được, trang trọng hơn clothing."
+    },
+    {
+      "word": "on sale",
+      "ipa": "/ɑːn ˈseɪl/",
+      "pos": "phr",
+      "meaning_vi": "đang giảm giá; đang được bán",
+      "example": "These printers are on sale until Sunday.",
+      "example_vi": "Những máy in này đang giảm giá đến Chủ nhật.",
+      "collocations": ["go on sale", "for sale"],
+      "note_vi": "on sale (Mỹ: đang giảm giá / được bày bán) vs for sale (đang được rao bán)."
+    },
+    {
+      "word": "fitting room",
+      "ipa": "/ˈfɪtɪŋ ruːm/",
+      "pos": "n",
+      "meaning_vi": "phòng thử đồ",
+      "example": "The fitting rooms are at the back of the store.",
+      "example_vi": "Phòng thử đồ ở phía sau cửa hàng.",
+      "collocations": ["use the fitting room"],
+      "note_vi": "Đồng nghĩa: dressing room."
+    }
+  ]
+}

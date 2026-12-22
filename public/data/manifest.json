@@ -1,0 +1,639 @@
+{
+  "generated": "2026-12-22T03:14:31.823Z",
+  "vocab": [
+    {
+      "id": "v01",
+      "file": "vocab/v01-foundation-verbs.json",
+      "title": "Foundation Verbs",
+      "title_vi": "Động từ nền tảng",
+      "level": 1,
+      "count": 30
+    },
+    {
+      "id": "v02",
+      "file": "vocab/v02-foundation-nouns-adjectives.json",
+      "title": "Foundation Nouns & Adjectives",
+      "title_vi": "Danh từ & tính từ nền tảng",
+      "level": 1,
+      "count": 30
+    },
+    {
+      "id": "v03",
+      "file": "vocab/v03-numbers-time-dates.json",
+      "title": "Numbers, Time & Dates",
+      "title_vi": "Số, thời gian, ngày tháng",
+      "level": 1,
+      "count": 30
+    },
+    {
+      "id": "v04",
+      "file": "vocab/v04-office.json",
+      "title": "Office",
+      "title_vi": "Văn phòng",
+      "level": 1,
+      "count": 30
+    },
+    {
+      "id": "v05",
+      "file": "vocab/v05-hiring-personnel.json",
+      "title": "Hiring & Personnel",
+      "title_vi": "Tuyển dụng & nhân sự",
+      "level": 1,
+      "count": 30
+    },
+    {
+      "id": "v06",
+      "file": "vocab/v06-meetings-schedules.json",
+      "title": "Meetings & Schedules",
+      "title_vi": "Cuộc họp & lịch trình",
+      "level": 1,
+      "count": 30
+    },
+    {
+      "id": "v07",
+      "file": "vocab/v07-communication-email.json",
+      "title": "Communication & Email",
+      "title_vi": "Giao tiếp & email",
+      "level": 1,
+      "count": 30
+    },
+    {
+      "id": "v08",
+      "file": "vocab/v08-travel-airport.json",
+      "title": "Travel & Airport",
+      "title_vi": "Du lịch & sân bay",
+      "level": 1,
+      "count": 30
+    },
+    {
+      "id": "v09",
+      "file": "vocab/v09-hotel-accommodation.json",
+      "title": "Hotels & Accommodation",
+      "title_vi": "Khách sạn & lưu trú",
+      "level": 1,
+      "count": 30
+    },
+    {
+      "id": "v10",
+      "file": "vocab/v10-restaurants-dining.json",
+      "title": "Restaurants & Dining",
+      "title_vi": "Nhà hàng & ăn uống",
+      "level": 1,
+      "count": 30
+    },
+    {
+      "id": "v11",
+      "file": "vocab/v11-shopping-retail.json",
+      "title": "Shopping & Retail",
+      "title_vi": "Mua sắm & bán lẻ",
+      "level": 1,
+      "count": 30
+    },
+    {
+      "id": "v12",
+      "file": "vocab/v12-transportation-commuting.json",
+      "title": "Transportation & Commuting",
+      "title_vi": "Giao thông & đi lại",
+      "level": 1,
+      "count": 30
+    },
+    {
+      "id": "v13",
+      "file": "vocab/v13-marketing-advertising.json",
+      "title": "Marketing & Advertising",
+      "title_vi": "Marketing & quảng cáo",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v14",
+      "file": "vocab/v14-sales-contracts.json",
+      "title": "Sales & Contracts",
+      "title_vi": "Bán hàng & hợp đồng",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v15",
+      "file": "vocab/v15-finance-banking.json",
+      "title": "Finance & Banking",
+      "title_vi": "Tài chính & ngân hàng",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v16",
+      "file": "vocab/v16-accounting-budget.json",
+      "title": "Accounting & Budget",
+      "title_vi": "Kế toán & ngân sách",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v17",
+      "file": "vocab/v17-manufacturing-production.json",
+      "title": "Manufacturing & Production",
+      "title_vi": "Sản xuất",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v18",
+      "file": "vocab/v18-shipping-logistics.json",
+      "title": "Shipping & Logistics",
+      "title_vi": "Vận chuyển & hậu cần",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v19",
+      "file": "vocab/v19-purchasing-orders.json",
+      "title": "Purchasing & Orders",
+      "title_vi": "Mua hàng & đơn đặt hàng",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v20",
+      "file": "vocab/v20-customer-service.json",
+      "title": "Customer Service",
+      "title_vi": "Dịch vụ khách hàng",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v21",
+      "file": "vocab/v21-technology-it.json",
+      "title": "Technology & IT",
+      "title_vi": "Công nghệ & IT",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v22",
+      "file": "vocab/v22-events-conferences.json",
+      "title": "Events & Conferences",
+      "title_vi": "Sự kiện & hội nghị",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v23",
+      "file": "vocab/v23-health-medical.json",
+      "title": "Health & Medical",
+      "title_vi": "Sức khỏe & y tế",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v24",
+      "file": "vocab/v24-housing-maintenance.json",
+      "title": "Housing, Real Estate & Maintenance",
+      "title_vi": "Nhà ở, bất động sản & bảo trì",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v25",
+      "file": "vocab/v25-hr-benefits-policies.json",
+      "title": "HR Benefits & Policies",
+      "title_vi": "Phúc lợi & chính sách nhân sự",
+      "level": 3,
+      "count": 30
+    },
+    {
+      "id": "v26",
+      "file": "vocab/v26-business-strategy.json",
+      "title": "Business Strategy & Management",
+      "title_vi": "Chiến lược & quản lý",
+      "level": 3,
+      "count": 30
+    },
+    {
+      "id": "v27",
+      "file": "vocab/v27-economy-investment.json",
+      "title": "Economy & Investment",
+      "title_vi": "Kinh tế & đầu tư",
+      "level": 3,
+      "count": 30
+    },
+    {
+      "id": "v28",
+      "file": "vocab/v28-legal-compliance.json",
+      "title": "Legal & Compliance",
+      "title_vi": "Pháp lý & tuân thủ",
+      "level": 3,
+      "count": 30
+    },
+    {
+      "id": "v29",
+      "file": "vocab/v29-advanced-adj-adv.json",
+      "title": "Advanced Adjectives & Adverbs",
+      "title_vi": "Tính từ & trạng từ nâng cao",
+      "level": 3,
+      "count": 30
+    },
+    {
+      "id": "v30",
+      "file": "vocab/v30-collocations-phrasal-verbs.json",
+      "title": "Collocations & Phrasal Verbs",
+      "title_vi": "Cụm từ cố định & cụm động từ",
+      "level": 3,
+      "count": 30
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g01",
+      "file": "grammar/g01-parts-of-speech.json",
+      "title": "Parts of Speech",
+      "title_vi": "Từ loại: danh, động, tính, trạng từ",
+      "level": 1,
+      "summary_vi": "Mỗi từ tiếng Anh thuộc một 'loại' (danh từ, động từ, tính từ, trạng từ) và mỗi loại có vị trí riêng trong câu. Nắm được đuôi từ và vị trí là giải nhanh được khoảng 25–30% câu Part 5 (dạng word-form).",
+      "exercises": 15
+    },
+    {
+      "id": "g02",
+      "file": "grammar/g02-sentence-structure.json",
+      "title": "Sentence Structure",
+      "title_vi": "Cấu trúc câu cơ bản (S-V-O-C)",
+      "level": 1,
+      "summary_vi": "Mọi câu tiếng Anh đều xây trên khung Chủ ngữ (S) + Động từ (V), có thể thêm Tân ngữ (O) và Bổ ngữ (C). Biết câu đang 'thiếu' thành phần nào là biết ngay chỗ trống cần loại từ gì.",
+      "exercises": 15
+    },
+    {
+      "id": "g03",
+      "file": "grammar/g03-present-tenses.json",
+      "title": "Present Simple & Continuous",
+      "title_vi": "Hiện tại đơn & tiếp diễn",
+      "level": 1,
+      "summary_vi": "Hiện tại đơn dùng cho thói quen, sự thật, lịch trình cố định; hiện tại tiếp diễn dùng cho việc đang diễn ra hoặc tạm thời. Trong TOEIC, nhận diện qua dấu hiệu thời gian (usually, every, currently, now…) và chia động từ theo chủ ngữ.",
+      "exercises": 15
+    },
+    {
+      "id": "g04",
+      "file": "grammar/g04-past-tenses.json",
+      "title": "Past Simple & Continuous",
+      "title_vi": "Quá khứ đơn & tiếp diễn",
+      "level": 1,
+      "summary_vi": "Quá khứ đơn diễn tả việc đã xảy ra và kết thúc tại thời điểm xác định trong quá khứ (yesterday, last week, ago, in 2020). Quá khứ tiếp diễn diễn tả việc đang diễn ra tại một thời điểm trong quá khứ, thường bị một việc khác 'chen ngang'.",
+      "exercises": 15
+    },
+    {
+      "id": "g05",
+      "file": "grammar/g05-perfect-tenses.json",
+      "title": "Perfect Tenses",
+      "title_vi": "Các thì hoàn thành",
+      "level": 1,
+      "summary_vi": "Các thì hoàn thành (have/has/had/will have + V3) nối hai mốc thời gian: hiện tại hoàn thành nối quá khứ với hiện tại, quá khứ hoàn thành chỉ việc xảy ra trước một mốc quá khứ, tương lai hoàn thành chỉ việc sẽ xong trước một mốc tương lai. Dấu hiệu: since, for, already, yet, by the time, by + thời gian.",
+      "exercises": 15
+    },
+    {
+      "id": "g06",
+      "file": "grammar/g06-future.json",
+      "title": "Future Forms",
+      "title_vi": "Tương lai (will, be going to, hiện tại cho tương lai, mệnh đề thời gian)",
+      "level": 1,
+      "summary_vi": "Tiếng Anh có nhiều cách nói về tương lai: will (quyết định tức thì, dự đoán, hứa hẹn), be going to (dự định, dự đoán có căn cứ), hiện tại tiếp diễn (kế hoạch đã sắp xếp), hiện tại đơn (lịch trình). Quy tắc quan trọng nhất cho TOEIC: sau when, before, after, as soon as, until, once, if… dùng hiện tại đơn, KHÔNG dùng will.",
+      "exercises": 15
+    },
+    {
+      "id": "g07",
+      "file": "grammar/g07-subject-verb-agreement.json",
+      "title": "Subject–Verb Agreement",
+      "title_vi": "Hòa hợp chủ ngữ – động từ",
+      "level": 2,
+      "summary_vi": "Động từ phải 'khớp' với chủ ngữ về số ít/số nhiều. Khó nhất là khi chủ ngữ bị chen giữa bởi cụm giới từ hoặc mệnh đề, hoặc chủ ngữ là danh từ không đếm được, each/every, the number of, either…or… TOEIC rất thích đặt bẫy bằng một danh từ số nhiều nằm sát động từ.",
+      "exercises": 15
+    },
+    {
+      "id": "g08",
+      "file": "grammar/g08-nouns-articles.json",
+      "title": "Nouns & Articles",
+      "title_vi": "Danh từ đếm được/không đếm được & mạo từ",
+      "level": 1,
+      "summary_vi": "Danh từ chia làm hai loại: đếm được (có số ít/số nhiều) và không đếm được (không có -s, không đi với a/an). Mạo từ a/an/the và các từ chỉ lượng (many, much, few, little, each, every…) phải khớp với loại danh từ. Đây là nguồn câu hỏi 'quantifier' và 'word-form' rất phổ biến trong Part 5.",
+      "exercises": 15
+    },
+    {
+      "id": "g09",
+      "file": "grammar/g09-pronouns.json",
+      "title": "Pronouns",
+      "title_vi": "Đại từ (nhân xưng, sở hữu, phản thân, bất định)",
+      "level": 1,
+      "summary_vi": "Đại từ là từ thay thế cho danh từ để khỏi lặp lại. Part 5 gần như đề nào cũng có 1–2 câu chọn giữa they/their/them/theirs/themselves – chỉ cần nhìn vị trí chỗ trống (chủ ngữ, tân ngữ, trước danh từ, đứng một mình, hay nhấn mạnh) là chọn đúng trong vài giây.",
+      "exercises": 15
+    },
+    {
+      "id": "g10",
+      "file": "grammar/g10-adjectives-adverbs.json",
+      "title": "Adjectives & Adverbs",
+      "title_vi": "Tính từ & trạng từ",
+      "level": 1,
+      "summary_vi": "Tính từ miêu tả danh từ; trạng từ bổ nghĩa cho động từ, tính từ, trạng từ khác hoặc cả câu. Bài này đi sâu vào vị trí, tính từ đuôi -ed/-ing, trạng từ chỉ tần suất, các cặp dễ nhầm (hard/hardly, late/lately) và trạng từ đặc biệt trong TOEIC.",
+      "exercises": 15
+    },
+    {
+      "id": "g11",
+      "file": "grammar/g11-comparisons.json",
+      "title": "Comparisons",
+      "title_vi": "So sánh",
+      "level": 2,
+      "summary_vi": "So sánh bằng (as … as), so sánh hơn (-er / more … than), so sánh nhất (the -est / the most) và các cấu trúc nâng cao (the + so sánh hơn, the + so sánh hơn; trạng từ nhấn mạnh much/far/by far). Trong Part 5, từ khóa than, as, the, of all, ever, by far quyết định ngay dạng cần chọn.",
+      "exercises": 15
+    },
+    {
+      "id": "g12",
+      "file": "grammar/g12-prepositions.json",
+      "title": "Prepositions",
+      "title_vi": "Giới từ thời gian, nơi chốn & giới từ đi kèm",
+      "level": 2,
+      "summary_vi": "Giới từ là từ nhỏ đứng trước danh từ để chỉ thời gian, nơi chốn, quan hệ (in, on, at, by, for, during…). TOEIC kiểm tra 3 mảng: giới từ thời gian/nơi chốn, cặp dễ nhầm (by/until, for/during, between/among), và giới từ đi kèm cố định sau động từ, tính từ, danh từ. Cuối bài phân biệt giới từ với liên từ (during vs while, because of vs because).",
+      "exercises": 15
+    },
+    {
+      "id": "g13",
+      "file": "grammar/g13-conjunctions.json",
+      "title": "Conjunctions & Transitions",
+      "title_vi": "Liên từ & từ nối (although/despite, because/because of, however, therefore...)",
+      "level": 2,
+      "summary_vi": "Phân biệt liên từ (đi với mệnh đề có S + V), giới từ (đi với danh từ/V-ing) và trạng từ nối (đứng sau dấu chấm/chấm phẩy). Đây là dạng câu hỏi rất hay gặp trong Part 5 và Part 6.",
+      "exercises": 15
+    },
+    {
+      "id": "g14",
+      "file": "grammar/g14-passive-voice.json",
+      "title": "Passive Voice",
+      "title_vi": "Câu bị động",
+      "level": 2,
+      "summary_vi": "Câu bị động (passive voice) dùng khi chủ ngữ là đối tượng CHỊU tác động của hành động: be + V3 (quá khứ phân từ). Part 5 thường cho 4 dạng của cùng một động từ và yêu cầu chọn chủ động hay bị động, đúng thì.",
+      "exercises": 15
+    },
+    {
+      "id": "g15",
+      "file": "grammar/g15-gerunds-infinitives.json",
+      "title": "Gerunds & Infinitives",
+      "title_vi": "Danh động từ & động từ nguyên mẫu",
+      "level": 2,
+      "summary_vi": "Danh động từ (gerund, V-ing dùng như danh từ) và động từ nguyên mẫu (infinitive, to V) đều có thể làm chủ ngữ, tân ngữ. Điều quan trọng là thuộc động từ / giới từ nào đi với V-ing, cái nào đi với to V.",
+      "exercises": 15
+    },
+    {
+      "id": "g16",
+      "file": "grammar/g16-participles.json",
+      "title": "Participles & Participle Clauses",
+      "title_vi": "Phân từ & mệnh đề phân từ (-ing/-ed)",
+      "level": 2,
+      "summary_vi": "Phân từ hiện tại (V-ing) mang nghĩa chủ động / gây ra cảm xúc; phân từ quá khứ (V3/V-ed) mang nghĩa bị động / chịu cảm xúc. Chúng dùng làm tính từ, rút gọn mệnh đề quan hệ và tạo mệnh đề phân từ – dạng rất hay ra ở Part 5.",
+      "exercises": 15
+    },
+    {
+      "id": "g17",
+      "file": "grammar/g17-relative-clauses.json",
+      "title": "Relative Clauses",
+      "title_vi": "Mệnh đề quan hệ",
+      "level": 2,
+      "summary_vi": "Mệnh đề quan hệ (relative clause) bổ sung thông tin cho danh từ đứng trước, bắt đầu bằng đại từ quan hệ who, whom, whose, which, that hoặc trạng từ quan hệ where, when, why. Part 5 thường hỏi chọn đúng đại từ quan hệ.",
+      "exercises": 15
+    },
+    {
+      "id": "g18",
+      "file": "grammar/g18-noun-clauses.json",
+      "title": "Noun Clauses",
+      "title_vi": "Mệnh đề danh ngữ (that, whether, what, wh-)",
+      "level": 3,
+      "summary_vi": "Mệnh đề danh ngữ (noun clause) là một mệnh đề đóng vai trò như một danh từ: làm chủ ngữ, tân ngữ hoặc bổ ngữ. Nó bắt đầu bằng that, whether/if, what, hoặc các từ để hỏi (who, when, where, why, how). Part 5 hỏi chọn đúng từ mở đầu.",
+      "exercises": 15
+    },
+    {
+      "id": "g19",
+      "file": "grammar/g19-conditionals.json",
+      "title": "Conditionals",
+      "title_vi": "Câu điều kiện (0,1,2,3, unless, provided that, đảo ngữ Should/Had)",
+      "level": 2,
+      "summary_vi": "Câu điều kiện gồm mệnh đề 'if' (điều kiện) và mệnh đề chính (kết quả). Có 4 loại chính (0, 1, 2, 3), các từ thay thế if (unless, provided that, as long as, in case) và dạng đảo ngữ Should/Were/Had rất hay ra ở mức 800+.",
+      "exercises": 15
+    },
+    {
+      "id": "g20",
+      "file": "grammar/g20-subjunctive-wish.json",
+      "title": "Subjunctive & Wish",
+      "title_vi": "Giả định (recommend that S + V nguyên mẫu), wish, it's time",
+      "level": 3,
+      "summary_vi": "Thức giả định (subjunctive) dùng V nguyên mẫu sau các động từ, tính từ, danh từ chỉ yêu cầu, đề nghị, sự cần thiết (recommend that he attend). Ngoài ra còn các cấu trúc wish, if only, it's (high) time, would rather, as if – dùng thì 'lùi' để diễn tả điều không có thật.",
+      "exercises": 15
+    },
+    {
+      "id": "g21",
+      "file": "grammar/g21-modals.json",
+      "title": "Modal Verbs",
+      "title_vi": "Động từ khuyết thiếu",
+      "level": 2,
+      "summary_vi": "Động từ khuyết thiếu (modal verbs) như can, could, may, might, must, should, will, would đứng trước động từ nguyên mẫu để thể hiện khả năng, sự cho phép, nghĩa vụ, lời khuyên, suy đoán. Part 5 hỏi cả về dạng động từ sau modal và về nghĩa.",
+      "exercises": 15
+    },
+    {
+      "id": "g22",
+      "file": "grammar/g22-word-forms.json",
+      "title": "Word Forms in Part 5",
+      "title_vi": "Chiến thuật từ loại trong Part 5",
+      "level": 2,
+      "summary_vi": "Câu hỏi từ loại (word form) chiếm khoảng 25–30% Part 5: 4 đáp án là cùng một gốc từ ở các dạng danh từ, động từ, tính từ, trạng từ. Bí quyết là nhìn VỊ TRÍ chỗ trống, không cần dịch cả câu – thường làm xong trong 10 giây.",
+      "exercises": 15
+    },
+    {
+      "id": "g23",
+      "file": "grammar/g23-inversion-advanced.json",
+      "title": "Inversion & Advanced Structures",
+      "title_vi": "Đảo ngữ & cấu trúc nâng cao (not only... but also, hardly, so/such... that, either/neither)",
+      "level": 3,
+      "summary_vi": "Đảo ngữ (inversion) là đưa trợ động từ lên trước chủ ngữ như câu hỏi, dùng sau các trạng từ phủ định/giới hạn đứng đầu câu (Never, Rarely, Not only, Hardly, Only after...). Bài này cũng gồm so/such... that, too/enough, so do I / neither do I – những cấu trúc phân loại thí sinh 800+.",
+      "exercises": 15
+    },
+    {
+      "id": "g24",
+      "file": "grammar/g24-quantifiers-determiners.json",
+      "title": "Quantifiers & Determiners",
+      "title_vi": "Từ chỉ lượng (each, every, all, most, a few, little, another, other)",
+      "level": 2,
+      "summary_vi": "Từ chỉ lượng (quantifier) và từ hạn định (determiner) đứng trước danh từ để chỉ số lượng hoặc xác định danh từ. Mỗi từ chỉ đi với một loại danh từ nhất định (số ít, số nhiều, không đếm được). Part 5 kiểm tra sự kết hợp này rất thường xuyên.",
+      "exercises": 15
+    }
+  ],
+  "listening": [
+    {
+      "part": 1,
+      "key": "1",
+      "file": "listening/part1.json",
+      "title": "Photographs",
+      "title_vi": "Mô tả tranh",
+      "count": 24
+    },
+    {
+      "part": 2,
+      "key": "2",
+      "file": "listening/part2.json",
+      "title": "Question-Response",
+      "title_vi": "Hỏi – đáp",
+      "count": 80
+    },
+    {
+      "part": 3,
+      "key": "3",
+      "file": "listening/part3.json",
+      "title": "Conversations",
+      "title_vi": "Hội thoại",
+      "count": 24
+    },
+    {
+      "part": 4,
+      "key": "4",
+      "file": "listening/part4.json",
+      "title": "Talks",
+      "title_vi": "Bài nói ngắn",
+      "count": 20
+    }
+  ],
+  "reading": [
+    {
+      "part": 5,
+      "key": "5",
+      "set": 1,
+      "file": "reading/part5-set1.json",
+      "title": "Set 1 – Basic",
+      "count": 30,
+      "questions": 30
+    },
+    {
+      "part": 5,
+      "key": "5",
+      "set": 2,
+      "file": "reading/part5-set2.json",
+      "title": "Set 2 – Intermediate",
+      "count": 30,
+      "questions": 30
+    },
+    {
+      "part": 5,
+      "key": "5",
+      "set": 3,
+      "file": "reading/part5-set3.json",
+      "title": "Set 3 – Upper-intermediate",
+      "count": 30,
+      "questions": 30
+    },
+    {
+      "part": 5,
+      "key": "5",
+      "set": 4,
+      "file": "reading/part5-set4.json",
+      "title": "Set 4 – Advanced 900+",
+      "count": 30,
+      "questions": 30
+    },
+    {
+      "part": 5,
+      "key": "5",
+      "set": 5,
+      "file": "reading/part5-set5.json",
+      "title": "Set 5 – Mixed real-test",
+      "count": 30,
+      "questions": 30
+    },
+    {
+      "part": 6,
+      "key": "6",
+      "file": "reading/part6.json",
+      "title": "Text Completion",
+      "title_vi": "Điền vào đoạn văn",
+      "count": 12,
+      "questions": 48
+    },
+    {
+      "part": 7,
+      "key": "7m",
+      "file": "reading/part7-multi.json",
+      "title": "Multiple Passages",
+      "title_vi": "Đọc hiểu – nhiều đoạn",
+      "count": 10,
+      "questions": 50
+    },
+    {
+      "part": 7,
+      "key": "7s",
+      "file": "reading/part7-single.json",
+      "title": "Single Passages",
+      "title_vi": "Đọc hiểu – đoạn đơn",
+      "count": 16,
+      "questions": 48
+    }
+  ],
+  "speaking": [
+    {
+      "id": "read-aloud",
+      "file": "speaking/read-aloud.json",
+      "title": "Read a Text Aloud",
+      "title_vi": "Đọc to đoạn văn",
+      "questions": "1-2",
+      "count": 10
+    },
+    {
+      "id": "describe-picture",
+      "file": "speaking/describe-picture.json",
+      "title": "Describe a Picture",
+      "title_vi": "Mô tả tranh",
+      "questions": "3-4",
+      "count": 10
+    },
+    {
+      "id": "respond-questions",
+      "file": "speaking/respond-questions.json",
+      "title": "Respond to Questions",
+      "title_vi": "Trả lời câu hỏi",
+      "questions": "5-7",
+      "count": 10
+    },
+    {
+      "id": "respond-info",
+      "file": "speaking/respond-info.json",
+      "title": "Respond to Questions Using Information Provided",
+      "title_vi": "Trả lời câu hỏi dựa trên thông tin cho sẵn",
+      "questions": "8-10",
+      "count": 8
+    },
+    {
+      "id": "express-opinion",
+      "file": "speaking/express-opinion.json",
+      "title": "Express an Opinion",
+      "title_vi": "Trình bày quan điểm",
+      "questions": "11",
+      "count": 12
+    }
+  ],
+  "writing": [
+    {
+      "id": "picture-sentence",
+      "file": "writing/picture-sentence.json",
+      "title": "Write a Sentence Based on a Picture",
+      "title_vi": "Viết câu dựa vào tranh",
+      "questions": "1-5",
+      "count": 24
+    },
+    {
+      "id": "email-response",
+      "file": "writing/email-response.json",
+      "title": "Respond to a Written Request",
+      "title_vi": "Trả lời email",
+      "questions": "6-7",
+      "count": 10
+    },
+    {
+      "id": "opinion-essay",
+      "file": "writing/opinion-essay.json",
+      "title": "Write an Opinion Essay",
+      "title_vi": "Viết bài luận nêu quan điểm",
+      "questions": "8",
+      "count": 12
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "id": "g23",
+  "title": "Inversion & Advanced Structures",
+  "title_vi": "Đảo ngữ & cấu trúc nâng cao (not only... but also, hardly, so/such... that, either/neither)",
+  "level": 3,
+  "summary_vi": "Đảo ngữ (inversion) là đưa trợ động từ lên trước chủ ngữ như câu hỏi, dùng sau các trạng từ phủ định/giới hạn đứng đầu câu (Never, Rarely, Not only, Hardly, Only after...). Bài này cũng gồm so/such... that, too/enough, so do I / neither do I – những cấu trúc phân loại thí sinh 800+.",
+  "sections": [
+    {
+      "heading": "1. Đảo ngữ là gì?",
+      "content": "**Đảo ngữ (inversion)**: thay vì trật tự `S + V`, ta dùng trật tự câu hỏi `Trợ động từ + S + V`.\n- Câu thường: `We have **never** seen such strong sales.`\n- Đảo ngữ: `**Never have we** seen such strong sales.`\n\nCách đảo:\n- Câu có trợ động từ (have, will, can, is...) → đưa nó lên trước S.\n- Câu ở hiện tại đơn/quá khứ đơn không có trợ động từ → mượn `do / does / did` và đưa động từ về nguyên mẫu: `She rarely complains` → `Rarely **does she complain**.`\n\nĐảo ngữ chỉ xảy ra khi trạng từ phủ định/giới hạn đứng **đầu câu**.",
+      "examples": [
+        {
+          "en": "Never has the company experienced such rapid growth.",
+          "vi": "Chưa bao giờ công ty tăng trưởng nhanh như vậy."
+        },
+        {
+          "en": "Rarely do customers complain about our delivery service.",
+          "vi": "Hiếm khi khách hàng phàn nàn về dịch vụ giao hàng của chúng tôi."
+        }
+      ]
+    },
+    {
+      "heading": "2. Các từ gây đảo ngữ",
+      "content": "| Nhóm | Từ/cụm đứng đầu câu | Ví dụ |\n| --- | --- | --- |\n| Phủ định | Never, Rarely, Seldom (hiếm khi), Little (hầu như không), At no time, In no way, Under no circumstances (trong bất kỳ trường hợp nào cũng không), On no account | Under no circumstances **should** you share your password. |\n| Not only | Not only + đảo ngữ, but (also)... | Not only **does** the hotel offer free Wi-Fi, but it also... |\n| Ngay khi | Hardly / Scarcely + had S + V3 + **when** + S + V2; No sooner + had S + V3 + **than** + S + V2 | No sooner **had** the meeting started than the power went out. |\n| Only | Only after / Only when / Only if / Only by / Only then / Only recently + (mệnh đề/cụm) + **đảo ngữ ở mệnh đề chính** | Only after the audit **was** completed **did** we receive the report. |\n| Not until | Not until + thời điểm/mệnh đề + đảo ngữ | Not until next week **will** the results be released. |\n| So/Such đầu câu | So + adj + be + S + that...; Such + be + N + that... | So popular **was** the product that it sold out. |\n\nLưu ý: với `Only after / Not until + mệnh đề`, phần đảo ngữ nằm ở **mệnh đề chính** (vế thứ hai), không phải vế đi ngay sau Only/Not until.",
+      "examples": [
+        {
+          "en": "Not only did the team meet its sales target, but it also reduced costs.",
+          "vi": "Nhóm không những đạt chỉ tiêu doanh số mà còn giảm được chi phí."
+        },
+        {
+          "en": "Hardly had Ms. Park arrived at the office when the phone rang.",
+          "vi": "Cô Park vừa mới đến văn phòng thì điện thoại reo."
+        },
+        {
+          "en": "Only by working together can we finish the project on time.",
+          "vi": "Chỉ bằng cách làm việc cùng nhau chúng ta mới có thể hoàn thành dự án đúng hạn."
+        },
+        {
+          "en": "Under no circumstances should employees leave the building during the drill.",
+          "vi": "Trong bất kỳ trường hợp nào nhân viên cũng không được rời tòa nhà trong buổi diễn tập."
+        }
+      ]
+    },
+    {
+      "heading": "3. So... that / Such... that / Too / Enough",
+      "content": "Đều có nghĩa 'quá... đến nỗi':\n- `so + adj/adv + that + S + V`: `The demand was **so** high **that** we hired more staff.`\n- `so + many/few + N đếm được số nhiều + that`; `so + much/little + N không đếm được + that`\n- `such + (a/an) + (adj) + N + that`: `It was **such** a successful event **that**...`\n- `so + adj + a/an + N + that` (văn trang trọng): `so successful an event that...`\n\nĐừng nhầm:\n- `so that` (để mà – chỉ mục đích) ≠ `so... that` (quá... đến nỗi – chỉ kết quả).\n- `too + adj + (for sb) + to V` = quá... không thể: `The box is too heavy to lift.`\n- `adj + enough + to V` = đủ... để: `The room is large enough to hold 200 people.` (enough đứng SAU tính từ, TRƯỚC danh từ: `enough chairs`).",
+      "examples": [
+        {
+          "en": "The new phone was so popular that stores ran out within a day.",
+          "vi": "Chiếc điện thoại mới phổ biến đến mức các cửa hàng hết hàng trong vòng một ngày."
+        },
+        {
+          "en": "It was such a long meeting that several people left early.",
+          "vi": "Cuộc họp dài đến mức vài người đã về sớm."
+        },
+        {
+          "en": "The conference hall is spacious enough to accommodate 500 guests.",
+          "vi": "Hội trường đủ rộng để chứa 500 khách."
+        }
+      ]
+    },
+    {
+      "heading": "4. So / Neither / Either – đồng tình",
+      "content": "- Đồng tình khẳng định: `S1 + V (+), and so + trợ động từ + S2`: `Ms. Lee attended the seminar, and **so did** Mr. Cho.`\n- Đồng tình phủ định: `S1 + V (-), and neither + trợ động từ + S2` (= `S2 + trợ động từ + not, either`): `Our branch didn't meet the target, and **neither did** theirs.` = `...and theirs didn't, either.`\n- `nor` cũng gây đảo ngữ: `The manager was not informed, **nor was** her assistant.`\n\nCặp liên từ:\n- `either A or B` (hoặc A hoặc B), `neither A nor B` (không A cũng không B) → động từ chia theo B.\n- `both A and B` → động từ số nhiều.\n- `not only A but also B` → chia theo B.\n- `A as well as B` → chia theo A.",
+      "examples": [
+        {
+          "en": "The Seoul office exceeded its quota, and so did the Busan office.",
+          "vi": "Văn phòng Seoul vượt chỉ tiêu, và văn phòng Busan cũng vậy."
+        },
+        {
+          "en": "Mr. Grant cannot attend the dinner, and neither can his partner.",
+          "vi": "Ông Grant không thể dự bữa tối, và đối tác của ông cũng không thể."
+        },
+        {
+          "en": "Neither the manager nor the employees were aware of the change.",
+          "vi": "Cả quản lý lẫn nhân viên đều không biết về sự thay đổi."
+        }
+      ]
+    },
+    {
+      "heading": "5. Đảo ngữ với cụm trạng từ nơi chốn & 'as'",
+      "content": "- Cụm nơi chốn đầu câu + động từ + chủ ngữ (văn trang trọng, thông báo): `**Enclosed is** a copy of the contract.` (Đính kèm là bản sao hợp đồng.) `**Attached are** the documents you requested.` `**Included in** the price **are** breakfast and parking.`\n  → Động từ chia theo chủ ngữ đứng SAU (a copy → is; the documents → are).\n- `as` + đảo ngữ (= cũng như): `The firm values innovation, **as do** its competitors.`\n- So sánh + đảo ngữ: `Sales rose faster than **did** profits.`",
+      "examples": [
+        {
+          "en": "Enclosed is the invoice for your recent order.",
+          "vi": "Đính kèm là hóa đơn cho đơn hàng gần đây của quý khách."
+        },
+        {
+          "en": "Attached are the slides from yesterday's presentation.",
+          "vi": "Đính kèm là các slide từ buổi thuyết trình hôm qua."
+        },
+        {
+          "en": "Ms. Ruiz speaks three languages, as does her assistant.",
+          "vi": "Cô Ruiz nói được ba thứ tiếng, trợ lý của cô ấy cũng vậy."
+        }
+      ]
+    },
+    {
+      "heading": "6. Lỗi thường gặp",
+      "content": "- *Never we have seen...* → quên đảo. Đúng: `Never have we seen`.\n- *Rarely the manager approves...* → `Rarely does the manager approve` (động từ về nguyên mẫu).\n- *Hardly had he arrived than...* → Hardly đi với **when**; No sooner đi với **than**.\n- *Not only the hotel offers...* (đầu câu) → `Not only does the hotel offer`. Nhưng nếu not only đứng GIỮA câu thì không đảo: `The hotel not only offers...`.\n- *so a successful event* → `such a successful event` hoặc `so successful an event`.",
+      "examples": [
+        {
+          "en": "Seldom does the board reject a proposal from the finance team.",
+          "vi": "Hiếm khi ban giám đốc bác bỏ đề xuất từ nhóm tài chính."
+        },
+        {
+          "en": "No sooner had the product launched than orders began pouring in.",
+          "vi": "Sản phẩm vừa ra mắt thì đơn hàng đã bắt đầu đổ về."
+        }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Câu bắt đầu bằng Never / Rarely / Seldom / Not only / Only after / Under no circumstances + chỗ trống → chọn trợ động từ (do/does/did/have/should...) đứng trước chủ ngữ.",
+    "Thấy 'Hardly / Scarcely ... had' → chọn 'when'; thấy 'No sooner ... had' → chọn 'than'.",
+    "'so' + adj/adv; 'such' + (a) + adj + N. Nhìn ngay sau chỗ trống: có danh từ → such; chỉ có tính từ/trạng từ → so.",
+    "'Enclosed / Attached / Included' đầu câu + chỗ trống: chọn is/are theo danh từ đứng sau (chủ ngữ thật).",
+    "Câu kết thúc bằng '..., and ------- did/does + S' với vế trước khẳng định → so; phủ định → neither (hoặc nor)."
+  ],
+  "exercises": [
+    {
+      "q": "Rarely ------- the company's founder give interviews to the press.",
+      "options": [
+        "is",
+        "does",
+        "has",
+        "did not"
+      ],
+      "answer": 1,
+      "explain_vi": "'Rarely' đầu câu → đảo ngữ. Động từ chính 'give' ở nguyên mẫu, hiện tại → mượn 'does'. 'Has' cần V3; 'did not' tạo phủ định kép với 'rarely'."
+    },
+    {
+      "q": "The demand for the limited-edition watch was ------- high that the manufacturer doubled production.",
+      "options": [
+        "such",
+        "very",
+        "so",
+        "too"
+      ],
+      "answer": 2,
+      "explain_vi": "Cấu trúc 'so + adj + that' (quá... đến nỗi). 'Such' phải đi với danh từ; 'too' đi với 'to V', không đi với 'that'."
+    },
+    {
+      "q": "Not only ------- the new software reduce processing time, but it also improves accuracy.",
+      "options": [
+        "does",
+        "is",
+        "has",
+        "it"
+      ],
+      "answer": 0,
+      "explain_vi": "'Not only' đầu câu → đảo ngữ; động từ chính 'reduce' ở nguyên mẫu, hiện tại → 'does'."
+    },
+    {
+      "q": "It was ------- an informative workshop that many participants asked for a follow-up session.",
+      "options": [
+        "so",
+        "such",
+        "very",
+        "too"
+      ],
+      "answer": 1,
+      "explain_vi": "Sau chỗ trống là 'an informative workshop' (a/an + adj + N) → 'such'. 'So' đi trực tiếp với tính từ."
+    },
+    {
+      "q": "Ms. Vargas did not attend the reception, and ------- did her colleagues from the Madrid office.",
+      "options": [
+        "so",
+        "either",
+        "also",
+        "neither"
+      ],
+      "answer": 3,
+      "explain_vi": "Vế trước phủ định → đồng tình phủ định 'neither + trợ động từ + S'. 'Either' chỉ dùng ở cuối câu (didn't, either); 'so' dùng cho khẳng định."
+    },
+    {
+      "q": "Enclosed ------- a brochure describing our full range of consulting services.",
+      "options": [
+        "are",
+        "is",
+        "be",
+        "being"
+      ],
+      "answer": 1,
+      "explain_vi": "Đảo ngữ với 'Enclosed' đầu câu; chủ ngữ thật là 'a brochure' (số ít) đứng sau → 'is'."
+    },
+    {
+      "q": "Under no circumstances ------- visitors allowed to enter the production area without a guide.",
+      "options": [
+        "are",
+        "do",
+        "is",
+        "have"
+      ],
+      "answer": 0,
+      "explain_vi": "'Under no circumstances' đầu câu → đảo ngữ. Câu gốc bị động 'visitors are allowed' → đưa 'are' lên trước chủ ngữ số nhiều 'visitors'."
+    },
+    {
+      "q": "Hardly had the presentation begun ------- the projector stopped working.",
+      "options": [
+        "than",
+        "then",
+        "when",
+        "that"
+      ],
+      "answer": 2,
+      "explain_vi": "Cấu trúc 'Hardly had + S + V3 + when + S + V2' = vừa mới... thì. 'Than' đi với 'No sooner' – bẫy kinh điển."
+    },
+    {
+      "q": "The conference room is not large ------- to accommodate all of the regional sales staff.",
+      "options": [
+        "too",
+        "enough",
+        "so",
+        "such"
+      ],
+      "answer": 1,
+      "explain_vi": "Cấu trúc 'adj + enough + to V' (đủ... để). 'Enough' đứng SAU tính từ. 'Too' đứng trước tính từ (too large)."
+    },
+    {
+      "q": "Only after the inspection had been completed ------- the workers permitted to return to the site.",
+      "options": [
+        "they were",
+        "had",
+        "were",
+        "did"
+      ],
+      "answer": 2,
+      "explain_vi": "'Only after + mệnh đề' → đảo ngữ ở mệnh đề chính. Câu gốc 'the workers were permitted' → 'were the workers permitted'. 'They were' không đảo."
+    },
+    {
+      "q": "No sooner had the store opened its doors ------- shoppers rushed in to take advantage of the sale.",
+      "options": [
+        "than",
+        "when",
+        "then",
+        "as"
+      ],
+      "answer": 0,
+      "explain_vi": "'No sooner had + S + V3 + than + S + V2'. 'When' đi với 'Hardly/Scarcely'."
+    },
+    {
+      "q": "Attached ------- the revised floor plans for the new office, as you requested.",
+      "options": [
+        "is",
+        "has",
+        "are",
+        "it is"
+      ],
+      "answer": 2,
+      "explain_vi": "Đảo ngữ với 'Attached' đầu câu; chủ ngữ thật 'the revised floor plans' số nhiều → 'are'. 'Is' là bẫy vì người học hay chia theo từ đứng đầu."
+    },
+    {
+      "q": "Not until the end of the fiscal year ------- the full impact of the merger become clear.",
+      "options": [
+        "will",
+        "does",
+        "has",
+        "is"
+      ],
+      "answer": 0,
+      "explain_vi": "'Not until' đầu câu → đảo ngữ. Thời điểm tương lai (cuối năm tài chính) và động từ nguyên mẫu 'become' → 'will'. 'Does' là hiện tại, không hợp nghĩa với sự việc chưa xảy ra; 'has' cần V3."
+    },
+    {
+      "q": "So ------- was the response to the job posting that the HR team had to extend the review period.",
+      "options": [
+        "overwhelm",
+        "overwhelmingly",
+        "overwhelmed",
+        "overwhelming"
+      ],
+      "answer": 3,
+      "explain_vi": "Đảo ngữ 'So + adj + be + S + that'. Phản hồi GÂY choáng ngợp (nhiều đến mức) → tính từ '-ing' 'overwhelming'. 'Overwhelmed' dùng cho người cảm thấy choáng ngợp."
+    },
+    {
+      "q": "Little ------- the investors realize that the start-up would become a market leader within five years.",
+      "options": [
+        "had",
+        "have",
+        "were",
+        "did"
+      ],
+      "answer": 3,
+      "explain_vi": "'Little' (hầu như không) đầu câu → đảo ngữ. Động từ chính 'realize' ở nguyên mẫu, ngữ cảnh quá khứ ('would become') → mượn 'did'. 'Had' cần V3 (realized)."
+    }
+  ]
+}

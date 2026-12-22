@@ -1,0 +1,357 @@
+{
+  "overview": {
+    "lr_vi": "TOEIC Listening & Reading: 200 câu trắc nghiệm, khoảng 2 giờ. Listening ~45 phút, 100 câu (Part 1-4); Reading 75 phút, 100 câu (Part 5-7). Mỗi phần chấm 5-495 điểm, tổng 10-990. Không trừ điểm câu sai — luôn tô đáp án cho mọi câu.",
+    "sw_vi": "TOEIC Speaking & Writing: Speaking 11 câu, khoảng 20 phút; Writing 8 câu, khoảng 60 phút. Mỗi kỹ năng quy đổi 0-200 điểm (bước 10). Speaking chấm phát âm, ngữ điệu, ngữ pháp, từ vựng, mạch lạc, độ phù hợp và đầy đủ nội dung; Writing chấm ngữ pháp, độ liên quan với tranh/đề, chất lượng và đa dạng câu, từ vựng, tổ chức, lập luận có lý do/ví dụ.",
+    "score_targets_vi": [
+      {
+        "target": "900+ LR",
+        "detail": "~Listening 470+, Reading 430+. Listening chỉ được sai khoảng 5-8 câu, Reading sai khoảng 12-16 câu. Bắt buộc làm hết Part 7 trong thời gian, Part 5 dưới 10 phút, tỷ lệ đúng Part 5-6 trên 90%."
+      },
+      {
+        "target": "180+ Speaking",
+        "detail": "Tương đương Advanced High (Level 8). Q1-2 phát âm rõ, ngữ điệu tự nhiên; Q3-10 trả lời đủ ý, đúng dữ liệu, ít ngập ngừng; Q11 đạt 4-5/5 với quan điểm rõ ràng, lý do và ví dụ cụ thể, nói gần đủ 60 giây."
+      },
+      {
+        "target": "180+ Writing",
+        "detail": "Tương đương Level 8-9. Q1-5 cả 5 câu đúng ngữ pháp, dùng đủ 2 từ (3/3); Q6-7 hoàn thành đủ mọi yêu cầu, giọng văn phù hợp (4/4); Q8 bài luận 300+ từ, bố cục 5 đoạn, ít lỗi, ví dụ thuyết phục (4-5/5)."
+      },
+      {
+        "target": "Tổng LR 990 (tối đa)",
+        "detail": "Listening 495 + Reading 495. Có thể đạt 495 Listening dù sai 1-2 câu tùy bảng quy đổi của từng đề; Reading 495 thường cần gần như tuyệt đối."
+      }
+    ]
+  },
+  "time_management_vi": [
+    "Tổng 75 phút cho 100 câu Reading — mục tiêu chia: Part 5 (30 câu) ≤ 10 phút, Part 6 (16 câu) ≤ 8 phút, Part 7 (54 câu) ~55 phút, dư 2 phút tô đáp án/kiểm tra.",
+    "Part 5: trung bình 15-20 giây/câu. Câu từ loại/ngữ pháp nhìn chỗ trống và từ xung quanh, không cần đọc hết câu; câu từ vựng mới đọc toàn câu.",
+    "Part 6: ~2 phút/đoạn (4 câu). Câu chèn câu (sentence insertion) để làm cuối mỗi đoạn sau khi đã hiểu mạch văn.",
+    "Part 7 đơn (29 câu): ~1 phút/câu. Đọc câu hỏi trước, gạch từ khóa (tên, số, ngày) rồi scan đoạn văn.",
+    "Part 7 đa đoạn (25 câu, 5 bộ): ~5 phút/bộ. Câu hỏi suy luận chéo (cross-reference) thường là câu 3-5 của bộ — cần kết hợp thông tin 2 văn bản.",
+    "Mốc kiểm tra: phút 18 phải xong Part 6 (bắt đầu câu 147); phút 45 đang ở khoảng câu 176 (bắt đầu đa đoạn); phút 70 phải đang ở bộ cuối cùng.",
+    "Gặp câu khó quá 1 phút: chọn đáp án hợp lý nhất, đánh dấu, đi tiếp — không để một câu làm mất 3 câu phía sau.",
+    "Không bao giờ để trống: 5 phút cuối nếu chưa xong, tô hết các câu còn lại (không trừ điểm sai)."
+  ],
+  "parts": [
+    {
+      "key": "L1",
+      "skill": "listening",
+      "title_vi": "Part 1 – Mô tả tranh",
+      "format_vi": "6 câu (câu 1-6). Mỗi câu nhìn 1 bức ảnh, nghe 4 câu mô tả (A)-(D) không in trong đề, chọn câu mô tả đúng nhất. Mỗi câu chỉ đọc một lần. Toàn phần Listening: 100 câu, ~45 phút, thang điểm 5-495 (LR tổng 10-990).",
+      "tips_vi": [
+        "Tranh hiện ra trước khi đọc: trong 5 giây, xác định chủ thể chính (1 người, nhiều người, hay chỉ có đồ vật) và hành động.",
+        "Tranh có người: chú ý động từ hiện tại tiếp diễn (is holding, are walking) — hành động phải khớp chính xác.",
+        "Tranh không có người: đáp án thường dùng bị động trạng thái 'is/are + V3' (are stacked, is parked) hoặc 'has/have been + V3'.",
+        "Phân biệt 'is being + V3' (đang có người làm — cần có người trong tranh) với 'has been + V3' (trạng thái đã xong).",
+        "Học nhóm động từ dễ nhầm: wear (đang mặc, trạng thái) vs put on (đang mặc vào, hành động); hold vs carry; look at vs examine.",
+        "Học từ vựng vị trí: next to, beside, in front of, behind, across from, along, stacked, lined up, leaning against.",
+        "Dùng phương pháp loại trừ: nghe từng câu, gạch ngay đáp án sai; nếu đáp án đã chắc chắn, vẫn nghe hết để xác nhận."
+      ],
+      "traps_vi": [
+        "Từ đồng âm/âm gần giống: walk vs work, copy vs coffee, file vs pile.",
+        "Đúng vật nhưng sai hành động: tranh có laptop nhưng người không đang 'turning on' mà đang 'typing'.",
+        "'is being + V3' khi tranh không có người thực hiện hành động (The shelves are being stocked — sai nếu không có ai đang xếp).",
+        "Đáp án đúng một nửa: 'A woman is holding a folder and opening the window' — một vế sai là toàn câu sai.",
+        "Mô tả suy đoán quá mức: 'The man is preparing for a meeting' — không thể xác nhận từ ảnh."
+      ]
+    },
+    {
+      "key": "L2",
+      "skill": "listening",
+      "title_vi": "Part 2 – Hỏi – Đáp",
+      "format_vi": "25 câu (câu 7-31). Nghe 1 câu hỏi hoặc câu nói và 3 phương án trả lời (A)-(C), không in trong đề. Chọn phản hồi phù hợp nhất. Mỗi câu đọc một lần. Toàn phần Listening: 100 câu, ~45 phút, thang điểm 5-495 (LR tổng 10-990).",
+      "tips_vi": [
+        "Tập trung tuyệt đối vào 1-3 từ đầu tiên (Who/When/Where/Why/How/Do/Is/Have...) — quyết định loại câu trả lời.",
+        "Where → địa điểm; When → thời gian; Who → người/chức danh/phòng ban; Why → lý do (Because, To..., hoặc câu giải thích).",
+        "Câu Yes/No: đáp án đúng ngày càng ít bắt đầu bằng Yes/No; thường là câu gián tiếp ('I'll check with my manager').",
+        "Câu trả lời gián tiếp/né tránh thường đúng: 'I haven't decided yet', 'Let me check', 'It hasn't been announced'.",
+        "Câu lựa chọn (A or B?): đáp án có thể chọn A, B, cả hai (Either is fine), hoặc lựa chọn thứ 3.",
+        "Câu đề nghị 'Why don't we...? / Would you like...?' → đáp án đồng ý/từ chối lịch sự (That's a good idea / Sure, thanks).",
+        "Câu trần thuật (statement) khó nhất: hiểu ý định người nói rồi chọn phản hồi tự nhiên trong hội thoại.",
+        "Mất tập trung một câu: đoán nhanh, chuyển ngay sang câu tiếp — Part 2 không cho thời gian quay lại."
+      ],
+      "traps_vi": [
+        "Lặp lại từ trong câu hỏi (repeated word) hoặc từ phát âm giống — thường là đáp án SAI.",
+        "Từ liên tưởng: hỏi về 'flight' → đáp án có 'airport, ticket' nhưng không trả lời câu hỏi.",
+        "Nhầm When/Where (âm gần giống) hoặc nhầm thì: hỏi tương lai, đáp án nói quá khứ.",
+        "Trả lời Yes/No cho câu hỏi Wh- — luôn sai.",
+        "Câu hỏi đuôi/phủ định ('Didn't you...?', '..., isn't it?'): trả lời theo sự thật, không theo hình thức phủ định."
+      ]
+    },
+    {
+      "key": "L3",
+      "skill": "listening",
+      "title_vi": "Part 3 – Đoạn hội thoại",
+      "format_vi": "39 câu / 13 hội thoại (câu 32-70). Mỗi hội thoại giữa 2-3 người, 3 câu hỏi in trong đề, mỗi câu 4 lựa chọn. Một số bài có biểu đồ/bảng (graphic) hoặc câu hỏi ý định người nói ('What does the man mean when he says...'). Toàn phần Listening: 100 câu, ~45 phút, thang điểm 5-495 (LR tổng 10-990).",
+      "tips_vi": [
+        "Đọc trước 3 câu hỏi (và lướt đáp án nếu kịp) trong lúc đọc hướng dẫn/câu hỏi của bài trước; gạch từ khóa: who, where, why, next.",
+        "Thứ tự câu hỏi theo thứ tự thông tin trong hội thoại: câu 1 thường ở đầu, câu 3 thường ở cuối.",
+        "Câu hỏi chung (Where are the speakers? What are they discussing?) → nghe 1-2 câu đầu.",
+        "Câu hỏi 'What will the man do next?' / 'What does the woman suggest?' → nghe phần cuối, các cụm I'll..., Why don't you..., Let me...",
+        "Câu có graphic: nhìn bảng trước, xác định cột mà đáp án KHÔNG có — hội thoại sẽ nhắc thông tin của cột đó.",
+        "Câu ý định người nói: hiểu ngữ cảnh trước và sau câu trích dẫn, không dịch nghĩa đen.",
+        "Tô đáp án ngay khi nghe được, đừng chờ hết hội thoại; khi đọc câu hỏi kết thúc, chuyển ngay sang đọc trước bài tiếp theo.",
+        "Hội thoại 3 người: chú ý giới tính (man/woman) và tên người trong câu hỏi."
+      ],
+      "traps_vi": [
+        "Đáp án dùng nguyên từ trong bài thường là bẫy; đáp án đúng hay diễn đạt lại (paraphrase): 'car broke down' → 'vehicle problem'.",
+        "Nhầm người nói: câu hỏi về người đàn ông nhưng thông tin do người phụ nữ nói.",
+        "Thông tin bị sửa giữa chừng: 'The meeting is at 3... actually, it's been moved to 4'.",
+        "Mải nghe một câu khó mà bỏ lỡ thông tin cho câu tiếp theo.",
+        "Đáp án đúng về thông tin nhưng sai thời điểm (đã làm vs sẽ làm)."
+      ]
+    },
+    {
+      "key": "L4",
+      "skill": "listening",
+      "title_vi": "Part 4 – Bài nói ngắn",
+      "format_vi": "30 câu / 10 bài nói (câu 71-100). Mỗi bài nói một người (thông báo, tin nhắn thoại, quảng cáo, tin tức, hướng dẫn tour, trích đoạn cuộc họp...), 3 câu hỏi in trong đề, mỗi câu 4 lựa chọn. Có câu dùng graphic và câu hỏi ý định người nói. Toàn phần Listening: 100 câu, ~45 phút, thang điểm 5-495 (LR tổng 10-990).",
+      "tips_vi": [
+        "Đọc trước câu hỏi như Part 3; xác định loại bài nói từ câu giới thiệu 'Questions 71-73 refer to the following voicemail/announcement...'.",
+        "Nắm khung từng loại bài: voicemail = người gọi → lý do gọi → yêu cầu gọi lại; announcement = đối tượng → thay đổi → hành động cần làm.",
+        "Câu hỏi 'Who is the speaker / Who is the audience?' → nghe lời chào và giới thiệu đầu bài.",
+        "Câu hỏi 'What are listeners asked to do?' → nghe phần cuối (Please..., Make sure..., Don't forget...).",
+        "Từ tín hiệu thông tin quan trọng: however, unfortunately, actually, but, in fact, I'm afraid.",
+        "Câu graphic: đối chiếu thông tin nghe được với bảng (lịch trình, bản đồ, bảng giá) trong khi nghe.",
+        "Luyện nghe nhiều giọng Mỹ, Anh, Úc, Canada — đề thật trộn các giọng."
+      ],
+      "traps_vi": [
+        "Nhiều con số/thời gian/ngày xuất hiện — chỉ một con số khớp với câu hỏi.",
+        "Bẫy paraphrase ngược: đáp án lặp từ trong bài nhưng sai ngữ cảnh.",
+        "Câu hỏi ý định người nói ('Why does the speaker say, \"That's not all\"?') — đọc nghĩa đen sẽ sai.",
+        "Thông tin bị hủy/thay đổi (cancelled, postponed, moved) — đáp án đúng là thông tin sau khi thay đổi."
+      ]
+    },
+    {
+      "key": "R5",
+      "skill": "reading",
+      "title_vi": "Part 5 – Điền vào câu",
+      "format_vi": "30 câu (câu 101-130). Mỗi câu có một chỗ trống, chọn 1 trong 4 đáp án (từ loại, thì, giới từ, liên từ, đại từ, từ vựng...). Toàn phần Reading: 100 câu, 75 phút, thang điểm 5-495 (LR tổng 10-990).",
+      "tips_vi": [
+        "Nhìn 4 đáp án trước để xác định loại câu: cùng gốc khác đuôi → từ loại; cùng động từ khác dạng → thì/bị động; khác nghĩa → từ vựng.",
+        "Câu từ loại: xác định vị trí — trước danh từ cần tính từ; sau mạo từ/tính từ sở hữu cần danh từ; bổ nghĩa động từ/tính từ cần trạng từ.",
+        "Câu thì: tìm dấu hiệu thời gian (since, for, by next month, last year, currently) và chủ ngữ số ít/số nhiều.",
+        "Bị động/chủ động: nếu sau chỗ trống không có tân ngữ và chủ ngữ là vật → thường là bị động.",
+        "Giới từ vs liên từ: sau chỗ trống là cụm danh từ → giới từ (despite, because of, during); là mệnh đề → liên từ (although, because, while).",
+        "Học theo collocation: comply with, responsible for, in accordance with, eligible for, take advantage of.",
+        "Giới hạn 20 giây/câu; câu từ vựng không chắc thì đoán và đi tiếp, dành thời gian cho Part 7.",
+        "Đại từ: phân biệt they/them/their/theirs/themselves theo vị trí chủ ngữ/tân ngữ/sở hữu/phản thân."
+      ],
+      "traps_vi": [
+        "Đáp án đúng ngữ pháp nhưng sai nghĩa (hai liên từ đều hợp ngữ pháp nhưng chỉ một hợp logic).",
+        "Danh từ chỉ người vs danh từ chỉ vật: applicant vs application, attendee vs attendance.",
+        "Hòa hợp chủ ngữ bị chen cụm giới từ dài: 'The list of new employees ------- posted' → chủ ngữ là 'list' (số ít).",
+        "Tính từ đuôi -ing/-ed: interesting/interested, satisfying/satisfied.",
+        "Từ trông giống trạng từ nhưng là tính từ: costly, timely, friendly."
+      ]
+    },
+    {
+      "key": "R6",
+      "skill": "reading",
+      "title_vi": "Part 6 – Hoàn thành đoạn văn",
+      "format_vi": "16 câu / 4 đoạn văn (câu 131-146). Mỗi đoạn (email, thông báo, bài báo...) có 4 chỗ trống; trong đó có 1 câu chọn cả CÂU phù hợp để chèn vào đoạn (sentence insertion). Toàn phần Reading: 100 câu, 75 phút, thang điểm 5-495 (LR tổng 10-990).",
+      "tips_vi": [
+        "Đọc lướt câu đầu đoạn để biết loại văn bản, người viết, mục đích.",
+        "Khác Part 5: nhiều câu phải dựa vào ngữ cảnh câu trước/sau (thì của động từ, đại từ thay thế, từ nối).",
+        "Câu thì: xem ngày gửi email và các mốc thời gian trong đoạn — sự kiện đã xảy ra hay sắp xảy ra.",
+        "Câu từ nối (However, Therefore, In addition, For example): xác định quan hệ logic giữa 2 câu.",
+        "Câu chèn câu: chọn câu liên kết được với cả câu TRƯỚC và câu SAU (đại từ this/these/such, từ khóa lặp lại).",
+        "Làm câu chèn câu sau cùng trong đoạn nếu chưa chắc.",
+        "Giữ tốc độ ~2 phút/đoạn để còn đủ thời gian cho Part 7."
+      ],
+      "traps_vi": [
+        "Đáp án đúng ngữ pháp khi xét riêng câu nhưng sai thì so với ngữ cảnh toàn đoạn.",
+        "Câu chèn có nội dung liên quan chủ đề nhưng không nối logic với câu trước/sau.",
+        "Đại từ không khớp số ít/số nhiều với danh từ được nhắc trước đó.",
+        "Từ nối trái nghĩa (However vs Therefore) — đọc kỹ quan hệ tương phản hay nhân quả."
+      ]
+    },
+    {
+      "key": "R7",
+      "skill": "reading",
+      "title_vi": "Part 7 – Đọc hiểu",
+      "format_vi": "54 câu (câu 147-200): 29 câu đoạn đơn (single passages) và 25 câu đa đoạn (multiple passages: 2 bộ đoạn đôi và 3 bộ đoạn ba, mỗi bộ 5 câu). Văn bản: email, thư, quảng cáo, thông báo, bài báo, biểu mẫu, chuỗi tin nhắn, trang web... Toàn phần Reading: 100 câu, 75 phút, thang điểm 5-495 (LR tổng 10-990).",
+      "tips_vi": [
+        "Đọc câu hỏi trước, gạch từ khóa (tên riêng, số, ngày) rồi mới quét đoạn văn tìm thông tin.",
+        "Câu hỏi mục đích ('Why was the email sent?') → đọc 2-3 câu đầu.",
+        "Câu NOT/true ('What is NOT mentioned?') → đối chiếu từng đáp án, loại dần; làm sau cùng trong bài vì tốn thời gian.",
+        "Câu từ đồng nghĩa ('The word \"cover\" in paragraph 2 is closest in meaning to') → thay từng đáp án vào câu, chọn theo ngữ cảnh.",
+        "Câu chèn câu ('In which of the positions [1]-[4]...') → tìm từ tham chiếu trong câu cho sẵn (this, also, such, however).",
+        "Chuỗi tin nhắn: câu ý định người viết ('At 10:15, what does Ms. Lee mean when she writes...') → đọc tin nhắn trước đó.",
+        "Đa đoạn: câu 1-2 thường chỉ cần 1 văn bản; câu suy luận chéo cần kết hợp 2 văn bản (VD: giá trong bảng + ngày trong email).",
+        "Nếu bí thời gian: ưu tiên các đoạn ngắn/câu hỏi chi tiết dễ, bỏ qua câu NOT và câu suy luận khó."
+      ],
+      "traps_vi": [
+        "Đáp án lặp nguyên văn từ trong bài nhưng sai thông tin; đáp án đúng thường là paraphrase.",
+        "Câu suy luận (suggested/implied) có đáp án quá suy diễn không có căn cứ trong bài.",
+        "Đa đoạn: chọn ngay đáp án theo văn bản 1 mà không kiểm tra thông tin cập nhật ở văn bản 2/3.",
+        "Nhầm người gửi/người nhận trong email, nhầm người viết trong chuỗi tin nhắn.",
+        "Chi tiết số liệu gần giống nhau (ngày 13 vs 30, Room 204 vs 240)."
+      ]
+    },
+    {
+      "key": "S1",
+      "skill": "speaking",
+      "title_vi": "Speaking Q1-2 – Đọc to đoạn văn",
+      "format_vi": "2 câu. Mỗi câu: 45 giây chuẩn bị, 45 giây đọc. Đoạn văn ~50-70 từ (thông báo, quảng cáo, giới thiệu chương trình, hướng dẫn tour). Chấm 0-3: phát âm; ngữ điệu và trọng âm. Toàn phần Speaking: 11 câu, ~20 phút, quy đổi 0-200 điểm.",
+      "tips_vi": [
+        "Trong 45 giây chuẩn bị, đọc nhẩm cả đoạn, đánh dấu chỗ ngắt (/) sau dấu phẩy, trước mệnh đề quan hệ, sau cụm trạng ngữ đầu câu.",
+        "Danh sách 3 thứ: lên giọng ở mục 1 và 2, xuống giọng ở mục cuối (A ↗, B ↗, and C ↘).",
+        "Nhấn từ mang nội dung (danh từ, động từ chính, số liệu, tên riêng), đọc lướt từ chức năng.",
+        "Phát âm rõ âm cuối -s, -ed, -t, -k và nối âm phụ âm + nguyên âm (check_in, pick_up).",
+        "Câu hỏi Yes/No lên giọng, câu hỏi Wh- xuống giọng.",
+        "Đọc tốc độ vừa phải; 45 giây đủ cho 70 từ — đọc nhanh dễ nuốt âm.",
+        "Đọc sai từ nào thì sửa từ đó một lần rồi đi tiếp, không đọc lại cả câu."
+      ],
+      "traps_vi": [
+        "Đọc đơn điệu như đọc từng từ — mất điểm ngữ điệu dù phát âm đúng.",
+        "Bỏ âm cuối (products → 'produc', asked → 'ask').",
+        "Trọng âm sai từ nhiều âm tiết: photography, economic, technology, appreciate.",
+        "Ngắt sai chỗ chia cắt cụm từ ('the annual / technology awards')."
+      ]
+    },
+    {
+      "key": "S2",
+      "skill": "speaking",
+      "title_vi": "Speaking Q3-4 – Mô tả tranh",
+      "format_vi": "2 câu. Mỗi câu: 45 giây chuẩn bị, 30 giây nói. Mô tả bức ảnh chi tiết nhất có thể. Chấm 0-3: phát âm, ngữ điệu, ngữ pháp, từ vựng, mạch lạc. Toàn phần Speaking: 11 câu, ~20 phút, quy đổi 0-200 điểm.",
+      "tips_vi": [
+        "Khung 4 bước: Địa điểm → Người/hành động chính → Chi tiết (vị trí, đồ vật) → Cảm nhận/suy đoán.",
+        "Dùng hiện tại tiếp diễn cho hành động; There is/are và bị động trạng thái cho đồ vật.",
+        "Mô tả theo không gian: In the foreground / In the background / On the left / Next to.",
+        "Câu mẫu mở đầu học thuộc: 'This picture was taken in/at ...'.",
+        "Suy đoán dùng 'It seems that... / He might be...' để kéo dài và tự nhiên.",
+        "Nói 5-7 câu (~70-90 từ) trong 30 giây, tránh im lặng quá 2 giây.",
+        "Kết thúc bằng câu cảm nhận 'Overall, the atmosphere seems...'."
+      ],
+      "traps_vi": [
+        "Liệt kê từ đơn ('man, laptop, cup') thay vì câu hoàn chỉnh.",
+        "Sai thì (dùng hiện tại đơn 'A man types' thay vì 'is typing').",
+        "Mô tả chi tiết không có trong ảnh hoặc màu sắc không chắc chắn.",
+        "Dành quá nhiều thời gian cho một chi tiết nhỏ, bị cắt trước khi nói người chính."
+      ]
+    },
+    {
+      "key": "S3",
+      "skill": "speaking",
+      "title_vi": "Speaking Q5-7 – Trả lời câu hỏi",
+      "format_vi": "3 câu về một chủ đề quen thuộc (thường là khảo sát qua điện thoại/nghiên cứu thị trường). Chuẩn bị 3 giây mỗi câu; trả lời Q5: 15 giây, Q6: 15 giây, Q7: 30 giây. Chấm 0-3: phát âm, ngữ điệu, ngữ pháp, từ vựng, mạch lạc, độ phù hợp và đầy đủ nội dung. Toàn phần Speaking: 11 câu, ~20 phút, quy đổi 0-200 điểm.",
+      "tips_vi": [
+        "Đọc tình huống giới thiệu để đoán chủ đề và chuẩn bị từ vựng trong đầu.",
+        "Mở đầu bằng cách diễn đạt lại câu hỏi để có thời gian suy nghĩ.",
+        "Q5-6: 1 câu trả lời trực tiếp + 1 câu lý do/chi tiết; trả lời đủ khi câu hỏi có 2 ý.",
+        "Q7: Quan điểm → 2 lý do (First/Second) → ví dụ ngắn → kết.",
+        "Không cần nói thật; chọn câu trả lời dễ diễn đạt nhất.",
+        "Chú ý thì: 'When was the last time...' → quá khứ; 'How often...' → hiện tại đơn."
+      ],
+      "traps_vi": [
+        "Chỉ trả lời 1 trong 2 ý của câu hỏi ghép ('where and with whom').",
+        "Trả lời một từ hoặc quá ngắn ở Q7, để im lặng nửa thời gian.",
+        "Lạc đề do nghe/đọc sai từ khóa câu hỏi.",
+        "Mở đầu quá dài ('That's a very good question, let me think...') làm hết thời gian."
+      ]
+    },
+    {
+      "key": "S4",
+      "skill": "speaking",
+      "title_vi": "Speaking Q8-10 – Trả lời dựa trên thông tin cho sẵn",
+      "format_vi": "3 câu dựa trên một tài liệu (lịch trình, chương trình hội nghị, lịch phỏng vấn, hành trình, CV). Đọc tài liệu 45 giây; mỗi câu chuẩn bị 3 giây; Q8: 15 giây, Q9: 15 giây, Q10: 30 giây (Q10 được đọc 2 lần). Chấm 0-3. Toàn phần Speaking: 11 câu, ~20 phút, quy đổi 0-200 điểm.",
+      "tips_vi": [
+        "45 giây đọc: nắm tiêu đề, ngày, địa điểm, giá, và các mục đặc biệt (canceled, moved, optional, members only).",
+        "Q8: thông tin cơ bản (ngày, giờ, địa điểm) — trả lời bằng câu đầy đủ.",
+        "Q9: người hỏi thường hiểu sai → 'Actually, I'm afraid that's not correct...' rồi đưa thông tin đúng.",
+        "Q10: liệt kê TẤT CẢ mục liên quan (2-3 mục) với giờ, tên, nội dung: 'There are two sessions... First,... Second,...'.",
+        "Tận dụng lần nghe thứ 2 của Q10 để dò bảng và đánh dấu mục cần nói.",
+        "Đọc chuẩn giờ/ngày: 'nine thirty a.m.', 'Tuesday, May third'; đổi viết tắt thành từ đầy đủ."
+      ],
+      "traps_vi": [
+        "Đọc nguyên dòng trong bảng như danh sách, không thành câu.",
+        "Bỏ sót một mục ở Q10 (ví dụ có 3 buổi nhưng chỉ nói 2).",
+        "Xác nhận 'Yes' theo câu hỏi trong khi thông tin đã bị thay đổi/hủy.",
+        "Đọc sai giờ a.m./p.m. hoặc nhầm ngày."
+      ]
+    },
+    {
+      "key": "S5",
+      "skill": "speaking",
+      "title_vi": "Speaking Q11 – Trình bày quan điểm",
+      "format_vi": "1 câu. 45 giây chuẩn bị, 60 giây nói. Đề dạng đồng ý/không đồng ý, chọn 1 trong 2-3 lựa chọn, hoặc nêu ưu/nhược điểm. Chấm 0-5 (câu có trọng số cao nhất). Toàn phần Speaking: 11 câu, ~20 phút, quy đổi 0-200 điểm.",
+      "tips_vi": [
+        "Chọn phe trong vài giây đầu — phe nào dễ có ví dụ thì chọn.",
+        "Cấu trúc PREP: Point → Reason → Example → Point.",
+        "Ghi chú từ khóa P/R1/R2/E/P, không viết câu.",
+        "Ví dụ cá nhân có tên, nơi chốn, con số giúp nói tự nhiên và đủ 60 giây (~120-150 từ).",
+        "Có thể thêm 1 câu thừa nhận phe đối lập ('Of course, ... but ...') để thể hiện lập luận chặt chẽ.",
+        "Luôn có câu kết 'That's why I believe...'.",
+        "Ưu tiên nói trôi chảy, đúng ngữ pháp hơn dùng từ khó."
+      ],
+      "traps_vi": [
+        "Không nêu rõ quan điểm hoặc đổi phe giữa chừng.",
+        "Chỉ nêu lý do chung chung, không có ví dụ cụ thể.",
+        "Nói hết ý sau 30 giây rồi im lặng.",
+        "Dạng ưu/nhược: đề hỏi ưu điểm nhưng lại nói nhược điểm."
+      ]
+    },
+    {
+      "key": "W1",
+      "skill": "writing",
+      "title_vi": "Writing Q1-5 – Viết câu dựa vào tranh",
+      "format_vi": "5 câu, tổng 8 phút. Mỗi câu: 1 bức ảnh + 2 từ/cụm từ cho sẵn; viết MỘT câu mô tả bức ảnh có dùng cả hai từ. Được đổi dạng từ và thứ tự từ. Chấm 0-3: ngữ pháp, độ liên quan với tranh. Toàn phần Writing: 8 câu, ~60 phút, quy đổi 0-200 điểm.",
+      "tips_vi": [
+        "Khoảng 1 phút 30 giây/câu; viết xong cả 5 câu rồi quay lại kiểm tra.",
+        "Được đổi dạng từ (carry → carrying, box → boxes) và dùng 2 từ theo thứ tự bất kỳ.",
+        "Câu đơn giản đúng ngữ pháp vẫn đạt 3/3: S + is/are + V-ing + O + cụm giới từ.",
+        "Từ cho sẵn là liên từ (because, while, so that): viết 2 mệnh đề đầy đủ.",
+        "Từ cho sẵn là giới từ (next to, in front of): theo sau là cụm danh từ.",
+        "Soát: hòa hợp chủ-vị, mạo từ, số nhiều, viết hoa, dấu chấm."
+      ],
+      "traps_vi": [
+        "Dùng thiếu một trong hai từ — câu bị điểm thấp dù đúng ngữ pháp.",
+        "Viết 2 câu thay vì 1 câu.",
+        "Câu đúng ngữ pháp nhưng không khớp nội dung tranh.",
+        "Dùng sai loại từ (liên từ 'because' + cụm danh từ; giới từ + mệnh đề)."
+      ]
+    },
+    {
+      "key": "W2",
+      "skill": "writing",
+      "title_vi": "Writing Q6-7 – Trả lời email",
+      "format_vi": "2 câu, mỗi câu 10 phút. Đọc một email (~50-100 từ) và viết thư trả lời theo yêu cầu cụ thể (VD: hỏi 2 câu và đưa 1 gợi ý). Chấm 0-4: chất lượng và đa dạng câu, từ vựng, tổ chức, hoàn thành yêu cầu. Toàn phần Writing: 8 câu, ~60 phút, quy đổi 0-200 điểm.",
+      "tips_vi": [
+        "Đọc Directions trước, gạch số lượng yêu cầu (TWO questions, ONE suggestion).",
+        "Khung: Lời chào → Mở đầu → Thân (mỗi yêu cầu 1-2 câu, có First/Also/Finally) → Kết → Ký tên.",
+        "Câu hỏi phải rõ ràng có dấu '?'; gợi ý dùng 'I suggest that... / It might be a good idea to...'.",
+        "Dùng chi tiết trong email gốc (tên, ngày, sự kiện).",
+        "10 phút: 1 phút lên ý, 7 phút viết, 2 phút soát; độ dài 120-170 từ.",
+        "Giọng lịch sự, không viết tắt kiểu chat."
+      ],
+      "traps_vi": [
+        "Thiếu một yêu cầu (chỉ hỏi 1 câu khi đề yêu cầu 2) — mất điểm nặng nhất.",
+        "Đóng sai vai (đề yêu cầu trả lời như nhân viên nhưng viết như quản lý).",
+        "Không có lời chào/ký tên, email không có bố cục.",
+        "Viết quá dài nhưng nhiều lỗi do không kịp soát."
+      ]
+    },
+    {
+      "key": "W3",
+      "skill": "writing",
+      "title_vi": "Writing Q8 – Bài luận nêu quan điểm",
+      "format_vi": "1 câu, 30 phút. Viết bài luận trình bày và bảo vệ quan điểm về một vấn đề; khuyến nghị tối thiểu 300 từ. Chấm 0-5: quan điểm rõ, lý do/ví dụ hỗ trợ, tổ chức, ngữ pháp, từ vựng. Toàn phần Writing: 8 câu, ~60 phút, quy đổi 0-200 điểm.",
+      "tips_vi": [
+        "Phân bổ: 4 phút dàn ý, 22 phút viết, 4 phút soát lỗi.",
+        "Bố cục 5 đoạn: Mở bài → Thân 1 → Thân 2 → Thân 3 (hoặc lý do 3 + phản biện) → Kết bài.",
+        "Mở bài: diễn đạt lại đề + nêu quan điểm rõ ràng + báo trước các ý.",
+        "Mỗi đoạn thân: câu chủ đề → giải thích → ví dụ cụ thể (có số liệu, tên) → câu kết đoạn.",
+        "Dùng từ nối đa dạng (First of all, Moreover, For instance, As a result, Admittedly, In conclusion).",
+        "Mục tiêu 320-380 từ; đa dạng câu: câu phức, mệnh đề quan hệ, câu điều kiện.",
+        "Học thuộc khung mở/kết và bộ ví dụ linh hoạt (công việc, học tập, công nghệ, sức khỏe)."
+      ],
+      "traps_vi": [
+        "Không nêu rõ quan điểm hoặc ủng hộ cả hai phe một cách mơ hồ.",
+        "Bài dưới 300 từ hoặc chỉ có 2-3 đoạn.",
+        "Ví dụ chung chung không thuyết phục ('Many people think so').",
+        "Lặp từ của đề quá nhiều thay vì diễn đạt lại.",
+        "Không còn thời gian soát lỗi chia động từ, mạo từ."
+      ]
+    }
+  ]
+}

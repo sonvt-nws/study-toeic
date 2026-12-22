@@ -1,0 +1,269 @@
+{
+  "id": "g21",
+  "title": "Modal Verbs",
+  "title_vi": "Động từ khuyết thiếu",
+  "level": 2,
+  "summary_vi": "Động từ khuyết thiếu (modal verbs) như can, could, may, might, must, should, will, would đứng trước động từ nguyên mẫu để thể hiện khả năng, sự cho phép, nghĩa vụ, lời khuyên, suy đoán. Part 5 hỏi cả về dạng động từ sau modal và về nghĩa.",
+  "sections": [
+    {
+      "heading": "1. Quy tắc ngữ pháp chung",
+      "content": "**Động từ khuyết thiếu (modal verb)** là trợ động từ đặc biệt, không tự đứng một mình mà bổ sung nghĩa cho động từ chính.\n- Công thức: `S + modal + V nguyên mẫu (không to)`: `She **can speak** French.`\n- Không thêm -s, không thêm -ed: *He musts* → SAI.\n- Phủ định: `modal + not + V`: cannot / can't, must not / mustn't, should not / shouldn't.\n- Bị động: `modal + be + V3`: `The form **must be signed**.`\n- Tiếp diễn: `modal + be + V-ing`: `He **may be working** from home.`\n- Hoàn thành: `modal + have + V3` (nói về quá khứ).\n\nCác 'bán khuyết thiếu' (semi-modals) đi với to: `have to`, `ought to`, `be able to`, `need to`, `be supposed to`, `had better + V` (không to).",
+      "examples": [
+        {
+          "en": "All employees must wear their ID badges at all times.",
+          "vi": "Tất cả nhân viên phải đeo thẻ nhân viên mọi lúc."
+        },
+        {
+          "en": "The package should be delivered by Thursday.",
+          "vi": "Gói hàng chắc sẽ được giao trước thứ Năm."
+        },
+        {
+          "en": "You had better confirm the reservation before you leave.",
+          "vi": "Bạn nên xác nhận đặt chỗ trước khi đi."
+        }
+      ]
+    },
+    {
+      "heading": "2. Nghĩa của từng động từ khuyết thiếu",
+      "content": "| Modal | Nghĩa chính | Ví dụ |\n| --- | --- | --- |\n| can / be able to | khả năng, được phép | We can ship overseas. |\n| could | khả năng trong quá khứ, lời đề nghị lịch sự, khả năng có thể | Could you send me the file? |\n| may / might | được phép (trang trọng), có lẽ | Visitors may park here. / It might rain. |\n| must | bắt buộc (từ người nói/quy định), suy đoán chắc chắn | You must sign here. / He must be tired. |\n| have to | bắt buộc (do hoàn cảnh bên ngoài) | I have to work late tonight. |\n| should / ought to | lời khuyên, điều nên làm, kỳ vọng | You should update your password. |\n| will / would | tương lai, ý định; lời mời/đề nghị lịch sự | Would you like some coffee? |\n| need not / don't have to | không cần thiết | You don't have to bring anything. |\n| must not | cấm | You must not smoke here. |\n\nPhân biệt quan trọng: `must not` (CẤM) ≠ `don't have to` (KHÔNG CẦN).",
+      "examples": [
+        {
+          "en": "Guests may use the fitness center free of charge.",
+          "vi": "Khách có thể sử dụng phòng tập miễn phí."
+        },
+        {
+          "en": "You don't have to print the ticket; a digital copy is fine.",
+          "vi": "Bạn không cần in vé; bản điện tử là được."
+        },
+        {
+          "en": "Staff must not share their passwords with anyone.",
+          "vi": "Nhân viên tuyệt đối không được chia sẻ mật khẩu với bất kỳ ai."
+        }
+      ]
+    },
+    {
+      "heading": "3. Modal + have + V3 (nói về quá khứ)",
+      "content": "| Cấu trúc | Nghĩa | Ví dụ |\n| --- | --- | --- |\n| should have V3 | lẽ ra nên (nhưng đã không) | We should have ordered more paper. |\n| shouldn't have V3 | lẽ ra không nên (nhưng đã làm) | He shouldn't have sent that e-mail. |\n| must have V3 | chắc hẳn đã (suy đoán chắc) | She must have left already. |\n| can't / couldn't have V3 | không thể nào đã | He can't have finished so soon. |\n| may / might / could have V3 | có lẽ đã | The file may have been deleted. |\n| could have V3 | lẽ ra đã có thể (nhưng không) | We could have won the contract. |\n| needn't have V3 | lẽ ra không cần (nhưng đã làm) | You needn't have waited. |",
+      "examples": [
+        {
+          "en": "The shipment should have arrived yesterday, but it is still in transit.",
+          "vi": "Lẽ ra lô hàng phải đến từ hôm qua, nhưng nó vẫn đang trên đường vận chuyển."
+        },
+        {
+          "en": "Mr. Kwon isn't at his desk; he must have gone to lunch.",
+          "vi": "Ông Kwon không có ở bàn; chắc hẳn ông ấy đã đi ăn trưa."
+        },
+        {
+          "en": "The error might have been caused by a software update.",
+          "vi": "Lỗi có lẽ đã do một bản cập nhật phần mềm gây ra."
+        }
+      ]
+    },
+    {
+      "heading": "4. Cụm từ lịch sự & cố định trong TOEIC",
+      "content": "- `Would you mind + V-ing?` (Bạn có phiền...?)\n- `Would you like + N / to V?` (Bạn có muốn...?)\n- `Could / Would you please + V?` (Bạn vui lòng...?)\n- `May I + V?` (Tôi có thể...?)\n- `Shall we + V?` (Chúng ta... nhé?)\n- `would rather + V` (thích hơn), `would like to + V` (muốn).\n- `be able to` dùng được ở mọi thì: `will be able to`, `have been able to`. Không viết *will can*.\n- `be supposed to + V` = đáng lẽ phải/được cho là.",
+      "examples": [
+        {
+          "en": "Would you mind sending me the agenda before the meeting?",
+          "vi": "Anh có phiền gửi cho tôi chương trình họp trước buổi họp không?"
+        },
+        {
+          "en": "After the upgrade, users will be able to access the system remotely.",
+          "vi": "Sau khi nâng cấp, người dùng sẽ có thể truy cập hệ thống từ xa."
+        },
+        {
+          "en": "The train was supposed to leave at 9:00, but it was delayed.",
+          "vi": "Tàu lẽ ra khởi hành lúc 9 giờ nhưng bị hoãn."
+        }
+      ]
+    },
+    {
+      "heading": "5. Lỗi thường gặp",
+      "content": "- *must to submit*, *can submits*, *should submitted* → SAI. Sau modal luôn là V nguyên mẫu: `must submit`.\n- *will can* → SAI. Dùng `will be able to`.\n- Nhầm `must not` và `don't have to`.\n- Bị động sau modal quên 'be': *The form must signed* → `must be signed`.\n- Sau `ought` phải có `to`: `ought to` + V.",
+      "examples": [
+        {
+          "en": "All receipts should be attached to the expense report.",
+          "vi": "Tất cả hóa đơn nên được đính kèm báo cáo chi phí."
+        },
+        {
+          "en": "We ought to review the budget before approving new hires.",
+          "vi": "Chúng ta nên xem lại ngân sách trước khi duyệt tuyển người mới."
+        }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Thấy modal (can, must, should, may, will...) ngay trước chỗ trống → loại hết đáp án có -s, -ed, -ing, to; chỉ chọn V nguyên mẫu hoặc 'be + V3' (bị động).",
+    "Sau modal + chỗ trống không có tân ngữ và chủ ngữ là vật → 'be + V3'.",
+    "Câu có 'yesterday, last week' + nghĩa tiếc nuối/suy đoán → modal + have + V3 (should have, must have, may have).",
+    "Khi phải chọn modal theo nghĩa: quy định/bắt buộc → must/have to; cho phép → may/can; lời khuyên → should; suy đoán có lẽ → may/might.",
+    "Phân biệt 'must not' (cấm) với 'do not have to / need not' (không cần) – TOEIC thích đặt hai đáp án này cạnh nhau."
+  ],
+  "exercises": [
+    {
+      "q": "All visitors must ------- at the reception desk before entering the laboratory.",
+      "options": [
+        "registering",
+        "registered",
+        "register",
+        "to register"
+      ],
+      "answer": 2,
+      "explain_vi": "Sau động từ khuyết thiếu 'must' dùng V nguyên mẫu không to → 'register'. 'To register' sai vì must không đi với to."
+    },
+    {
+      "q": "The final version of the report should ------- to the director by noon on Friday.",
+      "options": [
+        "send",
+        "be sent",
+        "sending",
+        "have sent"
+      ],
+      "answer": 1,
+      "explain_vi": "Báo cáo được gửi (không có tân ngữ, chủ ngữ là vật) → bị động sau modal: 'should be sent'."
+    },
+    {
+      "q": "After the new software is installed, employees ------- to submit expense reports from their phones.",
+      "options": [
+        "can",
+        "will be able",
+        "are possible",
+        "could"
+      ],
+      "answer": 1,
+      "explain_vi": "Phía sau chỗ trống có 'to submit' → cần 'be able to'. 'Will be able' + 'to submit' đúng thì tương lai. 'Can/could' không đi với to."
+    },
+    {
+      "q": "Passengers ------- bring liquids over 100 ml in their carry-on bags; such items will be confiscated.",
+      "options": [
+        "must not",
+        "need not",
+        "do not have to",
+        "might not"
+      ],
+      "answer": 0,
+      "explain_vi": "Vế sau 'sẽ bị tịch thu' → đây là điều CẤM → 'must not'. 'Need not / do not have to' nghĩa là không cần – sai nghĩa."
+    },
+    {
+      "q": "Ms. Ruiz is not answering her phone; she ------- in a meeting with the clients.",
+      "options": [
+        "must have",
+        "should",
+        "must be",
+        "has to"
+      ],
+      "answer": 2,
+      "explain_vi": "Suy đoán chắc chắn ở hiện tại → 'must be'. 'Must have' phải đi với V3 (must have been); 'has to' chỉ nghĩa vụ, không phải suy đoán."
+    },
+    {
+      "q": "Attendees ------- bring their own laptops, as computers will be provided at each workstation.",
+      "options": [
+        "must",
+        "do not need to",
+        "should",
+        "had better"
+      ],
+      "answer": 1,
+      "explain_vi": "Vế sau 'máy tính sẽ được cung cấp' → KHÔNG CẦN mang laptop → 'do not need to'. 'Must/should/had better' đều mang nghĩa nên/phải mang – mâu thuẫn."
+    },
+    {
+      "q": "We ------- the tickets earlier; now the concert is completely sold out.",
+      "options": [
+        "should buy",
+        "must have bought",
+        "should have bought",
+        "could buy"
+      ],
+      "answer": 2,
+      "explain_vi": "Tiếc nuối về việc trong quá khứ (lẽ ra nên mua sớm) → 'should have + V3'. 'Must have bought' là suy đoán đã mua – mâu thuẫn với việc vé đã hết."
+    },
+    {
+      "q": "------- you please confirm your attendance by replying to this e-mail?",
+      "options": [
+        "Should",
+        "Must",
+        "Would",
+        "Shall"
+      ],
+      "answer": 2,
+      "explain_vi": "Cấu trúc yêu cầu lịch sự 'Would/Could you please + V?'. 'Must you please' và 'Should you please' không tồn tại."
+    },
+    {
+      "q": "The water damage on the ceiling ------- by a leaking pipe on the floor above.",
+      "options": [
+        "may have caused",
+        "may have been caused",
+        "may cause",
+        "may be causing"
+      ],
+      "answer": 1,
+      "explain_vi": "Suy đoán về quá khứ + bị động (vết ố bị gây ra bởi ống rò) → 'may have been caused'. 'May have caused' là chủ động – nhưng sau chỗ trống có 'by' và không có tân ngữ."
+    },
+    {
+      "q": "Guests ------- use the business center at any time; it is open 24 hours a day.",
+      "options": [
+        "may",
+        "must",
+        "would",
+        "should have"
+      ],
+      "answer": 0,
+      "explain_vi": "Nghĩa 'được phép' (trung tâm mở 24 giờ) → 'may'. 'Must' là bắt buộc – không hợp lý; 'should have' cần V3."
+    },
+    {
+      "q": "Mr. Adler ------- left the office already; his coat and bag are gone.",
+      "options": [
+        "can't have",
+        "needn't have",
+        "should have",
+        "must have"
+      ],
+      "answer": 3,
+      "explain_vi": "Bằng chứng rõ ràng (áo và túi đã không còn) → suy đoán chắc chắn về quá khứ 'must have + V3'. 'Can't have' nghĩa ngược lại."
+    },
+    {
+      "q": "The proposal ------- to be approved by the board, but the vote was postponed.",
+      "options": [
+        "supposed",
+        "must",
+        "should",
+        "was supposed"
+      ],
+      "answer": 3,
+      "explain_vi": "Cụm 'be supposed to + V' = đáng lẽ (nhưng thực tế không xảy ra) → 'was supposed to be approved'. 'Should/must' không đi với 'to'."
+    },
+    {
+      "q": "You ------- have printed the boarding pass; the airline accepts mobile check-in.",
+      "options": [
+        "needn't",
+        "couldn't",
+        "must not",
+        "should"
+      ],
+      "answer": 0,
+      "explain_vi": "'Needn't have + V3' = lẽ ra không cần làm (nhưng đã làm). Hãng chấp nhận vé điện tử → in là không cần thiết. 'Should have' (lẽ ra nên) mâu thuẫn nghĩa."
+    },
+    {
+      "q": "Given the strong sales figures, the regional manager ------- pleased with her team's performance.",
+      "options": [
+        "must be",
+        "must have",
+        "should being",
+        "can't be"
+      ],
+      "answer": 0,
+      "explain_vi": "Suy luận logic ở hiện tại từ số liệu bán hàng tốt → 'must be pleased'. 'Can't be' mâu thuẫn nghĩa; 'must have' cần V3; 'should being' sai cấu trúc."
+    },
+    {
+      "q": "Had the engineers tested the prototype more thoroughly, the design flaw ------- before production began.",
+      "options": [
+        "would identify",
+        "had been identified",
+        "could identify",
+        "could have been identified"
+      ],
+      "answer": 3,
+      "explain_vi": "Đảo ngữ điều kiện loại 3 ('Had the engineers tested') → mệnh đề chính 'could/would have + V3'; lỗi thiết kế được phát hiện (bị động) → 'could have been identified'."
+    }
+  ]
+}

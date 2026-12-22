@@ -1,0 +1,160 @@
+{
+  "id": "g05",
+  "title": "Perfect Tenses",
+  "title_vi": "Các thì hoàn thành",
+  "level": 1,
+  "summary_vi": "Các thì hoàn thành (have/has/had/will have + V3) nối hai mốc thời gian: hiện tại hoàn thành nối quá khứ với hiện tại, quá khứ hoàn thành chỉ việc xảy ra trước một mốc quá khứ, tương lai hoàn thành chỉ việc sẽ xong trước một mốc tương lai. Dấu hiệu: since, for, already, yet, by the time, by + thời gian.",
+  "sections": [
+    {
+      "heading": "1. V3 (quá khứ phân từ) là gì?",
+      "content": "Mọi thì hoàn thành đều dùng **V3** – còn gọi là **quá khứ phân từ** (past participle). Đây là 'cột 3' trong bảng động từ.\n\n- Động từ có quy tắc: V3 giống V2, thêm *-ed*: *finish – finished – **finished***.\n- Động từ bất quy tắc: phải học thuộc.\n\n| Nguyên mẫu | V2 | V3 |\n| be | was/were | been |\n| do | did | done |\n| go | went | gone |\n| write | wrote | written |\n| take | took | taken |\n| begin | began | begun |\n| grow | grew | grown |\n| choose | chose | chosen |\n| rise | rose | risen |\n| see | saw | seen |\n\nCông thức chung: `have/has/had/will have + V3`. 'Have' ở đây là **trợ động từ** (từ giúp tạo thì), không mang nghĩa 'có'.",
+      "examples": [
+        { "en": "She has written three reports this week.", "vi": "Tuần này cô ấy đã viết ba bản báo cáo. (written = V3 của write)" },
+        { "en": "Prices have risen steadily since January.", "vi": "Giá đã tăng đều đặn kể từ tháng Một. (risen = V3 của rise)" }
+      ]
+    },
+    {
+      "heading": "2. Hiện tại hoàn thành (Present Perfect)",
+      "content": "**Cấu trúc**: `S + have/has + V3`. (I/You/We/They/N số nhiều → *have*; He/She/It/N số ít → *has*.)\nPhủ định: *have/has not + V3*. Nghi vấn: *Have/Has + S + V3?*\n\n**Cách dùng**:\n- **Việc bắt đầu trong quá khứ, kéo dài đến hiện tại** (thường với *since/for*): *Mr. Ali **has worked** here **for** ten years.* (đến giờ vẫn làm)\n- **Việc vừa mới xảy ra / đã xảy ra nhưng không nói rõ khi nào, kết quả còn liên quan hiện tại**: *The package **has** just **arrived**.* / *I **have already sent** the invoice.*\n- **Kinh nghiệm** (đã từng): *Have you ever **visited** our factory?*\n\n**Dấu hiệu**: *since + mốc thời gian (since 2020, since Monday), for + khoảng thời gian (for three years), already, yet (phủ định/nghi vấn), just, recently, lately, ever, never, so far, up to now, to date, over the past/last + khoảng thời gian, this is the first time…*\n\n**Since vs For**: *since* + **mốc** (since 2019, since last week, since he joined); *for* + **khoảng** (for two months, for a long time).",
+      "examples": [
+        { "en": "Our company has operated in Vietnam since 2015.", "vi": "Công ty chúng tôi đã hoạt động ở Việt Nam từ năm 2015 (đến nay)." },
+        { "en": "Have you finished the budget report yet?", "vi": "Bạn đã hoàn thành báo cáo ngân sách chưa?" },
+        { "en": "Sales have increased by 20 percent over the past two years.", "vi": "Doanh số đã tăng 20% trong hai năm qua." }
+      ]
+    },
+    {
+      "heading": "3. Hiện tại hoàn thành vs. quá khứ đơn",
+      "content": "Đây là phần học viên mất gốc hay nhầm nhất.\n\n| Quá khứ đơn | Hiện tại hoàn thành |\n| Có **mốc thời gian quá khứ xác định**: yesterday, last year, ago, in 2010 | **Không** có mốc quá khứ cụ thể, hoặc giai đoạn **kéo dài đến nay**: since, for, so far, recently |\n| Sự việc đã kết thúc hẳn | Sự việc còn liên quan/ảnh hưởng hiện tại |\n| He **worked** here in 2018. (giờ không làm nữa) | He **has worked** here since 2018. (giờ vẫn làm) |\n\nQuy tắc vàng: **có 'ago / last / yesterday / in + năm đã qua' → KHÔNG dùng have/has + V3.**",
+      "examples": [
+        { "en": "I met Ms. Tanaka last month.", "vi": "Tôi đã gặp bà Tanaka tháng trước. (mốc quá khứ xác định)" },
+        { "en": "I have met Ms. Tanaka several times.", "vi": "Tôi đã gặp bà Tanaka vài lần rồi. (không nói khi nào, nhấn mạnh kinh nghiệm)" },
+        { "en": "The store has served customers for over 50 years.", "vi": "Cửa hàng đã phục vụ khách hàng hơn 50 năm (và vẫn đang phục vụ)." }
+      ]
+    },
+    {
+      "heading": "4. Quá khứ hoàn thành (Past Perfect)",
+      "content": "**Cấu trúc**: `S + had + V3` (mọi chủ ngữ đều dùng *had*).\n\n**Cách dùng**: diễn tả việc xảy ra **trước** một việc khác hoặc trước một mốc trong quá khứ — 'quá khứ của quá khứ'.\n- *When I arrived at the station, the train **had** already **left**.* (Tàu rời đi trước, tôi đến sau.)\n\n**Dấu hiệu**: *by the time + quá khứ đơn, before, after, already, by + mốc quá khứ (by last Friday, by 2010), until then*.\n\nCông thức hay gặp:\n- `By the time + S + V2, S + had + V3`: *By the time the manager **arrived**, the meeting **had started**.*\n- `After + S + had V3, S + V2`: *After she **had reviewed** the file, she **signed** it.*\n- `S + had + V3 + before + S + V2`.",
+      "examples": [
+        { "en": "By the time the CEO arrived, the guests had already left.", "vi": "Khi giám đốc điều hành đến nơi thì khách đã về hết rồi." },
+        { "en": "The company had completed the project before the deadline.", "vi": "Công ty đã hoàn thành dự án trước hạn chót." },
+        { "en": "Ms. Ramos had worked in sales for five years before she became a manager.", "vi": "Bà Ramos đã làm kinh doanh năm năm trước khi trở thành quản lý." }
+      ]
+    },
+    {
+      "heading": "5. Tương lai hoàn thành và thì hoàn thành tiếp diễn",
+      "content": "**Tương lai hoàn thành (Future Perfect)**: `S + will have + V3` — việc **sẽ hoàn tất trước** một mốc trong tương lai.\n- Dấu hiệu: *by + mốc tương lai (by next Monday, by the end of the year, by 2030), by the time + hiện tại đơn*.\n- *By the end of this year, we **will have opened** five new stores.*\n\n**Hiện tại hoàn thành tiếp diễn**: `S + have/has been + V-ing` — nhấn mạnh **quá trình kéo dài liên tục** đến hiện tại: *She **has been working** on this project **for** six months.*\n\n**Quá khứ hoàn thành tiếp diễn**: `S + had been + V-ing` – việc kéo dài đến một mốc quá khứ: *He **had been waiting** for an hour when the bus came.*\n\n| Thì | Công thức | Dấu hiệu chính |\n| Hiện tại hoàn thành | have/has + V3 | since, for, already, yet, so far, recently |\n| Quá khứ hoàn thành | had + V3 | by the time + V2, before/after (quá khứ) |\n| Tương lai hoàn thành | will have + V3 | by + mốc tương lai, by the time + V(s) |\n| HTHT tiếp diễn | have/has been + V-ing | for/since + nhấn mạnh quá trình |",
+      "examples": [
+        { "en": "By next March, Mr. Brown will have worked here for 20 years.", "vi": "Đến tháng Ba tới, ông Brown sẽ đã làm việc ở đây được 20 năm." },
+        { "en": "The engineers have been testing the new software since Monday.", "vi": "Các kỹ sư đã và đang thử nghiệm phần mềm mới từ thứ Hai." },
+        { "en": "By the time you receive this letter, we will have moved to our new office.", "vi": "Khi bạn nhận được thư này, chúng tôi sẽ đã chuyển đến văn phòng mới." }
+      ]
+    },
+    {
+      "heading": "6. Lỗi thường gặp",
+      "content": "- **Dùng V2 thay V3**: ~~has wrote, have went~~ → *has **written**, have **gone***.\n- **Dùng hiện tại hoàn thành với mốc quá khứ**: ~~has launched last month~~ → *launched last month*.\n- **Nhầm since/for**: ~~since three years~~ → *for three years*; ~~for 2019~~ → *since 2019*.\n- **Nhầm have/has**: *The company **has**…; The companies **have**…*\n- **By the time + tương lai**: sau *by the time* nói về tương lai dùng **hiện tại đơn**, không dùng *will*: ~~By the time he will arrive~~ → *By the time he **arrives**, we will have finished.*",
+      "examples": [
+        { "en": "The number of applicants has grown since the job was advertised online.", "vi": "Số người nộp đơn đã tăng kể từ khi công việc được đăng tuyển trực tuyến." },
+        { "en": "We have known Mr. Ortiz for many years.", "vi": "Chúng tôi đã biết ông Ortiz nhiều năm rồi. ('for' + khoảng thời gian)" }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "since/for/so far/to date/over the past + thời gian/recently → chọn have/has + V3. Nhớ kiểm tra chủ ngữ để chọn have hay has.",
+    "'By the time + quá khứ đơn' → mệnh đề còn lại dùng had + V3; 'By the time + hiện tại đơn' → mệnh đề còn lại dùng will have + V3.",
+    "'by + mốc tương lai' (by next year, by the end of the month) + động từ hoàn tất → will have + V3.",
+    "'already' và 'just' thường đứng giữa have/has và V3; 'yet' đứng cuối câu phủ định/nghi vấn.",
+    "Có ago / last / yesterday / in + năm đã qua → loại ngay mọi đáp án have/has + V3."
+  ],
+  "exercises": [
+    {
+      "q": "Ms. Lim ------- for this company since 2016.",
+      "options": ["has worked", "works", "worked", "is working"],
+      "answer": 0,
+      "explain_vi": "'since 2016' → việc bắt đầu trong quá khứ và kéo dài đến nay → hiện tại hoàn thành 'has worked'. 'worked' (quá khứ đơn) ngụ ý việc đã kết thúc, không đi với 'since'."
+    },
+    {
+      "q": "We have used this supplier ------- more than ten years.",
+      "options": ["since", "ago", "for", "during"],
+      "answer": 2,
+      "explain_vi": "Sau chỗ trống là khoảng thời gian 'more than ten years' → 'for'. 'since' chỉ đi với mốc thời gian (since 2014), không đi với khoảng thời gian."
+    },
+    {
+      "q": "I have ------- sent the contract to the legal department for review.",
+      "options": ["yet", "already", "since", "ago"],
+      "answer": 1,
+      "explain_vi": "Câu khẳng định, đứng giữa 'have' và V3 → 'already' (đã… rồi). 'yet' dùng cho câu phủ định/nghi vấn và thường đứng cuối câu."
+    },
+    {
+      "q": "The number of online orders ------- significantly over the past six months.",
+      "options": ["increase", "have increased", "increasing", "has increased"],
+      "answer": 3,
+      "explain_vi": "'over the past six months' → hiện tại hoàn thành; chủ ngữ chính là 'The number' (số ít) → 'has increased'. 'have increased' là bẫy vì 'orders' số nhiều đứng gần chỗ trống."
+    },
+    {
+      "q": "The new branch ------- last month and is already very busy.",
+      "options": ["has opened", "have opened", "opened", "had opened"],
+      "answer": 2,
+      "explain_vi": "'last month' là mốc quá khứ xác định → quá khứ đơn 'opened'. 'has opened' là bẫy vì có 'already' ở vế sau, nhưng mốc 'last month' không đi với hiện tại hoàn thành."
+    },
+    {
+      "q": "By the time Mr. Evans arrived at the airport, his flight -------.",
+      "options": ["has departed", "had departed", "departs", "will depart"],
+      "answer": 1,
+      "explain_vi": "'By the time + quá khứ đơn (arrived)' → việc xảy ra trước đó dùng quá khứ hoàn thành 'had departed'. 'has departed' là hiện tại hoàn thành, không khớp với mốc quá khứ."
+    },
+    {
+      "q": "Have you ------- the revised schedule for the conference?",
+      "options": ["seen", "saw", "see", "seeing"],
+      "answer": 0,
+      "explain_vi": "'Have + S + V3?' → V3 của 'see' là 'seen'. 'saw' là V2, không dùng sau 'have'."
+    },
+    {
+      "q": "The technicians have not ------- the problem with the server yet.",
+      "options": ["fix", "fixing", "fixes", "fixed"],
+      "answer": 3,
+      "explain_vi": "'have not + V3' (có 'yet' – dấu hiệu hiện tại hoàn thành) → 'fixed'. 'fix' là nguyên mẫu, không đứng sau 'have' trong thì hoàn thành."
+    },
+    {
+      "q": "By the end of next year, the company ------- 50 new employees.",
+      "options": ["will have hired", "has hired", "had hired", "hires"],
+      "answer": 0,
+      "explain_vi": "'By the end of next year' = 'by + mốc tương lai' → tương lai hoàn thành 'will have hired'. 'had hired' dùng cho mốc quá khứ, không hợp với 'next year'."
+    },
+    {
+      "q": "Ms. Choi ------- the sales team for three years before she was promoted to director.",
+      "options": ["has led", "leads", "had led", "will lead"],
+      "answer": 2,
+      "explain_vi": "Việc dẫn dắt nhóm xảy ra trước một việc khác trong quá khứ ('was promoted') → quá khứ hoàn thành 'had led'. 'has led' nối với hiện tại, không hợp vì việc thăng chức đã xảy ra trong quá khứ."
+    },
+    {
+      "q": "To date, more than 3,000 people ------- for the annual marathon.",
+      "options": ["registers", "had registered", "registering", "have registered"],
+      "answer": 3,
+      "explain_vi": "'To date' (tính đến nay) là dấu hiệu hiện tại hoàn thành; chủ ngữ 'people' số nhiều → 'have registered'. 'had registered' cần một mốc quá khứ để so sánh, câu này tính đến hiện tại."
+    },
+    {
+      "q": "The research team ------- on the new vaccine for almost two years now.",
+      "options": ["is working", "has been working", "worked", "had been working"],
+      "answer": 1,
+      "explain_vi": "'for almost two years now' → quá trình kéo dài liên tục từ quá khứ đến hiện tại → hiện tại hoàn thành tiếp diễn 'has been working'. 'is working' (hiện tại tiếp diễn) không đi với 'for + khoảng thời gian' kéo dài đến nay."
+    },
+    {
+      "q": "By the time the renovation is complete, the restaurant ------- closed for nearly four months.",
+      "options": ["has been", "had been", "will have been", "is"],
+      "answer": 2,
+      "explain_vi": "'By the time + hiện tại đơn (is complete)' nói về tương lai → mệnh đề chính dùng tương lai hoàn thành 'will have been'. 'had been' là quá khứ hoàn thành – chỉ đi với 'by the time + quá khứ đơn'."
+    },
+    {
+      "q": "Since Mr. Novak ------- the marketing department, the company's online presence has grown considerably.",
+      "options": ["took over", "has taken over", "takes over", "will take over"],
+      "answer": 0,
+      "explain_vi": "Cấu trúc 'Since + mốc quá khứ (quá khứ đơn), S + have/has + V3'. Mệnh đề sau 'since' chỉ thời điểm bắt đầu trong quá khứ → 'took over'. 'has taken over' là bẫy vì nhìn thấy mệnh đề chính dùng hiện tại hoàn thành."
+    },
+    {
+      "q": "The quarterly report had already been distributed to shareholders before the accounting error -------.",
+      "options": ["has discovered", "was discovered", "discovers", "had discovered"],
+      "answer": 1,
+      "explain_vi": "Mệnh đề chính dùng quá khứ hoàn thành (xảy ra trước), nên mệnh đề sau 'before' (xảy ra sau) dùng quá khứ đơn; lỗi 'được phát hiện' → bị động 'was discovered'. 'had discovered' sai vì là chủ động (lỗi không tự phát hiện) và sai trình tự thời gian."
+    }
+  ]
+}

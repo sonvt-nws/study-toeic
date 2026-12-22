@@ -1,0 +1,164 @@
+{
+  "id": "g12",
+  "title": "Prepositions",
+  "title_vi": "Giới từ thời gian, nơi chốn & giới từ đi kèm",
+  "level": 2,
+  "summary_vi": "Giới từ là từ nhỏ đứng trước danh từ để chỉ thời gian, nơi chốn, quan hệ (in, on, at, by, for, during…). TOEIC kiểm tra 3 mảng: giới từ thời gian/nơi chốn, cặp dễ nhầm (by/until, for/during, between/among), và giới từ đi kèm cố định sau động từ, tính từ, danh từ. Cuối bài phân biệt giới từ với liên từ (during vs while, because of vs because).",
+  "sections": [
+    {
+      "heading": "1. Giới từ là gì? Quy tắc vàng",
+      "content": "**Giới từ** (preposition) là từ đứng **trước danh từ / đại từ / V-ing** để nối chúng với phần còn lại của câu, cho biết *ở đâu, khi nào, bằng cách nào, với ai…*\n\nQuy tắc vàng:\n- Sau giới từ là **danh từ, cụm danh từ, đại từ tân ngữ hoặc V-ing** — **không** phải động từ chia thì hay mệnh đề.\n  *She left **without saying** goodbye.* (không ~~without say~~)\n  *Thank you **for your help**.* / *I'm interested **in joining** the team.*\n- Một số cụm giới từ dài hoạt động như một giới từ: *because of, due to, owing to, in spite of, despite, according to, in addition to, instead of, prior to, regardless of, on behalf of, in charge of*.",
+      "examples": [
+        { "en": "The meeting was postponed because of the storm.", "vi": "Cuộc họp bị hoãn vì cơn bão. (because of + danh từ)" },
+        { "en": "Before leaving the office, please lock the door.", "vi": "Trước khi rời văn phòng, vui lòng khóa cửa. (giới từ + V-ing)" },
+        { "en": "Ms. Kim is in charge of the marketing department.", "vi": "Bà Kim phụ trách phòng marketing." }
+      ]
+    },
+    {
+      "heading": "2. Giới từ thời gian: in / on / at và các giới từ khác",
+      "content": "| Giới từ | Dùng với | Ví dụ |\n| at | giờ, thời điểm cụ thể | at 9 a.m., at noon, at midnight, at the end of the month |\n| on | ngày, thứ, ngày tháng | on Monday, on May 5, on weekdays, on the first day |\n| in | tháng, năm, mùa, buổi, khoảng dài | in June, in 2025, in the morning, in summer, in the next decade |\n\n**Các giới từ thời gian quan trọng khác**:\n- **by** + mốc = *trước hoặc muộn nhất là* (hạn chót): *Submit it **by** Friday.*\n- **until / till** + mốc = *cho đến khi* (hành động kéo dài liên tục đến mốc đó): *The store is open **until** 9 p.m.*\n- **for** + khoảng thời gian (bao lâu): ***for** three weeks*.\n- **during** + danh từ chỉ sự kiện/giai đoạn (trong suốt): ***during** the meeting, **during** the holiday season*.\n- **within** + khoảng thời gian = trong vòng: ***within** 24 hours*.\n- **since** + mốc (kể từ – với hiện tại hoàn thành).\n- **prior to / before**, **after / following**: ***prior to** the meeting, **following** the presentation*.\n- **throughout** = suốt, xuyên suốt: ***throughout** the year*.\n- **in + khoảng thời gian** = sau… nữa (tương lai): *The results will be ready **in** two days.*\n\n**by vs until**:\n- *Please return the form **by** June 10.* (hạn chót – hành động xảy ra một lần trước mốc)\n- *The sale lasts **until** June 10.* (kéo dài liên tục đến mốc)",
+      "examples": [
+        { "en": "The conference starts at 10 a.m. on Tuesday.", "vi": "Hội nghị bắt đầu lúc 10 giờ sáng thứ Ba." },
+        { "en": "All reports must be submitted by the end of the month.", "vi": "Tất cả báo cáo phải được nộp chậm nhất vào cuối tháng." },
+        { "en": "Mobile phones must be turned off during the performance.", "vi": "Điện thoại di động phải được tắt trong suốt buổi biểu diễn." },
+        { "en": "We will respond to your inquiry within two business days.", "vi": "Chúng tôi sẽ trả lời yêu cầu của bạn trong vòng hai ngày làm việc." }
+      ]
+    },
+    {
+      "heading": "3. Giới từ nơi chốn và chuyển động",
+      "content": "| Giới từ | Dùng với | Ví dụ |\n| at | điểm cụ thể, địa chỉ có số nhà | at the front desk, at the airport, at 25 Pine Street |\n| on | bề mặt, tầng, đường phố | on the table, on the third floor, on Main Street |\n| in | bên trong không gian, thành phố, quốc gia | in the office, in the drawer, in Hanoi, in Japan |\n\n**Các giới từ nơi chốn khác**: *next to / beside* (bên cạnh), *near* (gần), *between A and B* (giữa hai), *among* (giữa nhiều, trong số), *opposite / across from* (đối diện), *behind* (phía sau), *in front of* (phía trước), *above / over* (phía trên), *below / under* (phía dưới), *throughout* (khắp), *within* (trong phạm vi), *along* (dọc theo).\n\n**Chuyển động**: *to* (đến), *into* (vào trong), *from* (từ), *through* (xuyên qua), *across* (băng qua), *toward(s)* (về phía), *past* (đi ngang qua).\n\n**between vs among**: *between* cho **hai** đối tượng (hoặc được kể tên riêng); *among* cho **ba trở lên** / một nhóm: ***among** the employees*, ***between** the two buildings*.",
+      "examples": [
+        { "en": "Please wait for me at the reception desk on the second floor.", "vi": "Vui lòng đợi tôi ở quầy lễ tân trên tầng hai." },
+        { "en": "The bank is located between the post office and the library.", "vi": "Ngân hàng nằm giữa bưu điện và thư viện." },
+        { "en": "The new policy is popular among younger employees.", "vi": "Chính sách mới được ưa chuộng trong số những nhân viên trẻ." },
+        { "en": "We have branches throughout Southeast Asia.", "vi": "Chúng tôi có chi nhánh khắp Đông Nam Á." }
+      ]
+    },
+    {
+      "heading": "4. Giới từ đi kèm (collocations) – học theo cụm",
+      "content": "Nhiều động từ, tính từ, danh từ luôn đi với một giới từ cố định. Không có quy tắc – phải **học theo cụm**.\n\n**Động từ + giới từ**:\n| apply for (nộp đơn xin) | comply with (tuân thủ) | depend on / rely on (phụ thuộc) |\n| respond to / reply to (trả lời) | participate in (tham gia) | specialize in (chuyên về) |\n| account for (chiếm, giải thích) | refer to (tham khảo) | consist of (bao gồm) |\n| register for / sign up for (đăng ký) | contribute to (đóng góp) | inquire about (hỏi về) |\n\n**Tính từ + giới từ**:\n| responsible for (chịu trách nhiệm) | eligible for (đủ điều kiện) | familiar with (quen thuộc) |\n| interested in (quan tâm) | aware of (nhận thức) | capable of (có khả năng) |\n| satisfied with (hài lòng) | similar to (giống) | subject to (phải chịu, tùy thuộc) |\n\n**Danh từ + giới từ**:\n| increase/decrease in (tăng/giảm về) | demand for (nhu cầu về) | access to (quyền truy cập) |\n| solution to (giải pháp cho) | reason for (lý do) | experience in (kinh nghiệm trong) |\n\n**Cụm cố định**: *on time* (đúng giờ), *in time* (kịp lúc), *in advance* (trước), *on behalf of* (thay mặt), *in charge of* (phụ trách), *at no extra cost* (miễn phí thêm), *on display* (được trưng bày), *out of stock* (hết hàng), *under construction* (đang xây dựng), *under warranty* (còn bảo hành).",
+      "examples": [
+        { "en": "Mr. Garcia is responsible for training new staff.", "vi": "Ông Garcia chịu trách nhiệm đào tạo nhân viên mới." },
+        { "en": "All employees must comply with the safety regulations.", "vi": "Tất cả nhân viên phải tuân thủ các quy định an toàn." },
+        { "en": "There has been an increase in demand for eco-friendly packaging.", "vi": "Đã có sự gia tăng nhu cầu về bao bì thân thiện với môi trường." },
+        { "en": "Prices are subject to change without notice.", "vi": "Giá có thể thay đổi mà không cần báo trước." }
+      ]
+    },
+    {
+      "heading": "5. Giới từ hay liên từ? (because of vs because)",
+      "content": "Part 5 rất hay cho cả giới từ lẫn liên từ có **cùng nghĩa** trong 4 đáp án. Cách chọn: **nhìn phía sau chỗ trống**.\n- Phía sau là **danh từ / cụm danh từ / V-ing** → **giới từ**.\n- Phía sau là **mệnh đề (S + V)** → **liên từ**.\n\n| Nghĩa | Giới từ (+ N / V-ing) | Liên từ (+ S + V) |\n| vì | because of, due to, owing to | because, since, as |\n| mặc dù | despite, in spite of | although, though, even though |\n| trong khi | during | while |\n| trước / sau khi | before, after, prior to, following | before, after |\n| cho đến khi | until | until |\n| ngoài… ra | in addition to, besides | — |\n| thay vì | instead of | — |\n\n- ***Despite** the rain, the event was a success.* / ***Although** it rained, the event was a success.*\n- ***During** the meeting, …* / ***While** we were meeting, …*\n\nLưu ý: *despite* **không** đi với *of* (~~despite of~~); *in spite of* thì có *of*.",
+      "examples": [
+        { "en": "Due to heavy traffic, the shuttle bus arrived late.", "vi": "Do giao thông đông đúc, xe buýt đưa đón đến muộn. (due to + cụm danh từ)" },
+        { "en": "Although sales fell, the company remained profitable.", "vi": "Mặc dù doanh số giảm, công ty vẫn có lãi. (although + mệnh đề)" },
+        { "en": "In addition to a salary, employees receive health insurance.", "vi": "Ngoài lương, nhân viên còn được nhận bảo hiểm y tế." }
+      ]
+    },
+    {
+      "heading": "6. Lỗi thường gặp",
+      "content": "- **Dùng động từ nguyên mẫu sau giới từ**: ~~interested in join~~ → *interested in **joining***. Đặc biệt cẩn thận với *to* là giới từ: *look forward **to meeting**, be committed **to providing**, be used **to working**, in addition **to offering***.\n- **Nhầm by/until**: ~~Submit the form until Friday.~~ → *by Friday*.\n- **Nhầm for/during**: ~~during three hours~~ → *for three hours*; *during the flight*.\n- **Thêm giới từ không cần thiết**: ~~discuss about, enter into the room, contact to~~.\n- **Nhầm in/on/at**: ~~in Monday, on 2025, at the morning~~ → *on Monday, in 2025, in the morning*.\n- **Dùng giới từ trước mệnh đề**: ~~because of the price was high~~ → *because the price was high*.",
+      "examples": [
+        { "en": "We look forward to working with you.", "vi": "Chúng tôi mong được làm việc cùng bạn. ('to' là giới từ → working)" },
+        { "en": "The office will be closed for two days during the renovation.", "vi": "Văn phòng sẽ đóng cửa hai ngày trong thời gian sửa chữa." }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Khi đáp án có cả giới từ và liên từ cùng nghĩa (despite/although, because of/because, during/while): nhìn phía sau – danh từ thì chọn giới từ, mệnh đề S + V thì chọn liên từ.",
+    "Hạn chót (submit, return, complete, finish) + mốc → 'by'; trạng thái kéo dài (open, stay, last, remain, valid) + mốc → 'until'.",
+    "'for' + con số thời gian (for two weeks); 'during' + sự kiện (during the conference); 'within' + khoảng thời gian (within 30 days) hay xuất hiện với chính sách đổi trả/bảo hành.",
+    "Học thuộc cụm hay ra: responsible for, eligible for, comply with, subject to, in charge of, on behalf of, prior to, in advance, at no additional cost, access to, increase in, demand for.",
+    "Sau giới từ (kể cả 'to' trong look forward to, be committed to, in addition to) luôn dùng V-ing, không dùng V nguyên mẫu."
+  ],
+  "exercises": [
+    {
+      "q": "The quarterly meeting will begin ------- 9:30 a.m.",
+      "options": ["at", "on", "in", "by"],
+      "answer": 0,
+      "explain_vi": "Trước giờ cụ thể dùng 'at' → 'at 9:30 a.m.'. 'on' dùng cho ngày/thứ; 'by 9:30' nghĩa là 'chậm nhất lúc 9:30', không hợp với 'will begin'."
+    },
+    {
+      "q": "Our office is closed ------- national holidays.",
+      "options": ["in", "on", "at", "for"],
+      "answer": 1,
+      "explain_vi": "Trước ngày cụ thể/ngày lễ dùng 'on' → 'on national holidays'. 'in' dùng cho tháng, năm, mùa – không dùng cho ngày."
+    },
+    {
+      "q": "Please submit your travel expense report ------- Friday at the latest.",
+      "options": ["until", "since", "by", "during"],
+      "answer": 2,
+      "explain_vi": "Hạn chót ('at the latest' – chậm nhất) cho hành động nộp → 'by Friday'. 'until' dùng cho hành động kéo dài liên tục đến mốc, không dùng cho hạn chót."
+    },
+    {
+      "q": "The new shopping center is located ------- the train station and the city hall.",
+      "options": ["among", "along", "through", "between"],
+      "answer": 3,
+      "explain_vi": "'between A and B' – giữa hai địa điểm được kể tên → 'between'. 'among' dùng cho ba đối tượng trở lên/nhóm, không đi với cấu trúc 'A and B'."
+    },
+    {
+      "q": "Ms. Russo has worked in the hotel industry ------- fifteen years.",
+      "options": ["since", "for", "during", "in"],
+      "answer": 1,
+      "explain_vi": "'fifteen years' là khoảng thời gian → 'for'. 'since' chỉ đi với mốc thời gian (since 2010); 'during' đi với sự kiện/giai đoạn có tên (during the war)."
+    },
+    {
+      "q": "The library will remain open ------- 10 p.m. during the exam period.",
+      "options": ["until", "by", "within", "at"],
+      "answer": 0,
+      "explain_vi": "'remain open' là trạng thái kéo dài liên tục đến một mốc → 'until 10 p.m.'. 'by' dùng cho hạn chót của hành động một lần, không đi với 'remain open'."
+    },
+    {
+      "q": "All employees are required to comply ------- the company's dress code.",
+      "options": ["to", "for", "on", "with"],
+      "answer": 3,
+      "explain_vi": "Cụm cố định 'comply with' (tuân thủ). 'comply to' là lỗi thường gặp do nhầm với 'conform to' hoặc 'adhere to'."
+    },
+    {
+      "q": "Mr. Brooks is responsible ------- organizing the annual sales conference.",
+      "options": ["of", "to", "for", "with"],
+      "answer": 2,
+      "explain_vi": "Cụm cố định 'be responsible for + N/V-ing' (chịu trách nhiệm về). 'responsible to' nghĩa là 'chịu trách nhiệm trước ai' (báo cáo cho cấp trên) – không hợp với 'organizing'."
+    },
+    {
+      "q": "Customers who purchase a laptop this month will receive a free carrying case ------- no additional cost.",
+      "options": ["at", "in", "for", "with"],
+      "answer": 0,
+      "explain_vi": "Cụm cố định 'at no additional/extra cost' (không mất thêm phí). 'for no cost' không phải cụm chuẩn trong tiếng Anh thương mại."
+    },
+    {
+      "q": "Passengers are asked to remain seated ------- the flight unless the seatbelt sign is off.",
+      "options": ["while", "for", "throughout", "within"],
+      "answer": 2,
+      "explain_vi": "'throughout the flight' = suốt chuyến bay, theo sau là danh từ. 'while' là liên từ, phải theo sau bởi mệnh đề (while the plane is flying); 'for' cần một khoảng thời gian có số (for two hours)."
+    },
+    {
+      "q": "------- the heavy rain, the outdoor concert attracted more than 5,000 people.",
+      "options": ["Although", "Despite", "Because of", "Even though"],
+      "answer": 1,
+      "explain_vi": "Phía sau là cụm danh từ 'the heavy rain' → cần giới từ; nghĩa 'mặc dù trời mưa to vẫn thu hút 5.000 người' → 'Despite'. 'Although' và 'Even though' là liên từ, phải đi với mệnh đề; 'Because of' sai nghĩa."
+    },
+    {
+      "q": "Refunds will be issued only if the product is returned ------- 30 days of purchase.",
+      "options": ["during", "since", "until", "within"],
+      "answer": 3,
+      "explain_vi": "'within 30 days of purchase' = trong vòng 30 ngày kể từ khi mua – cụm rất phổ biến trong chính sách đổi trả. 'during' không đi với 'X days of'; 'until' cần một mốc thời gian, không phải khoảng thời gian."
+    },
+    {
+      "q": "We look forward to ------- you at our new showroom next month.",
+      "options": ["welcome", "welcoming", "welcomed", "be welcomed"],
+      "answer": 1,
+      "explain_vi": "Trong 'look forward to', 'to' là giới từ nên phải theo sau bởi V-ing → 'welcoming'. 'welcome' là bẫy vì nhầm 'to' với to-infinitive."
+    },
+    {
+      "q": "------- the sudden increase in orders, the factory has hired twenty temporary workers.",
+      "options": ["Because", "Since", "Owing to", "So that"],
+      "answer": 2,
+      "explain_vi": "Phía sau là cụm danh từ 'the sudden increase in orders' (không có động từ chia thì) → cần giới từ 'Owing to' (do, vì). 'Because' và 'Since' là liên từ, phải đi với mệnh đề; 'So that' (để mà) sai cả nghĩa lẫn cấu trúc."
+    },
+    {
+      "q": "Only employees who have completed the probationary period are eligible ------- the annual performance bonus.",
+      "options": ["for", "to", "of", "with"],
+      "answer": 0,
+      "explain_vi": "Cụm cố định 'eligible for + danh từ' (đủ điều kiện nhận). 'eligible to' chỉ đúng khi theo sau là động từ nguyên mẫu (eligible to receive); ở đây theo sau là cụm danh từ 'the annual performance bonus'."
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "g07",
+  "title": "Subject–Verb Agreement",
+  "title_vi": "Hòa hợp chủ ngữ – động từ",
+  "level": 2,
+  "summary_vi": "Động từ phải 'khớp' với chủ ngữ về số ít/số nhiều. Khó nhất là khi chủ ngữ bị chen giữa bởi cụm giới từ hoặc mệnh đề, hoặc chủ ngữ là danh từ không đếm được, each/every, the number of, either…or… TOEIC rất thích đặt bẫy bằng một danh từ số nhiều nằm sát động từ.",
+  "sections": [
+    {
+      "heading": "1. Quy tắc cơ bản",
+      "content": "**Hòa hợp chủ ngữ – động từ** (subject–verb agreement) nghĩa là: chủ ngữ **số ít** thì động từ **số ít**, chủ ngữ **số nhiều** thì động từ **số nhiều**.\n\n| | Chủ ngữ số ít (he, she, it, the manager, the company) | Chủ ngữ số nhiều (we, they, the managers) |\n| be (hiện tại) | is | are |\n| be (quá khứ) | was | were |\n| have | has | have |\n| động từ thường (hiện tại) | V-s/es: works, goes | V nguyên mẫu: work, go |\n| do | does | do |\n\n**Lưu ý**: Danh từ số nhiều *thêm -s*, nhưng động từ số ít mới *thêm -s*. Đừng nhầm: *The manager **works**.* / *The managers **work**.*\n\nThì quá khứ đơn (trừ was/were) và các động từ khuyết thiếu (*will, can, must, should*) **không thay đổi** theo chủ ngữ.",
+      "examples": [
+        { "en": "The new employee starts on Monday.", "vi": "Nhân viên mới bắt đầu làm việc vào thứ Hai. (số ít → starts)" },
+        { "en": "The new employees start on Monday.", "vi": "Các nhân viên mới bắt đầu làm việc vào thứ Hai. (số nhiều → start)" },
+        { "en": "Our supplier has increased its prices.", "vi": "Nhà cung cấp của chúng tôi đã tăng giá. (số ít → has)" }
+      ]
+    },
+    {
+      "heading": "2. Chủ ngữ bị 'chen giữa' – tìm đúng danh từ chính",
+      "content": "Bẫy phổ biến nhất: giữa chủ ngữ và động từ có một **cụm giới từ** hoặc **mệnh đề quan hệ** chứa danh từ khác. Động từ chỉ hòa hợp với **danh từ chính** (đứng trước giới từ).\n\nCách làm: **gạch bỏ** phần chen giữa bắt đầu bằng *of, in, for, with, on, from, about, who, which, that…*.\n\n- *The **list** [of candidates] **is** on your desk.* (list → is, không phải candidates → are)\n- *The **cost** [of the repairs] **was** higher than expected.*\n- *The **employees** [who work in the warehouse] **need** safety boots.*\n\nCác cụm *along with, together with, as well as, in addition to, accompanied by* cũng là phần chen giữa — **không** làm chủ ngữ thành số nhiều:\n- *The **manager**, along with her assistants, **is** attending the fair.*",
+      "examples": [
+        { "en": "The quality of our products has improved significantly.", "vi": "Chất lượng sản phẩm của chúng tôi đã cải thiện đáng kể. (chủ ngữ chính: quality → has)" },
+        { "en": "The files on the shared drive need to be updated.", "vi": "Các tệp trên ổ đĩa chung cần được cập nhật. (chủ ngữ chính: files → need)" },
+        { "en": "The CEO, as well as two board members, was interviewed by the press.", "vi": "Giám đốc điều hành, cùng với hai thành viên hội đồng quản trị, đã được báo chí phỏng vấn. (chủ ngữ chính: CEO → was)" }
+      ]
+    },
+    {
+      "heading": "3. Những chủ ngữ luôn đi với động từ số ít",
+      "content": "- **Danh từ không đếm được**: *information, equipment, furniture, advice, luggage, baggage, machinery, research, news, money, merchandise, feedback, staff (khi chỉ cả bộ phận, có thể số ít hoặc nhiều)* → ***The equipment is** new.*\n- **Each / Every + danh từ số ít**: *Every employee **has** a locker.* / *Each room **is** equipped with Wi-Fi.*\n- **Each of + danh từ số nhiều**: ***Each of** the rooms **has** a balcony.*\n- **One of + danh từ số nhiều** → số ít: ***One of** our clients **is** waiting.*\n- **The number of + N số nhiều** → số ít (con số): ***The number of** visitors **has** doubled.*\n- **Đại từ bất định**: *everyone, everybody, someone, nobody, nothing, anything, everything* → số ít: *Everyone **is** invited.*\n- **V-ing / to V làm chủ ngữ**: ***Reducing** costs **is** our main goal.*\n- **Khoảng tiền, thời gian, khoảng cách** coi như một khối: *Two weeks **is** enough time.* / *Five hundred dollars **is** the deposit.*\n- **Tên công ty, tên sách, môn học tận cùng -s**: *Davis Brothers **is** hiring.* / *Economics **is** difficult.* / *The news **is** good.*",
+      "examples": [
+        { "en": "The information in this brochure is out of date.", "vi": "Thông tin trong tờ quảng cáo này đã lỗi thời. (information không đếm được → is)" },
+        { "en": "The number of complaints has decreased this year.", "vi": "Số lượng khiếu nại đã giảm trong năm nay. (the number of → số ít)" },
+        { "en": "Every participant receives a certificate of completion.", "vi": "Mỗi người tham gia đều nhận được giấy chứng nhận hoàn thành." }
+      ]
+    },
+    {
+      "heading": "4. Những chủ ngữ đi với động từ số nhiều – và các trường hợp đặc biệt",
+      "content": "**Số nhiều**:\n- **A and B** (hai chủ ngữ nối bằng *and*): *The manager **and** the assistant **are** in a meeting.*\n- **A number of + N số nhiều** (= nhiều) → số nhiều: ***A number of** employees **have** volunteered.*\n- **Both, several, many, few, a few** + N số nhiều: *Several applicants **were** interviewed.*\n- **The + adj** chỉ một nhóm người: *The elderly **need** special care.*\n\n**Đặc biệt – động từ theo chủ ngữ gần nhất**:\n- *either A or B, neither A nor B, not only A but also B, not A but B* → động từ chia theo **B** (danh từ gần động từ hơn):\n  *Either the manager or **the assistants are** responsible.* / *Neither the assistants nor **the manager is** available.*\n\n**Phân số, phần trăm, all/some/most/half of** → theo danh từ phía sau *of*:\n- *Most **of the information is** correct.* (không đếm được → số ít)\n- *Most **of the employees are** satisfied.* (số nhiều → số nhiều)\n- *Thirty percent **of the budget was** spent.*\n\n| Cấu trúc | Động từ |\n| The number of + N | số ít |\n| A number of + N | số nhiều |\n| Each/Every + N | số ít |\n| A and B | số nhiều |\n| Either A or B / Neither A nor B | theo B |\n| Most/Some/All/% of + N | theo N |",
+      "examples": [
+        { "en": "A number of customers have requested a catalog.", "vi": "Nhiều khách hàng đã yêu cầu catalog. (a number of = nhiều → số nhiều)" },
+        { "en": "Neither the printer nor the computers are working.", "vi": "Cả máy in lẫn máy tính đều không hoạt động. (theo 'computers')" },
+        { "en": "Half of the budget has already been used.", "vi": "Một nửa ngân sách đã được sử dụng. (theo 'budget' số ít)" }
+      ]
+    },
+    {
+      "heading": "5. Hòa hợp trong mệnh đề quan hệ và câu đảo",
+      "content": "- **Mệnh đề quan hệ**: động từ sau *who/which/that* hòa hợp với danh từ **mà nó thay thế** (danh từ đứng ngay trước).\n  *She is one of the **managers who are** responsible for hiring.* (who = managers)\n  *Customers **who purchase** two items receive a discount.* (who = customers)\n  *The **report that was** submitted yesterday contains errors.*\n- **There is / There are**: động từ chia theo danh từ **phía sau**: *There **is** a problem. / There **are** several problems.*\n- **Câu đảo ngữ với Attached / Enclosed / Included**: chủ ngữ thật đứng sau động từ: *Enclosed **are** the documents you requested.* / *Attached **is** a copy of the invoice.*",
+      "examples": [
+        { "en": "Passengers who have connecting flights should go to Gate 5.", "vi": "Hành khách có chuyến bay nối chuyến nên đến Cổng 5. (who = passengers → have)" },
+        { "en": "There are three candidates for the position.", "vi": "Có ba ứng viên cho vị trí này." },
+        { "en": "Enclosed is a copy of the signed agreement.", "vi": "Gửi kèm theo đây là một bản sao thỏa thuận đã ký. (chủ ngữ thật: a copy → is)" }
+      ]
+    },
+    {
+      "heading": "6. Lỗi thường gặp",
+      "content": "- **Hòa hợp với danh từ đứng gần thay vì danh từ chính**: ~~The price of these items are~~ → *The price … **is***.\n- **Coi danh từ không đếm được là số nhiều**: ~~The furniture are~~ → *The furniture **is***.\n- **Nhầm 'the number of' với 'a number of'**.\n- **Thêm -s vào danh từ không đếm được**: ~~equipments, informations, advices~~.\n- **Each / every + danh từ số nhiều**: ~~every employees~~ → *every employee*.",
+      "examples": [
+        { "en": "The results of the survey are available online.", "vi": "Kết quả khảo sát có sẵn trên mạng. (results → are)" },
+        { "en": "All the new furniture has arrived.", "vi": "Tất cả đồ nội thất mới đã đến. (furniture không đếm được → has)" }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Khi đáp án là is/are, has/have, V/V-s: tìm danh từ chính bằng cách gạch bỏ cụm 'of/in/for/with… ' và mệnh đề 'who/which/that…' giữa chủ ngữ và chỗ trống.",
+    "The number of → số ít; A number of → số nhiều. Each/Every/One of → số ít.",
+    "Chủ ngữ là information, equipment, furniture, merchandise, luggage, advice, research → động từ số ít.",
+    "along with / as well as / together with không cộng thêm chủ ngữ; chỉ 'and' mới làm chủ ngữ số nhiều.",
+    "Câu bắt đầu bằng Attached/Enclosed/Included + be → nhìn danh từ phía sau 'be' để chọn is hay are."
+  ],
+  "exercises": [
+    {
+      "q": "The new receptionist ------- very friendly and helpful.",
+      "options": ["are", "be", "is", "being"],
+      "answer": 2,
+      "explain_vi": "Chủ ngữ 'The new receptionist' số ít, cần động từ chính → 'is'. 'are' dùng cho chủ ngữ số nhiều; 'be' và 'being' không chia thì."
+    },
+    {
+      "q": "Our sales representatives ------- clients in person at least once a month.",
+      "options": ["visit", "visits", "is visiting", "has visited"],
+      "answer": 0,
+      "explain_vi": "Chủ ngữ 'sales representatives' số nhiều + thói quen ('once a month') → 'visit'. 'visits' là dạng số ít, bẫy nếu nhìn 'Our' nghĩ là một người."
+    },
+    {
+      "q": "The office equipment ------- to be replaced before the end of the year.",
+      "options": ["need", "needs", "are needing", "have needed"],
+      "answer": 1,
+      "explain_vi": "'equipment' là danh từ không đếm được → động từ số ít 'needs'. 'need' là dạng số nhiều – bẫy vì 'equipment' nghe như chỉ nhiều thiết bị."
+    },
+    {
+      "q": "Every room in the hotel ------- a view of the ocean.",
+      "options": ["have", "having", "are having", "has"],
+      "answer": 3,
+      "explain_vi": "'Every + danh từ số ít' → động từ số ít 'has'. 'have' là bẫy vì 'Every' gợi nghĩa 'tất cả'."
+    },
+    {
+      "q": "The list of approved vendors ------- updated every six months.",
+      "options": ["is", "are", "were", "have"],
+      "answer": 0,
+      "explain_vi": "Danh từ chính là 'The list' (số ít); 'of approved vendors' chỉ là cụm chen giữa → 'is'. 'are' là bẫy vì 'vendors' số nhiều đứng sát chỗ trống."
+    },
+    {
+      "q": "The number of people working from home ------- risen dramatically.",
+      "options": ["have", "are", "has", "were"],
+      "answer": 2,
+      "explain_vi": "'The number of + N' là một con số → số ít; sau chỗ trống là V3 'risen' → 'has'. 'have' là bẫy vì 'people' số nhiều và nhầm với 'a number of'."
+    },
+    {
+      "q": "A number of employees ------- interest in the new training program.",
+      "options": ["has expressed", "expresses", "is expressing", "have expressed"],
+      "answer": 3,
+      "explain_vi": "'A number of + N số nhiều' = nhiều… → động từ số nhiều 'have expressed'. 'has expressed' là bẫy do nhầm với 'The number of' (số ít)."
+    },
+    {
+      "q": "The director, along with several managers, ------- the factory in Vietnam next week.",
+      "options": ["visit", "is visiting", "are visiting", "have visited"],
+      "answer": 1,
+      "explain_vi": "'along with several managers' là phần chen giữa, không cộng vào chủ ngữ; chủ ngữ chính 'The director' số ít + 'next week' (kế hoạch) → 'is visiting'. 'are visiting' là bẫy vì 'several managers' số nhiều."
+    },
+    {
+      "q": "Each of the participants ------- required to submit a short report after the seminar.",
+      "options": ["is", "are", "were", "have"],
+      "answer": 0,
+      "explain_vi": "'Each of + N số nhiều' → động từ số ít 'is'. 'are' là bẫy vì 'participants' số nhiều đứng ngay trước."
+    },
+    {
+      "q": "Enclosed ------- the brochures and price lists you requested.",
+      "options": ["is", "has", "was", "are"],
+      "answer": 3,
+      "explain_vi": "Câu đảo ngữ 'Enclosed + be + chủ ngữ thật'. Chủ ngữ thật là 'the brochures and price lists' (số nhiều) → 'are'. 'is' là bẫy vì người học hay nghĩ 'Enclosed' là chủ ngữ."
+    },
+    {
+      "q": "Reducing energy consumption in our offices ------- one of this year's main goals.",
+      "options": ["are", "have been", "is", "were"],
+      "answer": 2,
+      "explain_vi": "Chủ ngữ là cụm danh động từ 'Reducing energy consumption…' → luôn số ít → 'is'. 'are' là bẫy vì 'offices' số nhiều đứng gần, và 'one of… goals' phía sau."
+    },
+    {
+      "q": "Either the regional manager or her assistants ------- the weekly sales reports.",
+      "options": ["prepares", "prepare", "is preparing", "has prepared"],
+      "answer": 1,
+      "explain_vi": "Với 'Either A or B', động từ chia theo B (danh từ gần nhất) – 'her assistants' số nhiều → 'prepare'. 'prepares' là bẫy nếu hòa hợp theo 'the regional manager'."
+    },
+    {
+      "q": "Most of the information on the company's website ------- outdated.",
+      "options": ["are", "have been", "were", "is"],
+      "answer": 3,
+      "explain_vi": "'Most of + N' → động từ theo N; 'information' không đếm được → số ít 'is'. 'are' là bẫy vì 'Most' gợi nghĩa số nhiều."
+    },
+    {
+      "q": "Customers who ------- their membership before May 1 will receive a free gift.",
+      "options": ["renew", "renews", "renewing", "has renewed"],
+      "answer": 0,
+      "explain_vi": "Trong mệnh đề quan hệ, 'who' thay cho 'Customers' (số nhiều) → 'renew'. 'renews' và 'has renewed' là dạng số ít. Ngoài ra mệnh đề thời gian 'before May 1' cũng cho thấy hành động ở tương lai nhưng vẫn dùng hiện tại đơn."
+    },
+    {
+      "q": "The results of the customer satisfaction survey, which was conducted last month, ------- that most clients are pleased with our service.",
+      "options": ["shows", "is showing", "show", "has shown"],
+      "answer": 2,
+      "explain_vi": "Chủ ngữ chính là 'The results' (số nhiều); 'of the… survey' và mệnh đề 'which was conducted…' đều là phần chen giữa → 'show'. 'shows' và 'has shown' là bẫy vì hòa hợp nhầm với 'survey' (số ít) và 'was' trong mệnh đề quan hệ."
+    }
+  ]
+}

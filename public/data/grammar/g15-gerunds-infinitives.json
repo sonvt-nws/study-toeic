@@ -1,0 +1,269 @@
+{
+  "id": "g15",
+  "title": "Gerunds & Infinitives",
+  "title_vi": "Danh động từ & động từ nguyên mẫu",
+  "level": 2,
+  "summary_vi": "Danh động từ (gerund, V-ing dùng như danh từ) và động từ nguyên mẫu (infinitive, to V) đều có thể làm chủ ngữ, tân ngữ. Điều quan trọng là thuộc động từ / giới từ nào đi với V-ing, cái nào đi với to V.",
+  "sections": [
+    {
+      "heading": "1. Khái niệm",
+      "content": "- **Danh động từ (gerund)**: động từ thêm -ing nhưng đóng vai trò **danh từ**. `Recycling saves money.` (Việc tái chế tiết kiệm tiền.)\n- **Động từ nguyên mẫu có to (to-infinitive)**: `to + V nguyên mẫu`. `Our goal is to expand overseas.`\n- **Động từ nguyên mẫu không to (bare infinitive)**: V nguyên mẫu, dùng sau động từ khuyết thiếu (can, must...), sau make/let/have (sai khiến), sau help (có thể có hoặc không to).\n\nVai trò:\n- Chủ ngữ: thường dùng V-ing (`Reviewing contracts takes time.`). Có thể dùng `It takes time to review contracts.`\n- Sau **giới từ**: LUÔN dùng V-ing (`interested in joining`, `before leaving`, `by using`).",
+      "examples": [
+        {
+          "en": "Attending the trade fair helped us find new suppliers.",
+          "vi": "Việc tham dự hội chợ thương mại đã giúp chúng tôi tìm được nhà cung cấp mới."
+        },
+        {
+          "en": "Our aim is to reduce delivery times by 20 percent.",
+          "vi": "Mục tiêu của chúng tôi là giảm thời gian giao hàng 20%."
+        },
+        {
+          "en": "Thank you for choosing Delta Office Supplies.",
+          "vi": "Cảm ơn quý khách đã chọn Delta Office Supplies."
+        }
+      ]
+    },
+    {
+      "heading": "2. Động từ + V-ing",
+      "content": "Các động từ theo sau bởi V-ing (hay thi):\n- **avoid** (tránh), **consider** (cân nhắc), **suggest / recommend** (đề nghị), **enjoy**, **finish**, **mind** (phiền), **postpone / delay / put off** (hoãn), **keep** (tiếp tục), **practice**, **risk**, **deny** (phủ nhận), **admit**, **include**, **involve** (bao gồm), **discontinue** (ngừng), **anticipate**, **resist**, **quit**.\n\nCụm cố định + V-ing:\n- `look forward to V-ing` (mong chờ) – 'to' ở đây là giới từ!\n- `be used to / get used to V-ing` (quen với)\n- `be committed / dedicated / devoted to V-ing` (cam kết, tận tụy)\n- `object to V-ing`, `contribute to V-ing`, `in addition to V-ing`, `with a view to V-ing`\n- `it's worth V-ing`, `have difficulty / trouble (in) V-ing`, `spend time V-ing`, `can't help V-ing`",
+      "examples": [
+        {
+          "en": "We are considering opening a second store downtown.",
+          "vi": "Chúng tôi đang cân nhắc mở cửa hàng thứ hai ở trung tâm."
+        },
+        {
+          "en": "I look forward to working with you on this project.",
+          "vi": "Tôi mong được làm việc cùng anh trong dự án này."
+        },
+        {
+          "en": "The consultant recommended outsourcing the payroll process.",
+          "vi": "Chuyên gia tư vấn đề nghị thuê ngoài quy trình tính lương."
+        }
+      ]
+    },
+    {
+      "heading": "3. Động từ + to V",
+      "content": "Các động từ theo sau bởi to V (thường chỉ dự định, mong muốn, tương lai):\n- **want, plan, decide, hope, expect, intend, aim, agree, refuse, promise, offer, attempt, fail, manage** (xoay xở được), **afford, seek** (tìm cách), **strive** (nỗ lực), **hesitate, tend, appear, seem, wish, need, choose, arrange, prepare, pledge**.\n\nĐộng từ + O + to V: **ask, allow, permit, enable** (giúp có thể), **encourage, require, invite, remind, advise, urge, persuade, instruct, expect, want, force**.\n- `The new system enables staff to work remotely.`\n\nDanh từ / tính từ + to V: `a plan to`, `an effort to`, `the ability to`, `the decision to`, `be able to`, `be eager to`, `be likely to`, `be pleased to`, `be ready to`, `be reluctant to`.\n\nMục đích: `(in order) to V` = để.",
+      "examples": [
+        {
+          "en": "The company plans to launch the product in March.",
+          "vi": "Công ty dự định ra mắt sản phẩm vào tháng Ba."
+        },
+        {
+          "en": "Please remind your team to submit their timesheets.",
+          "vi": "Vui lòng nhắc nhóm của bạn nộp bảng chấm công."
+        },
+        {
+          "en": "We are pleased to announce our new partnership with Arco Ltd.",
+          "vi": "Chúng tôi vui mừng thông báo quan hệ đối tác mới với Arco Ltd."
+        }
+      ]
+    },
+    {
+      "heading": "4. Động từ đi được cả hai (khác nghĩa)",
+      "content": "| Động từ | + to V | + V-ing |\n| --- | --- | --- |\n| remember | nhớ (sẽ) phải làm | nhớ đã làm |\n| forget | quên (chưa) làm | quên đã làm |\n| stop | dừng lại ĐỂ làm việc khác | ngừng hẳn việc đang làm |\n| try | cố gắng | thử làm |\n| regret | tiếc phải (thông báo) | hối tiếc đã làm |\n| mean | định làm | có nghĩa là |\n\nĐi cả hai, nghĩa gần như không đổi: **begin, start, continue, like, love, prefer, hate**.\n\nSau make / let / have + O → V nguyên mẫu: `The manager let us leave early.` Sau `help (+ O)` → V hoặc to V: `help (to) reduce costs`.",
+      "examples": [
+        {
+          "en": "Please remember to lock the cabinet before you leave.",
+          "vi": "Nhớ khóa tủ trước khi về nhé."
+        },
+        {
+          "en": "We regret to inform you that the position has been filled.",
+          "vi": "Chúng tôi rất tiếc phải thông báo rằng vị trí này đã có người."
+        },
+        {
+          "en": "The factory stopped using plastic packaging last year.",
+          "vi": "Nhà máy đã ngừng dùng bao bì nhựa từ năm ngoái."
+        }
+      ]
+    },
+    {
+      "heading": "5. Lỗi thường gặp",
+      "content": "- *look forward to meet you* → SAI. Đúng: `look forward to meeting you`.\n- *suggest to hire* → SAI. Đúng: `suggest hiring` hoặc `suggest that we hire`.\n- *before to leave* → SAI. Sau giới từ dùng V-ing: `before leaving`.\n- *allow to use* khi có tân ngữ bị thiếu: `allow employees to use` (allow + O + to V) hoặc `allow using`.\n- Nhầm `be used to V-ing` (quen với) và `used to V` (đã từng).",
+      "examples": [
+        {
+          "en": "Employees are not allowed to park in the visitor area.",
+          "vi": "Nhân viên không được phép đỗ xe ở khu vực dành cho khách."
+        },
+        {
+          "en": "After reviewing the data, we decided to delay the launch.",
+          "vi": "Sau khi xem xét dữ liệu, chúng tôi quyết định hoãn ra mắt."
+        }
+      ]
+    }
+  ],
+  "toeic_tips": [
+    "Nhìn từ NGAY TRƯỚC chỗ trống: là giới từ (in, of, for, by, without, before, after) → chọn V-ing ngay, không cần dịch.",
+    "Thấy 'look forward to, be committed to, be dedicated to, contribute to, in addition to' → 'to' là giới từ → V-ing. Đây là bẫy kinh điển.",
+    "Danh từ trừu tượng chỉ kế hoạch/khả năng (plan, effort, ability, decision, opportunity, attempt) + to V.",
+    "Học theo nhóm: V-ing = việc đang/đã có (avoid, consider, suggest, postpone, finish); to V = hướng tới tương lai (plan, hope, decide, aim, strive, intend).",
+    "Gặp 'enable/allow/encourage/require + tân ngữ + ___' → chọn to V."
+  ],
+  "exercises": [
+    {
+      "q": "The board of directors decided ------- the annual shareholders' meeting until September.",
+      "options": [
+        "postpone",
+        "to postpone",
+        "postponing",
+        "postponed"
+      ],
+      "answer": 1,
+      "explain_vi": "'Decide + to V' → 'to postpone'. 'Postponing' sai vì decide không đi với V-ing."
+    },
+    {
+      "q": "Ms. Bauer suggested ------- a temporary assistant during the busy holiday season.",
+      "options": [
+        "to hire",
+        "hire",
+        "hiring",
+        "hired"
+      ],
+      "answer": 2,
+      "explain_vi": "'Suggest + V-ing' → 'hiring'. 'Suggest to hire' là lỗi rất phổ biến của người Việt do dịch 'đề nghị để thuê'."
+    },
+    {
+      "q": "We look forward to ------- your feedback on the revised proposal.",
+      "options": [
+        "receiving",
+        "receive",
+        "be received",
+        "have received"
+      ],
+      "answer": 0,
+      "explain_vi": "Trong 'look forward to', 'to' là giới từ → theo sau là V-ing 'receiving'. 'Receive' là bẫy vì người học tưởng đây là 'to V'."
+    },
+    {
+      "q": "Customers can avoid ------- late fees by setting up automatic payments.",
+      "options": [
+        "pay",
+        "to pay",
+        "paid",
+        "paying"
+      ],
+      "answer": 3,
+      "explain_vi": "'Avoid + V-ing' → 'paying'. Chú ý thêm 'by setting up' cũng là giới từ + V-ing."
+    },
+    {
+      "q": "The new scheduling software enables managers ------- shifts more efficiently.",
+      "options": [
+        "assign",
+        "to assign",
+        "assigning",
+        "assignment"
+      ],
+      "answer": 1,
+      "explain_vi": "Cấu trúc 'enable + O + to V' (giúp ai có thể làm gì) → 'to assign'."
+    },
+    {
+      "q": "Before ------- the building, all visitors must return their temporary badges.",
+      "options": [
+        "leaving",
+        "leave",
+        "to leave",
+        "left"
+      ],
+      "answer": 0,
+      "explain_vi": "'Before' ở đây là giới từ (không có chủ ngữ theo sau) → V-ing 'leaving'."
+    },
+    {
+      "q": "Despite several attempts ------- the client, the sales representative received no reply.",
+      "options": [
+        "contacting",
+        "contact",
+        "to contact",
+        "contacted"
+      ],
+      "answer": 2,
+      "explain_vi": "Danh từ 'attempt' + to V (nỗ lực làm gì) → 'attempts to contact'. 'Contacting' là bẫy vì đứng sau danh từ."
+    },
+    {
+      "q": "Graphix Inc. is committed to ------- environmentally friendly printing solutions.",
+      "options": [
+        "develop",
+        "be developed",
+        "have developed",
+        "developing"
+      ],
+      "answer": 3,
+      "explain_vi": "'Be committed to + V-ing' – 'to' là giới từ → 'developing'. Đây là cụm rất hay gặp trong TOEIC."
+    },
+    {
+      "q": "The marketing director asked the design team ------- three versions of the logo.",
+      "options": [
+        "prepare",
+        "to prepare",
+        "preparing",
+        "prepared"
+      ],
+      "answer": 1,
+      "explain_vi": "'Ask + O + to V' → 'asked the design team to prepare'."
+    },
+    {
+      "q": "If you forgot ------- your parking pass, please contact the front desk for a replacement.",
+      "options": [
+        "bringing",
+        "to bring",
+        "brought",
+        "bring"
+      ],
+      "answer": 1,
+      "explain_vi": "'Forget to V' = quên (chưa) làm việc cần làm → quên mang thẻ. 'Forget V-ing' = quên đã từng làm (ví dụ quên đã gặp ai) – không hợp nghĩa."
+    },
+    {
+      "q": "Mr. Nakamura is reluctant ------- any changes to the budget without consulting the finance team.",
+      "options": [
+        "approving",
+        "approve",
+        "to approve",
+        "approval"
+      ],
+      "answer": 2,
+      "explain_vi": "Tính từ 'reluctant' (miễn cưỡng) + to V → 'reluctant to approve'."
+    },
+    {
+      "q": "The city council is considering ------- the bus route to the new industrial park.",
+      "options": [
+        "extension",
+        "to extend",
+        "extending",
+        "extend"
+      ],
+      "answer": 2,
+      "explain_vi": "'Consider + V-ing' → 'extending'. 'To extend' sai với consider; 'extension' là danh từ nhưng không thể có tân ngữ 'the bus route' theo sau trực tiếp."
+    },
+    {
+      "q": "In addition to ------- the conference, Dr. Mensah will lead a workshop on data security.",
+      "options": [
+        "addressing",
+        "address",
+        "addressed",
+        "be addressing"
+      ],
+      "answer": 0,
+      "explain_vi": "'In addition to' là giới từ → V-ing 'addressing' (phát biểu tại hội nghị)."
+    },
+    {
+      "q": "Staff members who have difficulty ------- the new database should attend Thursday's tutorial.",
+      "options": [
+        "to access",
+        "access",
+        "accessed",
+        "accessing"
+      ],
+      "answer": 3,
+      "explain_vi": "Cụm 'have difficulty (in) + V-ing' → 'accessing'. 'To access' là bẫy vì danh từ thường đi với to V, nhưng difficulty là ngoại lệ."
+    },
+    {
+      "q": "The firm has made a concerted effort ------- its dependence on a single supplier by diversifying its sourcing.",
+      "options": [
+        "to reduce",
+        "reduce",
+        "reducing",
+        "reduction"
+      ],
+      "answer": 0,
+      "explain_vi": "'Make an effort + to V' = nỗ lực làm gì → 'to reduce'. 'Reducing' sai vì effort không đi với V-ing trực tiếp; 'by diversifying' ở cuối câu là giới từ + V-ing đúng quy tắc."
+    }
+  ]
+}
