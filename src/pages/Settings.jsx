@@ -5,6 +5,8 @@ import dayjs from 'dayjs'
 import { exportProgress, importProgress, resetProgress, update, useStore } from '../lib/store'
 import { englishVoices, speak, stop, ttsSupported } from '../lib/tts'
 import { PageHeader } from '../components/ui'
+import SyncCard from '../components/SyncCard'
+import { overwriteRemote } from '../lib/sync'
 
 const { Text } = Typography
 
@@ -50,8 +52,9 @@ export default function Settings() {
           ))}
         </Form>
       </Card>
+      <SyncCard />
       <Card title="💾 Sao lưu tiến độ">
-        <Text type="secondary">Tiến độ lưu trong trình duyệt (localStorage). Xuất file để chuyển sang máy khác hoặc phòng mất dữ liệu.</Text>
+        <Text type="secondary">Tiến độ luôn được tự lưu trong trình duyệt (localStorage). Xuất file để sao lưu thủ công hoặc chuyển máy khi không dùng đồng bộ.</Text>
         <div style={{ marginTop: 12 }}>
           <Space wrap>
             <Button type="primary" icon={<DownloadOutlined />} onClick={exportProgress}>Xuất file JSON</Button>
@@ -59,7 +62,7 @@ export default function Settings() {
               try { importProgress(await f.text()); message.success('Đã nhập tiến độ.') } catch (err) { message.error(err.message) }
               return false
             }}><Button icon={<UploadOutlined />}>Nhập file JSON</Button></Upload>
-            <Button danger icon={<DeleteOutlined />} onClick={() => modal.confirm({ title: 'Xóa toàn bộ tiến độ?', content: 'Không thể hoàn tác. Hãy xuất file sao lưu trước.', okType: 'danger', okText: 'Xóa', cancelText: 'Hủy', onOk: () => { resetProgress(); message.success('Đã xóa tiến độ.') } })}>Xóa tiến độ</Button>
+            <Button danger icon={<DeleteOutlined />} onClick={() => modal.confirm({ title: 'Xóa toàn bộ tiến độ?', content: 'Không thể hoàn tác. Hãy xuất file sao lưu trước.', okType: 'danger', okText: 'Xóa', cancelText: 'Hủy', onOk: async () => { resetProgress(); await overwriteRemote().catch(() => {}); message.success('Đã xóa tiến độ.') } })}>Xóa tiến độ</Button>
           </Space>
         </div>
       </Card>

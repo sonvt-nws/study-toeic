@@ -248,14 +248,14 @@
       "level": 2,
       "q": "Candidates are asked to provide the names of two professional ------- with their application.",
       "options": [
-        "referrals",
+        "deferrals",
         "preferences",
         "inferences",
         "references"
       ],
       "answer": 3,
       "category": "vocabulary",
-      "explain_vi": "'references' = người tham chiếu/người giới thiệu cho hồ sơ xin việc. Bẫy: 'referrals' = sự giới thiệu (khách hàng/bệnh nhân) chứ không phải người xác nhận năng lực; 'preferences' = sở thích.",
+      "explain_vi": "'references' = người tham chiếu/người giới thiệu cho hồ sơ xin việc. Bẫy: 'deferrals' = sự trì hoãn; 'preferences' = sở thích; 'inferences' = sự suy luận — các từ có hình thức gần giống nhưng sai nghĩa.",
       "translation_vi": "Ứng viên được yêu cầu cung cấp tên của hai người tham chiếu chuyên môn kèm theo hồ sơ."
     },
     {

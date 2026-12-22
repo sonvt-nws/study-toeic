@@ -386,11 +386,11 @@
         "more thorough",
         "thoroughly",
         "most thorough",
-        "thoroughest"
+        "thoroughness"
       ],
       "answer": 2,
       "category": "comparison",
-      "explain_vi": "'Of all the applicants' + 'the' → so sánh nhất 'the most thorough'. Bẫy: 'more thorough' là so sánh hơn; 'thoroughest' không chuẩn vì 'thorough' dùng most.",
+      "explain_vi": "'Of all the applicants' + 'the' → so sánh nhất 'the most thorough'. Bẫy: 'more thorough' là so sánh hơn; 'thoroughly' là trạng từ và 'thoroughness' là danh từ, không bổ nghĩa cho danh từ 'understanding'.",
       "translation_vi": "Trong tất cả các ứng viên, cô Kowalski thể hiện sự hiểu biết thấu đáo nhất về quy định tài chính."
     },
     {
@@ -419,7 +419,7 @@
         "whose"
       ],
       "answer": 2,
-      "category": "relative",
+      "category": "conjunction",
       "explain_vi": "Sau 'recommend' dùng mệnh đề 'that + S + V nguyên mẫu' (giả định: the company invest). Bẫy: 'what' cần mệnh đề thiếu thành phần; 'which' cần tiền ngữ.",
       "translation_vi": "Chuyên gia tư vấn khuyến nghị công ty nên đầu tư vào đào tạo nhân viên trước tiên."
     },

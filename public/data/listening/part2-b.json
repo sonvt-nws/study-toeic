@@ -262,18 +262,18 @@
       "accent": "US",
       "question": "What do you think of the proposed merger?",
       "options": [
-        "I proposed it last week.",
+        "I'll propose a toast.",
         "It could open up some new markets.",
         "Yes, I think so."
       ],
       "answer": 1,
-      "explain_vi": "Đáp án (B): Hỏi ý kiến → nêu nhận định 'có thể mở ra thị trường mới'. (A) sai: lặp 'proposed', nói ai/khi nào đề xuất chứ không nêu ý kiến. (C) sai: What không trả lời Yes; lặp 'think'.",
+      "explain_vi": "Đáp án (B): Hỏi ý kiến → nêu nhận định 'có thể mở ra thị trường mới'. (A) sai: lặp gốc 'propose' nhưng nghĩa 'đề nghị nâng ly chúc mừng', không nêu ý kiến về việc sáp nhập. (C) sai: What không trả lời Yes; lặp 'think'.",
       "type": "wh-what",
       "audio_marks": [
         0.3,
         4.48,
-        8.12,
-        12.19
+        7.9,
+        11.98
       ],
       "audio": "assets/audio/listening/l2-113.mp3"
     },
@@ -1671,10 +1671,10 @@
       "options": [
         "It's a quarter past ten.",
         "Sorry, the data came in late.",
-        "I suppose so."
+        "Our boss is very supportive."
       ],
       "answer": 1,
-      "explain_vi": "Đáp án (B): Xin lỗi và giải thích lý do trễ – đáp đúng hàm ý trách móc. (A) sai: 'quarter' lặp gốc quarterly. (C) sai: 'suppose' lặp gốc 'supposed'.",
+      "explain_vi": "Đáp án (B): Xin lỗi và giải thích lý do trễ – đáp đúng hàm ý trách móc. (A) sai: 'quarter' lặp gốc quarterly. (C) sai: 'supportive' gần âm 'supposed' – bẫy âm giống, không liên quan đến báo cáo.",
       "type": "negative",
       "audio_marks": [
         0.3,

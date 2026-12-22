@@ -261,18 +261,20 @@
       "example_audio": "assets/audio/vocab/v09/luxurious-ex.mp3"
     },
     {
-      "word": "fully booked",
-      "ipa": "/ˈfʊli bʊkt/",
-      "pos": "phr",
-      "meaning_vi": "hết chỗ, kín phòng",
-      "example": "Unfortunately, the hotel is fully booked that weekend.",
-      "example_vi": "Rất tiếc, khách sạn đã kín phòng vào cuối tuần đó.",
+      "word": "lodging",
+      "ipa": "/ˈlɑːdʒɪŋ/",
+      "pos": "n",
+      "meaning_vi": "chỗ ở, chỗ trọ (tạm thời)",
+      "example": "The company will cover lodging and meals for all conference speakers.",
+      "example_vi": "Công ty sẽ chi trả chỗ ở và bữa ăn cho tất cả diễn giả của hội nghị.",
+      "family": "lodge (n, v)",
       "collocations": [
-        "be fully booked"
+        "lodging expenses",
+        "food and lodging"
       ],
-      "note_vi": "Paraphrase: no rooms available, sold out, no vacancy.",
-      "audio": "assets/audio/vocab/v09/fully-booked.mp3",
-      "example_audio": "assets/audio/vocab/v09/fully-booked-ex.mp3"
+      "note_vi": "Danh từ không đếm được, gần nghĩa accommodation(s). Hay gặp trong chính sách công tác phí: 'travel and lodging expenses'.",
+      "audio": "assets/audio/vocab/v09/lodging.mp3",
+      "example_audio": "assets/audio/vocab/v09/lodging-ex.mp3"
     },
     {
       "word": "wake-up call",

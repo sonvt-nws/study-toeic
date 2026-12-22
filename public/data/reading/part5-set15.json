@@ -29,7 +29,7 @@
         "mutually benefit"
       ],
       "answer": 1,
-      "category": "vocabulary",
+      "category": "word-form",
       "explain_vi": "Trước danh từ 'arrangement' cần cụm tính từ: trạng từ 'mutually' + tính từ 'beneficial' (đôi bên cùng có lợi). Bẫy: 'mutual benefit' là cụm danh từ; 'mutually benefit' chứa động từ, sai vị trí.",
       "translation_vi": "Các đối tác đã ký một thỏa thuận đôi bên cùng có lợi để chia sẻ chi phí phân phối."
     },
@@ -353,14 +353,14 @@
       "level": 3,
       "q": "The CFO warned that the company's cash reserves were being ------- faster than anticipated.",
       "options": [
-        "deployed",
+        "deplored",
         "depleted",
         "depicted",
         "deported"
       ],
       "answer": 1,
       "category": "vocabulary",
-      "explain_vi": "'deplete reserves' = làm cạn kiệt nguồn dự trữ; tín hiệu 'warned', 'faster than anticipated'. Bẫy: 'deployed' = triển khai (trung tính, không mang tính cảnh báo); 'depicted' = mô tả; 'deported' = trục xuất.",
+      "explain_vi": "'deplete reserves' = làm cạn kiệt nguồn dự trữ; tín hiệu 'warned', 'faster than anticipated'. Bẫy: 'deplored' = lên án, lấy làm tiếc; 'depicted' = mô tả; 'deported' = trục xuất — hình thức gần giống nhưng sai nghĩa.",
       "translation_vi": "Giám đốc tài chính cảnh báo rằng dự trữ tiền mặt của công ty đang cạn kiệt nhanh hơn dự kiến."
     },
     {
@@ -383,14 +383,14 @@
       "level": 3,
       "q": "The manufacturer has ------- a strict quality-control protocol to prevent further product recalls.",
       "options": [
-        "instigated",
+        "insulated",
         "insinuated",
         "intercepted",
         "instituted"
       ],
       "answer": 3,
       "category": "vocabulary",
-      "explain_vi": "'institute a protocol/policy' = thiết lập, ban hành (quy trình). Bẫy: 'instigated' = xúi giục, khơi mào (thường mang nghĩa tiêu cực); 'insinuated' = ám chỉ; 'intercepted' = chặn lại.",
+      "explain_vi": "'institute a protocol/policy' = thiết lập, ban hành (quy trình). Bẫy: 'insulated' = cách nhiệt/cách ly; 'insinuated' = ám chỉ; 'intercepted' = chặn lại.",
       "translation_vi": "Nhà sản xuất đã ban hành một quy trình kiểm soát chất lượng nghiêm ngặt để ngăn chặn việc thu hồi sản phẩm tiếp theo."
     },
     {

@@ -492,15 +492,15 @@
           "explain_vi": "“In this case, Americans would usually explain why they cannot help.”"
         },
         {
-          "question": "Why can't the speaker lend Ryan the bicycle?",
+          "question": "In the example, why can't Ryan lend his bicycle?",
           "options": [
             "It is broken.",
-            "She needs it to go to her job.",
-            "She sold it.",
-            "She is using it for a trip."
+            "He needs it to go to his job.",
+            "He sold it.",
+            "He is using it for a trip."
           ],
           "answer": 1,
-          "explain_vi": "“No, I’m sorry, but I need it to go to my job.”"
+          "explain_vi": "Khi được hỏi “Ryan, can I borrow your bicycle tomorrow?”, câu trả lời mẫu là: “No, I’m sorry, but I need it to go to my job.”"
         },
         {
           "question": "What is a polite way to refuse a dinner invitation?",

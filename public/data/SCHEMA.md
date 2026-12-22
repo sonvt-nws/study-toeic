@@ -85,7 +85,7 @@ Trường `audio` (tùy chọn) = đường dẫn file trong `assets/audio/`; n�
 
 ### Part 1 – Photographs
 ```json
-{ "id": "l1-001", "level": 1, "image": "assets/images/scenes/office-desk.svg", "accent": "US",
+{ "id": "l1-001", "level": 1, "image": "assets/images/photos/p01-office-typing.jpg", "accent": "US",
   "options": ["(A) text", "(B) text", "(C) text", "(D) text"],   // KHÔNG chứa "(A)" — chỉ text thuần
   "answer": 2, "explain_vi": "..." }
 ```
@@ -143,7 +143,7 @@ Part 4: `script` chỉ có một speaker; thêm `"talk_type"`: announcement, voi
     { "id": "s-ra-001", "level": 2,
       "prompt": "Text / câu hỏi tiếng Anh",
       "context": "Tùy chọn: thông tin bổ sung (ví dụ lịch trình cho Q8-10, dạng text nhiều dòng)",
-      "image": "assets/images/scenes/xxx.svg",   // chỉ cho describe-picture
+      "image": "assets/images/photos/pNN-xxx.jpg",   // chỉ cho describe-picture
       "sub_questions": [ { "q": "...", "prep_seconds": 3, "response_seconds": 15, "sample": "..." } ],  // cho respond-questions / respond-info
       "sample": "Câu trả lời mẫu tiếng Anh (mức 180-200)",
       "sample_vi": "Dịch / ghi chú",
@@ -158,7 +158,7 @@ Tasks: `read-aloud` (Q1-2, 45s/45s), `describe-picture` (Q3-4, 45s/30s), `respon
 { "id": "picture-sentence", "title": "...", "title_vi": "...", "questions": "1-5", "minutes": 8,
   "scoring_vi": ["..."], "strategy_vi": ["..."], "templates": [...],
   "items": [
-    { "id": "w-ps-001", "level": 1, "image": "assets/images/scenes/xxx.svg",
+    { "id": "w-ps-001", "level": 1, "image": "assets/images/photos/pNN-xxx.jpg",
       "keywords": ["woman", "carry"],          // picture-sentence
       "prompt": "Đề (email / câu hỏi essay)",   // email / opinion-essay
       "directions": "Respond to the email as Ms. Lee. In your email, ask TWO questions and make ONE suggestion.",
@@ -189,6 +189,6 @@ key: L1..L4, R5..R7, S1..S5 (theo task speaking), W1..W3.
      { "type": "test", "ref": "mini", "label_vi": "Mini test" } ] } ] } ] }
 ```
 
-## Ảnh cảnh (scenes) — `assets/images/scenes/*.svg`
-Danh sách cố định — các file nội dung chỉ được tham chiếu ảnh trong danh sách này
-(xem `data/scenes.json` để biết mô tả chi tiết từng ảnh).
+## Ảnh — `assets/images/photos/*.jpg`
+Ảnh chụp thật, giấy phép mở (CC0 / CC BY / CC BY-SA / Public Domain), rộng 960px.
+Mỗi ảnh phải có một mục trong `data/photos.json`: `{ file, desc, creator, license, license_url, source_url }` (app tự hiển thị dòng ghi công).

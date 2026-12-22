@@ -73,18 +73,18 @@
       "image": "assets/images/photos/p44-lobby-counter.jpg",
       "accent": "CA",
       "options": [
-        "Some people are seated in the lobby.",
+        "Some people are sitting on a sofa.",
         "Some people are standing at a reception counter.",
         "A rope barrier is being taken down.",
         "The floor is being mopped."
       ],
       "answer": 1,
-      "explain_vi": "Đáp án (B): Vài người đang đứng tại quầy lễ tân. (A) sai: Mọi người đều đang đứng, không ai ngồi. (C) sai: Dây chắn vẫn đang được dựng, không ai tháo ('is being + V3' khi không ai làm). (D) sai: Sàn bóng loáng nhưng không ai đang lau sàn.",
+      "explain_vi": "Đáp án (B): Vài người đang đứng tại quầy lễ tân. (A) sai: Trong sảnh không có ghế sofa nào; khách đều đang đứng ở quầy. (C) sai: Dây chắn vẫn đang được dựng, không ai tháo ('is being + V3' khi không ai làm). (D) sai: Sàn bóng loáng nhưng không ai đang lau sàn.",
       "audio_marks": [
         0.3,
-        4.64,
-        9.7,
-        14.5
+        4.66,
+        9.72,
+        14.52
       ],
       "audio": "assets/audio/listening/l1-044.mp3"
     },
@@ -178,18 +178,18 @@
       "image": "assets/images/photos/p49-workers-insulation.jpg",
       "accent": "US",
       "options": [
-        "Two workers are kneeling on the floor.",
+        "Two workers are crouching on the floor.",
         "The workers are painting the walls.",
         "A roll of material is being loaded onto a truck.",
         "The workers are removing their helmets."
       ],
       "answer": 0,
-      "explain_vi": "Đáp án (A): Hai công nhân đang quỳ trên sàn để trải vật liệu. (B) sai: Tường màu xanh nhưng không ai đang sơn. (C) sai: Cuộn vật liệu nằm trên sàn trong nhà; không có xe tải ('is being + V3' sai). (D) sai: Họ vẫn đang đội mũ bảo hộ, không tháo ra.",
+      "explain_vi": "Đáp án (A): Hai công nhân đang cúi/ngồi xổm trên sàn (crouching) để trải vật liệu. (B) sai: Tường màu xanh nhưng không ai đang sơn. (C) sai: Cuộn vật liệu nằm trên sàn trong nhà; không có xe tải ('is being + V3' sai). (D) sai: Họ vẫn đang đội mũ bảo hộ, không tháo ra.",
       "audio_marks": [
         0.3,
-        4.93,
-        9.36,
-        14.81
+        5.05,
+        9.48,
+        14.93
       ],
       "audio": "assets/audio/listening/l1-049.mp3"
     },
@@ -370,10 +370,10 @@
         "All the seats are occupied.",
         "Some chairs are being stacked in a corner.",
         "A student is putting on a backpack.",
-        "A man is walking up some steps."
+        "A man is walking down some steps."
       ],
       "answer": 3,
-      "explain_vi": "Đáp án (D): Một chàng trai đeo ba lô đang đi lên bậc thang bên phải. (A) sai: Phần lớn ghế còn trống, chỉ vài sinh viên ngồi. (B) sai: Không ai xếp ghế; ghế vẫn ở nguyên vị trí ('is being + V3' khi không ai làm). (C) sai: Chàng trai đã đeo ba lô sẵn, không đang đeo vào (bẫy 'wearing' – 'putting on').",
+      "explain_vi": "Đáp án (D): Một chàng trai đeo ba lô đang đi xuống bậc thang bên phải (lan can dốc xuống về phía trước giảng đường). (A) sai: Phần lớn ghế còn trống, chỉ vài sinh viên ngồi. (B) sai: Không ai xếp ghế; ghế vẫn ở nguyên vị trí ('is being + V3' khi không ai làm). (C) sai: Chàng trai đã đeo ba lô sẵn, không đang đeo vào (bẫy 'wearing' – 'putting on').",
       "audio_marks": [
         0.3,
         4.54,
@@ -436,7 +436,7 @@
         "Some lamps are being hung from the ceiling."
       ],
       "answer": 1,
-      "explain_vi": "Đáp án (B): Bánh mì và bánh ngọt được bày trong tủ kính. (A) sai: Không có hàng dài khách hàng nào. (C) sai: Không thấy lò nướng; nhân viên đứng sau quầy. (D) sai: Đèn đã treo sẵn, không ai đang treo ('is being + V3' khi không ai làm).",
+      "explain_vi": "Đáp án (B): Bánh mì và bánh ngọt được bày trong tủ kính. (A) sai: Không có hàng dài khách hàng nào. (C) sai: Không ai đang lấy bánh ra khỏi lò; các nhân viên chỉ đứng sau quầy. (D) sai: Đèn đã treo sẵn, không ai đang treo ('is being + V3' khi không ai làm).",
       "audio_marks": [
         0.3,
         4.9,

@@ -78,7 +78,7 @@
     },
     {
       "q": "Our office is closed ------- national holidays.",
-      "options": ["in", "on", "at", "for"],
+      "options": ["in", "on", "at", "by"],
       "answer": 1,
       "explain_vi": "Trước ngày cụ thể/ngày lễ dùng 'on' → 'on national holidays'. 'in' dùng cho tháng, năm, mùa – không dùng cho ngày."
     },
@@ -120,9 +120,9 @@
     },
     {
       "q": "Customers who purchase a laptop this month will receive a free carrying case ------- no additional cost.",
-      "options": ["at", "in", "for", "with"],
+      "options": ["at", "in", "on", "by"],
       "answer": 0,
-      "explain_vi": "Cụm cố định 'at no additional/extra cost' (không mất thêm phí). 'for no cost' không phải cụm chuẩn trong tiếng Anh thương mại."
+      "explain_vi": "Cụm cố định 'at no additional/extra cost' (không mất thêm phí). 'in', 'on', 'by' không kết hợp với 'no additional cost' trong cụm này."
     },
     {
       "q": "Passengers are asked to remain seated ------- the flight unless the seatbelt sign is off.",
@@ -150,9 +150,9 @@
     },
     {
       "q": "------- the sudden increase in orders, the factory has hired twenty temporary workers.",
-      "options": ["Because", "Since", "Owing to", "So that"],
+      "options": ["Because", "As", "Owing to", "So that"],
       "answer": 2,
-      "explain_vi": "Phía sau là cụm danh từ 'the sudden increase in orders' (không có động từ chia thì) → cần giới từ 'Owing to' (do, vì). 'Because' và 'Since' là liên từ, phải đi với mệnh đề; 'So that' (để mà) sai cả nghĩa lẫn cấu trúc."
+      "explain_vi": "Phía sau là cụm danh từ 'the sudden increase in orders' (không có động từ chia thì) → cần giới từ 'Owing to' (do, vì). 'Because' và 'As' (nghĩa 'vì') là liên từ, phải đi với mệnh đề; 'So that' (để mà) sai cả nghĩa lẫn cấu trúc."
     },
     {
       "q": "Only employees who have completed the probationary period are eligible ------- the annual performance bonus.",

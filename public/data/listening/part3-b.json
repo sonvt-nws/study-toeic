@@ -233,7 +233,7 @@
           "explain_vi": "Người phụ nữ: \"There's water dripping from the ceiling\" và người đàn ông nói \"the roof membrane's torn\" → mái bị dột."
         },
         {
-          "q": "What does the man recommend the woman do?",
+          "q": "What is the woman advised to do?",
           "options": [
             "Relocate some merchandise",
             "Call her insurance company",
@@ -3280,7 +3280,7 @@
       "graphic": null,
       "questions": [
         {
-          "q": "What kind of business are the women planning to open?",
+          "q": "What kind of business is the woman planning to open?",
           "options": [
             "A bookshop",
             "A catering company",
@@ -3302,7 +3302,7 @@
           "explain_vi": "Người đàn ông: \"as long as you use a licensed contractor and the work's approved by the council\" → phải dùng nhà thầu có giấy phép."
         },
         {
-          "q": "What does the man offer the women?",
+          "q": "What does the man offer?",
           "options": [
             "Two months without rent",
             "Some used furniture",
@@ -3313,7 +3313,7 @@
           "explain_vi": "Người đàn ông: \"I could offer you the first two months rent-free\" → miễn tiền thuê hai tháng."
         }
       ],
-      "translation_vi": "W: Cảm ơn ông Clarke. Như ông biết, Priya và tôi sắp mở quán cà phê và rất quan tâm mặt bằng của ông trên phố Mill. M: Trước đây là hiệu sách nên các cô cần sửa đổi một số thứ. W2: Chúng tôi cần lắp bếp đúng chuẩn, ông có đồng ý không? M: Đồng ý, miễn là dùng nhà thầu có giấy phép và được hội đồng thành phố phê duyệt. W: Tất nhiên, chúng tôi đã nói chuyện với nhà thầu, ước tính mất khoảng sáu tuần. M: Vậy tôi miễn tiền thuê hai tháng đầu trong lúc sửa chữa. W2: Ông thật hào phóng. M: Tuần này luật sư của tôi sẽ soạn hợp đồng thuê để các cô xem.",
+      "translation_vi": "W: Cảm ơn ông Clarke. Như ông biết, Priya và tôi sắp mở quán cà phê và rất quan tâm mặt bằng của ông trên phố Mill. M: Trước đây là hiệu sách nên các cô cần sửa đổi một số thứ. W: Chúng tôi cần lắp bếp đúng chuẩn, ông có đồng ý không? M: Đồng ý, miễn là dùng nhà thầu có giấy phép và được hội đồng thành phố phê duyệt. W: Tất nhiên, chúng tôi đã nói chuyện với nhà thầu, ước tính mất khoảng sáu tuần. M: Vậy tôi miễn tiền thuê hai tháng đầu trong lúc sửa chữa. W: Ông thật hào phóng. M: Tuần này luật sư của tôi sẽ soạn hợp đồng thuê để các cô xem.",
       "audio_marks": [
         0.3,
         11.14,

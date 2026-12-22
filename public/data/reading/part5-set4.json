@@ -87,10 +87,10 @@
       "id": "r5-099",
       "level": 2,
       "q": "Employees must ------- with all safety regulations at the facility.",
-      "options": ["adhere", "conform", "comply", "observe"],
+      "options": ["adhere", "abide", "comply", "observe"],
       "answer": 2,
       "category": "vocabulary",
-      "explain_vi": "Cả 4 đều mang nghĩa 'tuân thủ' nhưng giới từ khác nhau: 'comply WITH', 'adhere TO', 'conform TO', 'observe + O' (không giới từ). Có 'with' → 'comply'.",
+      "explain_vi": "Cả 4 đều mang nghĩa 'tuân thủ' nhưng giới từ khác nhau: 'comply WITH', 'adhere TO', 'abide BY', 'observe + O' (không giới từ). Có 'with' → 'comply'.",
       "translation_vi": "Nhân viên phải tuân thủ mọi quy định an toàn tại cơ sở."
     },
     {
@@ -117,10 +117,10 @@
       "id": "r5-102",
       "level": 3,
       "q": "The company's revenue has grown ------- over the past three years, despite intense competition.",
-      "options": ["firmly", "solidly", "tightly", "steadily"],
+      "options": ["firmly", "closely", "tightly", "steadily"],
       "answer": 3,
       "category": "vocabulary",
-      "explain_vi": "Collocation 'grow steadily' = tăng trưởng đều đặn, thường đi với 'over the past ... years'. 'firmly' đi với believe/hold; 'tightly' đi với hold/control.",
+      "explain_vi": "Collocation 'grow steadily' = tăng trưởng đều đặn, thường đi với 'over the past ... years'. 'firmly' đi với believe/hold; 'tightly' đi với hold/control; 'closely' = chặt chẽ, sát sao (work closely, monitor closely), không mô tả mức tăng trưởng.",
       "translation_vi": "Doanh thu của công ty đã tăng trưởng đều đặn trong ba năm qua, bất chấp cạnh tranh gay gắt."
     },
     {

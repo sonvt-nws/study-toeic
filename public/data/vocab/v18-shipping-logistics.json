@@ -114,15 +114,20 @@
       "example_audio": "assets/audio/vocab/v18/tracking-number-ex.mp3"
     },
     {
-      "word": "in transit",
-      "ipa": "/ɪn ˈtrænzɪt/",
-      "pos": "phr",
-      "meaning_vi": "đang trên đường vận chuyển",
-      "example": "Some items were damaged in transit.",
-      "example_vi": "Một số món hàng bị hư hỏng trong quá trình vận chuyển.",
-      "family": "transit (n)",
-      "audio": "assets/audio/vocab/v18/in-transit.mp3",
-      "example_audio": "assets/audio/vocab/v18/in-transit-ex.mp3"
+      "word": "crate",
+      "ipa": "/kreɪt/",
+      "pos": "n",
+      "meaning_vi": "thùng thưa (bằng gỗ/nhựa) để chở hàng",
+      "example": "Workers are unloading wooden crates from the truck.",
+      "example_vi": "Công nhân đang dỡ những thùng gỗ xuống từ xe tải.",
+      "family": "crate (v)",
+      "collocations": [
+        "wooden crate",
+        "stack crates"
+      ],
+      "note_vi": "Hay gặp trong Part 1: 'Some crates are stacked on a pallet.' Phân biệt: crate (thùng thưa, cứng) vs box/carton (hộp, thùng giấy).",
+      "audio": "assets/audio/vocab/v18/crate.mp3",
+      "example_audio": "assets/audio/vocab/v18/crate-ex.mp3"
     },
     {
       "word": "expedite",

@@ -239,13 +239,13 @@
     {
       "q": "The ------- demand for electric vehicles has prompted several automakers to expand production.",
       "options": [
-        "increased",
+        "increases",
         "increasingly",
         "increasing",
         "increase"
       ],
       "answer": 2,
-      "explain_vi": "Nhu cầu đang tự tăng (nội động từ) → 'increasing demand'. 'Increased' cũng có thể làm tính từ nhưng ít tự nhiên khi nói về xu hướng đang diễn ra; 'increasingly' là trạng từ không bổ nghĩa cho danh từ."
+      "explain_vi": "Trước danh từ 'demand' cần tính từ; nhu cầu đang tự tăng (nội động từ) → phân từ hiện tại 'increasing demand'. 'increases' là động từ chia thì/danh từ số nhiều, 'increase' là danh từ/động từ – không bổ nghĩa cho 'demand'; 'increasingly' là trạng từ, không bổ nghĩa cho danh từ."
     },
     {
       "q": "As ------- in last week's memo, the parking garage will be closed for repairs on Saturday.",

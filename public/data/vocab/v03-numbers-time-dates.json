@@ -95,7 +95,7 @@
         "semiannual review",
         "semiannual sale"
       ],
-      "note_vi": "semi- = một nửa: twice a year. Phân biệt với biannual (2 lần/năm) và biennial (2 năm/lần).",
+      "note_vi": "semi- = một nửa: semiannual = twice a year (cùng nghĩa với biannual). Đừng nhầm với biennial (2 năm một lần).",
       "audio": "assets/audio/vocab/v03/semiannual.mp3",
       "example_audio": "assets/audio/vocab/v03/semiannual-ex.mp3"
     },
@@ -342,8 +342,8 @@
       "ipa": "/ˈtempəreri/",
       "pos": "adj",
       "meaning_vi": "tạm thời",
-      "example": "The museum will be closed temporarily for renovations.",
-      "example_vi": "Bảo tàng sẽ tạm đóng cửa để cải tạo.",
+      "example": "The company hired several temporary workers for the holiday season.",
+      "example_vi": "Công ty đã thuê một số nhân viên tạm thời cho mùa lễ.",
       "family": "temporarily (adv)",
       "collocations": [
         "temporary position",

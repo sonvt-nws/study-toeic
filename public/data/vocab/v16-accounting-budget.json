@@ -19,20 +19,19 @@
       "example_audio": "assets/audio/vocab/v16/ledger-ex.mp3"
     },
     {
-      "word": "fiscal",
-      "ipa": "/ˈfɪskəl/",
-      "pos": "adj",
-      "meaning_vi": "thuộc tài chính, tài khóa",
-      "example": "Our fiscal year begins on April 1.",
-      "example_vi": "Năm tài chính của chúng tôi bắt đầu vào ngày 1 tháng 4.",
-      "family": "fiscally (adv)",
+      "word": "net income",
+      "ipa": "/ˌnet ˈɪnkʌm/",
+      "pos": "n",
+      "meaning_vi": "thu nhập ròng, lãi ròng",
+      "example": "After taxes and expenses, the firm reported a net income of $2 million.",
+      "example_vi": "Sau khi trừ thuế và chi phí, công ty báo cáo thu nhập ròng 2 triệu đô la.",
       "collocations": [
-        "fiscal year",
-        "fiscal policy"
+        "report a net income",
+        "net income per share"
       ],
-      "note_vi": "'fiscal year' rất hay gặp trong Part 7 — không nhất thiết trùng năm dương lịch.",
-      "audio": "assets/audio/vocab/v16/fiscal.mp3",
-      "example_audio": "assets/audio/vocab/v16/fiscal-ex.mp3"
+      "note_vi": "net = sau khi đã trừ (thuế, chi phí); gross = tổng, trước khi trừ. net income ≈ net profit ≈ the bottom line.",
+      "audio": "assets/audio/vocab/v16/net-income.mp3",
+      "example_audio": "assets/audio/vocab/v16/net-income-ex.mp3"
     },
     {
       "word": "expenditure",

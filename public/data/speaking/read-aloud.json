@@ -92,7 +92,7 @@
         "Kowalski /kəˈwɒlski/, Santos /ˈsæntəʊs/ — đọc tự tin, không ngập ngừng.",
         "Danh sách 3 động từ: hear from listeners ↗ / answer your questions ↗ / share some tips ↘.",
         "corporations /ˌkɔːpəˈreɪʃnz/ nhấn âm 3; consulting /kənˈsʌltɪŋ/ nhấn âm 2.",
-        "Nối âm: host_is → 'I'm your host, /', compete_with, Stay_with_us.",
+        "Nối âm: talking_about, founder_of, Stay_with_us.",
         "Kết thúc 'Stay with us.' xuống giọng, thân thiện."
       ],
       "prompt_audio": "assets/audio/speaking/s-ra-003/prompt.mp3",
@@ -144,7 +144,7 @@
         "repaving /riːˈpeɪvɪŋ/, garage /ˈɡærɑːʒ/ (Anh) hoặc /ɡəˈrɑːʒ/ (Mỹ).",
         "twelfth /twelfθ/ — cụm phụ âm khó, đọc rõ -lfθ.",
         "inconvenience /ˌɪnkənˈviːniəns/ nhấn âm 3; patience /ˈpeɪʃns/.",
-        "Nối âm: east_area → 'the east parking area', apologize_for_any, expected_to."
+        "Nối âm: parking_area, apologize_for_any, expected_to."
       ],
       "prompt_audio": "assets/audio/speaking/s-ra-006/prompt.mp3",
       "sample_audio": "assets/audio/speaking/s-ra-006/sample.mp3"
@@ -289,10 +289,10 @@
       "id": "s-ra-015",
       "level": 2,
       "prompt": "Are you tired of slow internet and dropped calls? Switch to Skyline Mobile today. With our new unlimited plan, you'll enjoy faster download speeds, nationwide coverage, and free international texting, all for one low monthly price. Sign up before the end of the month, and we'll give you your first three months at half price. Visit any Skyline store or call us to learn more.",
-      "sample": "Are you tired of slow internet ↗ / and dropped calls ↘? / Switch to Skyline Mobile today. / With our new unlimited plan, / you'll enjoy faster download speeds ↗, / nationwide coverage ↗, / and free international texting ↘, / all for one low monthly price. / Sign up before the end of the month, / and we'll give you your first three months / at half price. / Visit any Skyline store / or call us to learn more.",
+      "sample": "Are you tired of slow internet / and dropped calls ↗? / Switch to Skyline Mobile today. / With our new unlimited plan, / you'll enjoy faster download speeds ↗, / nationwide coverage ↗, / and free international texting ↘, / all for one low monthly price. / Sign up before the end of the month, / and we'll give you your first three months / at half price. / Visit any Skyline store / or call us to learn more.",
       "sample_vi": "Quảng cáo nhà mạng: gói không giới hạn với tốc độ tải nhanh, phủ sóng toàn quốc, nhắn tin quốc tế miễn phí; đăng ký trước cuối tháng được giảm nửa giá 3 tháng đầu.",
       "pronunciation_notes_vi": [
-        "Câu hỏi lựa chọn mở đầu: internet ↗ ... dropped calls ↘ (câu hỏi quảng cáo, giọng hào hứng).",
+        "Câu hỏi Yes/No mở đầu (không phải câu hỏi lựa chọn — 'and' nối hai vấn đề): đọc liền 'slow internet and dropped calls', lên giọng ở cuối 'calls ↗' (giọng quảng cáo hào hứng).",
         "Danh sách 3: download speeds ↗ / nationwide coverage ↗ / free international texting ↘.",
         "unlimited /ʌnˈlɪmɪtɪd/, nationwide /ˌneɪʃənˈwaɪd/, coverage /ˈkʌvərɪdʒ/, international /ˌɪntəˈnæʃənəl/.",
         "Nối âm: tired_of, Sign_up, end_of_the month, call_us.",
@@ -327,7 +327,7 @@
       "sample_vi": "Lời nhắn tự động của bệnh viện thú y: đặt lịch bấm 1, mua lại thuốc theo đơn bấm 2, chỉ đường bấm 3; cấp cứu thì gọi đường dây 24 giờ.",
       "pronunciation_notes_vi": [
         "Mỗi lựa chọn là một cặp nhịp: 'For prescription refills, / press TWO.' — nhấn con số.",
-        "veterinary /ˈvetərənəri/ (Mỹ /ˈvetərəneri/) — từ khó, luyện chậm 4 âm tiết.",
+        "veterinary /ˈvetrənəri/ (Anh, 4 âm tiết) hoặc /ˈvetərəneri/ (Mỹ, 5 âm tiết) — từ khó, luyện chậm từng âm tiết.",
         "prescription /prɪˈskrɪpʃən/, refills /ˈriːfɪlz/, emergency /ɪˈmɜːdʒənsi/, patience /ˈpeɪʃəns/.",
         "Nối âm: make_an_appointment, hang_up, call_our, with_you.",
         "twenty-four-hour đọc liền: /ˌtwenti fɔːr ˈaʊə/ — 'hour' không đọc âm h.",

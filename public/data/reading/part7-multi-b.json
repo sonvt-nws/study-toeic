@@ -524,15 +524,15 @@
           "type": "cross-reference"
         },
         {
-          "q": "When was the article most likely published?",
+          "q": "How many days after the article was published did Mr. Marchetti send his e-mail?",
           "options": [
-            "March 12",
-            "March 15",
-            "March 18",
-            "March 25"
+            "Three",
+            "Six",
+            "Ten",
+            "Twelve"
           ],
-          "answer": 0,
-          "explain_vi": "Liên kết: Bài báo ghi 'WESTVALE (March 12)'; email ngày 18/3 nói 'I read about it ... last week' → khớp với ngày 12/3.",
+          "answer": 1,
+          "explain_vi": "Liên kết: Bài báo ghi ngày 'WESTVALE (March 12)'; email của Mr. Marchetti đề ngày 'March 18' và nói 'I read about it in the Westvale Business Journal last week' → 18 − 12 = 6 ngày.",
           "type": "cross-reference"
         },
         {
@@ -915,7 +915,7 @@
           ],
           "answer": 2,
           "explain_vi": "Liên kết: Email 1 gửi ngày 15/1 viết 'Our furniture was delivered yesterday' → 14/1.",
-          "type": "cross-reference"
+          "type": "inference"
         },
         {
           "q": "What is the problem with the order?",

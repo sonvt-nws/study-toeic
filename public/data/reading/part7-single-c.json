@@ -1038,7 +1038,7 @@
           "type": "detail"
         },
         {
-          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Both distributors together currently employ about 3,400 people.\"",
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Such worries are understandable, as the two distributors together currently employ about 3,400 people.\"",
           "options": [
             "[1]",
             "[2]",
@@ -1046,11 +1046,11 @@
             "[4]"
           ],
           "answer": 3,
-          "explain_vi": "Câu chèn nói về số nhân viên, liên quan trực tiếp đến mối lo 'it could lead to job losses' (mất việc làm) ngay trước vị trí [4], và câu sau là phản hồi của bà Whitcombe về việc không đóng cửa trung tâm phân phối.",
+          "explain_vi": "'Such worries' (những lo ngại như vậy) phải chỉ mối lo vừa được nhắc ngay trước: 'some industry observers have raised concerns that it could lead to job losses' → vị trí [4]. Câu sau 'In response, Ms. Whitcombe stated...' là phản hồi trước những lo ngại đó. Ở [1], [2], [3] chưa có lo ngại nào được nêu.",
           "type": "sentence-insert"
         }
       ],
-      "translation_vi": "Bài báo: Hai nhà phân phối thực phẩm lớn Fairfield Foods và Coastal Provisions đồng ý sáp nhập thành Fairfield Coastal, cung cấp cho hơn 1.200 siêu thị và nhà hàng. Dự kiến hoàn tất cuối tháng 6 nếu được cơ quan quản lý duyệt; khách hàng sẽ không thấy thay đổi ngay. Lorraine Whitcombe làm CEO, Bernard Achterberg làm chủ tịch HĐQT. Giới phân tích nói sẽ dùng chung kho và xe để giảm chi phí; có lo ngại mất việc (hai công ty có khoảng 3.400 nhân viên); bà Whitcombe khẳng định không đóng trung tâm phân phối nào trong 2 năm tới."
+      "translation_vi": "Bài báo: Hai nhà phân phối thực phẩm lớn Fairfield Foods và Coastal Provisions đồng ý sáp nhập thành Fairfield Coastal, cung cấp cho hơn 1.200 siêu thị và nhà hàng. Dự kiến hoàn tất cuối tháng 6 nếu được cơ quan quản lý duyệt; khách hàng sẽ không thấy thay đổi ngay. Lorraine Whitcombe làm CEO, Bernard Achterberg làm chủ tịch HĐQT. Giới phân tích nói sẽ dùng chung kho và xe để giảm chi phí; có lo ngại mất việc – điều dễ hiểu vì hai công ty có khoảng 3.400 nhân viên; bà Whitcombe khẳng định không đóng trung tâm phân phối nào trong 2 năm tới."
     },
     {
       "id": "r7s-145",

@@ -79,7 +79,7 @@
           "q": "Do you usually go to bookstores alone or with other people? Why?",
           "prep_seconds": 3,
           "response_seconds": 15,
-          "sample": "I usually go to bookstores alone, because I like to take my time and look at many books without hurrying anyone.",
+          "sample": "I usually go to bookstores alone, because I like to take my time and browse without making anyone wait for me. Sometimes I stay there for over an hour.",
           "q_audio": "assets/audio/speaking/s-rq-001/q2.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-001/q2-sample.mp3"
         },
@@ -231,7 +231,7 @@
           "q": "What kind of transportation do you use to get to work or school?",
           "prep_seconds": 3,
           "response_seconds": 15,
-          "sample": "I usually ride my motorbike to work. It takes about twenty minutes, and it's convenient because I can avoid waiting for buses.",
+          "sample": "I usually ride my motorbike to work. It takes about twenty minutes, and it's convenient because I don't have to wait for buses or worry about the schedule.",
           "q_audio": "assets/audio/speaking/s-rq-006/q1.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-006/q1-sample.mp3"
         },
@@ -239,7 +239,7 @@
           "q": "How often do you take public transportation, such as buses or trains?",
           "prep_seconds": 3,
           "response_seconds": 15,
-          "sample": "I take public transportation about twice a month, mostly the bus or the metro when I go downtown and parking is difficult.",
+          "sample": "I take public transportation about twice a month, mostly the bus or the metro when I go downtown and parking is difficult. It's also cheaper than a taxi.",
           "q_audio": "assets/audio/speaking/s-rq-006/q2.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-006/q2-sample.mp3"
         },
@@ -295,7 +295,7 @@
           "q": "When was the last time you bought clothes, and what did you buy?",
           "prep_seconds": 3,
           "response_seconds": 15,
-          "sample": "The last time I bought clothes was last weekend. I bought two shirts and a pair of trousers for work at a shopping mall.",
+          "sample": "The last time I bought clothes was last weekend. I went to a shopping mall and bought two shirts and a pair of trousers for work.",
           "q_audio": "assets/audio/speaking/s-rq-008/q1.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-008/q1-sample.mp3"
         },
@@ -303,12 +303,12 @@
           "q": "Where do you usually buy your clothes? Why?",
           "prep_seconds": 3,
           "response_seconds": 15,
-          "sample": "I usually buy my clothes at department stores, because I can try them on and make sure they fit before I pay.",
+          "sample": "I usually buy my clothes at department stores, because I can try them on and make sure they fit before I pay. The staff are also very helpful.",
           "q_audio": "assets/audio/speaking/s-rq-008/q2.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-008/q2-sample.mp3"
         },
         {
-          "q": "When you buy clothes, which is more important to you: price, quality, or brand? Why?",
+          "q": "When you buy clothes, which is most important to you: price, quality, or brand? Why?",
           "prep_seconds": 3,
           "response_seconds": 30,
           "sample": "For me, quality is the most important factor. First, good-quality clothes last much longer, so even if they are a little expensive, I save money in the long run. For example, I bought a jacket five years ago, and it still looks almost new. Second, high-quality fabric is more comfortable, which matters because I wear my work clothes for nine or ten hours a day. Brand is the least important for me, because a famous name doesn't always mean good quality.",
@@ -359,7 +359,7 @@
           "q": "How often do you go to the movie theater, and who do you usually go with?",
           "prep_seconds": 3,
           "response_seconds": 15,
-          "sample": "I go to the movie theater about once a month, and I usually go with my close friends on Saturday nights.",
+          "sample": "I go to the movie theater about once a month, and I usually go with my close friends on Saturday nights. We often have dinner together before the movie.",
           "q_audio": "assets/audio/speaking/s-rq-010/q1.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-010/q1-sample.mp3"
         },
@@ -375,7 +375,7 @@
           "q": "Some people say that movie theaters will disappear because of streaming services. Do you agree? Why or why not?",
           "prep_seconds": 3,
           "response_seconds": 30,
-          "sample": "I don't agree that movie theaters will disappear. It's true that streaming services are cheap and convenient, but watching a film in a theater is a completely different experience. First, the huge screen and surround sound can't be copied at home. Second, going to the movies is a social activity. People go on dates or celebrate with friends at the theater. For example, when a big superhero movie comes out, theaters in my city are still sold out. So I think theaters will change, but they won't disappear.",
+          "sample": "I don't agree that movie theaters will disappear. Streaming services are cheap and convenient, but watching a film in a theater is a different experience. First, the huge screen and surround sound can't be copied at home. Second, going to the movies is a social activity. People go there on dates or with friends. For example, when a big superhero movie comes out, theaters in my city are still sold out. So I think theaters will change, but they won't disappear.",
           "q_audio": "assets/audio/speaking/s-rq-010/q3.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-010/q3-sample.mp3"
         }
@@ -423,7 +423,7 @@
           "q": "When do you usually listen to music, and for how long?",
           "prep_seconds": 3,
           "response_seconds": 15,
-          "sample": "I usually listen to music while I'm commuting to work. That's about forty minutes a day, and sometimes longer on weekends.",
+          "sample": "I usually listen to music while I'm commuting to work. That's about forty minutes a day, and on weekends I sometimes listen for two or three hours.",
           "q_audio": "assets/audio/speaking/s-rq-012/q1.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-012/q1-sample.mp3"
         },
@@ -503,7 +503,7 @@
           "q": "Do you think cooking at home is better than eating at restaurants? Why or why not?",
           "prep_seconds": 3,
           "response_seconds": 30,
-          "sample": "Yes, I think cooking at home is generally better. The first reason is health. When I cook, I can choose fresh ingredients and use less oil, salt, and sugar than most restaurants do. The second reason is money. A home-cooked meal costs about half the price of a similar meal in a restaurant. For example, since I started cooking more often last year, I've saved a lot of money and even lost a few kilograms. Of course, restaurants are great for special occasions, but for everyday meals, home cooking is the better choice.",
+          "sample": "Yes, I think cooking at home is generally better. The first reason is health. When I cook, I can choose fresh ingredients and use less oil, salt, and sugar than most restaurants do. The second reason is money. A home-cooked meal costs about half the price of a similar meal in a restaurant. For example, since I started cooking more often last year, I've saved a lot of money and even lost a few kilograms. So, for everyday meals, home cooking is the better choice.",
           "q_audio": "assets/audio/speaking/s-rq-014/q3.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-014/q3-sample.mp3"
         }
@@ -535,7 +535,7 @@
           "q": "If your city could improve its parks, what change would you like to see? Why?",
           "prep_seconds": 3,
           "response_seconds": 30,
-          "sample": "I'd like to see more trees and shaded areas in the parks. In my city, the summer is very hot, and many parks have large open spaces with almost no shade, so it's uncomfortable to stay there during the day. More trees would make the parks cooler and also improve the air quality. In addition, I'd like more public restrooms and drinking fountains. For example, my neighborhood park is beautiful, but there is only one restroom, and it's often closed. Simple changes like these would encourage more people to use the parks.",
+          "sample": "I'd like to see more trees and shaded areas in the parks. In my city, summers are very hot, and many parks have almost no shade, so it's uncomfortable to stay there during the day. More trees would make the parks cooler and also improve the air quality. In addition, I'd like more public restrooms and drinking fountains. For example, my neighborhood park is beautiful, but there is only one restroom, and it's often closed. These simple changes would bring more people to the parks.",
           "q_audio": "assets/audio/speaking/s-rq-015/q3.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-015/q3-sample.mp3"
         }
@@ -559,7 +559,7 @@
           "q": "What kind of programs or videos do you watch most often?",
           "prep_seconds": 3,
           "response_seconds": 15,
-          "sample": "I mostly watch cooking shows and travel videos. They're relaxing, and I often get ideas for new recipes or places to visit.",
+          "sample": "I mostly watch cooking shows and travel videos. They're relaxing, and I often get ideas for new recipes to try or places to visit on my next trip.",
           "q_audio": "assets/audio/speaking/s-rq-016/q2.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-016/q2-sample.mp3"
         },
@@ -567,7 +567,7 @@
           "q": "Do you think people spend too much time watching videos these days? Why or why not?",
           "prep_seconds": 3,
           "response_seconds": 30,
-          "sample": "Yes, I think many people spend too much time watching videos. Video platforms are designed to keep us watching, because they automatically play the next video. As a result, people often watch for hours without noticing. This can affect their sleep and reduce the time they spend with family or exercising. For example, I used to stay up past midnight watching short videos on my phone, and I felt tired at work the next day. Now I set a time limit on my phone, and I feel much better.",
+          "sample": "Yes, I think many people spend too much time watching videos. Video platforms automatically play the next video, so they keep us watching. As a result, people often watch for hours without noticing. This can affect their sleep and reduce the time they spend with family or exercising. For example, I used to stay up past midnight watching short videos on my phone, and I felt tired at work the next day. Now I set a daily time limit, and I feel much better.",
           "q_audio": "assets/audio/speaking/s-rq-016/q3.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-016/q3-sample.mp3"
         }
@@ -599,7 +599,7 @@
           "q": "What information do you consider before buying an expensive device, such as a phone or a laptop?",
           "prep_seconds": 3,
           "response_seconds": 30,
-          "sample": "Before I buy an expensive device, I consider several things. First, I check the specifications, like the battery life, the memory, and the processor speed, to make sure it fits my needs. Second, I read online reviews from other customers, because they often mention problems that advertisements don't. Third, I compare the warranty and after-sales service of different brands. For example, when I bought my laptop, I chose a brand that offered a two-year warranty and had a service center in my city, even though it was slightly more expensive.",
+          "sample": "Before buying an expensive device, I consider three things. First, I check the specifications, like the battery life and the processor speed, to make sure it fits my needs. Second, I read online reviews from other customers, because they often mention problems that advertisements don't. Third, I compare the warranty and after-sales service of different brands. For example, when I bought my laptop, I chose a brand that offered a two-year warranty and had a service center in my city, even though it cost more.",
           "q_audio": "assets/audio/speaking/s-rq-017/q3.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-017/q3-sample.mp3"
         }
@@ -663,7 +663,7 @@
           "q": "What could sports stadiums do to attract more spectators? Why?",
           "prep_seconds": 3,
           "response_seconds": 30,
-          "sample": "I think stadiums could do a few things to attract more spectators. First, they could lower ticket prices for families and students. Many people would like to go, but tickets can be expensive, especially for a family of four. Second, they could improve transportation. For example, the stadium in my city is far from the city center, and there are no direct buses, so it takes a long time to get there and leave after the game. If there were shuttle buses and cheaper tickets, I'm sure more people would attend.",
+          "sample": "I think stadiums could do a few things to attract more spectators. First, they could lower ticket prices for families and students. Tickets can be expensive, especially for a family of four. Second, they could improve transportation. For example, the stadium in my city is far from downtown, and there are no direct buses, so it takes a long time to get there and leave after the game. If there were shuttle buses and cheaper tickets, I'm sure more people would attend.",
           "q_audio": "assets/audio/speaking/s-rq-019/q3.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-019/q3-sample.mp3"
         }
@@ -679,7 +679,7 @@
           "q": "How often do you visit museums or art galleries?",
           "prep_seconds": 3,
           "response_seconds": 15,
-          "sample": "Honestly, I don't visit them very often, maybe two or three times a year. I usually go when there's a special exhibition.",
+          "sample": "Honestly, I don't visit them very often, maybe two or three times a year. I usually go when there's a special exhibition that I'm interested in.",
           "q_audio": "assets/audio/speaking/s-rq-020/q1.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-020/q1-sample.mp3"
         },
@@ -695,7 +695,7 @@
           "q": "Do you think museums should be free for everyone? Why or why not?",
           "prep_seconds": 3,
           "response_seconds": 30,
-          "sample": "I think museums should be free, or at least very cheap, for everyone. Museums help people learn about history, science, and culture, so they're an important part of education. If entrance fees are high, students and low-income families may never visit. In addition, free admission can attract more tourists, who then spend money at nearby restaurants and shops. For example, I visited several free national museums when I traveled to London, and they were full of visitors. Of course, museums need money, but the government and private donors could help support them.",
+          "sample": "I think museums should be free, or very cheap, for everyone. Museums help people learn about history, science, and culture, so they're an important part of education. If entrance fees are high, students and low-income families may never visit. In addition, free admission can attract more tourists, who also spend money at nearby shops. For example, I visited several free national museums in London, and they were full of visitors. Of course, museums need money, but the government and donors could support them.",
           "q_audio": "assets/audio/speaking/s-rq-020/q3.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-020/q3-sample.mp3"
         }
@@ -719,7 +719,7 @@
           "q": "What was the last gift you bought, and who was it for?",
           "prep_seconds": 3,
           "response_seconds": 15,
-          "sample": "The last gift I bought was a scarf for my mother. It was for her birthday, and she really liked the color.",
+          "sample": "The last gift I bought was a scarf for my mother. It was for her birthday, and she really liked the color. She wears it almost every day.",
           "q_audio": "assets/audio/speaking/s-rq-021/q2.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-021/q2-sample.mp3"
         },
@@ -727,7 +727,7 @@
           "q": "Do you prefer giving people gifts that you choose yourself or giving gift cards? Why?",
           "prep_seconds": 3,
           "response_seconds": 30,
-          "sample": "I prefer giving gifts that I choose myself. A gift I choose shows that I've thought about the person's interests and personality, so it feels more personal. Gift cards are convenient, but they can seem a little lazy, as if I didn't want to spend time on the person. For example, for my best friend's birthday last year, I found a used book by her favorite author, and she was so happy that she almost cried. A gift card could never create that kind of feeling. However, for coworkers I don't know well, a gift card can be a safe choice.",
+          "sample": "I prefer giving gifts that I choose myself. A gift I choose shows that I've thought about the person's interests, so it feels more personal. Gift cards are convenient, but they can seem a little lazy. For example, for my best friend's birthday, I found a used book by her favorite author, and she was so happy that she almost cried. A gift card could never create that feeling. However, for coworkers I don't know well, a gift card can be a safe choice.",
           "q_audio": "assets/audio/speaking/s-rq-021/q3.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-021/q3-sample.mp3"
         }
@@ -743,7 +743,7 @@
           "q": "Do you recycle at home? What do you usually recycle?",
           "prep_seconds": 3,
           "response_seconds": 15,
-          "sample": "Yes, I do. I usually recycle plastic bottles, paper, and cans. I keep separate bags for them in my kitchen.",
+          "sample": "Yes, I do. I usually recycle plastic bottles, paper, and cans. I keep separate bags for them in my kitchen and take them out every few days.",
           "q_audio": "assets/audio/speaking/s-rq-022/q1.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-022/q1-sample.mp3"
         },
@@ -751,7 +751,7 @@
           "q": "Is it easy to recycle in your area? Why or why not?",
           "prep_seconds": 3,
           "response_seconds": 15,
-          "sample": "It's fairly easy in my area. There are recycling bins on every street, and the collection truck comes twice a week.",
+          "sample": "It's fairly easy in my area. There are recycling bins on every street, and the collection truck comes twice a week, so I never have to go far.",
           "q_audio": "assets/audio/speaking/s-rq-022/q2.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-022/q2-sample.mp3"
         },
@@ -759,7 +759,7 @@
           "q": "What do you think is the best way to encourage more people to recycle? Why?",
           "prep_seconds": 3,
           "response_seconds": 30,
-          "sample": "I think the best way is to give people a reward for recycling. For example, some countries have a deposit system: you pay a small extra amount when you buy a drink, and you get the money back when you return the bottle. This gives people a clear reason to recycle instead of throwing bottles away. Education is also important, because many people don't know which items can be recycled. If schools and companies taught people how to sort their waste, and there were small rewards, I believe recycling rates would increase quickly.",
+          "sample": "I think the best way is to give people a reward for recycling. For example, some countries have a deposit system: you pay a small extra amount when you buy a drink, and you get the money back when you return the bottle. This gives people a clear reason to recycle instead of throwing bottles away. Education is also important, because many people don't know which items can be recycled. With better education and small rewards, I believe recycling rates would increase quickly.",
           "q_audio": "assets/audio/speaking/s-rq-022/q3.mp3",
           "sample_audio": "assets/audio/speaking/s-rq-022/q3-sample.mp3"
         }

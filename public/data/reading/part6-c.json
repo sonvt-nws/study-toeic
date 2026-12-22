@@ -520,7 +520,7 @@
             "replacement"
           ],
           "answer": 0,
-          "explain_vi": "Bị động tiếp diễn rút gọn 'while its glass roof is replaced' (trong khi mái kính được thay). Mái kính không tự thay nên dùng V3.",
+          "explain_vi": "Sau liên từ thời gian 'while' (nói về tương lai) dùng hiện tại đơn; mái kính không tự thay nên cần bị động 'is + V3': 'while its glass roof is replaced' (trong khi mái kính được thay).",
           "type": "verb-tense"
         },
         {
@@ -631,7 +631,7 @@
       "passages": [
         {
           "title": "Aviation Weekly — Route News",
-          "text": "Skylark Regional Airways will begin nonstop service between Calder City and Port Ellery on April 14, the carrier announced yesterday. The route will be operated twice daily using the airline's newly [1] 76-seat jets.\n\nUntil now, travelers between the two cities have had to connect through a larger hub, a journey that often takes more than five hours. The new flights will cut travel time to about 90 minutes. [2]\n\nSkylark's chief executive, Imran Qureshi, said the decision was based on strong demand from business travelers. \"Companies in both cities have been asking us for this service for years,\" he noted. [3] the airline expects the route to be profitable within its first year, it has not ruled out adding a third daily flight.\n\nTo celebrate the launch, introductory fares starting at $79 [4] for travel booked before March 31."
+          "text": "Skylark Regional Airways will begin nonstop service between Calder City and Port Ellery on April 14, the carrier announced yesterday. The route will be operated twice daily using the airline's newly [1] 76-seat jets.\n\nUntil now, travelers between the two cities have had to connect through a larger hub, a journey that often takes more than five hours. The new flights will cut travel time to about 90 minutes. [2]\n\nSkylark's chief executive, Imran Qureshi, said the decision was based on strong demand from business travelers. \"Companies in both cities have been asking us for this service for years,\" he noted. [3] demand is strong, the airline says it has no immediate plans to add a third daily flight.\n\nTo celebrate the launch, introductory fares starting at $79 [4] for travel booked before March 31."
         }
       ],
       "questions": [
@@ -668,7 +668,7 @@
             "Despite"
           ],
           "answer": 1,
-          "explain_vi": "Cần liên từ nối hai mệnh đề có ý nhượng bộ nhẹ: dù mới kỳ vọng có lãi trong năm đầu, hãng vẫn không loại trừ thêm chuyến thứ ba → 'Although'. 'Because of/Despite' theo sau là cụm danh từ, không phải mệnh đề.",
+          "explain_vi": "Câu trước nói nhu cầu rất lớn ('Companies in both cities have been asking us for this service for years'), nhưng hãng chưa có kế hoạch thêm chuyến thứ ba → quan hệ nhượng bộ, cần liên từ nối hai mệnh đề: 'Although demand is strong, ...'. 'Because of/Despite' theo sau là cụm danh từ, không phải mệnh đề; 'Unless' (trừ khi) không hợp nghĩa vì nhu cầu cao là sự thật đã nêu.",
           "type": "transition"
         },
         {
@@ -684,7 +684,7 @@
           "type": "verb-tense"
         }
       ],
-      "translation_vi": "Tin hàng không: Skylark Regional Airways mở đường bay thẳng Calder City – Port Ellery từ 14/4, 2 chuyến/ngày bằng máy bay 76 chỗ mới mua. Trước đây phải nối chuyến mất hơn 5 giờ, nay chỉ khoảng 90 phút; ngành du lịch địa phương hy vọng thu hút thêm khách cuối tuần. CEO Imran Qureshi nói quyết định dựa trên nhu cầu của khách công tác; dù kỳ vọng có lãi trong năm đầu, hãng có thể thêm chuyến thứ ba. Giá khuyến mãi từ 79 đô cho vé đặt trước 31/3."
+      "translation_vi": "Tin hàng không: Skylark Regional Airways mở đường bay thẳng Calder City – Port Ellery từ 14/4, 2 chuyến/ngày bằng máy bay 76 chỗ mới mua. Trước đây phải nối chuyến mất hơn 5 giờ, nay chỉ khoảng 90 phút; ngành du lịch địa phương hy vọng thu hút thêm khách cuối tuần. CEO Imran Qureshi nói quyết định dựa trên nhu cầu của khách công tác; dù nhu cầu cao, hãng cho biết chưa có kế hoạch thêm chuyến bay thứ ba ngay. Giá khuyến mãi từ 79 đô cho vé đặt trước 31/3."
     },
     {
       "id": "r6-128",

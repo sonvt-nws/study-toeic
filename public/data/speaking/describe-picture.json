@@ -134,8 +134,8 @@
       "level": 2,
       "image": "assets/images/photos/p23-platform-waiting.jpg",
       "prompt": "Describe the picture on your screen in as much detail as you can.",
-      "sample": "This picture shows a train platform. A group of passengers is waiting near the edge of the platform. Some of them are standing close together, and two men are sitting on a bench next to the wall. Their luggage is on the ground in front of them. There are some posters on the brick wall. On the right, I can see the railway tracks and another platform, but there is no train at the moment. They are probably waiting for the next train.",
-      "sample_vi": "Sân ga: nhóm hành khách đứng chờ gần mép → 2 người đàn ông ngồi ghế cạnh tường, hành lý dưới đất → áp phích trên tường gạch → đường ray, sân ga đối diện, chưa có tàu.",
+      "sample": "This picture shows a train platform. A group of passengers is waiting on the platform. Some of them are standing close together, and two men are sitting on a bench next to the wall. Their luggage is on the ground in front of them. There are some posters on the brick wall. On the right, I can see the railway tracks and another platform, but there is no train at the moment. They are probably waiting for the next train.",
+      "sample_vi": "Sân ga: nhóm hành khách đứng chờ trên sân ga → 2 người đàn ông ngồi ghế cạnh tường, hành lý dưới đất → áp phích trên tường gạch → đường ray, sân ga đối diện, chưa có tàu.",
       "sample_audio": "assets/audio/speaking/s-dp-008/sample.mp3"
     },
     {

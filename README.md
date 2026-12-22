@@ -18,6 +18,7 @@ Chạy hoàn toàn tĩnh trên **GitHub Pages**: không cần server hay databas
 | 📝 **Writing** | Q1–5 viết câu theo tranh, Q6–7 trả lời email, Q8 bài luận. Có đồng hồ, đếm từ, checklist tự chấm và bài mẫu. |
 | 🏁 **Thi thử** | Mini test LR 50 câu, Full test LR 200 câu (ước tính điểm theo thang 990), thi thử SW đầy đủ. Có lịch sử điểm. |
 | 🔗 **Tài nguyên** | Link đề mẫu chính thức miễn phí của ETS/IIG và các trang luyện đề Việt Nam & quốc tế (làm trực tiếp trên trang gốc), ghi công ảnh. |
+| ☁️ **Đồng bộ** | Tự lưu tiến độ trong trình duyệt; kết nối GitHub (token quyền gist) để đồng bộ giữa máy tính và điện thoại qua một gist bí mật. |
 | 💾 **Sao lưu** | Xuất/nhập tiến độ ra file JSON để chuyển sang máy khác. |
 
 ## Cấu trúc thư mục
@@ -28,16 +29,18 @@ public/
     manifest.json          ← danh mục, sinh tự động
     roadmap.json           ← lộ trình 12 tuần, sinh từ tools/build-roadmap.mjs
     strategies.json        ← cấu trúc đề + mẹo từng part
-    scenes.json            ← mô tả các ảnh minh họa
+    photos.json            ← ghi công/giấy phép từng ảnh
+    resources.json         ← link tài nguyên ngoài
+    listening-real/voa.json← bài nghe giọng thật VOA (public domain)
     vocab/vNN-*.json       ← 40 chủ đề từ vựng
     grammar/gNN-*.json     ← 24 bài ngữ pháp
-    listening/part1..4.json
-    reading/part5-set1..5.json, part6.json, part7-single.json, part7-multi.json
+    listening/part1*.json … part4*.json   ← mỗi part nhiều bộ (a, -b, -c)
+    reading/part5-set1..15.json, part6*.json, part7-single*.json, part7-multi*.json
     speaking/*.json        ← 5 dạng câu Speaking
     writing/*.json         ← 3 dạng câu Writing
   assets/
-    images/scenes/*.svg    ← tranh dùng cho Part 1, Speaking Q3-4, Writing Q1-5
-    audio/                 ← (tùy chọn) file mp3; không có thì app đọc bằng TTS
+    images/photos/*.jpg    ← ảnh thật cho Part 1, Speaking Q3-4, Writing Q1-5
+    audio/                 ← mp3: listening/, vocab/, speaking/, voa/
 src/                       ← React app (Vite)
 tools/                     ← script sinh manifest/roadmap, kiểm tra dữ liệu, tạo audio
 ```

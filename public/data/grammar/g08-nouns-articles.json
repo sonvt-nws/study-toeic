@@ -175,11 +175,11 @@
       "options": [
         "Several",
         "Every",
-        "Another",
+        "Other",
         "Much"
       ],
       "answer": 0,
-      "explain_vi": "'------- of the applicants' + động từ 'had' → 'Several of' (một vài trong số). 'Every' và 'Another' không đứng trước 'of the + N số nhiều' (phải nói 'every one of', 'another of' không dùng); 'Much' dùng cho danh từ không đếm được."
+      "explain_vi": "'------- of the applicants' + động từ 'had' → 'Several of' (một vài trong số). 'Every' và 'Other' không đứng ngay trước 'of the + N số nhiều' (phải nói 'every one of', 'some of the other applicants'); 'Much' dùng cho danh từ không đếm được."
     },
     {
       "q": "We received ------- complaints about the new product, so the launch was considered a success.",

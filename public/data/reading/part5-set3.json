@@ -257,10 +257,10 @@
       "id": "r5-086",
       "level": 2,
       "q": "The supplier failed to meet the delivery -------, so we canceled the order.",
-      "options": ["deadline", "timeline", "period", "limit"],
+      "options": ["deadline", "duration", "period", "limit"],
       "answer": 0,
       "category": "vocabulary",
-      "explain_vi": "Collocation 'meet the deadline' = kịp hạn chót. 'meet' không đi với 'period/limit' theo nghĩa này; 'timeline' là tiến trình, không dùng 'meet'.",
+      "explain_vi": "Collocation 'meet the deadline' = kịp hạn chót. 'meet' không đi với 'duration/period/limit' theo nghĩa này ('duration' = khoảng thời gian kéo dài, 'period' = giai đoạn, 'limit' = giới hạn).",
       "translation_vi": "Nhà cung cấp không kịp hạn giao hàng, vì vậy chúng tôi đã hủy đơn."
     },
     {

@@ -87,9 +87,9 @@
     },
     {
       "q": "Please let us know ------- you would like your order delivered.",
-      "options": ["what", "which", "that", "when"],
+      "options": ["what", "which", "whose", "when"],
       "answer": 3,
-      "explain_vi": "Mệnh đề 'you would like your order delivered' đầy đủ; nghĩa phù hợp là 'khi nào' → 'when'. 'What' cần mệnh đề thiếu tân ngữ."
+      "explain_vi": "Mệnh đề 'you would like your order delivered' đầy đủ; nghĩa phù hợp là 'khi nào' → 'when'. 'What/which' cần mệnh đề thiếu tân ngữ; 'whose' cần danh từ theo sau."
     },
     {
       "q": "The success of the merger will depend on ------- the two companies can integrate their computer systems.",
@@ -122,10 +122,10 @@
       "explain_vi": "Mệnh đề làm chủ ngữ đầu câu, nghĩa không chắc chắn ('is still uncertain') → 'Whether'. 'If' không dùng làm chủ ngữ đầu câu; 'That' mang nghĩa khẳng định, mâu thuẫn với 'uncertain'."
     },
     {
-      "q": "The committee is reviewing ------- applicant has the most relevant experience.",
-      "options": ["which", "what", "whose", "that"],
+      "q": "The committee is trying to determine ------- applicant has the most relevant experience.",
+      "options": ["which", "who", "whose", "that"],
       "answer": 0,
-      "explain_vi": "'Which + danh từ' = ứng viên nào (trong số các ứng viên). 'Whose applicant' sai nghĩa (ứng viên của ai); 'that applicant' không tạo được mệnh đề danh ngữ làm tân ngữ cho reviewing."
+      "explain_vi": "'Which + danh từ' = ứng viên nào (lựa chọn trong một nhóm ứng viên xác định). 'who' là đại từ, không đứng trước danh từ (không nói 'who applicant'); 'whose applicant' sai nghĩa (ứng viên của ai); 'that applicant' không tạo được mệnh đề danh ngữ làm tân ngữ cho 'determine'."
     },
     {
       "q": "Management is aware ------- many employees would prefer more flexible working hours.",

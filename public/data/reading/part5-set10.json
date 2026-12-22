@@ -167,10 +167,10 @@
       "id": "r5-287",
       "level": 3,
       "q": "The architect's design, ------- innovative, was considered too expensive to build.",
-      "options": ["despite", "however", "albeit", "nevertheless"],
+      "options": ["despite", "moreover", "albeit", "nevertheless"],
       "answer": 2,
       "category": "conjunction",
-      "explain_vi": "'albeit' (= although, dù) đứng trước tính từ/cụm rút gọn: 'albeit innovative' = dù sáng tạo. 'despite' cần danh từ (despite its innovation); 'however/nevertheless' là trạng từ nối, không đứng trực tiếp trước tính từ với nghĩa 'mặc dù'.",
+      "explain_vi": "'albeit' (= although, dù) đứng trước tính từ/cụm rút gọn: 'albeit innovative' = dù sáng tạo. 'despite' cần danh từ (despite its innovation); 'moreover' (hơn nữa) và 'nevertheless' (tuy nhiên) là trạng từ nối, không đứng trực tiếp trước tính từ với nghĩa 'mặc dù'.",
       "translation_vi": "Thiết kế của kiến trúc sư, dù sáng tạo, vẫn bị coi là quá tốn kém để xây dựng."
     },
     {
@@ -247,10 +247,10 @@
       "id": "r5-295",
       "level": 3,
       "q": "The supplier has agreed to ------- any losses resulting from late deliveries.",
-      "options": ["reimburse", "compensate", "apologize", "reward"],
+      "options": ["reimburse", "regain", "apologize", "reward"],
       "answer": 0,
       "category": "vocabulary",
-      "explain_vi": "'reimburse + chi phí/khoản lỗ' = hoàn trả, bồi hoàn. Bẫy: 'compensate' đúng nghĩa nhưng khi tân ngữ là khoản tổn thất phải dùng 'compensate for losses' (hoặc compensate sb for sth); 'apologize' cần 'for'; 'reward' = khen thưởng.",
+      "explain_vi": "'reimburse + chi phí/khoản lỗ' = hoàn trả, bồi hoàn (cho bên bị thiệt). Bẫy: 'regain' = lấy lại (cho chính mình), không hợp nghĩa nhà cung cấp bồi thường; 'apologize' cần 'for'; 'reward' = khen thưởng.",
       "translation_vi": "Nhà cung cấp đã đồng ý bồi hoàn mọi tổn thất phát sinh do giao hàng trễ."
     },
     {

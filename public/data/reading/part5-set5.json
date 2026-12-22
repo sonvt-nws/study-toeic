@@ -67,10 +67,10 @@
       "id": "r5-127",
       "level": 1,
       "q": "Ms. Ruiz was asked to ------- the new interns around the office.",
-      "options": ["tell", "explain", "introduce", "show"],
+      "options": ["tell", "explain", "describe", "show"],
       "answer": 3,
       "category": "vocabulary",
-      "explain_vi": "'show sb around (a place)' = dẫn ai đi tham quan. 'introduce' đi với 'to' (giới thiệu ai với ai); 'explain' không có tân ngữ chỉ người kiểu này; 'tell' không đi với 'around'.",
+      "explain_vi": "'show sb around (a place)' = dẫn ai đi tham quan. 'describe' (mô tả) và 'explain' (giải thích) không nhận tân ngữ chỉ người + 'around' theo nghĩa này; 'tell' cũng không đi với 'around'.",
       "translation_vi": "Cô Ruiz được yêu cầu dẫn các thực tập sinh mới đi tham quan văn phòng."
     },
     {

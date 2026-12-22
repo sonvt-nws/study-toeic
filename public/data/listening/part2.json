@@ -1103,17 +1103,17 @@
       "question": "We've already paid the electricity bill, haven't we?",
       "options": [
         "I'll check the bank statement.",
-        "The lights are on.",
+        "An electrician fixed the lights.",
         "Bill is out of the office."
       ],
       "answer": 0,
-      "explain_vi": "Đáp án (A): Trả lời gián tiếp: không chắc nên sẽ kiểm tra sao kê ngân hàng. (B) sai: liên tưởng đến điện. (C) sai: bẫy: Bill là tên người, không phải hóa đơn.",
+      "explain_vi": "Đáp án (A): Trả lời gián tiếp: không chắc nên sẽ kiểm tra sao kê ngân hàng. (B) sai: liên tưởng đến điện (electrician / electricity), không trả lời đã trả hóa đơn chưa. (C) sai: bẫy: Bill là tên người, không phải hóa đơn.",
       "type": "tag",
       "audio_marks": [
         0.3,
         5.25,
         9.42,
-        13.03
+        13.9
       ],
       "audio": "assets/audio/listening/l2-053.mp3"
     },
@@ -1188,10 +1188,10 @@
       "options": [
         "It was postponed until next week.",
         "A conference call.",
-        "I suppose so."
+        "The supplies are in the closet."
       ],
       "answer": 0,
-      "explain_vi": "Đáp án (A): Giải thích tại sao không ở hội nghị: 'Nó bị hoãn sang tuần sau'. (B) sai: lặp từ conference. (C) sai: bẫy âm gần: suppose / supposed.",
+      "explain_vi": "Đáp án (A): Giải thích tại sao không ở hội nghị: 'Nó bị hoãn sang tuần sau'. (B) sai: lặp từ conference. (C) sai: bẫy âm gần: supplies / supposed, không liên quan đến hội nghị.",
       "type": "negative",
       "audio_marks": [
         0.3,
@@ -1292,17 +1292,17 @@
       "question": "Would you like me to help you with those boxes?",
       "options": [
         "Thanks, that would be great.",
-        "They're full of books.",
+        "The box office opens at noon.",
         "I like the color."
       ],
       "answer": 0,
-      "explain_vi": "Đáp án (A): Lời đề nghị giúp đỡ → cảm ơn và nhận lời. (B) sai: liên quan đến thùng nhưng không đáp lời đề nghị. (C) sai: lặp từ like.",
+      "explain_vi": "Đáp án (A): Lời đề nghị giúp đỡ → cảm ơn và nhận lời. (B) sai: lặp box nhưng box office = quầy bán vé, không đáp lời đề nghị. (C) sai: lặp từ like.",
       "type": "suggestion",
       "audio_marks": [
         0.3,
         4.43,
         8.34,
-        12.0
+        12.79
       ],
       "audio": "assets/audio/listening/l2-062.mp3"
     },

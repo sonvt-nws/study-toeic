@@ -98,7 +98,7 @@
         },
         {
           "speaker": "W",
-          "text": "Her birthday is on the twentieth, so it needs to get there within a week. But I don't want to pay for the fastest option."
+          "text": "Her birthday is ten days from now, so it has to arrive before then. I'd like the cheapest option that will get there in time."
         },
         {
           "speaker": "M",
@@ -165,7 +165,7 @@
             "$55"
           ],
           "answer": 1,
-          "explain_vi": "Người đàn ông chọn dịch vụ \"arrives in five to seven business days\" → Standard, giá $21 theo bảng."
+          "explain_vi": "Cô muốn gói rẻ nhất mà đến kịp trong 10 ngày: Economy (10–14 ngày) quá chậm, Express/Priority đắt hơn. Người đàn ông chọn gói \"arrives in five to seven business days\" → Standard, giá $21."
         },
         {
           "q": "What does the man ask the woman to do?",
@@ -179,14 +179,14 @@
           "explain_vi": "Người đàn ông: \"The cards are on the rack by the register. Pick any one you like\" → chọn một tấm thiệp."
         }
       ],
-      "translation_vi": "W: Tôi muốn gửi chiếc khăn này cho em gái ở Canada làm quà sinh nhật. Anh gói quà và gửi giúp được không? M: Được, gói quà miễn phí. Đây là bảng giá gửi quốc tế. W: Sinh nhật em ấy ngày 20 nên cần đến trong một tuần, nhưng tôi không muốn trả cho gói nhanh nhất. M: Vậy gói này phù hợp, mất 5–7 ngày làm việc. W: Được. Anh cho thêm thiệp nhé, tôi muốn viết vài lời. M: Thiệp ở giá cạnh quầy thu ngân, chị chọn tấm nào cũng được, tôi sẽ cho vào hộp trước khi dán.",
+      "translation_vi": "W: Tôi muốn gửi chiếc khăn này cho em gái ở Canada làm quà sinh nhật. Anh gói quà và gửi giúp được không? M: Được, gói quà miễn phí. Đây là bảng giá gửi quốc tế. W: Còn mười ngày nữa là sinh nhật em ấy, nên phải đến trước đó. Tôi muốn gói rẻ nhất mà vẫn kịp. M: Vậy gói này phù hợp, mất 5–7 ngày làm việc. W: Được. Anh cho thêm thiệp nhé, tôi muốn viết vài lời. M: Thiệp ở giá cạnh quầy thu ngân, chị chọn tấm nào cũng được, tôi sẽ cho vào hộp trước khi dán.",
       "audio_marks": [
         0.3,
         9.75,
         17.69,
-        26.64,
-        32.49,
-        41.51
+        27.36,
+        33.21,
+        42.23
       ],
       "audio": "assets/audio/listening/l3-138.mp3"
     },
@@ -613,7 +613,7 @@
           "explain_vi": "Người phụ nữ: \"Please bring your X-ray results from last month\" → kết quả chụp trước đó."
         }
       ],
-      "translation_vi": "W: Chào buổi sáng, Phòng khám Gia đình Lakeview xin nghe. M: Tôi là Arjun Mehta, có hẹn với bác sĩ Fisher chiều thứ Ba nhưng cần đổi vì phải đi công tác. W: Anh muốn gặp lại bác sĩ Fisher hay bác sĩ nào cũng được? M: Tôi muốn gặp bác sĩ Fisher vì bà đang điều trị lưng cho tôi. Cuối tuần tôi rảnh buổi sáng nào cũng được. W: Để tôi xem, tuần này bà còn trống một buổi sáng, tôi đặt cho anh nhé. M: Tôi có cần mang gì không? W: Anh mang kết quả chụp X-quang tháng trước để bác sĩ so sánh.",
+      "translation_vi": "W: Chào buổi sáng, Phòng khám Gia đình Lakeview xin nghe. M: Tôi là Arjun Mehta, có hẹn với bác sĩ Fisher chiều thứ Ba nhưng cần đổi vì phải đi công tác. W: Anh muốn gặp lại bác sĩ Fisher hay bác sĩ nào cũng được? M: Tôi muốn gặp bác sĩ Fisher vì bà đang điều trị lưng cho tôi. Mấy ngày sau trong tuần, buổi sáng nào tôi cũng rảnh. W: Để tôi xem, tuần này bà còn trống một buổi sáng, tôi đặt cho anh nhé. M: Tôi có cần mang gì không? W: Anh mang kết quả chụp X-quang tháng trước để bác sĩ so sánh.",
       "audio_marks": [
         0.3,
         6.27,
@@ -721,7 +721,7 @@
       "script": [
         {
           "speaker": "W",
-          "text": "Ravi, it's Hannah in dispatch. The Morrison Bridge has been closed because of an accident, so your afternoon route has to change."
+          "text": "Ravi, it's Hannah in dispatch. The Morrison Bridge has been closed because of an accident, so your delivery route has to change."
         },
         {
           "speaker": "M",
@@ -785,7 +785,7 @@
             "A bridge is closed."
           ],
           "answer": 3,
-          "explain_vi": "Người phụ nữ: \"The Morrison Bridge has been closed because of an accident, so your afternoon route has to change\" → cầu bị đóng."
+          "explain_vi": "Người phụ nữ: \"The Morrison Bridge has been closed because of an accident, so your delivery route has to change\" → cầu bị đóng."
         },
         {
           "q": "Look at the graphic. What is the furniture store's updated delivery time?",
@@ -810,14 +810,14 @@
           "explain_vi": "Người đàn ông: \"Could you also let the hardware store know?\" → liên hệ thêm một khách hàng khác."
         }
       ],
-      "translation_vi": "W: Ravi, Hannah bên điều phối đây. Cầu Morrison bị đóng do tai nạn nên lộ trình chiều của anh phải đổi. M: Cảm ơn, tôi đang rời kho. Điểm nào bị ảnh hưởng? W: Mọi điểm ở bờ đông. Tôi đã cho anh đi qua đường hầm, thêm khoảng 40 phút, giờ đến mới có trên máy tính bảng. M: Cửa hàng nội thất muốn nhận trước trưa, giờ thì sau 12 giờ mới tới. W: Tôi sẽ gọi quản lý cửa hàng giải thích. Đa số khách khác linh hoạt giờ nhận. M: Chị báo giúp cửa hàng đồ ngũ kim nữa nhé, khu bốc dỡ của họ đóng sớm vào thứ Sáu.",
+      "translation_vi": "W: Ravi, Hannah bên điều phối đây. Cầu Morrison bị đóng do tai nạn nên lộ trình giao hàng của anh phải đổi. M: Cảm ơn, tôi đang rời kho. Điểm nào bị ảnh hưởng? W: Mọi điểm ở bờ đông. Tôi đã cho anh đi qua đường hầm, thêm khoảng 40 phút, giờ đến mới có trên máy tính bảng. M: Cửa hàng nội thất muốn nhận trước trưa, giờ thì sau 12 giờ mới tới. W: Tôi sẽ gọi quản lý cửa hàng giải thích. Đa số khách khác linh hoạt giờ nhận. M: Chị báo giúp cửa hàng đồ ngũ kim nữa nhé, khu bốc dỡ của họ đóng sớm vào thứ Sáu.",
       "audio_marks": [
         0.3,
-        10.06,
-        17.5,
-        28.51,
-        36.5,
-        45.16
+        10.09,
+        17.52,
+        28.54,
+        36.52,
+        45.18
       ],
       "audio": "assets/audio/listening/l3-145.mp3"
     },

@@ -41,10 +41,19 @@ function load() {
   }
 }
 
-function save() {
+function save(touch = true) {
+  if (touch) state.updatedAt = Date.now()
   try { localStorage.setItem(KEY, JSON.stringify(state)) } catch { /* quota */ }
   listeners.forEach((l) => l())
 }
+
+/** Thay toàn bộ state (dùng khi đồng bộ cloud) — không đổi updatedAt. */
+export function replaceState(next) {
+  state = { ...structuredClone(DEFAULT), ...next, settings: { ...DEFAULT.settings, ...(next.settings || {}) } }
+  save(false)
+}
+
+export const subscribe = (l) => { listeners.add(l); return () => listeners.delete(l) }
 
 export function update(fn) {
   const next = structuredClone(state)

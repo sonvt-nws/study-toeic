@@ -278,14 +278,14 @@
       "level": 2,
       "q": "The factory will remain open over the holiday ------- the orders are completed on time.",
       "options": [
-        "such that",
+        "even so",
         "so that",
         "as well as",
         "rather than"
       ],
       "answer": 1,
       "category": "conjunction",
-      "explain_vi": "'so that + mệnh đề' = để (mục đích): mở cửa để đơn hàng kịp hoàn thành. Bẫy: 'as well as' và 'rather than' nối thành phần tương đương, không dẫn mệnh đề mục đích; 'such that' = đến mức mà (chỉ mức độ).",
+      "explain_vi": "'so that + mệnh đề' = để (mục đích): mở cửa để đơn hàng kịp hoàn thành. Bẫy: 'as well as' và 'rather than' nối thành phần tương đương, không dẫn mệnh đề mục đích; 'even so' (dù vậy) là trạng từ, không nối hai mệnh đề.",
       "translation_vi": "Nhà máy sẽ tiếp tục mở cửa trong kỳ nghỉ để các đơn hàng được hoàn thành đúng hạn."
     },
     {

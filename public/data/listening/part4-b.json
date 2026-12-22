@@ -347,7 +347,7 @@
             "A price discount"
           ],
           "answer": 1,
-          "explain_vi": "\"they want to see revised figures on the projected costs before Friday\" → revised figures on projected costs = updated cost estimates. (B) sai: khách đã thích ý tưởng chiến dịch."
+          "explain_vi": "\"they want to see revised figures on the projected costs before Friday\" → revised figures on projected costs = updated cost estimates. (A) sai: khách đã thích ý tưởng chiến dịch."
         },
         {
           "q": "Why does the speaker say, \"Westbrook is our biggest client\"?",
@@ -401,7 +401,7 @@
             "A fitness center"
           ],
           "answer": 3,
-          "explain_vi": "\"Come to PowerFit Gym, now open on Maple Avenue!\" → gym = fitness center. (C) là bẫy vì có nhắc 'indoor pool'."
+          "explain_vi": "\"Come to PowerFit Gym, now open on Maple Avenue!\" → gym = fitness center. (B) là bẫy vì có nhắc 'indoor pool'."
         },
         {
           "q": "What is offered to people who sign up before the end of March?",
@@ -545,7 +545,7 @@
             "It is inside a shopping mall."
           ],
           "answer": 2,
-          "explain_vi": "\"Hive is just a two-minute walk from Central Station\" → gần ga tàu. (B) sai: chỉ có chỗ để xe đạp."
+          "explain_vi": "\"Hive is just a two-minute walk from Central Station\" → gần ga tàu. (A) sai: chỉ có chỗ để xe đạp, không nói đến bãi đỗ ô tô."
         },
         {
           "q": "What is being offered this month?",
@@ -599,7 +599,7 @@
             "About six months"
           ],
           "answer": 2,
-          "explain_vi": "\"The project is expected to take about three months.\" (B) bẫy từ 'fifty' (tuổi cây cầu)."
+          "explain_vi": "\"The project is expected to take about three months.\" (A) bẫy từ 'fifty' (tuổi cây cầu)."
         },
         {
           "q": "What has the city done to help residents?",
@@ -664,7 +664,7 @@
             "A mobile app will be launched."
           ],
           "answer": 2,
-          "explain_vi": "\"Tickets go on sale tomorrow at nine a.m.\" → go on sale = become available. (B) sai: chuyến đầu vào tháng Sáu."
+          "explain_vi": "\"Tickets go on sale tomorrow at nine a.m.\" → go on sale = become available. (A) sai: chuyến đầu vào tháng Sáu."
         }
       ],
       "translation_vi": "Tin du lịch: sáng nay Coastal Airways thông báo sẽ mở đường bay thẳng Halifax – Dublin từ tháng Sáu. Trước đây hành khách phải nối chuyến ở Toronto hoặc London. Ban đầu bay ba chuyến/tuần, dự kiến hằng ngày vào mùa hè. CEO Maria Costa cho biết quyết định dựa trên nhu cầu lớn từ khách công tác lẫn du khách. Mừng khai trương, hãng giảm giá vé cho ai đặt trước cuối tháng này. Vé mở bán 9 giờ sáng mai trên website và ứng dụng.",
@@ -707,7 +707,7 @@
             "Far more people used the service than predicted."
           ],
           "answer": 3,
-          "explain_vi": "Dự kiến 2.000 lượt/ngày, nhưng \"the bikes have been used more than five thousand times a day\" → 'nói giảm' tức thực tế vượt xa dự đoán. (B) nghĩa ngược lại – bẫy."
+          "explain_vi": "Dự kiến 2.000 lượt/ngày, nhưng \"the bikes have been used more than five thousand times a day\" → 'nói giảm' tức thực tế vượt xa dự đoán. (A) nghĩa ngược lại – bẫy."
         },
         {
           "q": "How can residents give their opinions?",
@@ -832,15 +832,15 @@
           "explain_vi": "\"this beautiful building, which first opened its doors in 1892\" → hơn 100 năm tuổi."
         },
         {
-          "q": "Look at the graphic. Which stop will NOT be included today?",
+          "q": "Look at the graphic. At what time is the stop that will be skipped today normally scheduled?",
           "options": [
-            "Main Stage",
-            "Costume Workshop",
-            "Dressing Rooms",
-            "Rooftop Terrace"
+            "10:00",
+            "10:20",
+            "10:40",
+            "11:00"
           ],
           "answer": 3,
-          "explain_vi": "\"Normally, we'd finish up on the rooftop terrace ... with all this rain ... we'll have to skip it today\" → bảng: điểm bị bỏ là Rooftop Terrace (11:00)."
+          "explain_vi": "\"Normally, we'd finish up on the rooftop terrace ... with all this rain ... we'll have to skip it today\" → điểm bị bỏ là Rooftop Terrace; bảng: Rooftop Terrace lúc 11:00."
         },
         {
           "q": "What will listeners receive at the end of the tour?",
@@ -1135,7 +1135,7 @@
             "Marketing"
           ],
           "answer": 1,
-          "explain_vi": "\"for the past twelve years, she's led our customer service team\". (B) bẫy: bộ phận vận chuyển là nơi bà bắt đầu cách đây 32 năm."
+          "explain_vi": "\"for the past twelve years, she's led our customer service team\". (A) bẫy: bộ phận vận chuyển là nơi bà bắt đầu cách đây 32 năm."
         },
         {
           "q": "What gift is Gloria given?",

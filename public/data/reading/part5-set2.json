@@ -297,10 +297,10 @@
       "id": "r5-060",
       "level": 2,
       "q": "The discount applies only to purchases made ------- the store's website.",
-      "options": ["through", "across", "over", "between"],
+      "options": ["through", "across", "among", "between"],
       "answer": 0,
       "category": "preposition",
-      "explain_vi": "'through' = thông qua (một kênh/phương tiện): through the website. 'across' = băng qua; 'between' cần hai đối tượng.",
+      "explain_vi": "'through' = thông qua (một kênh/phương tiện): through the website. 'across' = băng qua; 'among' dùng cho nhóm từ ba đối tượng trở lên; 'between' cần hai đối tượng.",
       "translation_vi": "Chương trình giảm giá chỉ áp dụng cho các giao dịch mua qua trang web của cửa hàng."
     }
   ]

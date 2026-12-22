@@ -5,16 +5,16 @@
   "level": 3,
   "words": [
     {
-      "word": "be eligible for",
-      "ipa": "/bi ˈelɪdʒəbəl fɔːr/",
-      "pos": "phr",
-      "meaning_vi": "đủ điều kiện (để nhận) cái gì",
-      "example": "Full-time employees are eligible for health insurance.",
-      "example_vi": "Nhân viên toàn thời gian đủ điều kiện hưởng bảo hiểm y tế.",
-      "family": "eligibility (n)",
-      "note_vi": "be eligible FOR + N; be eligible TO + V.",
-      "audio": "assets/audio/vocab/v30/be-eligible-for.mp3",
-      "example_audio": "assets/audio/vocab/v30/be-eligible-for-ex.mp3"
+      "word": "sign up for",
+      "ipa": "/saɪn ˈʌp fɔːr/",
+      "pos": "phrv",
+      "meaning_vi": "đăng ký (tham gia)",
+      "example": "Employees who wish to attend the workshop should sign up for it by Friday.",
+      "example_vi": "Nhân viên muốn tham dự hội thảo nên đăng ký trước thứ Sáu.",
+      "family": "sign-up (n)",
+      "note_vi": "Đồng nghĩa: register for, enroll in. Danh từ có gạch nối: sign-up sheet (bảng đăng ký).",
+      "audio": "assets/audio/vocab/v30/sign-up-for.mp3",
+      "example_audio": "assets/audio/vocab/v30/sign-up-for-ex.mp3"
     },
     {
       "word": "in accordance with",
@@ -50,27 +50,27 @@
       "example_audio": "assets/audio/vocab/v30/in-conjunction-with-ex.mp3"
     },
     {
-      "word": "be responsible for",
-      "ipa": "/bi rɪˈspɑːnsəbəl fɔːr/",
-      "pos": "phr",
-      "meaning_vi": "chịu trách nhiệm về",
-      "example": "Mr. Diaz is responsible for coordinating the move.",
-      "example_vi": "Ông Diaz chịu trách nhiệm điều phối việc chuyển văn phòng.",
-      "family": "responsibility (n), responsibly (adv)",
-      "note_vi": "Sau 'for' dùng V-ing: responsible for managing.",
-      "audio": "assets/audio/vocab/v30/be-responsible-for.mp3",
-      "example_audio": "assets/audio/vocab/v30/be-responsible-for-ex.mp3"
+      "word": "phase out",
+      "ipa": "/feɪz ˈaʊt/",
+      "pos": "phrv",
+      "meaning_vi": "loại bỏ dần, ngừng dần",
+      "example": "The company plans to phase out its older models by the end of the year.",
+      "example_vi": "Công ty dự định loại bỏ dần các mẫu sản phẩm cũ trước cuối năm.",
+      "note_vi": "Ngược nghĩa: phase in (đưa vào dần). Gần nghĩa: discontinue (ngừng hẳn).",
+      "audio": "assets/audio/vocab/v30/phase-out.mp3",
+      "example_audio": "assets/audio/vocab/v30/phase-out-ex.mp3"
     },
     {
-      "word": "comply with",
-      "ipa": "/kəmˈplaɪ wɪð/",
-      "pos": "phrv",
-      "meaning_vi": "tuân thủ",
-      "example": "All vendors must comply with our environmental standards.",
-      "example_vi": "Mọi nhà cung cấp phải tuân thủ tiêu chuẩn môi trường của chúng tôi.",
-      "note_vi": "Giới từ đúng là 'with', không phải 'to'.",
-      "audio": "assets/audio/vocab/v30/comply-with.mp3",
-      "example_audio": "assets/audio/vocab/v30/comply-with-ex.mp3"
+      "word": "be aware of",
+      "ipa": "/bi əˈwer əv/",
+      "pos": "phr",
+      "meaning_vi": "nhận thức được, biết về",
+      "example": "Please be aware of the new parking regulations that take effect next month.",
+      "example_vi": "Xin lưu ý về quy định đỗ xe mới có hiệu lực từ tháng sau.",
+      "family": "awareness (n), unaware (adj)",
+      "note_vi": "be aware OF + N / be aware THAT + mệnh đề. 'raise awareness' = nâng cao nhận thức.",
+      "audio": "assets/audio/vocab/v30/be-aware-of.mp3",
+      "example_audio": "assets/audio/vocab/v30/be-aware-of-ex.mp3"
     },
     {
       "word": "abide by",

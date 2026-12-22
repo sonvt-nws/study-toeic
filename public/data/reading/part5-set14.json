@@ -151,7 +151,7 @@
       "answer": 2,
       "category": "verb-tense",
       "explain_vi": "'By the time + hiện tại đơn (arrive)' → tương lai hoàn thành 'will have prepared'. Bẫy: 'had prepared' đi với 'By the time + quá khứ đơn'; 'has prepared' không thể hiện mốc tương lai.",
-      "translation_vi": "Trước khi kiểm toán viên đến, nhóm tài chính sẽ đã chuẩn bị xong toàn bộ tài liệu cần thiết."
+      "translation_vi": "Trước khi kiểm toán viên đến, nhóm tài chính sẽ chuẩn bị xong toàn bộ tài liệu cần thiết."
     },
     {
       "id": "r5-401",
@@ -400,12 +400,12 @@
       "options": [
         "Whether",
         "Either",
-        "If",
+        "Unless",
         "Both"
       ],
       "answer": 0,
       "category": "conjunction",
-      "explain_vi": "'Whether A or B' = dù là A hay B. Tín hiệu 'or pleasure'. Bẫy: 'Either ... or' không dẫn mệnh đề trạng ngữ nhượng bộ; 'Both' đi với 'and'; 'If' không đi kèm 'or' theo nghĩa 'dù...hay'.",
+      "explain_vi": "'Whether A or B' = dù là A hay B. Tín hiệu 'or pleasure'. Bẫy: 'Either ... or' không dẫn mệnh đề trạng ngữ nhượng bộ; 'Both' đi với 'and'; 'Unless' (trừ khi) làm câu vô nghĩa.",
       "translation_vi": "Dù bạn đi công tác hay du lịch, ứng dụng của chúng tôi giúp bạn tìm ưu đãi khách sạn tốt nhất."
     },
     {
@@ -416,11 +416,11 @@
         "No",
         "Nothing",
         "None",
-        "Neither one"
+        "Nobody"
       ],
       "answer": 2,
       "category": "quantifier",
-      "explain_vi": "'None of + danh từ' = không ai trong số; tín hiệu 'so the position was re-advertised'. Bẫy: 'No' phải đi trực tiếp với danh từ (No applicants), không đi với 'of'; 'Nothing' dùng cho vật; 'Neither' chỉ dùng cho hai người.",
+      "explain_vi": "'None of + danh từ' = không ai trong số; tín hiệu 'so the position was re-advertised'. Bẫy: 'No' phải đi trực tiếp với danh từ (No applicants), không đi với 'of'; 'Nothing' dùng cho vật; 'Nobody' không đi với 'of' (không nói 'nobody of').",
       "translation_vi": "Không ứng viên nào đáp ứng yêu cầu tối thiểu, vì vậy vị trí này được đăng tuyển lại."
     },
     {

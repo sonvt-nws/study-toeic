@@ -1438,18 +1438,18 @@
       "accent": "US",
       "question": "Wasn't the marketing director supposed to join this call?",
       "options": [
-        "I'll call the director.",
+        "Call me if you need directions.",
         "She sent a message saying she's running late.",
         "Market prices are rising."
       ],
       "answer": 1,
-      "explain_vi": "Đáp án (B): 'Cô ấy nhắn là sẽ đến muộn' → giải thích vì sao chưa thấy. (A) sai: lặp call/director. (C) sai: 'market' giống gốc 'marketing'.",
+      "explain_vi": "Đáp án (B): 'Cô ấy nhắn là sẽ đến muộn' → giải thích vì sao chưa thấy. (A) sai: lặp call, 'directions' gần âm 'director' – không giải thích vì sao giám đốc chưa tham gia. (C) sai: 'market' giống gốc 'marketing'.",
       "type": "negative",
       "audio_marks": [
         0.3,
         5.51,
-        8.84,
-        13.3
+        9.39,
+        13.85
       ],
       "audio": "assets/audio/listening/l2-289.mp3"
     },
@@ -1502,17 +1502,17 @@
       "question": "Let's go over the presentation one more time.",
       "options": [
         "It's over there.",
-        "It was presented yesterday.",
+        "That's a nice present.",
         "Sure, I have time before lunch."
       ],
       "answer": 2,
-      "explain_vi": "Đáp án (C): Đồng ý xem lại bài thuyết trình: 'Được, tôi rảnh trước bữa trưa'. (A) sai: lặp over nghĩa 'ở đằng kia'. (B) sai: lặp present, sai ngữ cảnh.",
+      "explain_vi": "Đáp án (C): Đồng ý xem lại bài thuyết trình: 'Được, tôi rảnh trước bữa trưa'. (A) sai: lặp over nghĩa 'ở đằng kia'. (B) sai: 'present' (món quà) gần âm 'presentation' – bẫy âm giống.",
       "type": "suggestion",
       "audio_marks": [
         0.3,
         5.27,
         8.7,
-        12.89
+        12.62
       ],
       "audio": "assets/audio/listening/l2-292.mp3"
     },
@@ -1984,12 +1984,12 @@
       "accent": "AU",
       "question": "When's the new cafeteria opening?",
       "options": [
-        "It's open until six.",
+        "Please keep the door open.",
         "Haven't you seen the notice in the lobby?",
         "In the new building."
       ],
       "answer": 1,
-      "explain_vi": "Đáp án (B): Phản hỏi: 'Bạn chưa thấy thông báo ở sảnh à?' → thông tin đã được thông báo. (A) sai: 'open' gần 'opening' nhưng nói giờ đóng cửa hiện tại. (C) sai: trả lời Where.",
+      "explain_vi": "Đáp án (B): Phản hỏi: 'Bạn chưa thấy thông báo ở sảnh à?' → thông tin đã được thông báo. (A) sai: lặp 'open' (để cửa mở), không trả lời When. (C) sai: trả lời Where.",
       "type": "indirect",
       "audio_marks": [
         0.3,

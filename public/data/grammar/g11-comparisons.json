@@ -265,12 +265,12 @@
       "q": "This quarter's profits were ------- the highest in the company's twenty-year history.",
       "options": [
         "by far",
-        "much",
+        "so",
         "very",
         "more"
       ],
       "answer": 0,
-      "explain_vi": "Nhấn mạnh so sánh nhất 'the highest' dùng 'by far' đứng trước 'the'. 'much' dùng để nhấn mạnh so sánh hơn; 'very' nếu dùng phải đứng sau 'the' (the very highest)."
+      "explain_vi": "Nhấn mạnh so sánh nhất 'the highest' dùng 'by far' đứng trước 'the'. 'so' không đứng trước so sánh nhất; 'more' là dạng so sánh hơn; 'very' nếu dùng phải đứng sau 'the' (the very highest)."
     },
     {
       "q": "As the market becomes ------- competitive, small retailers must find new ways to attract shoppers.",

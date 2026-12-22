@@ -153,7 +153,7 @@
       "explain_vi": "'Arrive' là nội động từ (không có tân ngữ) nên KHÔNG có bị động → loại 'was not arrived' và 'has not been arrived'. Đáp án đúng: 'did not arrive'."
     },
     {
-      "q": "Mr. Sato ------- the Employee of the Year award at last night's banquet.",
+      "q": "Mr. Sato ------- the Employee of the Year award at last night's banquet in recognition of his outstanding sales record.",
       "options": [
         "presented",
         "was presenting",
@@ -161,7 +161,7 @@
         "was presented"
       ],
       "answer": 3,
-      "explain_vi": "'Present' có hai tân ngữ (present someone something / present someone with something). Ông Sato là người NHẬN giải → bị động 'was presented', vẫn còn danh từ 'the award' phía sau. Đây là ngoại lệ của quy tắc 'không có tân ngữ'."
+      "explain_vi": "'Present' có hai tân ngữ (present someone something / present someone with something). Cụm 'in recognition of his outstanding sales record' cho thấy ông Sato là người NHẬN giải → bị động 'was presented', vẫn còn danh từ 'the award' phía sau. Đây là ngoại lệ của quy tắc 'không có tân ngữ'."
     },
     {
       "q": "All expense reports must ------- by the department head before reimbursement is issued.",
@@ -265,13 +265,13 @@
     {
       "q": "The award-winning documentary, which ------- in over thirty countries, will premiere on national television next week.",
       "options": [
-        "has been screened",
-        "has screened",
-        "screening",
-        "is screening"
+        "has been distributed",
+        "has distributed",
+        "distributing",
+        "is distributing"
       ],
       "answer": 0,
-      "explain_vi": "Bộ phim được chiếu (bởi các rạp) → bị động; 'in over thirty countries' (tính đến nay) → hiện tại hoàn thành: has been screened. 'Has screened' thiếu tân ngữ nên sai."
+      "explain_vi": "Bộ phim được phân phối (bởi các hãng phát hành) → bị động; 'in over thirty countries' (tính đến nay) → hiện tại hoàn thành: has been distributed. 'Has distributed' và 'is distributing' là chủ động, cần tân ngữ; 'distributing' không làm động từ chính của mệnh đề 'which'."
     }
   ]
 }

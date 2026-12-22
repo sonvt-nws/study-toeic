@@ -57,7 +57,7 @@
       "id": "r5-186",
       "level": 2,
       "q": "Due to unforeseen circumstances, the product launch has been put on ------- until further notice.",
-      "options": ["hold", "wait", "stop", "pause"],
+      "options": ["hold", "wait", "stop", "rest"],
       "answer": 0,
       "category": "vocabulary",
       "explain_vi": "Thành ngữ 'put sth on hold' = tạm hoãn. Các từ còn lại không tạo cụm với 'put on'. Tín hiệu 'until further notice' (cho đến khi có thông báo mới) hay đi với việc hoãn/tạm dừng.",

@@ -129,16 +129,19 @@
       "example_audio": "assets/audio/vocab/v20/escalate-ex.mp3"
     },
     {
-      "word": "representative",
-      "ipa": "/ˌreprɪˈzentətɪv/",
+      "word": "hotline",
+      "ipa": "/ˈhɑːtlaɪn/",
       "pos": "n",
-      "meaning_vi": "người đại diện, nhân viên",
-      "example": "Please hold, and a customer service representative will assist you.",
-      "example_vi": "Vui lòng giữ máy, nhân viên chăm sóc khách hàng sẽ hỗ trợ bạn.",
-      "family": "represent (v), representation (n)",
-      "note_vi": "Đuôi -ive nhưng là danh từ chỉ người — bẫy Part 5 (thường 'a representative').",
-      "audio": "assets/audio/vocab/v20/representative.mp3",
-      "example_audio": "assets/audio/vocab/v20/representative-ex.mp3"
+      "meaning_vi": "đường dây nóng, tổng đài hỗ trợ",
+      "example": "Customers can call our 24-hour hotline if they have any problems with their order.",
+      "example_vi": "Khách hàng có thể gọi đường dây nóng 24 giờ của chúng tôi nếu gặp vấn đề với đơn hàng.",
+      "collocations": [
+        "customer hotline",
+        "call the hotline"
+      ],
+      "note_vi": "Thường đi với toll-free: 'a toll-free hotline' = đường dây nóng miễn phí.",
+      "audio": "assets/audio/vocab/v20/hotline.mp3",
+      "example_audio": "assets/audio/vocab/v20/hotline-ex.mp3"
     },
     {
       "word": "courteous",
@@ -251,16 +254,20 @@
       "example_audio": "assets/audio/vocab/v20/dissatisfied-ex.mp3"
     },
     {
-      "word": "follow-up",
-      "ipa": "/ˈfɑːloʊ ʌp/",
-      "pos": "n",
-      "meaning_vi": "sự theo dõi tiếp; (adj) tiếp theo",
-      "example": "A representative will make a follow-up call next week.",
-      "example_vi": "Một nhân viên sẽ gọi lại để theo dõi vào tuần tới.",
-      "family": "follow up (phrv)",
-      "note_vi": "follow-up (n/adj, có gạch nối) vs follow up (động từ, không gạch nối).",
-      "audio": "assets/audio/vocab/v20/follow-up.mp3",
-      "example_audio": "assets/audio/vocab/v20/follow-up-ex.mp3"
+      "word": "valued",
+      "ipa": "/ˈvæljuːd/",
+      "pos": "adj",
+      "meaning_vi": "quý giá, được trân trọng",
+      "example": "As a valued customer, you will receive 20 percent off your next purchase.",
+      "example_vi": "Là khách hàng quý của chúng tôi, quý khách sẽ được giảm 20% cho lần mua tiếp theo.",
+      "family": "value (n, v), valuable (adj)",
+      "collocations": [
+        "valued customer",
+        "valued member"
+      ],
+      "note_vi": "Cụm 'valued customer' rất hay gặp trong thư gửi khách hàng (Part 6, 7). valued (được quý trọng) khác valuable (có giá trị, đáng giá).",
+      "audio": "assets/audio/vocab/v20/valued.mp3",
+      "example_audio": "assets/audio/vocab/v20/valued-ex.mp3"
     },
     {
       "word": "clientele",

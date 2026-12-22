@@ -32,8 +32,8 @@
           "vi": "Việc phê duyệt ngân sách mất nhiều thời gian hơn dự kiến."
         },
         {
-          "en": "We received over 200 applicants for the position.",
-          "vi": "Chúng tôi nhận được hơn 200 ứng viên cho vị trí này."
+          "en": "We had over 200 applicants for the position.",
+          "vi": "Chúng tôi có hơn 200 ứng viên cho vị trí này."
         },
         {
           "en": "Thank you for your participation in the survey.",
@@ -203,7 +203,7 @@
       "explain_vi": "Sau động từ thường 'responded' (nội động từ) cần trạng từ bổ nghĩa → 'thoughtfully'. 'Thoughtful' là tính từ."
     },
     {
-      "q": "The company received more than 150 ------- for the senior engineer position.",
+      "q": "The job posting attracted more than 150 ------- for the senior engineer position.",
       "options": [
         "applies",
         "applicants",

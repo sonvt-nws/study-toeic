@@ -149,7 +149,7 @@
       "q": "Customers who ------- their membership before May 1 will receive a free gift.",
       "options": ["renew", "renews", "renewing", "has renewed"],
       "answer": 0,
-      "explain_vi": "Trong mệnh đề quan hệ, 'who' thay cho 'Customers' (số nhiều) → 'renew'. 'renews' và 'has renewed' là dạng số ít. Ngoài ra mệnh đề thời gian 'before May 1' cũng cho thấy hành động ở tương lai nhưng vẫn dùng hiện tại đơn."
+      "explain_vi": "Trong mệnh đề quan hệ, 'who' thay cho 'Customers' (số nhiều) → 'renew'. 'renews' và 'has renewed' là dạng số ít. Dù việc gia hạn diễn ra trong tương lai (trước ngày 1/5), mệnh đề quan hệ nêu điều kiện chung vẫn dùng hiện tại đơn."
     },
     {
       "q": "The results of the customer satisfaction survey, which was conducted last month, ------- that most clients are pleased with our service.",

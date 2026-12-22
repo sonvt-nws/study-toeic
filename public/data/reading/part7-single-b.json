@@ -152,7 +152,7 @@
           "type": "detail"
         },
         {
-          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"All of them were reserved within the first three days.\"",
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"All of them were rented within the first three days.\"",
           "options": [
             "[1]",
             "[2]",
@@ -160,11 +160,11 @@
             "[4]"
           ],
           "answer": 2,
-          "explain_vi": "'All of them' phải chỉ một nhóm vật được nêu ngay trước – '60 garden plots' (60 ô đất cho thuê) → vị trí [3].",
+          "explain_vi": "'All of them' phải chỉ một nhóm vật được nêu ngay trước và có thể 'rented' (cho thuê) – '60 garden plots' (60 ô đất cho thuê, 'Residents can rent...') → vị trí [3]. Hội thảo ở [4] là miễn phí, không 'thuê' được.",
           "type": "sentence-insert"
         }
       ],
-      "translation_vi": "Bài báo: Vườn trên sân thượng đầu tiên của thành phố khai trương trên nóc Trung tâm Cộng đồng Millbrook (500 m², luống rau, cây ăn quả, nhà kính). Dự án do cô giáo khoa học về hưu Hana Petrovic đề xuất 2 năm trước. 60 ô đất cho thuê 25 đô/mùa, được đặt hết trong 3 ngày; nông sản dư tặng ngân hàng thực phẩm. Từ tháng 6 có hội thảo miễn phí về ủ phân, trồng thảo mộc."
+      "translation_vi": "Bài báo: Vườn trên sân thượng đầu tiên của thành phố khai trương trên nóc Trung tâm Cộng đồng Millbrook (500 m², luống rau, cây ăn quả, nhà kính). Dự án do cô giáo khoa học về hưu Hana Petrovic đề xuất 2 năm trước. 60 ô đất cho thuê 25 đô/mùa, được thuê hết trong 3 ngày đầu; nông sản dư tặng ngân hàng thực phẩm. Từ tháng 6 có hội thảo miễn phí về ủ phân, trồng thảo mộc."
     },
     {
       "id": "r7s-104",

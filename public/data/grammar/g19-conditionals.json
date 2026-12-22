@@ -11,7 +11,7 @@
       "examples": [
         { "en": "If you press this button, the machine stops.", "vi": "Nếu bạn nhấn nút này, máy sẽ dừng. (loại 0)" },
         { "en": "If the client approves the design, we will start production next week.", "vi": "Nếu khách hàng duyệt thiết kế, chúng tôi sẽ bắt đầu sản xuất tuần sau. (loại 1)" },
-        { "en": "If we had more staff, we could open on weekends.", "vi": "Nếu có thêm nhân viên, chúng tôi đã có thể mở cửa cuối tuần. (loại 2 – thực tế không đủ nhân viên)" },
+        { "en": "If we had more staff, we could open on weekends.", "vi": "Nếu có thêm nhân viên, chúng tôi có thể mở cửa cả cuối tuần. (loại 2 – thực tế không đủ nhân viên)" },
         { "en": "If the order had been placed earlier, it would have arrived on time.", "vi": "Nếu đơn hàng được đặt sớm hơn thì nó đã đến đúng hạn. (loại 3 – thực tế đặt muộn)" }
       ]
     },
@@ -126,9 +126,9 @@
     },
     {
       "q": "All passengers must remain seated ------- the seat belt sign is switched off.",
-      "options": ["unless", "until", "provided", "in the event of"],
+      "options": ["if", "until", "provided", "in the event of"],
       "answer": 1,
-      "explain_vi": "Câu hỏi về liên từ thời gian lẫn trong bài điều kiện: phải ngồi yên CHO ĐẾN KHI đèn tắt → 'until'. 'Unless' (trừ khi) sai nghĩa; 'in the event of' cần danh từ."
+      "explain_vi": "Câu hỏi về liên từ thời gian lẫn trong bài điều kiện: phải ngồi yên CHO ĐẾN KHI đèn tắt → 'until'. 'If' và 'provided' sai nghĩa (phải ngồi yên nếu/miễn là đèn đã tắt – ngược logic); 'in the event of' cần danh từ."
     },
     {
       "q": "------- the generous donation from the Haley Foundation, the community center would have closed last year.",

@@ -571,7 +571,7 @@
           "sample_audio": "assets/audio/speaking/s-ri-016/q1-sample.mp3"
         },
         {
-          "q": "My moving truck can use the main elevator, can't it?",
+          "q": "My movers can use the main elevator, can't they?",
           "prep_seconds": 3,
           "response_seconds": 15,
           "sample": "No, I'm sorry. The movers have to use the service elevator only. Also, the truck can park at the rear entrance until one p.m.",

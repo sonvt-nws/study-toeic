@@ -822,7 +822,7 @@
           "explain_vi": "\"I'm ordering lunch for the training session tomorrow.\" → buổi đào tạo."
         },
         {
-          "q": "Look at the graphic. Which quantity will the man change to 9?",
+          "q": "Look at the graphic. Which item's quantity will the man change to 9?",
           "options": [
             "Chicken sandwich",
             "Vegetable sandwich",
@@ -844,7 +844,7 @@
           "explain_vi": "\"I'll change that now and email the form to the café before noon.\" → gửi phiếu đặt hàng."
         }
       ],
-      "translation_vi": "M: Lisa, tôi đặt bữa trưa cho buổi đào tạo ngày mai, chị xem giúp phiếu đặt hàng trước khi gửi nhé. W: Bánh mì kẹp, salad, trái cây và đồ uống. M: Có 15 người đăng ký. W: Sáng nay có thêm 2 người, vậy là 17. M: Thế tôi cần thêm 2 phần mỗi loại bánh mì. W: Chỉ bánh mì thôi, salad và nước đủ rồi. M: Được, tôi sửa ngay và email cho quán trước trưa.",
+      "translation_vi": "M: Lisa, tôi đặt bữa trưa cho buổi đào tạo ngày mai, chị xem giúp phiếu đặt hàng trước khi gửi nhé. W: Được. Anh đặt hai loại bánh mì kẹp, vài phần salad và nước đóng chai, ổn đấy. M: Có 15 người đăng ký. W: Sáng nay có thêm 2 người, vậy là 17. M: Thế tôi cần thêm 2 phần mỗi loại bánh mì. W: Chỉ bánh mì thôi, salad và nước đủ rồi. M: Được, tôi sửa ngay và email cho quán trước trưa.",
       "audio_marks": [
         0.3,
         9.37,
@@ -1364,7 +1364,7 @@
           "explain_vi": "\"move everyone to the new accounting software\" → triển khai phần mềm mới."
         },
         {
-          "q": "What problem does the man mention?",
+          "q": "What problem do the men mention?",
           "options": [
             "A vendor has canceled a contract.",
             "Some staff members are on leave.",
@@ -1375,7 +1375,7 @@
           "explain_vi": "\"we found some errors in the older customer records\" → dữ liệu cũ có lỗi."
         },
         {
-          "q": "What will the man do this afternoon?",
+          "q": "What does one of the men say he will do this afternoon?",
           "options": [
             "Send a link to employees",
             "Write a conversion program",

@@ -47,18 +47,19 @@
       "example_audio": "assets/audio/vocab/v22/registration-ex.mp3"
     },
     {
-      "word": "keynote speaker",
-      "ipa": "/ˈkiːnoʊt ˌspiːkər/",
+      "word": "headcount",
+      "ipa": "/ˈhedkaʊnt/",
       "pos": "n",
-      "meaning_vi": "diễn giả chính",
-      "example": "The keynote speaker will discuss trends in renewable energy.",
-      "example_vi": "Diễn giả chính sẽ bàn về xu hướng năng lượng tái tạo.",
+      "meaning_vi": "số người (tham dự), tổng số người",
+      "example": "Please RSVP by Friday so we can give the caterer a final headcount.",
+      "example_vi": "Vui lòng xác nhận trước thứ Sáu để chúng tôi báo cho bên cung cấp tiệc số người cuối cùng.",
       "collocations": [
-        "keynote address",
-        "keynote speech"
+        "final headcount",
+        "get a headcount"
       ],
-      "audio": "assets/audio/vocab/v22/keynote-speaker.mp3",
-      "example_audio": "assets/audio/vocab/v22/keynote-speaker-ex.mp3"
+      "note_vi": "Trong nhân sự, headcount còn nghĩa là tổng số nhân viên (reduce headcount = cắt giảm nhân sự).",
+      "audio": "assets/audio/vocab/v22/headcount.mp3",
+      "example_audio": "assets/audio/vocab/v22/headcount-ex.mp3"
     },
     {
       "word": "breakout session",

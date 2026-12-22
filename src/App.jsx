@@ -1,3 +1,4 @@
+import { startAutoSync } from './lib/sync'
 import React, { Suspense, lazy, useEffect, useState } from 'react'
 import { HashRouter, Route, Routes, useLocation, useNavigate } from 'react-router-dom'
 import { App as AntApp, Button, ConfigProvider, Drawer, Grid, Layout, Menu, Result, Switch, theme as antTheme } from 'antd'
@@ -150,6 +151,7 @@ function Shell() {
 export default function App() {
   const dark = useStore((s) => s.settings.dark)
   useEffect(() => { document.body.classList.toggle('dark', !!dark) }, [dark])
+  useEffect(() => { startAutoSync() }, [])
   return (
     <ConfigProvider
       locale={viVN}
