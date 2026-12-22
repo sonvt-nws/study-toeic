@@ -12,7 +12,10 @@
       "example": "The factory was inspected to ensure compliance with safety regulations.",
       "example_vi": "Nhà máy đã được thanh tra để đảm bảo tuân thủ quy định an toàn.",
       "family": "comply (v), compliant (adj)",
-      "collocations": ["in compliance with", "compliance officer"],
+      "collocations": [
+        "in compliance with",
+        "compliance officer"
+      ],
       "note_vi": "comply WITH (động từ) — không dùng 'comply to'."
     },
     {
@@ -23,7 +26,10 @@
       "example": "New regulations require all food labels to list allergens.",
       "example_vi": "Quy định mới yêu cầu mọi nhãn thực phẩm phải liệt kê chất gây dị ứng.",
       "family": "regulate (v), regulatory (adj), regulator (n)",
-      "collocations": ["safety regulations", "regulatory approval"]
+      "collocations": [
+        "safety regulations",
+        "regulatory approval"
+      ]
     },
     {
       "word": "litigation",
@@ -41,7 +47,10 @@
       "meaning_vi": "vụ kiện",
       "example": "A customer filed a lawsuit against the manufacturer.",
       "example_vi": "Một khách hàng đã đệ đơn kiện nhà sản xuất.",
-      "collocations": ["file a lawsuit", "lawsuit against"]
+      "collocations": [
+        "file a lawsuit",
+        "lawsuit against"
+      ]
     },
     {
       "word": "attorney",
@@ -53,13 +62,14 @@
       "note_vi": "Đồng nghĩa: lawyer, legal counsel."
     },
     {
-      "word": "clause",
-      "ipa": "/klɔːz/",
+      "word": "legislation",
+      "ipa": "/ˌledʒɪsˈleɪʃən/",
       "pos": "n",
-      "meaning_vi": "điều khoản",
-      "example": "The contract includes a clause about early termination.",
-      "example_vi": "Hợp đồng có một điều khoản về chấm dứt sớm.",
-      "collocations": ["termination clause", "confidentiality clause"]
+      "meaning_vi": "luật pháp, pháp chế",
+      "example": "New legislation will require companies to report emissions.",
+      "example_vi": "Luật mới sẽ yêu cầu các công ty báo cáo lượng khí thải.",
+      "family": "legislate (v), legislative (adj), legislator (n)",
+      "note_vi": "Danh từ không đếm được: 'a piece of legislation'."
     },
     {
       "word": "provision",
@@ -72,23 +82,30 @@
       "note_vi": "'provided that' = với điều kiện là (liên từ, hay gặp Part 5)."
     },
     {
-      "word": "binding",
-      "ipa": "/ˈbaɪndɪŋ/",
-      "pos": "adj",
-      "meaning_vi": "có tính ràng buộc",
-      "example": "Once signed, this agreement is legally binding.",
-      "example_vi": "Sau khi ký, thỏa thuận này có hiệu lực ràng buộc pháp lý.",
-      "family": "bind (v)",
-      "collocations": ["legally binding", "binding contract"]
+      "word": "violation",
+      "ipa": "/ˌvaɪəˈleɪʃən/",
+      "pos": "n",
+      "meaning_vi": "sự vi phạm",
+      "example": "The company was fined for safety violations.",
+      "example_vi": "Công ty bị phạt vì vi phạm an toàn.",
+      "family": "violate (v), violator (n)",
+      "collocations": [
+        "in violation of",
+        "safety violation"
+      ]
     },
     {
-      "word": "breach",
-      "ipa": "/briːtʃ/",
+      "word": "statute",
+      "ipa": "/ˈstætʃuːt/",
       "pos": "n",
-      "meaning_vi": "sự vi phạm; (v) vi phạm",
-      "example": "Failure to deliver on time would be a breach of contract.",
-      "example_vi": "Không giao hàng đúng hạn sẽ là vi phạm hợp đồng.",
-      "collocations": ["breach of contract", "data breach"]
+      "meaning_vi": "đạo luật (thành văn)",
+      "example": "The statute requires employers to provide safe working conditions.",
+      "example_vi": "Đạo luật yêu cầu người sử dụng lao động bảo đảm điều kiện làm việc an toàn.",
+      "family": "statutory (adj)",
+      "collocations": [
+        "statutory holiday",
+        "statute of limitations"
+      ]
     },
     {
       "word": "jurisdiction",
@@ -106,7 +123,10 @@
       "example": "The new parking rules will be strictly enforced.",
       "example_vi": "Các quy định đỗ xe mới sẽ được thi hành nghiêm ngặt.",
       "family": "enforcement (n)",
-      "collocations": ["law enforcement", "strictly enforced"]
+      "collocations": [
+        "law enforcement",
+        "strictly enforced"
+      ]
     },
     {
       "word": "infringe",
@@ -116,7 +136,10 @@
       "example": "The design was found to infringe on a competitor's patent.",
       "example_vi": "Thiết kế bị phát hiện vi phạm bằng sáng chế của đối thủ.",
       "family": "infringement (n)",
-      "collocations": ["infringe on/upon", "copyright infringement"]
+      "collocations": [
+        "infringe on/upon",
+        "copyright infringement"
+      ]
     },
     {
       "word": "intellectual property",
@@ -133,7 +156,10 @@
       "meaning_vi": "bằng sáng chế; (v) cấp bằng sáng chế",
       "example": "The company holds patents for several medical devices.",
       "example_vi": "Công ty nắm giữ bằng sáng chế cho một số thiết bị y tế.",
-      "collocations": ["apply for a patent", "patent pending"]
+      "collocations": [
+        "apply for a patent",
+        "patent pending"
+      ]
     },
     {
       "word": "trademark",
@@ -160,7 +186,10 @@
       "example": "The bank agreed to waive the late fee this time.",
       "example_vi": "Ngân hàng đồng ý miễn phí trễ hạn lần này.",
       "family": "waiver (n)",
-      "collocations": ["waive a fee", "sign a waiver"],
+      "collocations": [
+        "waive a fee",
+        "sign a waiver"
+      ],
       "note_vi": "waive /weɪv/ đồng âm với wave (vẫy tay) — dễ nghe nhầm."
     },
     {
@@ -190,13 +219,18 @@
       "example_vi": "Mọi thay đổi không có sự đồng ý bằng văn bản đều vô hiệu."
     },
     {
-      "word": "amendment",
-      "ipa": "/əˈmendmənt/",
+      "word": "counsel",
+      "ipa": "/ˈkaʊnsəl/",
       "pos": "n",
-      "meaning_vi": "sự sửa đổi, bản sửa đổi",
-      "example": "Both parties must approve any amendment to the contract.",
-      "example_vi": "Hai bên phải phê duyệt mọi sửa đổi đối với hợp đồng.",
-      "family": "amend (v)"
+      "meaning_vi": "luật sư tư vấn; lời khuyên; (v) tư vấn",
+      "example": "The company's legal counsel reviewed the merger agreement.",
+      "example_vi": "Luật sư tư vấn của công ty đã xem xét thỏa thuận sáp nhập.",
+      "family": "counselor (n), counseling (n)",
+      "collocations": [
+        "legal counsel",
+        "in-house counsel"
+      ],
+      "note_vi": "counsel (tư vấn) đồng âm với council (hội đồng) — dễ nhầm khi nghe."
     },
     {
       "word": "ordinance",
@@ -214,17 +248,23 @@
       "example": "Photography is strictly prohibited inside the facility.",
       "example_vi": "Nghiêm cấm chụp ảnh bên trong cơ sở.",
       "family": "prohibition (n), prohibitive (adj)",
-      "collocations": ["prohibit sb from doing sth"],
+      "collocations": [
+        "prohibit sb from doing sth"
+      ],
       "note_vi": "prohibit sb FROM V-ing; 'prohibitive cost' = chi phí quá cao (không phải 'bị cấm')."
     },
     {
-      "word": "consent",
-      "ipa": "/kənˈsent/",
+      "word": "ruling",
+      "ipa": "/ˈruːlɪŋ/",
       "pos": "n",
-      "meaning_vi": "sự đồng ý, chấp thuận",
-      "example": "Personal data will not be shared without your consent.",
-      "example_vi": "Dữ liệu cá nhân sẽ không được chia sẻ khi chưa có sự đồng ý của bạn.",
-      "collocations": ["written consent", "consent to"]
+      "meaning_vi": "phán quyết, quyết định chính thức",
+      "example": "The company plans to appeal the court's ruling.",
+      "example_vi": "Công ty dự định kháng cáo phán quyết của tòa.",
+      "family": "rule (v, n)",
+      "collocations": [
+        "appeal a ruling",
+        "court ruling"
+      ]
     },
     {
       "word": "disclose",
@@ -260,7 +300,10 @@
       "example": "The two parties reached a settlement out of court.",
       "example_vi": "Hai bên đã đạt được thỏa thuận dàn xếp ngoài tòa.",
       "family": "settle (v)",
-      "collocations": ["reach a settlement", "out-of-court settlement"]
+      "collocations": [
+        "reach a settlement",
+        "out-of-court settlement"
+      ]
     },
     {
       "word": "verdict",

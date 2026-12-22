@@ -21,7 +21,9 @@
       "example": "The clinic is open until 8 P.M. on weekdays.",
       "example_vi": "Phòng khám mở cửa đến 8 giờ tối các ngày trong tuần.",
       "family": "clinical (adj)",
-      "collocations": ["clinical trial"]
+      "collocations": [
+        "clinical trial"
+      ]
     },
     {
       "word": "pharmacy",
@@ -40,7 +42,10 @@
       "example": "This medication is available only with a prescription.",
       "example_vi": "Thuốc này chỉ bán khi có đơn.",
       "family": "prescribe (v)",
-      "collocations": ["fill a prescription", "prescription drugs"],
+      "collocations": [
+        "fill a prescription",
+        "prescription drugs"
+      ],
       "note_vi": "'fill a prescription' = bán/lấy thuốc theo đơn."
     },
     {
@@ -77,7 +82,10 @@
       "meaning_vi": "buổi khám sức khỏe tổng quát",
       "example": "The company offers free annual checkups for all staff.",
       "example_vi": "Công ty cung cấp khám sức khỏe định kỳ hằng năm miễn phí cho toàn bộ nhân viên.",
-      "collocations": ["annual checkup", "routine checkup"]
+      "collocations": [
+        "annual checkup",
+        "routine checkup"
+      ]
     },
     {
       "word": "medication",
@@ -98,14 +106,13 @@
       "family": "dose (n)"
     },
     {
-      "word": "allergy",
-      "ipa": "/ˈælərdʒi/",
+      "word": "physical therapy",
+      "ipa": "/ˌfɪzɪkəl ˈθerəpi/",
       "pos": "n",
-      "meaning_vi": "dị ứng",
-      "example": "Please inform the caterer of any food allergies.",
-      "example_vi": "Vui lòng báo cho bên phục vụ ăn uống về bất kỳ dị ứng thực phẩm nào.",
-      "family": "allergic (adj)",
-      "collocations": ["allergic to", "food allergy"]
+      "meaning_vi": "vật lý trị liệu",
+      "example": "She needs eight weeks of physical therapy after the injury.",
+      "example_vi": "Cô ấy cần tám tuần vật lý trị liệu sau chấn thương.",
+      "family": "therapist (n), therapeutic (adj)"
     },
     {
       "word": "recover",
@@ -115,7 +122,10 @@
       "example": "Mr. Chen is recovering from surgery and will return next week.",
       "example_vi": "Ông Chen đang hồi phục sau phẫu thuật và sẽ trở lại vào tuần tới.",
       "family": "recovery (n)",
-      "collocations": ["recover from", "make a full recovery"]
+      "collocations": [
+        "recover from",
+        "make a full recovery"
+      ]
     },
     {
       "word": "surgeon",
@@ -152,7 +162,10 @@
       "meaning_vi": "sức khỏe tốt, chăm sóc sức khỏe toàn diện",
       "example": "Our wellness program includes free yoga classes.",
       "example_vi": "Chương trình chăm sóc sức khỏe của chúng tôi có các lớp yoga miễn phí.",
-      "collocations": ["wellness program", "wellness center"]
+      "collocations": [
+        "wellness program",
+        "wellness center"
+      ]
     },
     {
       "word": "nutrition",
@@ -171,7 +184,10 @@
       "example": "The benefits package includes dental coverage.",
       "example_vi": "Gói phúc lợi bao gồm bảo hiểm nha khoa.",
       "family": "dentist (n)",
-      "collocations": ["dental appointment", "dental clinic"]
+      "collocations": [
+        "dental appointment",
+        "dental clinic"
+      ]
     },
     {
       "word": "immunization",
@@ -198,7 +214,10 @@
       "example": "The clinic specializes in treating chronic back pain.",
       "example_vi": "Phòng khám chuyên điều trị đau lưng mãn tính.",
       "family": "chronically (adv)",
-      "collocations": ["chronic shortage", "chronic illness"]
+      "collocations": [
+        "chronic shortage",
+        "chronic illness"
+      ]
     },
     {
       "word": "contagious",
@@ -224,7 +243,10 @@
       "meaning_vi": "sơ cứu",
       "example": "A first aid kit is located next to the elevator.",
       "example_vi": "Hộp sơ cứu được đặt cạnh thang máy.",
-      "collocations": ["first aid kit", "first aid training"]
+      "collocations": [
+        "first aid kit",
+        "first aid training"
+      ]
     },
     {
       "word": "ergonomic",
@@ -251,7 +273,10 @@
       "example": "You need a referral from your doctor to see a specialist.",
       "example_vi": "Bạn cần giấy giới thiệu của bác sĩ để khám chuyên khoa.",
       "family": "refer (v)",
-      "collocations": ["referral program", "refer to"],
+      "collocations": [
+        "referral program",
+        "refer to"
+      ],
       "note_vi": "Cũng dùng trong tuyển dụng: 'employee referral' = nhân viên giới thiệu ứng viên."
     },
     {
@@ -270,7 +295,10 @@
       "example": "She works as a researcher for a pharmaceutical company.",
       "example_vi": "Cô ấy làm nhà nghiên cứu cho một công ty dược phẩm.",
       "family": "pharmaceuticals (n)",
-      "collocations": ["pharmaceutical company", "pharmaceutical industry"]
+      "collocations": [
+        "pharmaceutical company",
+        "pharmaceutical industry"
+      ]
     },
     {
       "word": "consult",
@@ -280,7 +308,10 @@
       "example": "Please consult the employee handbook for details.",
       "example_vi": "Vui lòng tham khảo sổ tay nhân viên để biết chi tiết.",
       "family": "consultation (n), consultant (n)",
-      "collocations": ["consult a doctor", "consult with"],
+      "collocations": [
+        "consult a doctor",
+        "consult with"
+      ],
       "note_vi": "consult sb (không cần 'with' khi hỏi chuyên gia); consult a manual = tra cứu."
     }
   ]

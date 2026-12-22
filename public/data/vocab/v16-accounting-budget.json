@@ -11,7 +11,10 @@
       "meaning_vi": "sổ cái (kế toán)",
       "example": "All transactions must be recorded in the general ledger by month-end.",
       "example_vi": "Mọi giao dịch phải được ghi vào sổ cái trước cuối tháng.",
-      "collocations": ["general ledger", "ledger entry"]
+      "collocations": [
+        "general ledger",
+        "ledger entry"
+      ]
     },
     {
       "word": "fiscal",
@@ -21,7 +24,10 @@
       "example": "Our fiscal year begins on April 1.",
       "example_vi": "Năm tài chính của chúng tôi bắt đầu vào ngày 1 tháng 4.",
       "family": "fiscally (adv)",
-      "collocations": ["fiscal year", "fiscal policy"],
+      "collocations": [
+        "fiscal year",
+        "fiscal policy"
+      ],
       "note_vi": "'fiscal year' rất hay gặp trong Part 7 — không nhất thiết trùng năm dương lịch."
     },
     {
@@ -32,7 +38,10 @@
       "example": "The board approved a reduction in capital expenditure for next year.",
       "example_vi": "Hội đồng quản trị đã phê duyệt việc cắt giảm chi tiêu vốn cho năm tới.",
       "family": "expend (v), expense (n), expensive (adj)",
-      "collocations": ["capital expenditure", "reduce expenditure"]
+      "collocations": [
+        "capital expenditure",
+        "reduce expenditure"
+      ]
     },
     {
       "word": "deficit",
@@ -41,7 +50,10 @@
       "meaning_vi": "sự thâm hụt",
       "example": "The department ended the quarter with a small budget deficit.",
       "example_vi": "Phòng ban kết thúc quý với một khoản thâm hụt ngân sách nhỏ.",
-      "collocations": ["budget deficit", "run a deficit"],
+      "collocations": [
+        "budget deficit",
+        "run a deficit"
+      ],
       "note_vi": "Trái nghĩa: surplus (thặng dư)."
     },
     {
@@ -51,18 +63,24 @@
       "meaning_vi": "thặng dư, phần dư",
       "example": "The budget surplus will be used to upgrade office equipment.",
       "example_vi": "Khoản thặng dư ngân sách sẽ được dùng để nâng cấp thiết bị văn phòng.",
-      "collocations": ["budget surplus", "surplus inventory"]
+      "collocations": [
+        "budget surplus",
+        "surplus inventory"
+      ]
     },
     {
-      "word": "reimburse",
-      "ipa": "/ˌriːɪmˈbɜːrs/",
-      "pos": "v",
-      "meaning_vi": "hoàn trả (chi phí)",
-      "example": "Employees will be reimbursed for travel expenses within two weeks.",
-      "example_vi": "Nhân viên sẽ được hoàn trả chi phí đi lại trong vòng hai tuần.",
-      "family": "reimbursement (n), reimbursable (adj)",
-      "collocations": ["reimburse sb for sth", "submit a reimbursement request"],
-      "note_vi": "Cấu trúc: reimburse + người + for + chi phí."
+      "word": "budgetary",
+      "ipa": "/ˈbʌdʒɪteri/",
+      "pos": "adj",
+      "meaning_vi": "thuộc ngân sách",
+      "example": "Budgetary constraints forced us to delay the project.",
+      "example_vi": "Hạn chế về ngân sách buộc chúng tôi phải hoãn dự án.",
+      "family": "budget (n, v)",
+      "collocations": [
+        "budgetary constraints",
+        "budgetary control"
+      ],
+      "note_vi": "Part 5: budget (n) vs budgetary (adj) — trước danh từ 'constraints' cần tính từ."
     },
     {
       "word": "allocate",
@@ -72,7 +90,11 @@
       "example": "We have allocated $20,000 to the training program.",
       "example_vi": "Chúng tôi đã phân bổ 20.000 đô la cho chương trình đào tạo.",
       "family": "allocation (n)",
-      "collocations": ["allocate funds", "allocate resources", "budget allocation"],
+      "collocations": [
+        "allocate funds",
+        "allocate resources",
+        "budget allocation"
+      ],
       "note_vi": "allocate sth to/for sth."
     },
     {
@@ -86,14 +108,18 @@
       "note_vi": "Trái nghĩa: appreciation (sự tăng giá)."
     },
     {
-      "word": "asset",
-      "ipa": "/ˈæset/",
+      "word": "profit margin",
+      "ipa": "/ˈprɑːfɪt ˌmɑːrdʒɪn/",
       "pos": "n",
-      "meaning_vi": "tài sản; người/vật có giá trị",
-      "example": "Ms. Lopez's experience makes her a valuable asset to the team.",
-      "example_vi": "Kinh nghiệm của cô Lopez khiến cô trở thành tài sản quý giá của nhóm.",
-      "collocations": ["valuable asset", "fixed assets"],
-      "note_vi": "Hay dùng nghĩa bóng: 'an asset to the company' = người có giá trị cho công ty."
+      "meaning_vi": "biên lợi nhuận",
+      "example": "Rising labor costs have reduced our profit margin.",
+      "example_vi": "Chi phí nhân công tăng đã làm giảm biên lợi nhuận của chúng tôi.",
+      "family": "marginal (adj), marginally (adv)",
+      "collocations": [
+        "narrow profit margin",
+        "improve margins"
+      ],
+      "note_vi": "'marginally' = một chút, không đáng kể (marginally higher)."
     },
     {
       "word": "liability",
@@ -103,7 +129,10 @@
       "example": "The company's liabilities exceeded its assets last year.",
       "example_vi": "Năm ngoái, nợ phải trả của công ty vượt quá tài sản.",
       "family": "liable (adj)",
-      "collocations": ["be liable for", "limited liability"]
+      "collocations": [
+        "be liable for",
+        "limited liability"
+      ]
     },
     {
       "word": "accrue",
@@ -113,18 +142,21 @@
       "example": "Interest accrues on the unpaid balance at 2% per month.",
       "example_vi": "Lãi được tích lũy trên số dư chưa thanh toán ở mức 2% mỗi tháng.",
       "family": "accrual (n), accrued (adj)",
-      "collocations": ["accrued interest", "accrue vacation days"]
+      "collocations": [
+        "accrued interest",
+        "accrue vacation days"
+      ]
     },
     {
-      "word": "audit",
-      "ipa": "/ˈɔːdɪt/",
+      "word": "balance sheet",
+      "ipa": "/ˈbæləns ʃiːt/",
       "pos": "n",
-      "meaning_vi": "cuộc kiểm toán; (v) kiểm toán",
-      "example": "An external audit will be conducted in early March.",
-      "example_vi": "Một cuộc kiểm toán độc lập sẽ được tiến hành vào đầu tháng Ba.",
-      "family": "audit (v), auditor (n)",
-      "collocations": ["conduct an audit", "internal audit"],
-      "note_vi": "auditor = người kiểm toán (danh từ chỉ người) — để ý khi chọn từ loại."
+      "meaning_vi": "bảng cân đối kế toán",
+      "example": "The balance sheet shows the company's assets and liabilities.",
+      "example_vi": "Bảng cân đối kế toán thể hiện tài sản và nợ phải trả của công ty.",
+      "collocations": [
+        "year-end balance sheet"
+      ]
     },
     {
       "word": "bookkeeping",
@@ -143,7 +175,10 @@
       "example": "The invoice is payable within 30 days of receipt.",
       "example_vi": "Hóa đơn phải được thanh toán trong vòng 30 ngày kể từ khi nhận.",
       "family": "pay (v), payment (n)",
-      "collocations": ["accounts payable", "payable to"],
+      "collocations": [
+        "accounts payable",
+        "payable to"
+      ],
       "note_vi": "'Make checks payable to ABC Inc.' = Ghi séc trả cho công ty ABC."
     },
     {
@@ -154,7 +189,9 @@
       "example": "Ms. Tan works in accounts receivable and tracks client payments.",
       "example_vi": "Cô Tan làm ở bộ phận công nợ phải thu và theo dõi các khoản thanh toán của khách hàng.",
       "family": "receive (v), receipt (n)",
-      "collocations": ["accounts receivable"]
+      "collocations": [
+        "accounts receivable"
+      ]
     },
     {
       "word": "itemize",
@@ -164,7 +201,10 @@
       "example": "Please itemize all expenses on the reimbursement form.",
       "example_vi": "Vui lòng liệt kê chi tiết mọi khoản chi trên mẫu đề nghị hoàn tiền.",
       "family": "item (n), itemized (adj)",
-      "collocations": ["itemized receipt", "itemized bill"]
+      "collocations": [
+        "itemized receipt",
+        "itemized bill"
+      ]
     },
     {
       "word": "overrun",
@@ -173,7 +213,10 @@
       "meaning_vi": "sự vượt quá (chi phí, thời gian)",
       "example": "Cost overruns delayed the completion of the new headquarters.",
       "example_vi": "Việc vượt chi phí đã làm chậm tiến độ hoàn thành trụ sở mới.",
-      "collocations": ["cost overrun", "budget overrun"]
+      "collocations": [
+        "cost overrun",
+        "budget overrun"
+      ]
     },
     {
       "word": "projection",
@@ -183,18 +226,23 @@
       "example": "Sales figures for the third quarter exceeded our projections.",
       "example_vi": "Doanh số quý ba đã vượt dự báo của chúng tôi.",
       "family": "project (v), projected (adj)",
-      "collocations": ["financial projections", "exceed projections"],
+      "collocations": [
+        "financial projections",
+        "exceed projections"
+      ],
       "note_vi": "projected (adj): 'projected costs' = chi phí dự kiến."
     },
     {
-      "word": "quarterly",
-      "ipa": "/ˈkwɔːrtərli/",
-      "pos": "adj",
-      "meaning_vi": "hằng quý; (adv) theo quý",
-      "example": "The quarterly earnings report will be released on Friday.",
-      "example_vi": "Báo cáo lợi nhuận hằng quý sẽ được công bố vào thứ Sáu.",
-      "family": "quarter (n)",
-      "note_vi": "Đuôi -ly nhưng có thể là tính từ (quarterly, monthly, annually là trạng từ)."
+      "word": "cash flow",
+      "ipa": "/ˈkæʃ floʊ/",
+      "pos": "n",
+      "meaning_vi": "dòng tiền",
+      "example": "Late payments from clients have hurt our cash flow.",
+      "example_vi": "Khách hàng chậm thanh toán đã ảnh hưởng xấu đến dòng tiền của chúng tôi.",
+      "collocations": [
+        "positive cash flow",
+        "cash flow problems"
+      ]
     },
     {
       "word": "reconcile",
@@ -204,7 +252,9 @@
       "example": "The accountant reconciles the bank statements every month.",
       "example_vi": "Kế toán viên đối chiếu sao kê ngân hàng hằng tháng.",
       "family": "reconciliation (n)",
-      "collocations": ["reconcile accounts"]
+      "collocations": [
+        "reconcile accounts"
+      ]
     },
     {
       "word": "discrepancy",
@@ -213,7 +263,10 @@
       "meaning_vi": "sự chênh lệch, không khớp",
       "example": "There is a discrepancy between the invoice and the purchase order.",
       "example_vi": "Có sự chênh lệch giữa hóa đơn và đơn đặt hàng.",
-      "collocations": ["discrepancy between A and B", "notice a discrepancy"]
+      "collocations": [
+        "discrepancy between A and B",
+        "notice a discrepancy"
+      ]
     },
     {
       "word": "tally",
@@ -222,7 +275,10 @@
       "meaning_vi": "kiểm đếm, tính tổng; khớp nhau",
       "example": "We need to tally the receipts before closing the books.",
       "example_vi": "Chúng ta cần kiểm đếm các biên lai trước khi khóa sổ.",
-      "collocations": ["tally up", "keep a tally"]
+      "collocations": [
+        "tally up",
+        "keep a tally"
+      ]
     },
     {
       "word": "deductible",
@@ -232,7 +288,9 @@
       "example": "Some business meals are tax-deductible.",
       "example_vi": "Một số bữa ăn công tác được khấu trừ thuế.",
       "family": "deduct (v), deduction (n)",
-      "collocations": ["tax-deductible"]
+      "collocations": [
+        "tax-deductible"
+      ]
     },
     {
       "word": "overhead",
@@ -241,7 +299,10 @@
       "meaning_vi": "chi phí chung, chi phí hoạt động",
       "example": "Moving to a smaller office will reduce our overhead.",
       "example_vi": "Chuyển sang văn phòng nhỏ hơn sẽ giảm chi phí hoạt động của chúng ta.",
-      "collocations": ["overhead costs", "reduce overhead"],
+      "collocations": [
+        "overhead costs",
+        "reduce overhead"
+      ],
       "note_vi": "Part 1: 'overhead compartment' = ngăn hành lý phía trên (nghĩa khác)."
     },
     {
@@ -251,7 +312,10 @@
       "meaning_vi": "khoản chi, vốn bỏ ra",
       "example": "The new software requires an initial outlay of $5,000.",
       "example_vi": "Phần mềm mới đòi hỏi khoản chi ban đầu 5.000 đô la.",
-      "collocations": ["initial outlay", "capital outlay"]
+      "collocations": [
+        "initial outlay",
+        "capital outlay"
+      ]
     },
     {
       "word": "petty cash",
@@ -276,7 +340,9 @@
       "meaning_vi": "dành riêng (tiền) cho mục đích",
       "example": "The funds have been earmarked for staff training.",
       "example_vi": "Khoản tiền đã được dành riêng cho đào tạo nhân viên.",
-      "collocations": ["earmark funds for"],
+      "collocations": [
+        "earmark funds for"
+      ],
       "note_vi": "Thường dùng bị động: be earmarked for."
     },
     {

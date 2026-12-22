@@ -5,23 +5,26 @@
   "level": 2,
   "words": [
     {
-      "word": "venue",
-      "ipa": "/ˈvenjuː/",
+      "word": "convention",
+      "ipa": "/kənˈvenʃən/",
       "pos": "n",
-      "meaning_vi": "địa điểm tổ chức",
-      "example": "The venue for this year's conference has been changed.",
-      "example_vi": "Địa điểm tổ chức hội nghị năm nay đã được thay đổi.",
-      "collocations": ["book a venue", "conference venue"]
+      "meaning_vi": "hội nghị lớn; quy ước",
+      "example": "The annual sales convention attracts thousands of visitors.",
+      "example_vi": "Hội nghị bán hàng thường niên thu hút hàng nghìn khách.",
+      "family": "conventional (adj)",
+      "collocations": [
+        "convention center",
+        "annual convention"
+      ],
+      "note_vi": "conventional (adj) = thông thường, truyền thống — không liên quan nghĩa 'hội nghị'."
     },
     {
-      "word": "attendee",
-      "ipa": "/əˌtenˈdiː/",
+      "word": "plenary session",
+      "ipa": "/ˈpliːnəri ˌseʃən/",
       "pos": "n",
-      "meaning_vi": "người tham dự",
-      "example": "Each attendee will receive a welcome packet at registration.",
-      "example_vi": "Mỗi người tham dự sẽ nhận gói tài liệu chào mừng khi đăng ký.",
-      "family": "attend (v), attendance (n)",
-      "note_vi": "attendee (người tham dự) vs attendance (sự tham dự / số người dự)."
+      "meaning_vi": "phiên họp toàn thể",
+      "example": "All delegates are expected to attend the plenary session.",
+      "example_vi": "Tất cả đại biểu được yêu cầu tham dự phiên họp toàn thể."
     },
     {
       "word": "registration",
@@ -31,7 +34,10 @@
       "example": "Online registration closes on May 15.",
       "example_vi": "Đăng ký trực tuyến đóng vào ngày 15 tháng 5.",
       "family": "register (v), registered (adj)",
-      "collocations": ["registration fee", "registration desk"],
+      "collocations": [
+        "registration fee",
+        "registration desk"
+      ],
       "note_vi": "register FOR an event."
     },
     {
@@ -41,26 +47,33 @@
       "meaning_vi": "diễn giả chính",
       "example": "The keynote speaker will discuss trends in renewable energy.",
       "example_vi": "Diễn giả chính sẽ bàn về xu hướng năng lượng tái tạo.",
-      "collocations": ["keynote address", "keynote speech"]
+      "collocations": [
+        "keynote address",
+        "keynote speech"
+      ]
     },
     {
-      "word": "banquet",
-      "ipa": "/ˈbæŋkwɪt/",
+      "word": "breakout session",
+      "ipa": "/ˈbreɪkaʊt ˌseʃən/",
       "pos": "n",
-      "meaning_vi": "tiệc lớn, yến tiệc",
-      "example": "The awards banquet will be held in the hotel's grand ballroom.",
-      "example_vi": "Tiệc trao giải sẽ được tổ chức tại phòng tiệc lớn của khách sạn.",
-      "collocations": ["banquet hall"]
+      "meaning_vi": "phiên thảo luận nhóm nhỏ",
+      "example": "After lunch, participants will join smaller breakout sessions.",
+      "example_vi": "Sau bữa trưa, người tham dự sẽ chia vào các phiên thảo luận nhóm nhỏ.",
+      "collocations": [
+        "breakout room"
+      ]
     },
     {
-      "word": "reception",
-      "ipa": "/rɪˈsepʃən/",
+      "word": "moderator",
+      "ipa": "/ˈmɑːdəreɪtər/",
       "pos": "n",
-      "meaning_vi": "tiệc chiêu đãi; quầy lễ tân",
-      "example": "A welcome reception will follow the opening session.",
-      "example_vi": "Tiệc chiêu đãi chào mừng sẽ diễn ra sau phiên khai mạc.",
-      "family": "receive (v), receptionist (n)",
-      "note_vi": "Đa nghĩa: tiệc chiêu đãi / quầy tiếp tân / sóng điện thoại (poor reception)."
+      "meaning_vi": "người điều phối (thảo luận)",
+      "example": "The moderator invited questions from the audience.",
+      "example_vi": "Người điều phối mời khán giả đặt câu hỏi.",
+      "family": "moderate (v, adj)",
+      "collocations": [
+        "panel moderator"
+      ]
     },
     {
       "word": "exhibition",
@@ -81,30 +94,31 @@
       "note_vi": "Chữ h trong exhibit/exhibitor câm: /ɪɡˈzɪb-/."
     },
     {
-      "word": "booth",
-      "ipa": "/buːθ/",
+      "word": "master of ceremonies",
+      "ipa": "/ˌmæstər əv ˈserəmoʊniz/",
       "pos": "n",
-      "meaning_vi": "gian hàng, quầy",
-      "example": "Visit our booth to try a free demonstration.",
-      "example_vi": "Hãy ghé gian hàng của chúng tôi để dùng thử miễn phí.",
-      "collocations": ["set up a booth", "information booth"]
+      "meaning_vi": "người dẫn chương trình (MC)",
+      "example": "Mr. Banks will serve as master of ceremonies at the gala.",
+      "example_vi": "Ông Banks sẽ làm người dẫn chương trình tại buổi dạ tiệc.",
+      "note_vi": "Viết tắt: MC, emcee."
     },
     {
-      "word": "workshop",
-      "ipa": "/ˈwɜːrkʃɑːp/",
+      "word": "name tag",
+      "ipa": "/ˈneɪm tæɡ/",
       "pos": "n",
-      "meaning_vi": "hội thảo thực hành; xưởng",
-      "example": "The afternoon workshop focuses on negotiation skills.",
-      "example_vi": "Buổi hội thảo chiều tập trung vào kỹ năng đàm phán.",
-      "collocations": ["lead a workshop", "attend a workshop"]
+      "meaning_vi": "bảng tên",
+      "example": "Please pick up your name tag at the registration desk.",
+      "example_vi": "Vui lòng nhận bảng tên tại bàn đăng ký."
     },
     {
-      "word": "seminar",
-      "ipa": "/ˈsemɪnɑːr/",
+      "word": "proceedings",
+      "ipa": "/prəˈsiːdɪŋz/",
       "pos": "n",
-      "meaning_vi": "hội thảo chuyên đề",
-      "example": "All managers are required to attend the leadership seminar.",
-      "example_vi": "Tất cả quản lý đều phải tham dự hội thảo về lãnh đạo."
+      "meaning_vi": "kỷ yếu hội nghị; diễn biến sự kiện",
+      "example": "The conference proceedings will be published online.",
+      "example_vi": "Kỷ yếu hội nghị sẽ được đăng tải trực tuyến.",
+      "family": "proceed (v), procedure (n)",
+      "note_vi": "proceed (tiến hành) ≠ precede (đi trước); 'proceeds' = tiền thu được."
     },
     {
       "word": "symposium",
@@ -115,23 +129,25 @@
       "example_vi": "Tiến sĩ Han sẽ trình bày nghiên cứu tại hội nghị chuyên đề y khoa."
     },
     {
-      "word": "host",
-      "ipa": "/hoʊst/",
-      "pos": "v",
-      "meaning_vi": "tổ chức, đăng cai; (n) chủ nhà",
-      "example": "Our city will host the international trade fair next year.",
-      "example_vi": "Thành phố chúng tôi sẽ đăng cai hội chợ thương mại quốc tế năm tới.",
-      "collocations": ["host an event", "play host to"]
+      "word": "fundraiser",
+      "ipa": "/ˈfʌndreɪzər/",
+      "pos": "n",
+      "meaning_vi": "sự kiện gây quỹ",
+      "example": "The fundraiser raised over $50,000 for the children's hospital.",
+      "example_vi": "Sự kiện gây quỹ đã quyên được hơn 50.000 đô la cho bệnh viện nhi.",
+      "family": "fundraising (n), raise funds (phr)"
     },
     {
-      "word": "sponsor",
-      "ipa": "/ˈspɑːnsər/",
+      "word": "luncheon",
+      "ipa": "/ˈlʌntʃən/",
       "pos": "n",
-      "meaning_vi": "nhà tài trợ; (v) tài trợ",
-      "example": "The event is sponsored by several local businesses.",
-      "example_vi": "Sự kiện được tài trợ bởi một số doanh nghiệp địa phương.",
-      "family": "sponsorship (n)",
-      "collocations": ["corporate sponsor", "official sponsor"]
+      "meaning_vi": "tiệc trưa (trang trọng)",
+      "example": "A luncheon will be held in honor of the retiring director.",
+      "example_vi": "Một buổi tiệc trưa sẽ được tổ chức để vinh danh vị giám đốc sắp nghỉ hưu.",
+      "collocations": [
+        "awards luncheon",
+        "business luncheon"
+      ]
     },
     {
       "word": "catering",
@@ -141,7 +157,10 @@
       "example": "Lunch will be provided by a local catering company.",
       "example_vi": "Bữa trưa sẽ do một công ty cung cấp suất ăn địa phương phục vụ.",
       "family": "cater (v), caterer (n)",
-      "collocations": ["cater to", "catering service"],
+      "collocations": [
+        "cater to",
+        "catering service"
+      ],
       "note_vi": "cater to = phục vụ, đáp ứng nhu cầu (nghĩa rộng)."
     },
     {
@@ -154,13 +173,16 @@
       "family": "organize (v), organization (n)"
     },
     {
-      "word": "badge",
-      "ipa": "/bædʒ/",
+      "word": "lineup",
+      "ipa": "/ˈlaɪnʌp/",
       "pos": "n",
-      "meaning_vi": "thẻ tên, phù hiệu",
-      "example": "Please wear your name badge at all times in the convention center.",
-      "example_vi": "Vui lòng luôn đeo thẻ tên khi ở trong trung tâm hội nghị.",
-      "collocations": ["name badge", "security badge"]
+      "meaning_vi": "danh sách (diễn giả, tiết mục)",
+      "example": "This year's speaker lineup includes three award-winning authors.",
+      "example_vi": "Danh sách diễn giả năm nay có ba tác giả từng đoạt giải.",
+      "family": "line up (phrv)",
+      "collocations": [
+        "speaker lineup"
+      ]
     },
     {
       "word": "panel discussion",
@@ -181,12 +203,15 @@
       "family": "commemoration (n), commemorative (adj)"
     },
     {
-      "word": "anniversary",
-      "ipa": "/ˌænɪˈvɜːrsəri/",
+      "word": "ballroom",
+      "ipa": "/ˈbɔːlruːm/",
       "pos": "n",
-      "meaning_vi": "ngày kỷ niệm",
-      "example": "We are offering special discounts to celebrate our tenth anniversary.",
-      "example_vi": "Chúng tôi giảm giá đặc biệt để mừng kỷ niệm mười năm."
+      "meaning_vi": "phòng khiêu vũ, sảnh tiệc lớn",
+      "example": "The awards dinner will take place in the hotel ballroom.",
+      "example_vi": "Bữa tối trao giải sẽ diễn ra tại sảnh tiệc của khách sạn.",
+      "collocations": [
+        "grand ballroom"
+      ]
     },
     {
       "word": "gala",
@@ -195,7 +220,10 @@
       "meaning_vi": "buổi dạ tiệc, đêm hội",
       "example": "Tickets for the charity gala sold out in a week.",
       "example_vi": "Vé dạ tiệc từ thiện đã bán hết trong một tuần.",
-      "collocations": ["charity gala", "gala dinner"]
+      "collocations": [
+        "charity gala",
+        "gala dinner"
+      ]
     },
     {
       "word": "awards ceremony",
@@ -214,14 +242,17 @@
       "example_vi": "Vui lòng hồi đáp trước ngày 1 tháng 6 để chúng tôi hoàn tất sơ đồ chỗ ngồi."
     },
     {
-      "word": "participant",
-      "ipa": "/pɑːrˈtɪsɪpənt/",
+      "word": "admission",
+      "ipa": "/ədˈmɪʃən/",
       "pos": "n",
-      "meaning_vi": "người tham gia",
-      "example": "Participants will receive a certificate of completion.",
-      "example_vi": "Người tham gia sẽ nhận giấy chứng nhận hoàn thành.",
-      "family": "participate (v), participation (n)",
-      "note_vi": "participate IN sth; participant (người) vs participation (sự tham gia)."
+      "meaning_vi": "sự cho vào; phí vào cửa",
+      "example": "Admission to the exhibition is free for students.",
+      "example_vi": "Vào cửa triển lãm miễn phí cho sinh viên.",
+      "family": "admit (v)",
+      "collocations": [
+        "admission fee",
+        "free admission"
+      ]
     },
     {
       "word": "enroll",
@@ -231,7 +262,9 @@
       "example": "Over forty employees have enrolled in the training course.",
       "example_vi": "Hơn bốn mươi nhân viên đã ghi danh vào khóa đào tạo.",
       "family": "enrollment (n)",
-      "collocations": ["enroll in"]
+      "collocations": [
+        "enroll in"
+      ]
     },
     {
       "word": "early-bird",
@@ -240,7 +273,10 @@
       "meaning_vi": "(ưu đãi) đăng ký sớm",
       "example": "Early-bird registration is available until March 31.",
       "example_vi": "Ưu đãi đăng ký sớm áp dụng đến ngày 31 tháng 3.",
-      "collocations": ["early-bird discount", "early-bird rate"]
+      "collocations": [
+        "early-bird discount",
+        "early-bird rate"
+      ]
     },
     {
       "word": "networking",
@@ -250,7 +286,10 @@
       "example": "The conference offers excellent networking opportunities.",
       "example_vi": "Hội nghị mang lại cơ hội kết nối tuyệt vời.",
       "family": "network (n, v)",
-      "collocations": ["networking event", "networking opportunities"]
+      "collocations": [
+        "networking event",
+        "networking opportunities"
+      ]
     },
     {
       "word": "trade show",
@@ -262,13 +301,15 @@
       "note_vi": "Đồng nghĩa: trade fair, expo."
     },
     {
-      "word": "refreshments",
-      "ipa": "/rɪˈfreʃmənts/",
-      "pos": "n",
-      "meaning_vi": "đồ ăn nhẹ và nước uống",
-      "example": "Light refreshments will be served during the break.",
-      "example_vi": "Đồ ăn nhẹ và nước uống sẽ được phục vụ trong giờ giải lao.",
-      "family": "refresh (v)"
+      "word": "showcase",
+      "ipa": "/ˈʃoʊkeɪs/",
+      "pos": "v",
+      "meaning_vi": "trưng bày, giới thiệu nổi bật; (n) nơi trưng bày",
+      "example": "The fair showcases products from local designers.",
+      "example_vi": "Hội chợ giới thiệu sản phẩm của các nhà thiết kế địa phương.",
+      "collocations": [
+        "showcase new products"
+      ]
     },
     {
       "word": "turnout",
@@ -278,7 +319,10 @@
       "example": "The turnout for the product launch exceeded expectations.",
       "example_vi": "Số người tham dự buổi ra mắt sản phẩm vượt mong đợi.",
       "family": "turn out (phrv)",
-      "collocations": ["high turnout", "low turnout"]
+      "collocations": [
+        "high turnout",
+        "low turnout"
+      ]
     }
   ]
 }

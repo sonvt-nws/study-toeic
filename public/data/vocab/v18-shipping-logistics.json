@@ -12,7 +12,10 @@
       "example": "The shipment is scheduled to arrive on Thursday.",
       "example_vi": "Lô hàng dự kiến đến vào thứ Năm.",
       "family": "ship (v), shipping (n)",
-      "collocations": ["track a shipment", "incoming shipment"]
+      "collocations": [
+        "track a shipment",
+        "incoming shipment"
+      ]
     },
     {
       "word": "freight",
@@ -21,7 +24,10 @@
       "meaning_vi": "hàng hóa vận chuyển; cước vận chuyển",
       "example": "Freight charges are included in the total price.",
       "example_vi": "Cước vận chuyển đã được tính vào tổng giá.",
-      "collocations": ["freight charges", "air freight"],
+      "collocations": [
+        "freight charges",
+        "air freight"
+      ],
       "note_vi": "Phát âm /freɪt/ giống 'eight' — chữ gh câm."
     },
     {
@@ -31,7 +37,10 @@
       "meaning_vi": "hàng hóa (trên tàu, máy bay)",
       "example": "The cargo was unloaded at the port early this morning.",
       "example_vi": "Hàng hóa đã được dỡ xuống tại cảng sáng sớm nay.",
-      "collocations": ["cargo ship", "cargo hold"]
+      "collocations": [
+        "cargo ship",
+        "cargo hold"
+      ]
     },
     {
       "word": "carrier",
@@ -41,7 +50,9 @@
       "example": "We have switched to a faster carrier for international orders.",
       "example_vi": "Chúng tôi đã chuyển sang một hãng vận chuyển nhanh hơn cho đơn hàng quốc tế.",
       "family": "carry (v)",
-      "collocations": ["shipping carrier"]
+      "collocations": [
+        "shipping carrier"
+      ]
     },
     {
       "word": "warehouse",
@@ -50,7 +61,10 @@
       "meaning_vi": "nhà kho",
       "example": "The items are stored in our warehouse until they are shipped.",
       "example_vi": "Hàng được cất trong kho cho đến khi được gửi đi.",
-      "collocations": ["warehouse manager", "storage warehouse"]
+      "collocations": [
+        "warehouse manager",
+        "storage warehouse"
+      ]
     },
     {
       "word": "dispatch",
@@ -62,13 +76,17 @@
       "family": "dispatcher (n)"
     },
     {
-      "word": "courier",
-      "ipa": "/ˈkʊriər/",
+      "word": "parcel",
+      "ipa": "/ˈpɑːrsəl/",
       "pos": "n",
-      "meaning_vi": "người/dịch vụ chuyển phát",
-      "example": "The contract was sent to the client by courier.",
-      "example_vi": "Hợp đồng đã được gửi cho khách hàng bằng dịch vụ chuyển phát.",
-      "collocations": ["by courier", "courier service"]
+      "meaning_vi": "bưu kiện, gói hàng",
+      "example": "The parcel was left at the front desk because no one was home.",
+      "example_vi": "Bưu kiện được để lại ở quầy lễ tân vì không có ai ở nhà.",
+      "collocations": [
+        "parcel delivery",
+        "send a parcel"
+      ],
+      "note_vi": "Đồng nghĩa: package."
     },
     {
       "word": "tracking number",
@@ -96,17 +114,23 @@
       "example": "For an extra fee, we can expedite delivery.",
       "example_vi": "Với một khoản phí bổ sung, chúng tôi có thể giao hàng nhanh hơn.",
       "family": "expedited (adj), expeditious (adj)",
-      "collocations": ["expedite the process", "expedited shipping"]
+      "collocations": [
+        "expedite the process",
+        "expedited shipping"
+      ]
     },
     {
-      "word": "customs",
-      "ipa": "/ˈkʌstəmz/",
+      "word": "postage",
+      "ipa": "/ˈpoʊstɪdʒ/",
       "pos": "n",
-      "meaning_vi": "hải quan",
-      "example": "The package has been held at customs for three days.",
-      "example_vi": "Gói hàng đã bị giữ ở hải quan ba ngày.",
-      "collocations": ["clear customs", "customs declaration"],
-      "note_vi": "customs (hải quan) luôn có -s; custom = phong tục; customer = khách hàng."
+      "meaning_vi": "bưu phí",
+      "example": "Postage is free for orders over $50.",
+      "example_vi": "Miễn bưu phí cho đơn hàng trên 50 đô la.",
+      "family": "post (v, n), postal (adj)",
+      "collocations": [
+        "postage paid",
+        "postage and handling"
+      ]
     },
     {
       "word": "pallet",
@@ -134,7 +158,10 @@
       "example": "Perishable goods must be shipped in refrigerated trucks.",
       "example_vi": "Hàng dễ hỏng phải được vận chuyển bằng xe tải đông lạnh.",
       "family": "perish (v)",
-      "collocations": ["perishable goods", "perishable items"]
+      "collocations": [
+        "perishable goods",
+        "perishable items"
+      ]
     },
     {
       "word": "logistics",
@@ -153,7 +180,10 @@
       "example": "The new distribution center will serve the entire southern region.",
       "example_vi": "Trung tâm phân phối mới sẽ phục vụ toàn bộ khu vực phía Nam.",
       "family": "distribute (v), distributor (n)",
-      "collocations": ["distribution center", "distribution network"]
+      "collocations": [
+        "distribution center",
+        "distribution network"
+      ]
     },
     {
       "word": "fulfillment",
@@ -163,7 +193,9 @@
       "example": "Our order fulfillment time has dropped to two days.",
       "example_vi": "Thời gian xử lý đơn hàng của chúng tôi đã giảm xuống còn hai ngày.",
       "family": "fulfill (v)",
-      "collocations": ["order fulfillment"]
+      "collocations": [
+        "order fulfillment"
+      ]
     },
     {
       "word": "consignment",
@@ -190,7 +222,10 @@
       "example": "A small fee is charged for shipping and handling.",
       "example_vi": "Một khoản phí nhỏ được tính cho vận chuyển và bốc xếp.",
       "family": "handle (v)",
-      "collocations": ["shipping and handling", "careful handling"]
+      "collocations": [
+        "shipping and handling",
+        "careful handling"
+      ]
     },
     {
       "word": "bill of lading",
@@ -224,7 +259,10 @@
       "meaning_vi": "cảng",
       "example": "The vessel will dock at the port of Hai Phong on Monday.",
       "example_vi": "Con tàu sẽ cập cảng Hải Phòng vào thứ Hai.",
-      "collocations": ["port of entry", "port authority"]
+      "collocations": [
+        "port of entry",
+        "port authority"
+      ]
     },
     {
       "word": "vessel",
@@ -250,7 +288,9 @@
       "meaning_vi": "phụ phí",
       "example": "A fuel surcharge has been added to all deliveries.",
       "example_vi": "Phụ phí nhiên liệu đã được cộng vào mọi đơn giao hàng.",
-      "collocations": ["fuel surcharge"]
+      "collocations": [
+        "fuel surcharge"
+      ]
     },
     {
       "word": "packing slip",

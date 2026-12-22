@@ -33,12 +33,13 @@
       "note_vi": "Đồng nghĩa: conduct, perform, implement."
     },
     {
-      "word": "on behalf of",
-      "ipa": "/ɑːn bɪˈhæf əv/",
+      "word": "in conjunction with",
+      "ipa": "/ɪn kənˈdʒʌŋkʃən wɪð/",
       "pos": "phr",
-      "meaning_vi": "thay mặt cho",
-      "example": "On behalf of the company, I would like to thank you all.",
-      "example_vi": "Thay mặt công ty, tôi xin cảm ơn tất cả các bạn."
+      "meaning_vi": "kết hợp với, cùng với",
+      "example": "The event is organized in conjunction with the city council.",
+      "example_vi": "Sự kiện được tổ chức cùng với hội đồng thành phố.",
+      "note_vi": "Đồng nghĩa: together with, in cooperation with."
     },
     {
       "word": "be responsible for",
@@ -104,23 +105,22 @@
       "note_vi": "Đồng nghĩa: regarding, concerning, in regard to. Không nói 'with regards to' trong văn trang trọng."
     },
     {
-      "word": "prior to",
-      "ipa": "/ˈpraɪər tuː/",
-      "pos": "prep",
-      "meaning_vi": "trước khi",
-      "example": "Please arrive 30 minutes prior to the interview.",
-      "example_vi": "Vui lòng đến trước buổi phỏng vấn 30 phút.",
-      "family": "prior (adj), priority (n)",
-      "note_vi": "'to' là giới từ: prior to + N/V-ing (prior to leaving)."
+      "word": "in an effort to",
+      "ipa": "/ɪn ən ˈefərt tuː/",
+      "pos": "phr",
+      "meaning_vi": "nhằm nỗ lực để",
+      "example": "In an effort to reduce costs, the firm switched suppliers.",
+      "example_vi": "Nhằm giảm chi phí, công ty đã đổi nhà cung cấp.",
+      "note_vi": "Theo sau là V nguyên mẫu; đồng nghĩa: in order to, so as to."
     },
     {
-      "word": "in advance",
-      "ipa": "/ɪn ədˈvæns/",
-      "pos": "phr",
-      "meaning_vi": "trước (thời hạn)",
-      "example": "Tickets must be purchased at least two days in advance.",
-      "example_vi": "Vé phải được mua trước ít nhất hai ngày.",
-      "collocations": ["thank you in advance", "in advance of"]
+      "word": "go over",
+      "ipa": "/ˌɡoʊ ˈoʊvər/",
+      "pos": "phrv",
+      "meaning_vi": "xem lại, rà soát",
+      "example": "Let's go over the budget figures before the meeting.",
+      "example_vi": "Hãy rà soát các số liệu ngân sách trước cuộc họp.",
+      "note_vi": "Đồng nghĩa: review, look over, check."
     },
     {
       "word": "look into",
@@ -260,7 +260,10 @@
       "meaning_vi": "có thể bị, phải chịu (thay đổi, phí...)",
       "example": "Prices are subject to change without notice.",
       "example_vi": "Giá có thể thay đổi mà không cần báo trước.",
-      "collocations": ["subject to approval", "subject to availability"]
+      "collocations": [
+        "subject to approval",
+        "subject to availability"
+      ]
     },
     {
       "word": "regardless of",
