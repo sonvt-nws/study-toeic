@@ -26,7 +26,7 @@ export function ReadingItem({ item, chosen = {}, onChoose, reveal, number }) {
   const all = item.questions.every((_, i) => chosen[i] !== undefined)
   const show = reveal === undefined ? all : reveal
   return (
-    <Card size="small" className="mb" title={<Space>{number && <span>#{number}</span>}<Text type="secondary" style={{ fontWeight: 400 }}>{item.id} · {item.doc_type}{item.passages.length > 1 ? ` · ${item.passages.length} đoạn` : ''}</Text></Space>} extra={<LevelBadge level={item.level} />}>
+    <Card size="small" className="mb" title={<Space>{number && <span>#{number}</span>}<Text type="secondary" style={{ fontWeight: 400 }}>{reveal === false ? '' : `${item.id} · `}{item.doc_type}{item.passages.length > 1 ? ` · ${item.passages.length} đoạn` : ''}</Text></Space>} extra={reveal !== false && <LevelBadge level={item.level} />}>
       <div className="reading-layout">
         <div className="passages">{item.passages.map((p, i) => <Passage key={i} p={p} />)}</div>
         <div className="questions">
@@ -48,7 +48,7 @@ export function ReadingItem({ item, chosen = {}, onChoose, reveal, number }) {
 export function Part5Item({ item, chosen, onChoose, reveal, number }) {
   return (
     <Card size="small" className="mb">
-      <Space style={{ width: '100%', justifyContent: 'space-between' }}><Tag bordered={false}>{item.category}</Tag><LevelBadge level={item.level} /></Space>
+      {reveal !== false && <Space style={{ width: '100%', justifyContent: 'space-between' }}><Tag bordered={false}>{item.category}</Tag><LevelBadge level={item.level} /></Space>}
       <MCQ numberLabel={number} q={item.q} options={item.options} answer={item.answer} chosen={chosen} reveal={reveal}
         explain={<>{item.explain_vi}{item.translation_vi && <div style={{ opacity: 0.75, marginTop: 4 }}>🇻🇳 {item.translation_vi}</div>}</>}
         onChoose={onChoose} />

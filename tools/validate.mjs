@@ -99,8 +99,13 @@ if (m && r) {
     vocab: new Set(m.vocab.map((x) => x.id)), grammar: new Set(m.grammar.map((x) => x.id)),
     listening: new Set([...m.listening.map((x) => String(x.key)), ...realRefs]), reading: new Set(m.reading.map((x) => x.key)),
     speaking: new Set(m.speaking.map((x) => x.id)), writing: new Set(m.writing.map((x) => x.id)),
-    review: null, test: new Set(['mini-lr', 'full-lr', 'full-l', 'full-r', 'sw']),
+    review: null, test: new Set(['mini-lr', 'full-lr', 'full-l', 'full-r', 'sw', 'week']),
   }
+  r.weeks.forEach((w) => {
+    if (!w.exam || !(w.exam.pass > 0)) return err('roadmap.json', `tuần ${w.week}: thiếu bài kiểm tra`)
+    if (!w.days.at(-1).tasks.some((t) => t.ref === 'week' && t.week === w.week)) err('roadmap.json', `tuần ${w.week}: buổi cuối không có bài kiểm tra`)
+    Object.keys(w.exam.parts).forEach((k) => { if (!refs.listening.has(k) && !refs.reading.has(k)) err('roadmap.json', `tuần ${w.week}: đề có part lạ ${k}`) })
+  })
   r.weeks.forEach((w) => w.days.forEach((d) => d.tasks.forEach((t) => {
     const set = refs[t.type]
     if (t.type === 'review') { if (t.test && !refs.test.has(t.test)) err('roadmap.json', `buổi ${d.day}: không có đề ${t.test}`); if (t.ref && !refs.vocab.has(t.ref)) err('roadmap.json', `buổi ${d.day}: không có vocab ${t.ref}`); return }

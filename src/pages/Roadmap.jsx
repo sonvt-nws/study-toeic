@@ -1,6 +1,7 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 import { Alert, Card, Col, Collapse, Divider, Row, Space, Steps, Tag, Typography } from 'antd'
-import { CheckCircleFilled } from '@ant-design/icons'
+import { CheckCircleFilled, LockOutlined } from '@ant-design/icons'
 import { useData, useManifest } from '../lib/data'
 import { useStore } from '../lib/store'
 import { roadmapProgress } from '../lib/roadmap'
@@ -37,17 +38,19 @@ export default function Roadmap() {
           <Collapse
             defaultActiveKey={[String(curWeek)]}
             items={roadmap.weeks.filter((w) => String(w.phase) === pk).map((w) => {
+              const locked = p.isLocked(w.week)
               const done = w.days.filter((d) => p.isDone(d.day)).length
               return {
                 key: String(w.week),
                 label: (
                   <Row align="middle" gutter={12} style={{ width: '100%' }}>
-                    <Col flex="auto"><Space wrap><b>Tuần {w.week}</b><span>{w.title_vi}</span>{w.week === curWeek && p.cur && <Tag color="orange">Đang học</Tag>}</Space></Col>
+                    <Col flex="auto"><Space wrap>{locked && <LockOutlined />}<b>Tuần {w.week}</b><span>{w.title_vi}</span>{w.week === curWeek && p.cur && <Tag color="orange">Đang học</Tag>}</Space></Col>
                     <Col style={{ width: 200 }}><Progress size="small" value={done} max={w.days.length} label={`${done}/${w.days.length} buổi`} /></Col>
                   </Row>
                 ),
                 children: (
                   <Row gutter={[12, 12]}>
+                    {locked && <Col span={24}><Alert type="warning" showIcon icon={<LockOutlined />} message={<>Tuần này đang khoá. Hãy đạt <Link to={`/test/week/${p.openWeek}`}>bài kiểm tra tuần {p.openWeek}</Link> trước.</>} /></Col>}
                     {w.days.map((d) => {
                       const isCur = d.day === curDay
                       const ok = p.isDone(d.day)
@@ -56,7 +59,7 @@ export default function Roadmap() {
                           <Card size="small" style={isCur ? { borderColor: '#fa8c16' } : undefined}
                             title={<Space>{ok && <CheckCircleFilled style={{ color: '#52c41a' }} />}Buổi {d.day}{isCur && <Tag color="orange">Tiếp theo</Tag>}</Space>}
                             extra={<Text type="secondary">{d.title_vi} · ~{d.minutes}′</Text>}>
-                            <DayTasks day={d} manifest={manifest} compact />
+                            <DayTasks day={d} manifest={manifest} compact locked={locked} />
                           </Card>
                         </Col>
                       )

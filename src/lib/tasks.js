@@ -20,11 +20,13 @@ export const PART_NAMES = {
     'respond-info': 'Q8-10 Trả lời dựa trên thông tin', 'express-opinion': 'Q11 Nêu quan điểm',
   },
   writing: { 'picture-sentence': 'Q1-5 Viết câu theo tranh', 'email-response': 'Q6-7 Trả lời email', 'opinion-essay': 'Q8 Bài luận quan điểm' },
-  test: { 'mini-lr': 'Mini test LR (50 câu)', 'full-lr': 'Full test LR (200 câu)', 'full-l': 'Full Listening (100 câu · 45 phút)', 'full-r': 'Full Reading (100 câu · 75 phút)', sw: 'Thi thử Speaking & Writing' },
+  test: { week: 'Bài kiểm tra tuần', 'mini-lr': 'Mini test LR (50 câu)', 'full-lr': 'Full test LR (200 câu)', 'full-l': 'Full Listening (100 câu · 45 phút)', 'full-r': 'Full Reading (100 câu · 75 phút)', sw: 'Thi thử Speaking & Writing' },
 }
 
 /** Khoá nhiệm vụ theo số buổi học (1..N) — không phụ thuộc ngày lịch. */
-export const taskKey = (day, idx) => `b${day}-${idx}`
+export const taskKey = (day, idx, t) => (isExam(t) ? `exam-w${t.week}` : `b${day}-${idx}`)
+/** Bài kiểm tra tuần: chỉ được đánh dấu xong khi thi đạt. */
+export const isExam = (t) => t?.type === 'test' && t.ref === 'week'
 
 export function taskLink(t, key) {
   const q = new URLSearchParams()
@@ -46,7 +48,7 @@ export function taskLink(t, key) {
       q.set('mode', 'quiz')
       return `/vocab/${t.ref}?${q.toString()}`
     }
-    case 'test': return `/test/${t.ref}${qs}`
+    case 'test': return isExam(t) ? `/test/week/${t.week}` : `/test/${t.ref}${qs}`
     default: return '/'
   }
 }

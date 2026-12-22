@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import { loadJSON, loadPartItems, shuffle, useManifest } from '../lib/data'
 import { localDate, pickItems, recordAnswer, update, useStore } from '../lib/store'
 import { stop } from '../lib/tts'
+import { answerOf, nQ } from '../lib/exam'
 import { PART_NAMES, useTask } from '../lib/tasks'
 import { Collapse, Loading, PageHeader, Timer } from '../components/ui'
 import { App as AntApp, Button, Card, Col, Result, Row, Space, Statistic, Table, Tabs as AntTabs, Typography } from 'antd'
@@ -56,8 +57,6 @@ async function buildLR(m, plan) {
   return sections
 }
 
-const nQ = (e) => (e.item.questions ? e.item.questions.length : 1)
-const answerOf = (e, qi) => (e.item.questions ? e.item.questions[qi].answer : e.item.answer)
 
 function LRTest({ type }) {
   const { data: m } = useManifest()
@@ -255,8 +254,8 @@ export function TestReview() {
     })
     return stop
   }, [m, testId]) // eslint-disable-line
-  const head = <PageHeader back="/test" title="🔍 Chữa đề" subtitle={test ? `${PART_NAMES.test[type]} · làm ngày ${localDate(new Date(test.date)).split('-').reverse().join('/')} · ${test.wrong.length} câu/bài có lỗi sai` : PART_NAMES.test[type]} />
-  if (!test) return <div>{head}<Card><Result status="info" title="Chưa có đề nào để chữa" subTitle="Làm đề này trước, các câu sai sẽ được lưu lại ở đây." extra={<Link to={`/test/${type}`}><Button type="primary">Làm đề</Button></Link>} /></Card></div>
+  const head = <PageHeader back="/test" title="🔍 Chữa đề" subtitle={test ? `${PART_NAMES.test[type]}${test.week ? ' ' + test.week : ''} · làm ngày ${localDate(new Date(test.date)).split('-').reverse().join('/')} · ${test.wrong.length} câu/bài có lỗi sai` : PART_NAMES.test[type]} />
+  if (!test) return <div>{head}<Card><Result status="info" title="Chưa có đề nào để chữa" subTitle="Làm đề này trước, các câu sai sẽ được lưu lại ở đây." extra={<Link to={type === 'week' ? '/roadmap' : `/test/${type}`}><Button type="primary">{type === 'week' ? 'Mở lộ trình' : 'Làm đề'}</Button></Link>} /></Card></div>
   if (!list) return <Loading />
   return (
     <div>
@@ -289,8 +288,9 @@ export function TestHome() {
   const tests = useStore((s) => s.tests)
   const lr = tests.filter((t) => t.type !== 'sw' && t.scores.total != null)
   const halves = tests.filter((t) => t.type === 'full-l' || t.type === 'full-r')
+  const weekly = tests.filter((t) => t.type === 'week')
   const cards = [
-    ['/test/mini-lr', <ThunderboltOutlined key="a" />, 'Mini test LR', '~50 câu · 40 phút · 2 tuần/lần'],
+    ['/test/mini-lr', <ThunderboltOutlined key="a" />, 'Mini test LR', '~50 câu · 40 phút · đủ 7 part'],
     ['/test/full-lr', <TrophyOutlined key="b" />, 'Full test LR', '200 câu · 120 phút'],
     ['/test/full-l', <CustomerServiceOutlined key="l" />, 'Full Listening', '100 câu · 45 phút (nửa đề)'],
     ['/test/full-r', <ReadOutlined key="r" />, 'Full Reading', '100 câu · 75 phút (nửa đề)'],
@@ -322,6 +322,12 @@ export function TestHome() {
           </>
         )}
       </Card>
+      {weekly.length > 0 && (
+        <Card className="mt" title="📝 Bài kiểm tra tuần">
+          <Table size="small" rowKey="id" pagination={{ pageSize: 10 }} dataSource={[...weekly].reverse()}
+            columns={[{ title: 'Ngày', render: (t) => localDate(new Date(t.date)) }, { title: 'Tuần', dataIndex: 'week' }, { title: 'Đúng', render: (t) => `${t.c}/${t.n}` }, { title: '%', render: (t) => <b>{t.pct}%</b> }, { title: 'Kết quả', render: (t) => <Text type={t.pass ? 'success' : 'danger'}>{t.pass ? 'Đạt' : `Chưa đạt (cần ${t.need}%)`}</Text> }, { title: '', render: (t) => t.wrong && <Link to="/test/review/week">Chữa đề</Link> }]} />
+        </Card>
+      )}
       {halves.length > 0 && (
         <Card className="mt" title="🎧📖 Nửa đề (chỉ Listening hoặc chỉ Reading)">
           <Table size="small" rowKey="id" pagination={{ pageSize: 10 }} dataSource={[...halves].reverse()}

@@ -106,7 +106,7 @@ export function ListeningItem({ item, part, chosen = {}, onChoose, reveal, autoP
   const allAnswered = qs.every((_, i) => chosen[i] !== undefined)
   const showTranscript = reveal === undefined ? allAnswered : reveal
   return (
-    <Card size="small" className="mb" title={<Space><span>{number ? `#${number}` : ''}</span><Text type="secondary" style={{ fontWeight: 400 }}>{item.id}{item.talk_type ? ` · ${item.talk_type}` : item.topic ? ` · ${item.topic}` : ''}</Text></Space>} extra={<LevelBadge level={item.level} />}>
+    <Card size="small" className="mb" title={<Space><span>{number ? `#${number}` : ''}</span><Text type="secondary" style={{ fontWeight: 400 }}>{reveal === false ? '' : item.id}{reveal === false ? '' : item.talk_type ? ` · ${item.talk_type}` : item.topic ? ` · ${item.topic}` : ''}</Text></Space>} extra={reveal !== false && <LevelBadge level={item.level} />}>
       {item.image && <SceneImage src={item.image} alt="Part 1" />}
       <AudioPlayer item={item} part={part} autoPlay={autoPlay} onLine={setActive} playerRef={playerRef} exam={reveal === false} />
       <Graphic g={item.graphic} />

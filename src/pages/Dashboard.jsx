@@ -4,7 +4,7 @@ import { Alert, Button, Card, Checkbox, Col, List, Popconfirm, Row, Space, Stati
 import { AudioOutlined, CheckOutlined, ClockCircleOutlined, CustomerServiceOutlined, FireOutlined, FormOutlined, ReadOutlined, RightOutlined } from '@ant-design/icons'
 import { useData, useManifest } from '../lib/data'
 import { isDue, streak, toggleTask, update, useStore } from '../lib/store'
-import { taskKey, taskLabel, taskLink, TYPE_META } from '../lib/tasks'
+import { isExam, taskKey, taskLabel, taskLink, TYPE_META } from '../lib/tasks'
 import { roadmapProgress } from '../lib/roadmap'
 import { Loading, Progress } from '../components/ui'
 
@@ -14,7 +14,7 @@ const TYPE_COLOR = { vocab: 'gold', grammar: 'purple', listening: 'blue', readin
 const fmt = (d) => d.split('-').reverse().join('/')
 
 export function markDayDone(day) {
-  update((s) => { day.tasks.forEach((_, i) => { const k = taskKey(day.day, i); if (!s.tasks[k]) s.tasks[k] = Date.now() }) })
+  update((s) => { day.tasks.forEach((t, i) => { if (isExam(t)) return; const k = taskKey(day.day, i); if (!s.tasks[k]) s.tasks[k] = Date.now() }) })
 }
 
 export function PaceTag({ p }) {
@@ -24,24 +24,22 @@ export function PaceTag({ p }) {
   return <Tag color="blue">Đúng kế hoạch</Tag>
 }
 
-export function DayTasks({ day, manifest, compact }) {
+export function DayTasks({ day, manifest, compact, locked }) {
   const tasks = useStore((s) => s.tasks)
   return (
     <List
       className="task-list"
       size={compact ? 'small' : 'default'}
-      dataSource={day.tasks.map((t, i) => ({ t, key: taskKey(day.day, i) }))}
+      dataSource={day.tasks.map((t, i) => ({ t, key: taskKey(day.day, i, t) }))}
       renderItem={({ t, key }) => {
         const done = !!tasks[key]
         const meta = TYPE_META[t.type] || {}
+        const body = <><Tag color={TYPE_COLOR[t.type]} bordered={false}>{meta.icon} {meta.label}</Tag><span className="task-label">{taskLabel(t, manifest)}</span></>
         return (
           <List.Item className={done ? 'task-done' : ''}>
             <Space align="center" style={{ width: '100%' }}>
-              <Checkbox checked={done} onChange={() => toggleTask(key)} />
-              <Link to={taskLink(t, key)} className="task-link">
-                <Tag color={TYPE_COLOR[t.type]} bordered={false}>{meta.icon} {meta.label}</Tag>
-                <span className="task-label">{taskLabel(t, manifest)}</span>
-              </Link>
+              <Checkbox checked={done} disabled={locked || isExam(t)} title={isExam(t) ? 'Tự đánh dấu khi bạn thi đạt' : undefined} onChange={() => toggleTask(key)} />
+              {locked ? <span className="task-link">{body}</span> : <Link to={taskLink(t, key)} className="task-link">{body}</Link>}
             </Space>
           </List.Item>
         )
@@ -66,6 +64,8 @@ export default function Dashboard() {
   if (!roadmap) return <Loading error={error} />
   const p = roadmapProgress(roadmap, s.tasks, s.settings.startDate)
   const cur = p.cur
+  const examNow = cur?.d.tasks.some(isExam)
+  const lastExam = examNow && [...s.tests].reverse().find((t) => t.type === 'week' && t.week === cur.w.week)
   const lastTest = [...s.tests].reverse().find((t) => t.scores?.total != null)
 
   return (
@@ -105,12 +105,18 @@ export default function Dashboard() {
             <Alert className="mb" type="success" showIcon message={<>Hôm nay bạn đã xong <b>{p.doneToday} buổi</b> 🎉 Còn sức thì học vượt buổi dưới đây, mệt thì nghỉ — lần sau mở lại sẽ học tiếp đúng chỗ này.</>} />
           )}
           <Text type="secondary">Tuần {cur.w.week}: {cur.w.title_vi}</Text>
+          {examNow && (
+            <Alert className="mb mt" type={lastExam ? 'warning' : 'info'} showIcon
+              message={lastExam ? <>Lần thi gần nhất được <b>{lastExam.pct}%</b>, cần <b>{cur.w.exam.pass}%</b> để mở tuần {cur.w.week + 1}.</> : <>Hết tuần {cur.w.week} rồi: đạt <b>{cur.w.exam.pass}%</b> bài kiểm tra để {cur.w.week < roadmap.weeks.length ? `mở tuần ${cur.w.week + 1}` : 'hoàn thành lộ trình'}.</>}
+              description={lastExam ? 'Xem lại câu sai, luyện thêm phần yếu rồi thi lại — mỗi lần là một đề khác.' : undefined}
+              action={<Space direction="vertical"><Link to={`/test/week/${cur.w.week}`}><Button type="primary" size="small">{lastExam ? 'Thi lại' : 'Vào thi'}</Button></Link>{lastExam?.wrong && <Link to="/test/review/week"><Button size="small">Chữa đề</Button></Link>}</Space>} />
+          )}
           <DayTasks day={cur.d} manifest={manifest} />
-          <div style={{ textAlign: 'right' }}>
+          {cur.d.tasks.some((t, i) => !isExam(t) && !s.tasks[taskKey(cur.d.day, i)]) && <div style={{ textAlign: 'right' }}>
             <Popconfirm title="Đánh dấu cả buổi này là xong?" description="Dùng khi bạn đã tự học phần này ở chỗ khác hoặc muốn bỏ qua." okText="Đánh dấu xong" cancelText="Huỷ" onConfirm={() => markDayDone(cur.d)}>
               <Button size="small" type="text" icon={<CheckOutlined />}>Đánh dấu cả buổi xong</Button>
             </Popconfirm>
-          </div>
+          </div>}
         </Card>
       )}
 
@@ -134,7 +140,7 @@ export default function Dashboard() {
           <li><b>Ngữ pháp trước, đề sau</b>: tuần 1–12 học hết 24 chủ điểm (mỗi tuần 2 bài) — nền để làm Part 5/6 nhanh và chính xác.</li>
           <li><b>Nghe chủ động</b>: nghe → trả lời → đọc transcript → nghe lại &amp; nhại theo (shadowing) từng câu, luân phiên 4 giọng Mỹ/Anh/Úc/Canada.</li>
           <li><b>Speaking/Writing theo template</b>: học khung câu trả lời, ghi âm, so với bài mẫu.</li>
-          <li><b>Đo tiến bộ</b> bằng mini test 2 tuần/lần; tuần 28–34 mỗi tuần 1 đề Listening + 1 đề Reading có bấm giờ, và các đề mẫu chính thức của ETS (trang Tài nguyên).</li>
+          <li><b>Kiểm tra cuối tuần</b> theo format đề thật, đúng các part đang học: đạt mới mở tuần sau, chưa đạt thì chữa câu sai rồi thi lại đề khác; tuần 28–34 mỗi tuần 1 đề Listening + 1 đề Reading có bấm giờ, và các đề mẫu chính thức của ETS (trang Tài nguyên).</li>
         </ul>
       </Card>
     </div>

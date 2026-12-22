@@ -36,6 +36,7 @@ const P = {
   RealItem: pick(() => import('./pages/RealListening'), 'RealItem'),
   TestHome: pick(() => import('./pages/MockTest'), 'TestHome'),
   MockTest: pick(() => import('./pages/MockTest'), 'MockTest'),
+  WeekExam: pick(() => import('./pages/WeekExam'), 'WeekExam'),
   TestReview: pick(() => import('./pages/MockTest'), 'TestReview'),
 }
 
@@ -135,6 +136,7 @@ function Shell() {
                 <Route path="/writing/:task" element={<P.WritingPractice />} />
                 <Route path="/test" element={<P.TestHome />} />
                 <Route path="/test/review/:type" element={<P.TestReview />} />
+                <Route path="/test/week/:week" element={<P.WeekExam />} />
                 <Route path="/test/:type" element={<P.MockTest />} />
                 <Route path="/strategies" element={<Strategies />} />
                 <Route path="/resources" element={<Resources />} />

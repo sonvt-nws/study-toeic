@@ -90,13 +90,19 @@ export function recordAnswer(id, correct) {
   })
 }
 
-/** Chọn item để luyện: chưa làm trước, rồi câu sai gần nhất, rồi câu lâu chưa làm. */
+/** ~1/3 ngân hàng câu LR để dành cho bài kiểm tra tuần: bài luyện chỉ dùng tới khi không còn câu nào khác. */
+export function isReserved(id) {
+  const k = /^(?:l[1-4]|r5|r6|r7[sm])-(\d+)$/.exec(id)
+  return !!k && Number(k[1]) % 3 === 0
+}
+
+/** Chọn item để luyện: chưa làm trước, rồi câu sai gần nhất, rồi câu lâu chưa làm; câu để dành cho đề xếp cuối. */
 export function pickItems(items, count, { level } = {}) {
   const ans = state.answers
   let pool = level ? items.filter((i) => !i.level || i.level === Number(level)) : items
   const score = (it) => {
     const a = ans[it.id] || (it.questions && ans[it.id + ':0'])
-    if (!a) return 0 + (it.level || 1) * 0.01
+    if (!a) return (isReserved(it.id) ? 3 : 0) + (it.level || 1) * 0.01
     if (a.ok === false) return 1 + (a.last || 0) / 1e14
     return 2 + (a.last || 0) / 1e14
   }
