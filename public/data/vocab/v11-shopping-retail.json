@@ -12,8 +12,13 @@
       "example": "All merchandise is 20 percent off this weekend.",
       "example_vi": "Tất cả hàng hóa giảm 20 phần trăm vào cuối tuần này.",
       "family": "merchant (n), merchandising (n)",
-      "collocations": ["return merchandise", "damaged merchandise"],
-      "note_vi": "Danh từ KHÔNG đếm được: không có 'merchandises'. Đi với động từ số ít."
+      "collocations": [
+        "return merchandise",
+        "damaged merchandise"
+      ],
+      "note_vi": "Danh từ KHÔNG đếm được: không có 'merchandises'. Đi với động từ số ít.",
+      "audio": "assets/audio/vocab/v11/merchandise.mp3",
+      "example_audio": "assets/audio/vocab/v11/merchandise-ex.mp3"
     },
     {
       "word": "discount",
@@ -23,8 +28,14 @@
       "example": "Members receive a 10 percent discount on all purchases.",
       "example_vi": "Thành viên được giảm 10 phần trăm cho mọi lần mua hàng.",
       "family": "discount (v), discounted (adj)",
-      "collocations": ["discount on", "at a discount", "discounted price"],
-      "note_vi": "a discount ON + sản phẩm. 'at a discounted rate' = với giá ưu đãi."
+      "collocations": [
+        "discount on",
+        "at a discount",
+        "discounted price"
+      ],
+      "note_vi": "a discount ON + sản phẩm. 'at a discounted rate' = với giá ưu đãi.",
+      "audio": "assets/audio/vocab/v11/discount.mp3",
+      "example_audio": "assets/audio/vocab/v11/discount-ex.mp3"
     },
     {
       "word": "refund",
@@ -34,8 +45,13 @@
       "example": "You can get a full refund within 30 days of purchase.",
       "example_vi": "Bạn có thể được hoàn tiền đầy đủ trong vòng 30 ngày kể từ khi mua.",
       "family": "refund (v) /rɪˈfʌnd/, refundable (adj)",
-      "collocations": ["full refund", "non-refundable"],
-      "note_vi": "'non-refundable deposit' = tiền cọc không hoàn lại. Phân biệt refund (hoàn tiền) và exchange (đổi hàng)."
+      "collocations": [
+        "full refund",
+        "non-refundable"
+      ],
+      "note_vi": "'non-refundable deposit' = tiền cọc không hoàn lại. Phân biệt refund (hoàn tiền) và exchange (đổi hàng).",
+      "audio": "assets/audio/vocab/v11/refund.mp3",
+      "example_audio": "assets/audio/vocab/v11/refund-ex.mp3"
     },
     {
       "word": "receipt",
@@ -45,8 +61,13 @@
       "example": "Please keep your receipt as proof of purchase.",
       "example_vi": "Vui lòng giữ biên lai làm bằng chứng mua hàng.",
       "family": "receive (v)",
-      "collocations": ["original receipt", "upon receipt"],
-      "note_vi": "Chữ p câm: /rɪˈsiːt/. 'upon receipt of' = khi nhận được."
+      "collocations": [
+        "original receipt",
+        "upon receipt"
+      ],
+      "note_vi": "Chữ p câm: /rɪˈsiːt/. 'upon receipt of' = khi nhận được.",
+      "audio": "assets/audio/vocab/v11/receipt.mp3",
+      "example_audio": "assets/audio/vocab/v11/receipt-ex.mp3"
     },
     {
       "word": "exchange",
@@ -56,8 +77,13 @@
       "example": "Can I exchange this shirt for a larger size?",
       "example_vi": "Tôi có thể đổi chiếc áo này lấy cỡ lớn hơn không?",
       "family": "exchange (n), exchangeable (adj)",
-      "collocations": ["exchange A for B", "in exchange for"],
-      "note_vi": "exchange A FOR B. 'in exchange for' = để đổi lấy."
+      "collocations": [
+        "exchange A for B",
+        "in exchange for"
+      ],
+      "note_vi": "exchange A FOR B. 'in exchange for' = để đổi lấy.",
+      "audio": "assets/audio/vocab/v11/exchange.mp3",
+      "example_audio": "assets/audio/vocab/v11/exchange-ex.mp3"
     },
     {
       "word": "warranty",
@@ -66,8 +92,13 @@
       "meaning_vi": "bảo hành",
       "example": "This laptop comes with a two-year warranty.",
       "example_vi": "Máy tính xách tay này được bảo hành hai năm.",
-      "collocations": ["under warranty", "extended warranty"],
-      "note_vi": "'under warranty' = còn bảo hành. Đồng nghĩa: guarantee."
+      "collocations": [
+        "under warranty",
+        "extended warranty"
+      ],
+      "note_vi": "'under warranty' = còn bảo hành. Đồng nghĩa: guarantee.",
+      "audio": "assets/audio/vocab/v11/warranty.mp3",
+      "example_audio": "assets/audio/vocab/v11/warranty-ex.mp3"
     },
     {
       "word": "out of stock",
@@ -76,8 +107,13 @@
       "meaning_vi": "hết hàng",
       "example": "The blue model is currently out of stock.",
       "example_vi": "Mẫu màu xanh hiện đang hết hàng.",
-      "collocations": ["in stock", "temporarily out of stock"],
-      "note_vi": "Trái nghĩa: in stock. Paraphrase: sold out, unavailable."
+      "collocations": [
+        "in stock",
+        "temporarily out of stock"
+      ],
+      "note_vi": "Trái nghĩa: in stock. Paraphrase: sold out, unavailable.",
+      "audio": "assets/audio/vocab/v11/out-of-stock.mp3",
+      "example_audio": "assets/audio/vocab/v11/out-of-stock-ex.mp3"
     },
     {
       "word": "inventory",
@@ -86,8 +122,13 @@
       "meaning_vi": "hàng tồn kho; kiểm kê",
       "example": "The store will close early on Friday to take inventory.",
       "example_vi": "Cửa hàng sẽ đóng cửa sớm vào thứ Sáu để kiểm kê.",
-      "collocations": ["take inventory", "inventory control"],
-      "note_vi": "'take/do inventory' = kiểm kê hàng — lý do đóng cửa hay gặp trong thông báo."
+      "collocations": [
+        "take inventory",
+        "inventory control"
+      ],
+      "note_vi": "'take/do inventory' = kiểm kê hàng — lý do đóng cửa hay gặp trong thông báo.",
+      "audio": "assets/audio/vocab/v11/inventory.mp3",
+      "example_audio": "assets/audio/vocab/v11/inventory-ex.mp3"
     },
     {
       "word": "retailer",
@@ -97,8 +138,13 @@
       "example": "The product is available from major retailers nationwide.",
       "example_vi": "Sản phẩm có bán tại các nhà bán lẻ lớn trên toàn quốc.",
       "family": "retail (n, adj), retail (v)",
-      "collocations": ["online retailer", "retail store"],
-      "note_vi": "retail (bán lẻ) ≠ wholesale (bán buôn). retail price = giá bán lẻ."
+      "collocations": [
+        "online retailer",
+        "retail store"
+      ],
+      "note_vi": "retail (bán lẻ) ≠ wholesale (bán buôn). retail price = giá bán lẻ.",
+      "audio": "assets/audio/vocab/v11/retailer.mp3",
+      "example_audio": "assets/audio/vocab/v11/retailer-ex.mp3"
     },
     {
       "word": "cashier",
@@ -108,7 +154,12 @@
       "example": "Please pay the cashier at the front of the store.",
       "example_vi": "Vui lòng thanh toán với thu ngân ở phía trước cửa hàng.",
       "family": "cash (n, v)",
-      "collocations": ["cashier's desk", "pay in cash"]
+      "collocations": [
+        "cashier's desk",
+        "pay in cash"
+      ],
+      "audio": "assets/audio/vocab/v11/cashier.mp3",
+      "example_audio": "assets/audio/vocab/v11/cashier-ex.mp3"
     },
     {
       "word": "browse",
@@ -118,8 +169,13 @@
       "example": "Customers are browsing the new arrivals.",
       "example_vi": "Khách hàng đang xem lướt các mặt hàng mới về.",
       "family": "browser (n)",
-      "collocations": ["browse through", "just browsing"],
-      "note_vi": "Part 1 hay mô tả: 'A woman is browsing in a store.' 'I'm just browsing' = tôi chỉ xem thôi."
+      "collocations": [
+        "browse through",
+        "just browsing"
+      ],
+      "note_vi": "Part 1 hay mô tả: 'A woman is browsing in a store.' 'I'm just browsing' = tôi chỉ xem thôi.",
+      "audio": "assets/audio/vocab/v11/browse.mp3",
+      "example_audio": "assets/audio/vocab/v11/browse-ex.mp3"
     },
     {
       "word": "bargain",
@@ -129,7 +185,12 @@
       "example": "At $20, this jacket is a real bargain.",
       "example_vi": "Với giá 20 đô la, chiếc áo khoác này thật là món hời.",
       "family": "bargain (v)",
-      "collocations": ["a real bargain", "bargain price"]
+      "collocations": [
+        "a real bargain",
+        "bargain price"
+      ],
+      "audio": "assets/audio/vocab/v11/bargain.mp3",
+      "example_audio": "assets/audio/vocab/v11/bargain-ex.mp3"
     },
     {
       "word": "clearance",
@@ -139,7 +200,12 @@
       "example": "Winter coats are on sale during our clearance event.",
       "example_vi": "Áo khoác mùa đông được giảm giá trong đợt xả hàng của chúng tôi.",
       "family": "clear (v, adj)",
-      "collocations": ["clearance sale", "security clearance"]
+      "collocations": [
+        "clearance sale",
+        "security clearance"
+      ],
+      "audio": "assets/audio/vocab/v11/clearance.mp3",
+      "example_audio": "assets/audio/vocab/v11/clearance-ex.mp3"
     },
     {
       "word": "item",
@@ -149,8 +215,13 @@
       "example": "Sale items cannot be returned.",
       "example_vi": "Hàng giảm giá không được trả lại.",
       "family": "itemize (v), itemized (adj)",
-      "collocations": ["sale item", "itemized receipt"],
-      "note_vi": "'itemized bill' = hóa đơn ghi chi tiết từng món."
+      "collocations": [
+        "sale item",
+        "itemized receipt"
+      ],
+      "note_vi": "'itemized bill' = hóa đơn ghi chi tiết từng món.",
+      "audio": "assets/audio/vocab/v11/item.mp3",
+      "example_audio": "assets/audio/vocab/v11/item-ex.mp3"
     },
     {
       "word": "coupon",
@@ -159,8 +230,13 @@
       "meaning_vi": "phiếu giảm giá",
       "example": "Present this coupon at checkout to save $5.",
       "example_vi": "Xuất trình phiếu này khi thanh toán để được giảm 5 đô la.",
-      "collocations": ["redeem a coupon", "discount coupon"],
-      "note_vi": "redeem = đổi/sử dụng (phiếu, điểm)."
+      "collocations": [
+        "redeem a coupon",
+        "discount coupon"
+      ],
+      "note_vi": "redeem = đổi/sử dụng (phiếu, điểm).",
+      "audio": "assets/audio/vocab/v11/coupon.mp3",
+      "example_audio": "assets/audio/vocab/v11/coupon-ex.mp3"
     },
     {
       "word": "voucher",
@@ -169,7 +245,12 @@
       "meaning_vi": "phiếu quà tặng, phiếu mua hàng",
       "example": "Customers who complete the survey will receive a $10 voucher.",
       "example_vi": "Khách hàng hoàn thành khảo sát sẽ nhận phiếu mua hàng 10 đô la.",
-      "collocations": ["gift voucher", "meal voucher"]
+      "collocations": [
+        "gift voucher",
+        "meal voucher"
+      ],
+      "audio": "assets/audio/vocab/v11/voucher.mp3",
+      "example_audio": "assets/audio/vocab/v11/voucher-ex.mp3"
     },
     {
       "word": "defective",
@@ -179,8 +260,13 @@
       "example": "Defective items can be returned for a full refund.",
       "example_vi": "Hàng bị lỗi có thể trả lại để được hoàn tiền đầy đủ.",
       "family": "defect (n)",
-      "collocations": ["defective product", "manufacturing defect"],
-      "note_vi": "Paraphrase: faulty, damaged, not working properly."
+      "collocations": [
+        "defective product",
+        "manufacturing defect"
+      ],
+      "note_vi": "Paraphrase: faulty, damaged, not working properly.",
+      "audio": "assets/audio/vocab/v11/defective.mp3",
+      "example_audio": "assets/audio/vocab/v11/defective-ex.mp3"
     },
     {
       "word": "loyalty",
@@ -190,7 +276,12 @@
       "example": "Join our loyalty program to earn points on every purchase.",
       "example_vi": "Tham gia chương trình khách hàng thân thiết để tích điểm mỗi lần mua.",
       "family": "loyal (adj)",
-      "collocations": ["loyalty program", "customer loyalty"]
+      "collocations": [
+        "loyalty program",
+        "customer loyalty"
+      ],
+      "audio": "assets/audio/vocab/v11/loyalty.mp3",
+      "example_audio": "assets/audio/vocab/v11/loyalty-ex.mp3"
     },
     {
       "word": "display",
@@ -200,8 +291,13 @@
       "example": "New products are displayed near the entrance.",
       "example_vi": "Sản phẩm mới được trưng bày gần lối vào.",
       "family": "display (n)",
-      "collocations": ["on display", "window display"],
-      "note_vi": "'on display' = đang được trưng bày — rất hay gặp trong Part 1."
+      "collocations": [
+        "on display",
+        "window display"
+      ],
+      "note_vi": "'on display' = đang được trưng bày — rất hay gặp trong Part 1.",
+      "audio": "assets/audio/vocab/v11/display.mp3",
+      "example_audio": "assets/audio/vocab/v11/display-ex.mp3"
     },
     {
       "word": "shelf",
@@ -211,8 +307,13 @@
       "example": "A clerk is stocking the shelves with canned goods.",
       "example_vi": "Một nhân viên đang xếp đồ hộp lên kệ.",
       "family": "shelve (v)",
-      "collocations": ["top shelf", "stock the shelves"],
-      "note_vi": "Số nhiều bất quy tắc: shelves."
+      "collocations": [
+        "top shelf",
+        "stock the shelves"
+      ],
+      "note_vi": "Số nhiều bất quy tắc: shelves.",
+      "audio": "assets/audio/vocab/v11/shelf.mp3",
+      "example_audio": "assets/audio/vocab/v11/shelf-ex.mp3"
     },
     {
       "word": "stock",
@@ -222,8 +323,13 @@
       "example": "We stock a wide range of office furniture.",
       "example_vi": "Chúng tôi có sẵn nhiều loại nội thất văn phòng.",
       "family": "stock (n)",
-      "collocations": ["well stocked", "stock up on"],
-      "note_vi": "stock (n) còn nghĩa là cổ phiếu (stock market)."
+      "collocations": [
+        "well stocked",
+        "stock up on"
+      ],
+      "note_vi": "stock (n) còn nghĩa là cổ phiếu (stock market).",
+      "audio": "assets/audio/vocab/v11/stock.mp3",
+      "example_audio": "assets/audio/vocab/v11/stock-ex.mp3"
     },
     {
       "word": "affordable",
@@ -233,8 +339,13 @@
       "example": "We offer high-quality furniture at affordable prices.",
       "example_vi": "Chúng tôi cung cấp nội thất chất lượng cao với giá phải chăng.",
       "family": "afford (v), affordability (n)",
-      "collocations": ["affordable price", "can afford to"],
-      "note_vi": "afford thường đi với can/could: can afford TO + V."
+      "collocations": [
+        "affordable price",
+        "can afford to"
+      ],
+      "note_vi": "afford thường đi với can/could: can afford TO + V.",
+      "audio": "assets/audio/vocab/v11/affordable.mp3",
+      "example_audio": "assets/audio/vocab/v11/affordable-ex.mp3"
     },
     {
       "word": "wholesale",
@@ -244,7 +355,12 @@
       "example": "We buy our supplies at wholesale prices.",
       "example_vi": "Chúng tôi mua vật tư với giá sỉ.",
       "family": "wholesaler (n)",
-      "collocations": ["wholesale price", "wholesale distributor"]
+      "collocations": [
+        "wholesale price",
+        "wholesale distributor"
+      ],
+      "audio": "assets/audio/vocab/v11/wholesale.mp3",
+      "example_audio": "assets/audio/vocab/v11/wholesale-ex.mp3"
     },
     {
       "word": "vendor",
@@ -254,8 +370,13 @@
       "example": "Street vendors sell food near the station.",
       "example_vi": "Người bán hàng rong bán đồ ăn gần nhà ga.",
       "family": "vend (v)",
-      "collocations": ["street vendor", "approved vendor"],
-      "note_vi": "Trong kinh doanh, vendor = nhà cung cấp (supplier)."
+      "collocations": [
+        "street vendor",
+        "approved vendor"
+      ],
+      "note_vi": "Trong kinh doanh, vendor = nhà cung cấp (supplier).",
+      "audio": "assets/audio/vocab/v11/vendor.mp3",
+      "example_audio": "assets/audio/vocab/v11/vendor-ex.mp3"
     },
     {
       "word": "outlet",
@@ -264,8 +385,13 @@
       "meaning_vi": "cửa hàng (bán lẻ / giảm giá); ổ cắm điện",
       "example": "The brand has opened a new outlet in the shopping mall.",
       "example_vi": "Thương hiệu đã mở một cửa hàng mới trong trung tâm thương mại.",
-      "collocations": ["retail outlet", "electrical outlet"],
-      "note_vi": "Part 1: outlet còn là ổ cắm điện (plug into an outlet)."
+      "collocations": [
+        "retail outlet",
+        "electrical outlet"
+      ],
+      "note_vi": "Part 1: outlet còn là ổ cắm điện (plug into an outlet).",
+      "audio": "assets/audio/vocab/v11/outlet.mp3",
+      "example_audio": "assets/audio/vocab/v11/outlet-ex.mp3"
     },
     {
       "word": "brand",
@@ -275,8 +401,13 @@
       "example": "This brand is popular with young customers.",
       "example_vi": "Thương hiệu này được khách hàng trẻ ưa chuộng.",
       "family": "branding (n), brand-new (adj)",
-      "collocations": ["brand name", "brand awareness"],
-      "note_vi": "brand-new = mới tinh. 'brand awareness' = mức độ nhận biết thương hiệu."
+      "collocations": [
+        "brand name",
+        "brand awareness"
+      ],
+      "note_vi": "brand-new = mới tinh. 'brand awareness' = mức độ nhận biết thương hiệu.",
+      "audio": "assets/audio/vocab/v11/brand.mp3",
+      "example_audio": "assets/audio/vocab/v11/brand-ex.mp3"
     },
     {
       "word": "try on",
@@ -285,8 +416,12 @@
       "meaning_vi": "mặc thử",
       "example": "She is trying on a pair of shoes.",
       "example_vi": "Cô ấy đang thử một đôi giày.",
-      "collocations": ["try on clothes"],
-      "note_vi": "Tân ngữ đại từ đứng giữa: try it on (không nói 'try on it')."
+      "collocations": [
+        "try on clothes"
+      ],
+      "note_vi": "Tân ngữ đại từ đứng giữa: try it on (không nói 'try on it').",
+      "audio": "assets/audio/vocab/v11/try-on.mp3",
+      "example_audio": "assets/audio/vocab/v11/try-on-ex.mp3"
     },
     {
       "word": "apparel",
@@ -295,8 +430,13 @@
       "meaning_vi": "quần áo, trang phục",
       "example": "The store sells outdoor apparel and equipment.",
       "example_vi": "Cửa hàng bán quần áo và thiết bị dã ngoại.",
-      "collocations": ["sports apparel", "apparel industry"],
-      "note_vi": "Không đếm được, trang trọng hơn clothing."
+      "collocations": [
+        "sports apparel",
+        "apparel industry"
+      ],
+      "note_vi": "Không đếm được, trang trọng hơn clothing.",
+      "audio": "assets/audio/vocab/v11/apparel.mp3",
+      "example_audio": "assets/audio/vocab/v11/apparel-ex.mp3"
     },
     {
       "word": "on sale",
@@ -305,8 +445,13 @@
       "meaning_vi": "đang giảm giá; đang được bán",
       "example": "These printers are on sale until Sunday.",
       "example_vi": "Những máy in này đang giảm giá đến Chủ nhật.",
-      "collocations": ["go on sale", "for sale"],
-      "note_vi": "on sale (Mỹ: đang giảm giá / được bày bán) vs for sale (đang được rao bán)."
+      "collocations": [
+        "go on sale",
+        "for sale"
+      ],
+      "note_vi": "on sale (Mỹ: đang giảm giá / được bày bán) vs for sale (đang được rao bán).",
+      "audio": "assets/audio/vocab/v11/on-sale.mp3",
+      "example_audio": "assets/audio/vocab/v11/on-sale-ex.mp3"
     },
     {
       "word": "fitting room",
@@ -315,8 +460,12 @@
       "meaning_vi": "phòng thử đồ",
       "example": "The fitting rooms are at the back of the store.",
       "example_vi": "Phòng thử đồ ở phía sau cửa hàng.",
-      "collocations": ["use the fitting room"],
-      "note_vi": "Đồng nghĩa: dressing room."
+      "collocations": [
+        "use the fitting room"
+      ],
+      "note_vi": "Đồng nghĩa: dressing room.",
+      "audio": "assets/audio/vocab/v11/fitting-room.mp3",
+      "example_audio": "assets/audio/vocab/v11/fitting-room-ex.mp3"
     }
   ]
 }

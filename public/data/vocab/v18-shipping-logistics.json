@@ -15,7 +15,9 @@
       "collocations": [
         "track a shipment",
         "incoming shipment"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v18/shipment.mp3",
+      "example_audio": "assets/audio/vocab/v18/shipment-ex.mp3"
     },
     {
       "word": "freight",
@@ -28,7 +30,9 @@
         "freight charges",
         "air freight"
       ],
-      "note_vi": "Phát âm /freɪt/ giống 'eight' — chữ gh câm."
+      "note_vi": "Phát âm /freɪt/ giống 'eight' — chữ gh câm.",
+      "audio": "assets/audio/vocab/v18/freight.mp3",
+      "example_audio": "assets/audio/vocab/v18/freight-ex.mp3"
     },
     {
       "word": "cargo",
@@ -40,7 +44,9 @@
       "collocations": [
         "cargo ship",
         "cargo hold"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v18/cargo.mp3",
+      "example_audio": "assets/audio/vocab/v18/cargo-ex.mp3"
     },
     {
       "word": "carrier",
@@ -52,7 +58,9 @@
       "family": "carry (v)",
       "collocations": [
         "shipping carrier"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v18/carrier.mp3",
+      "example_audio": "assets/audio/vocab/v18/carrier-ex.mp3"
     },
     {
       "word": "warehouse",
@@ -64,7 +72,9 @@
       "collocations": [
         "warehouse manager",
         "storage warehouse"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v18/warehouse.mp3",
+      "example_audio": "assets/audio/vocab/v18/warehouse-ex.mp3"
     },
     {
       "word": "dispatch",
@@ -73,7 +83,9 @@
       "meaning_vi": "gửi đi, điều phối; (n) sự gửi đi",
       "example": "Your order will be dispatched within 24 hours.",
       "example_vi": "Đơn hàng của bạn sẽ được gửi đi trong vòng 24 giờ.",
-      "family": "dispatcher (n)"
+      "family": "dispatcher (n)",
+      "audio": "assets/audio/vocab/v18/dispatch.mp3",
+      "example_audio": "assets/audio/vocab/v18/dispatch-ex.mp3"
     },
     {
       "word": "parcel",
@@ -86,7 +98,9 @@
         "parcel delivery",
         "send a parcel"
       ],
-      "note_vi": "Đồng nghĩa: package."
+      "note_vi": "Đồng nghĩa: package.",
+      "audio": "assets/audio/vocab/v18/parcel.mp3",
+      "example_audio": "assets/audio/vocab/v18/parcel-ex.mp3"
     },
     {
       "word": "tracking number",
@@ -95,7 +109,9 @@
       "meaning_vi": "mã vận đơn, mã theo dõi",
       "example": "You can check the status of your package using the tracking number.",
       "example_vi": "Bạn có thể kiểm tra tình trạng gói hàng bằng mã theo dõi.",
-      "family": "track (v)"
+      "family": "track (v)",
+      "audio": "assets/audio/vocab/v18/tracking-number.mp3",
+      "example_audio": "assets/audio/vocab/v18/tracking-number-ex.mp3"
     },
     {
       "word": "in transit",
@@ -104,7 +120,9 @@
       "meaning_vi": "đang trên đường vận chuyển",
       "example": "Some items were damaged in transit.",
       "example_vi": "Một số món hàng bị hư hỏng trong quá trình vận chuyển.",
-      "family": "transit (n)"
+      "family": "transit (n)",
+      "audio": "assets/audio/vocab/v18/in-transit.mp3",
+      "example_audio": "assets/audio/vocab/v18/in-transit-ex.mp3"
     },
     {
       "word": "expedite",
@@ -117,7 +135,9 @@
       "collocations": [
         "expedite the process",
         "expedited shipping"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v18/expedite.mp3",
+      "example_audio": "assets/audio/vocab/v18/expedite-ex.mp3"
     },
     {
       "word": "postage",
@@ -130,7 +150,9 @@
       "collocations": [
         "postage paid",
         "postage and handling"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v18/postage.mp3",
+      "example_audio": "assets/audio/vocab/v18/postage-ex.mp3"
     },
     {
       "word": "pallet",
@@ -139,7 +161,9 @@
       "meaning_vi": "tấm pa-lét (kê hàng)",
       "example": "A worker is moving a pallet with a forklift.",
       "example_vi": "Một công nhân đang di chuyển tấm pa-lét bằng xe nâng.",
-      "note_vi": "Hay gặp Part 1 cùng 'forklift' (xe nâng)."
+      "note_vi": "Hay gặp Part 1 cùng 'forklift' (xe nâng).",
+      "audio": "assets/audio/vocab/v18/pallet.mp3",
+      "example_audio": "assets/audio/vocab/v18/pallet-ex.mp3"
     },
     {
       "word": "fragile",
@@ -148,7 +172,9 @@
       "meaning_vi": "dễ vỡ",
       "example": "Please label the box as fragile.",
       "example_vi": "Vui lòng dán nhãn 'dễ vỡ' lên thùng hàng.",
-      "family": "fragility (n)"
+      "family": "fragility (n)",
+      "audio": "assets/audio/vocab/v18/fragile.mp3",
+      "example_audio": "assets/audio/vocab/v18/fragile-ex.mp3"
     },
     {
       "word": "perishable",
@@ -161,7 +187,9 @@
       "collocations": [
         "perishable goods",
         "perishable items"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v18/perishable.mp3",
+      "example_audio": "assets/audio/vocab/v18/perishable-ex.mp3"
     },
     {
       "word": "logistics",
@@ -170,7 +198,9 @@
       "meaning_vi": "hậu cần; công tác tổ chức",
       "example": "Ms. Park is in charge of logistics for the trade fair.",
       "example_vi": "Cô Park phụ trách hậu cần cho hội chợ thương mại.",
-      "family": "logistical (adj), logistically (adv)"
+      "family": "logistical (adj), logistically (adv)",
+      "audio": "assets/audio/vocab/v18/logistics.mp3",
+      "example_audio": "assets/audio/vocab/v18/logistics-ex.mp3"
     },
     {
       "word": "distribution",
@@ -183,7 +213,9 @@
       "collocations": [
         "distribution center",
         "distribution network"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v18/distribution.mp3",
+      "example_audio": "assets/audio/vocab/v18/distribution-ex.mp3"
     },
     {
       "word": "fulfillment",
@@ -195,7 +227,9 @@
       "family": "fulfill (v)",
       "collocations": [
         "order fulfillment"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v18/fulfillment.mp3",
+      "example_audio": "assets/audio/vocab/v18/fulfillment-ex.mp3"
     },
     {
       "word": "consignment",
@@ -204,7 +238,9 @@
       "meaning_vi": "lô hàng gửi; hàng ký gửi",
       "example": "The latest consignment of laptops arrived damaged.",
       "example_vi": "Lô máy tính xách tay mới nhất đến nơi trong tình trạng hư hỏng.",
-      "family": "consign (v)"
+      "family": "consign (v)",
+      "audio": "assets/audio/vocab/v18/consignment.mp3",
+      "example_audio": "assets/audio/vocab/v18/consignment-ex.mp3"
     },
     {
       "word": "manifest",
@@ -212,7 +248,9 @@
       "pos": "n",
       "meaning_vi": "bản kê khai hàng hóa; (v) biểu lộ",
       "example": "Each container is listed on the shipping manifest.",
-      "example_vi": "Mỗi container đều được liệt kê trong bản kê khai hàng hóa."
+      "example_vi": "Mỗi container đều được liệt kê trong bản kê khai hàng hóa.",
+      "audio": "assets/audio/vocab/v18/manifest.mp3",
+      "example_audio": "assets/audio/vocab/v18/manifest-ex.mp3"
     },
     {
       "word": "handling",
@@ -225,7 +263,9 @@
       "collocations": [
         "shipping and handling",
         "careful handling"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v18/handling.mp3",
+      "example_audio": "assets/audio/vocab/v18/handling-ex.mp3"
     },
     {
       "word": "bill of lading",
@@ -233,7 +273,9 @@
       "pos": "n",
       "meaning_vi": "vận đơn",
       "example": "The bill of lading must accompany every international shipment.",
-      "example_vi": "Vận đơn phải đi kèm với mọi lô hàng quốc tế."
+      "example_vi": "Vận đơn phải đi kèm với mọi lô hàng quốc tế.",
+      "audio": "assets/audio/vocab/v18/bill-of-lading.mp3",
+      "example_audio": "assets/audio/vocab/v18/bill-of-lading-ex.mp3"
     },
     {
       "word": "loading dock",
@@ -242,7 +284,9 @@
       "meaning_vi": "khu bốc dỡ hàng",
       "example": "Trucks are lined up at the loading dock.",
       "example_vi": "Xe tải đang xếp hàng tại khu bốc dỡ.",
-      "family": "load (v), unload (v)"
+      "family": "load (v), unload (v)",
+      "audio": "assets/audio/vocab/v18/loading-dock.mp3",
+      "example_audio": "assets/audio/vocab/v18/loading-dock-ex.mp3"
     },
     {
       "word": "reroute",
@@ -250,7 +294,9 @@
       "pos": "v",
       "meaning_vi": "chuyển hướng, đổi tuyến",
       "example": "Shipments were rerouted because of the storm.",
-      "example_vi": "Các lô hàng đã được đổi tuyến do cơn bão."
+      "example_vi": "Các lô hàng đã được đổi tuyến do cơn bão.",
+      "audio": "assets/audio/vocab/v18/reroute.mp3",
+      "example_audio": "assets/audio/vocab/v18/reroute-ex.mp3"
     },
     {
       "word": "port",
@@ -262,7 +308,9 @@
       "collocations": [
         "port of entry",
         "port authority"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v18/port.mp3",
+      "example_audio": "assets/audio/vocab/v18/port-ex.mp3"
     },
     {
       "word": "vessel",
@@ -270,7 +318,9 @@
       "pos": "n",
       "meaning_vi": "tàu thuyền (lớn)",
       "example": "The cargo vessel was delayed by rough seas.",
-      "example_vi": "Tàu chở hàng bị chậm do biển động."
+      "example_vi": "Tàu chở hàng bị chậm do biển động.",
+      "audio": "assets/audio/vocab/v18/vessel.mp3",
+      "example_audio": "assets/audio/vocab/v18/vessel-ex.mp3"
     },
     {
       "word": "container",
@@ -279,7 +329,9 @@
       "meaning_vi": "thùng chứa, công-te-nơ",
       "example": "Containers are being stacked on the dock.",
       "example_vi": "Các container đang được xếp chồng trên bến.",
-      "family": "contain (v)"
+      "family": "contain (v)",
+      "audio": "assets/audio/vocab/v18/container.mp3",
+      "example_audio": "assets/audio/vocab/v18/container-ex.mp3"
     },
     {
       "word": "surcharge",
@@ -290,7 +342,9 @@
       "example_vi": "Phụ phí nhiên liệu đã được cộng vào mọi đơn giao hàng.",
       "collocations": [
         "fuel surcharge"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v18/surcharge.mp3",
+      "example_audio": "assets/audio/vocab/v18/surcharge-ex.mp3"
     },
     {
       "word": "packing slip",
@@ -298,7 +352,9 @@
       "pos": "n",
       "meaning_vi": "phiếu đóng gói (kèm hàng)",
       "example": "Compare the items in the box with the packing slip.",
-      "example_vi": "Hãy đối chiếu các món hàng trong thùng với phiếu đóng gói."
+      "example_vi": "Hãy đối chiếu các món hàng trong thùng với phiếu đóng gói.",
+      "audio": "assets/audio/vocab/v18/packing-slip.mp3",
+      "example_audio": "assets/audio/vocab/v18/packing-slip-ex.mp3"
     },
     {
       "word": "intact",
@@ -307,7 +363,9 @@
       "meaning_vi": "còn nguyên vẹn",
       "example": "Fortunately, all the glassware arrived intact.",
       "example_vi": "May mắn thay, toàn bộ đồ thủy tinh đến nơi còn nguyên vẹn.",
-      "note_vi": "Tính từ đứng sau động từ: arrive/remain intact."
+      "note_vi": "Tính từ đứng sau động từ: arrive/remain intact.",
+      "audio": "assets/audio/vocab/v18/intact.mp3",
+      "example_audio": "assets/audio/vocab/v18/intact-ex.mp3"
     },
     {
       "word": "outbound",
@@ -316,7 +374,9 @@
       "meaning_vi": "hướng ra ngoài, gửi đi",
       "example": "Outbound shipments are processed in Building C.",
       "example_vi": "Các lô hàng gửi đi được xử lý tại Tòa nhà C.",
-      "note_vi": "Trái nghĩa: inbound (hàng đến)."
+      "note_vi": "Trái nghĩa: inbound (hàng đến).",
+      "audio": "assets/audio/vocab/v18/outbound.mp3",
+      "example_audio": "assets/audio/vocab/v18/outbound-ex.mp3"
     }
   ]
 }

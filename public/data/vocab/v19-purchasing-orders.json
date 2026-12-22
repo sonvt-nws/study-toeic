@@ -14,7 +14,9 @@
       "family": "procure (v)",
       "collocations": [
         "procurement department"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v19/procurement.mp3",
+      "example_audio": "assets/audio/vocab/v19/procurement-ex.mp3"
     },
     {
       "word": "distributor",
@@ -27,7 +29,9 @@
       "collocations": [
         "authorized distributor",
         "exclusive distributor"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v19/distributor.mp3",
+      "example_audio": "assets/audio/vocab/v19/distributor-ex.mp3"
     },
     {
       "word": "volume discount",
@@ -36,7 +40,9 @@
       "meaning_vi": "chiết khấu theo số lượng",
       "example": "A volume discount applies to orders of 500 units or more.",
       "example_vi": "Chiết khấu theo số lượng áp dụng cho đơn hàng từ 500 sản phẩm trở lên.",
-      "note_vi": "'volume' trong mua bán = khối lượng/số lượng, không phải 'âm lượng'."
+      "note_vi": "'volume' trong mua bán = khối lượng/số lượng, không phải 'âm lượng'.",
+      "audio": "assets/audio/vocab/v19/volume-discount.mp3",
+      "example_audio": "assets/audio/vocab/v19/volume-discount-ex.mp3"
     },
     {
       "word": "quotation",
@@ -49,7 +55,9 @@
       "collocations": [
         "request a quotation",
         "price quotation"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v19/quotation.mp3",
+      "example_audio": "assets/audio/vocab/v19/quotation-ex.mp3"
     },
     {
       "word": "order confirmation",
@@ -61,7 +69,9 @@
       "family": "confirm (v)",
       "collocations": [
         "order confirmation number"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v19/order-confirmation.mp3",
+      "example_audio": "assets/audio/vocab/v19/order-confirmation-ex.mp3"
     },
     {
       "word": "backorder",
@@ -72,7 +82,9 @@
       "example_vi": "Máy in bạn đặt đang trong tình trạng chờ hàng đến tháng sau.",
       "collocations": [
         "on backorder"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v19/backorder.mp3",
+      "example_audio": "assets/audio/vocab/v19/backorder-ex.mp3"
     },
     {
       "word": "retail price",
@@ -84,7 +96,9 @@
       "family": "retail (n, adj), retailer (n)",
       "collocations": [
         "suggested retail price"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v19/retail-price.mp3",
+      "example_audio": "assets/audio/vocab/v19/retail-price-ex.mp3"
     },
     {
       "word": "price list",
@@ -95,7 +109,9 @@
       "example_vi": "Bảng giá cập nhật có hiệu lực từ ngày 1 tháng 3.",
       "collocations": [
         "current price list"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v19/price-list.mp3",
+      "example_audio": "assets/audio/vocab/v19/price-list-ex.mp3"
     },
     {
       "word": "requisition",
@@ -107,7 +123,9 @@
       "collocations": [
         "requisition form",
         "purchase requisition"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v19/requisition.mp3",
+      "example_audio": "assets/audio/vocab/v19/requisition-ex.mp3"
     },
     {
       "word": "purchase order",
@@ -115,7 +133,9 @@
       "pos": "n",
       "meaning_vi": "đơn đặt hàng (PO)",
       "example": "Please include the purchase order number on your invoice.",
-      "example_vi": "Vui lòng ghi số đơn đặt hàng trên hóa đơn của bạn."
+      "example_vi": "Vui lòng ghi số đơn đặt hàng trên hóa đơn của bạn.",
+      "audio": "assets/audio/vocab/v19/purchase-order.mp3",
+      "example_audio": "assets/audio/vocab/v19/purchase-order-ex.mp3"
     },
     {
       "word": "markup",
@@ -125,7 +145,9 @@
       "example": "Retailers usually apply a markup of 30 to 50 percent.",
       "example_vi": "Các nhà bán lẻ thường cộng thêm mức lãi từ 30 đến 50 phần trăm.",
       "family": "mark up (phrv)",
-      "note_vi": "mark up = tăng giá; mark down = giảm giá (markdown = sự giảm giá)."
+      "note_vi": "mark up = tăng giá; mark down = giảm giá (markdown = sự giảm giá).",
+      "audio": "assets/audio/vocab/v19/markup.mp3",
+      "example_audio": "assets/audio/vocab/v19/markup-ex.mp3"
     },
     {
       "word": "place an order",
@@ -134,7 +156,9 @@
       "meaning_vi": "đặt hàng",
       "example": "To place an order, call our sales team or visit our website.",
       "example_vi": "Để đặt hàng, hãy gọi cho đội bán hàng hoặc truy cập trang web của chúng tôi.",
-      "note_vi": "Động từ đi với order là 'place', không dùng 'make an order' trong văn trang trọng."
+      "note_vi": "Động từ đi với order là 'place', không dùng 'make an order' trong văn trang trọng.",
+      "audio": "assets/audio/vocab/v19/place-an-order.mp3",
+      "example_audio": "assets/audio/vocab/v19/place-an-order-ex.mp3"
     },
     {
       "word": "unit price",
@@ -142,7 +166,9 @@
       "pos": "n",
       "meaning_vi": "đơn giá",
       "example": "The unit price drops when you order more than 100 pieces.",
-      "example_vi": "Đơn giá giảm khi bạn đặt hơn 100 chiếc."
+      "example_vi": "Đơn giá giảm khi bạn đặt hơn 100 chiếc.",
+      "audio": "assets/audio/vocab/v19/unit-price.mp3",
+      "example_audio": "assets/audio/vocab/v19/unit-price-ex.mp3"
     },
     {
       "word": "minimum order",
@@ -151,7 +177,9 @@
       "meaning_vi": "đơn hàng tối thiểu",
       "example": "Free delivery applies to a minimum order of $50.",
       "example_vi": "Miễn phí giao hàng cho đơn hàng tối thiểu 50 đô la.",
-      "family": "minimize (v), minimal (adj)"
+      "family": "minimize (v), minimal (adj)",
+      "audio": "assets/audio/vocab/v19/minimum-order.mp3",
+      "example_audio": "assets/audio/vocab/v19/minimum-order-ex.mp3"
     },
     {
       "word": "restock",
@@ -159,7 +187,9 @@
       "pos": "v",
       "meaning_vi": "bổ sung hàng (lên kệ)",
       "example": "The shelves are restocked every morning before opening.",
-      "example_vi": "Các kệ hàng được bổ sung mỗi sáng trước giờ mở cửa."
+      "example_vi": "Các kệ hàng được bổ sung mỗi sáng trước giờ mở cửa.",
+      "audio": "assets/audio/vocab/v19/restock.mp3",
+      "example_audio": "assets/audio/vocab/v19/restock-ex.mp3"
     },
     {
       "word": "replenish",
@@ -168,7 +198,9 @@
       "meaning_vi": "bổ sung, làm đầy lại",
       "example": "We need to replenish our supply of printer ink.",
       "example_vi": "Chúng ta cần bổ sung lượng mực in.",
-      "family": "replenishment (n)"
+      "family": "replenishment (n)",
+      "audio": "assets/audio/vocab/v19/replenish.mp3",
+      "example_audio": "assets/audio/vocab/v19/replenish-ex.mp3"
     },
     {
       "word": "shortage",
@@ -182,7 +214,9 @@
         "a shortage of",
         "staff shortage"
       ],
-      "note_vi": "shortly = sớm, ngay (không phải 'một cách ngắn')."
+      "note_vi": "shortly = sớm, ngay (không phải 'một cách ngắn').",
+      "audio": "assets/audio/vocab/v19/shortage.mp3",
+      "example_audio": "assets/audio/vocab/v19/shortage-ex.mp3"
     },
     {
       "word": "tender",
@@ -196,7 +230,9 @@
         "submit a tender",
         "legal tender"
       ],
-      "note_vi": "'legal tender' = tiền tệ hợp pháp; 'tender' (adj) = mềm (thịt)."
+      "note_vi": "'legal tender' = tiền tệ hợp pháp; 'tender' (adj) = mềm (thịt).",
+      "audio": "assets/audio/vocab/v19/tender.mp3",
+      "example_audio": "assets/audio/vocab/v19/tender-ex.mp3"
     },
     {
       "word": "catalog",
@@ -204,7 +240,9 @@
       "pos": "n",
       "meaning_vi": "danh mục sản phẩm",
       "example": "Our new spring catalog is now available online.",
-      "example_vi": "Danh mục sản phẩm mùa xuân mới hiện đã có trên mạng."
+      "example_vi": "Danh mục sản phẩm mùa xuân mới hiện đã có trên mạng.",
+      "audio": "assets/audio/vocab/v19/catalog.mp3",
+      "example_audio": "assets/audio/vocab/v19/catalog-ex.mp3"
     },
     {
       "word": "order form",
@@ -212,7 +250,9 @@
       "pos": "n",
       "meaning_vi": "mẫu đơn đặt hàng",
       "example": "Please complete the order form and fax it to us.",
-      "example_vi": "Vui lòng điền mẫu đặt hàng và fax cho chúng tôi."
+      "example_vi": "Vui lòng điền mẫu đặt hàng và fax cho chúng tôi.",
+      "audio": "assets/audio/vocab/v19/order-form.mp3",
+      "example_audio": "assets/audio/vocab/v19/order-form-ex.mp3"
     },
     {
       "word": "cancellation",
@@ -225,7 +265,9 @@
       "collocations": [
         "cancellation fee",
         "cancellation policy"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v19/cancellation.mp3",
+      "example_audio": "assets/audio/vocab/v19/cancellation-ex.mp3"
     },
     {
       "word": "prompt",
@@ -239,7 +281,9 @@
         "prompt reply",
         "promptly at 9 A.M."
       ],
-      "note_vi": "'promptly at 9' = đúng 9 giờ. Động từ: 'prompted by' = được thúc đẩy bởi."
+      "note_vi": "'promptly at 9' = đúng 9 giờ. Động từ: 'prompted by' = được thúc đẩy bởi.",
+      "audio": "assets/audio/vocab/v19/prompt.mp3",
+      "example_audio": "assets/audio/vocab/v19/prompt-ex.mp3"
     },
     {
       "word": "delivery date",
@@ -251,7 +295,9 @@
       "family": "deliver (v)",
       "collocations": [
         "estimated delivery date"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v19/delivery-date.mp3",
+      "example_audio": "assets/audio/vocab/v19/delivery-date-ex.mp3"
     },
     {
       "word": "discontinue",
@@ -260,7 +306,9 @@
       "meaning_vi": "ngừng sản xuất, ngừng cung cấp",
       "example": "This model has been discontinued and is no longer available.",
       "example_vi": "Mẫu này đã ngừng sản xuất và không còn bán nữa.",
-      "family": "discontinuation (n)"
+      "family": "discontinuation (n)",
+      "audio": "assets/audio/vocab/v19/discontinue.mp3",
+      "example_audio": "assets/audio/vocab/v19/discontinue-ex.mp3"
     },
     {
       "word": "substitute",
@@ -270,7 +318,9 @@
       "example": "If an item is unavailable, we will send a similar substitute.",
       "example_vi": "Nếu món hàng không có sẵn, chúng tôi sẽ gửi món thay thế tương tự.",
       "family": "substitution (n)",
-      "note_vi": "substitute A for B = dùng A thay cho B."
+      "note_vi": "substitute A for B = dùng A thay cho B.",
+      "audio": "assets/audio/vocab/v19/substitute.mp3",
+      "example_audio": "assets/audio/vocab/v19/substitute-ex.mp3"
     },
     {
       "word": "backlog",
@@ -282,7 +332,9 @@
       "collocations": [
         "a backlog of orders",
         "clear a backlog"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v19/backlog.mp3",
+      "example_audio": "assets/audio/vocab/v19/backlog-ex.mp3"
     },
     {
       "word": "lead time",
@@ -290,7 +342,9 @@
       "pos": "n",
       "meaning_vi": "thời gian chờ (từ lúc đặt đến lúc giao)",
       "example": "Custom orders require a lead time of four weeks.",
-      "example_vi": "Đơn hàng đặt riêng cần thời gian chờ bốn tuần."
+      "example_vi": "Đơn hàng đặt riêng cần thời gian chờ bốn tuần.",
+      "audio": "assets/audio/vocab/v19/lead-time.mp3",
+      "example_audio": "assets/audio/vocab/v19/lead-time-ex.mp3"
     },
     {
       "word": "sourcing",
@@ -299,7 +353,9 @@
       "meaning_vi": "việc tìm nguồn cung ứng",
       "example": "Ethical sourcing is a priority for our purchasing team.",
       "example_vi": "Tìm nguồn cung ứng có đạo đức là ưu tiên của đội mua hàng.",
-      "family": "source (v, n)"
+      "family": "source (v, n)",
+      "audio": "assets/audio/vocab/v19/sourcing.mp3",
+      "example_audio": "assets/audio/vocab/v19/sourcing-ex.mp3"
     },
     {
       "word": "authorize",
@@ -312,7 +368,9 @@
       "collocations": [
         "authorized dealer",
         "unauthorized access"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v19/authorize.mp3",
+      "example_audio": "assets/audio/vocab/v19/authorize-ex.mp3"
     },
     {
       "word": "consumables",
@@ -321,7 +379,9 @@
       "meaning_vi": "vật tư tiêu hao",
       "example": "Printer toner and paper are listed as office consumables.",
       "example_vi": "Mực in và giấy được xếp vào vật tư tiêu hao văn phòng.",
-      "family": "consume (v), consumer (n), consumption (n)"
+      "family": "consume (v), consumer (n), consumption (n)",
+      "audio": "assets/audio/vocab/v19/consumables.mp3",
+      "example_audio": "assets/audio/vocab/v19/consumables-ex.mp3"
     }
   ]
 }

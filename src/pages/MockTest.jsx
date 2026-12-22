@@ -5,6 +5,10 @@ import { pickItems, recordAnswer, update, useStore } from '../lib/store'
 import { stop } from '../lib/tts'
 import { PART_NAMES, useTask } from '../lib/tasks'
 import { Collapse, Loading, PageHeader, Timer } from '../components/ui'
+import { App as AntApp, Button, Card, Col, Result, Row, Space, Statistic, Table, Tabs as AntTabs, Typography } from 'antd'
+import { ThunderboltOutlined, TrophyOutlined, AudioOutlined } from '@ant-design/icons'
+
+const { Text, Paragraph } = Typography
 import { ListeningItem } from './Listening'
 import { Part5Item, ReadingItem } from './Reading'
 import { SpeakingSession } from './Speaking'
@@ -54,6 +58,7 @@ const answerOf = (e, qi) => (e.item.questions ? e.item.questions[qi].answer : e.
 function LRTest({ type }) {
   const { data: m } = useManifest()
   const task = useTask()
+  const { modal } = AntApp.useApp()
   const plan = PLAN[type]
   const [sections, setSections] = useState(null)
   const [section, setSection] = useState('L')
@@ -104,46 +109,41 @@ function LRTest({ type }) {
   const answered = (k) => sections[k].reduce((a, e, idx) => a + Object.keys(ans[`${k}-${idx}`] || {}).length, 0)
   const total = (k) => sections[k].reduce((a, e) => a + nQ(e), 0)
 
+  const confirmSubmit = () => modal.confirm({ title: 'Nộp bài?', content: `Đã làm ${answered('L') + answered('R')}/${total('L') + total('R')} câu.`, okText: 'Nộp bài', cancelText: 'Làm tiếp', onOk: submit })
   if (!started) {
     return (
-      <div className="card center">
-        <h2>{PART_NAMES.test[type]}</h2>
-        <p>Listening: {total('L')} câu ({plan.minutes.L} phút) · Reading: {total('R')} câu ({plan.minutes.R} phút)</p>
-        <p className="muted">Làm như thi thật: mỗi bài nghe chỉ bấm nghe 1 lần, không xem đáp án đến khi nộp. Chuẩn bị tai nghe, giấy nháp.</p>
-        <button className="btn" onClick={() => setStarted(true)}>Bắt đầu làm bài</button>
-      </div>
+      <Card>
+        <Result icon={<TrophyOutlined style={{ color: '#fa8c16' }} />} title={PART_NAMES.test[type]}
+          subTitle={<>Listening: {total('L')} câu ({plan.minutes.L} phút) · Reading: {total('R')} câu ({plan.minutes.R} phút)<br />Làm như thi thật: mỗi bài nghe chỉ nghe 1 lần, không xem đáp án đến khi nộp. Chuẩn bị tai nghe, giấy nháp.</>}
+          extra={<Button type="primary" size="large" onClick={() => setStarted(true)}>Bắt đầu làm bài</Button>} />
+      </Card>
     )
   }
   return (
     <div>
       {done && (
-        <div className="card score-summary">
-          <h2>Kết quả ước tính</h2>
-          <div className="score-row">
-            <div><small>Listening</small><div className="big-score">{result.L.score}</div><small>{result.L.c}/{result.L.n} câu</small></div>
-            <div><small>Reading</small><div className="big-score">{result.R.score}</div><small>{result.R.c}/{result.R.n} câu</small></div>
-            <div><small>Tổng</small><div className="big-score accent">{result.L.score + result.R.score}</div><small>/990</small></div>
-          </div>
-          <div className="table-wrap"><table><thead><tr><th>Part</th><th>Đúng</th><th>%</th></tr></thead><tbody>
-            {['L', 'R'].flatMap((k) => Object.entries(result[k].byPart).map(([p, v]) => (
-              <tr key={k + p}><td>{PART_NAMES[k === 'L' ? 'listening' : 'reading'][p]}</td><td>{v.c}/{v.n}</td><td>{Math.round((v.c / v.n) * 100)}%</td></tr>
-            )))}
-          </tbody></table></div>
-          <p className="muted">Điểm quy đổi chỉ mang tính ước lượng. Kéo xuống để xem đáp án + giải thích từng câu. Part nào &lt; 80% → luyện thêm part đó.</p>
-        </div>
+        <Card className="mb" title="Kết quả ước tính">
+          <Row gutter={16} style={{ textAlign: 'center' }}>
+            <Col span={8}><Statistic title={`Listening (${result.L.c}/${result.L.n})`} value={result.L.score} /></Col>
+            <Col span={8}><Statistic title={`Reading (${result.R.c}/${result.R.n})`} value={result.R.score} /></Col>
+            <Col span={8}><Statistic title="Tổng / 990" value={result.L.score + result.R.score} valueStyle={{ color: '#fa8c16', fontWeight: 800 }} /></Col>
+          </Row>
+          <Table size="small" style={{ marginTop: 16 }} pagination={false} rowKey="k"
+            columns={[{ title: 'Part', dataIndex: 'name' }, { title: 'Đúng', dataIndex: 'r' }, { title: '%', dataIndex: 'p', render: (v) => <Text type={v >= 80 ? 'success' : v >= 60 ? 'warning' : 'danger'}>{v}%</Text> }]}
+            dataSource={['L', 'R'].flatMap((k) => Object.entries(result[k].byPart).map(([p, v]) => ({ k: k + p, name: PART_NAMES[k === 'L' ? 'listening' : 'reading'][p], r: `${v.c}/${v.n}`, p: Math.round((v.c / v.n) * 100) })))} />
+          <Paragraph type="secondary" style={{ marginTop: 12 }}>Điểm quy đổi chỉ mang tính ước lượng. Kéo xuống để xem đáp án + giải thích từng câu. Part nào &lt; 80% → luyện thêm part đó.</Paragraph>
+        </Card>
       )}
-      <div className="test-bar card">
-        <div className="tabs">
-          {['L', 'R'].map((k) => (
-            <button key={k} className={'tab' + (section === k ? ' active' : '')} onClick={() => { stop(); setSection(k); window.scrollTo(0, 0) }}>
-              {k === 'L' ? '🎧 Listening' : '📖 Reading'} ({answered(k)}/{total(k)})
-            </button>
-          ))}
-        </div>
-        {!done && <Timer key={section} seconds={plan.minutes[section] * 60} label={section === 'L' ? 'Listening' : 'Reading'}
-          onEnd={() => (section === 'L' ? setSection('R') : submit())} />}
-        {!done && <button className="btn" onClick={() => { if (window.confirm('Nộp bài?')) submit() }}>Nộp bài</button>}
-      </div>
+      <Card size="small" className="test-bar">
+        <Space wrap style={{ width: '100%', justifyContent: 'space-between' }}>
+          <AntTabs activeKey={section} onChange={(k) => { stop(); setSection(k); window.scrollTo(0, 0) }} style={{ marginBottom: -16 }}
+            items={['L', 'R'].map((k) => ({ key: k, label: `${k === 'L' ? '🎧 Listening' : '📖 Reading'} (${answered(k)}/${total(k)})` }))} />
+          <Space>
+            {!done && <Timer key={section} seconds={plan.minutes[section] * 60} label={section === 'L' ? 'Listening' : 'Reading'} onEnd={() => (section === 'L' ? setSection('R') : submit())} />}
+            {!done && <Button type="primary" onClick={confirmSubmit}>Nộp bài</Button>}
+          </Space>
+        </Space>
+      </Card>
       {list.map((e, idx) => {
         const k = `${section}-${idx}`
         const set = (qi, c) => setAns({ ...ans, [k]: { ...(ans[k] || {}), [qi]: c } })
@@ -151,8 +151,8 @@ function LRTest({ type }) {
         if (e.part === '5') return <Part5Item key={k} item={e.item} number={idx + 1} chosen={ans[k]?.[0]} reveal={done} onChoose={(c) => set(0, c)} />
         return <ReadingItem key={k} item={e.item} number={idx + 1} chosen={ans[k]} reveal={done} onChoose={(qi, c) => set(qi, c)} />
       })}
-      {!done && section === 'L' && <div className="center"><button className="btn" onClick={() => { stop(); setSection('R'); window.scrollTo(0, 0) }}>Sang phần Reading →</button></div>}
-      {!done && section === 'R' && <div className="center"><button className="btn" onClick={() => { if (window.confirm('Nộp bài?')) submit() }}>Nộp bài</button></div>}
+      {!done && section === 'L' && <div style={{ textAlign: 'center' }}><Button type="primary" size="large" onClick={() => { stop(); setSection('R'); window.scrollTo(0, 0) }}>Sang phần Reading →</Button></div>}
+      {!done && section === 'R' && <div style={{ textAlign: 'center' }}><Button type="primary" size="large" onClick={confirmSubmit}>Nộp bài</Button></div>}
     </div>
   )
 }
@@ -180,18 +180,15 @@ function SWTest() {
   if (!steps) return <Loading />
   if (i < 0) {
     return (
-      <div className="card center">
-        <h2>Thi thử Speaking & Writing</h2>
-        <p>Speaking 11 câu (~20 phút) → Writing 8 câu (~60 phút). Câu trả lời được ghi âm / lưu lại để tự chấm sau.</p>
-        <p className="muted">Cần cho phép trình duyệt dùng micro. Bài mẫu sẽ hiện sau khi hoàn thành.</p>
-        <button className="btn" onClick={() => setI(0)}>Bắt đầu</button>
-      </div>
+      <Card><Result icon={<AudioOutlined style={{ color: '#fa8c16' }} />} title="Thi thử Speaking & Writing"
+        subTitle={<>Speaking 11 câu (~20 phút) → Writing 8 câu (~60 phút). Câu trả lời được ghi âm / lưu lại để tự chấm.<br />Cần cho phép trình duyệt dùng micro. Bài mẫu hiện sau khi hoàn thành.</>}
+        extra={<Button type="primary" size="large" onClick={() => setI(0)}>Bắt đầu</Button>} /></Card>
     )
   }
   if (i >= steps.length) {
     return (
       <div>
-        <div className="card center"><h2>🎉 Hoàn thành bài thi thử SW</h2><p>Xem lại bài mẫu từng câu bên dưới, tự đánh giá theo tiêu chí chấm.</p></div>
+        <Card className="mb"><Result status="success" title="Hoàn thành bài thi thử SW" subTitle="Xem lại bài mẫu từng câu bên dưới, tự đánh giá theo tiêu chí chấm." /></Card>
         {steps.map((s, k) => (
           <Collapse key={k} title={`${s.skill === 'speaking' ? '🎤' : '📝'} ${PART_NAMES[s.skill][s.task.id]} · ${s.item.id}`}>
             {s.item.prompt && <pre className="context">{s.item.prompt}</pre>}
@@ -200,7 +197,7 @@ function SWTest() {
             {s.item.samples?.map((x, j) => <pre key={j} className="sample-text">{x}</pre>)}
           </Collapse>
         ))}
-        <div className="center"><Link className="btn" to="/test">Về trang thi thử</Link></div>
+        <div style={{ textAlign: 'center', marginTop: 16 }}><Link to="/test"><Button type="primary">Về trang thi thử</Button></Link></div>
       </div>
     )
   }
@@ -216,11 +213,11 @@ function SWTest() {
   }
   return (
     <div>
-      <div className="card test-bar"><b>{s.skill === 'speaking' ? '🎤 Speaking' : '📝 Writing'} · {PART_NAMES[s.skill][s.task.id]}</b><span className="muted">Bước {i + 1}/{steps.length}</span></div>
+      <Card size="small" className="test-bar"><Space style={{ width: '100%', justifyContent: 'space-between' }}><b>{s.skill === 'speaking' ? '🎤 Speaking' : '📝 Writing'} · {PART_NAMES[s.skill][s.task.id]}</b><Text type="secondary">Bước {i + 1}/{steps.length}</Text></Space></Card>
       {s.skill === 'speaking'
         ? <SpeakingSession key={i} task={s.task} item={s.item} exam />
         : <WritingEditor key={i} task={s.task} item={s.item} exam />}
-      <div className="center"><button className="btn" onClick={next}>{i + 1 >= steps.length ? 'Hoàn thành' : 'Câu tiếp →'}</button></div>
+      <div style={{ textAlign: 'center' }}><Button type="primary" size="large" onClick={next}>{i + 1 >= steps.length ? 'Hoàn thành' : 'Câu tiếp →'}</Button></div>
     </div>
   )
 }
@@ -230,7 +227,7 @@ export function MockTest() {
   return (
     <div>
       <PageHeader back="/test" title={`🏁 ${PART_NAMES.test[type] || 'Thi thử'}`} />
-      {type === 'sw' ? <SWTest /> : PLAN[type] ? <LRTest type={type} /> : <div className="card">Không có loại đề này.</div>}
+      {type === 'sw' ? <SWTest /> : PLAN[type] ? <LRTest type={type} /> : <Result status="404" title="Không có loại đề này" />}
     </div>
   )
 }
@@ -238,33 +235,37 @@ export function MockTest() {
 export function TestHome() {
   const tests = useStore((s) => s.tests)
   const lr = tests.filter((t) => t.type !== 'sw')
+  const cards = [
+    ['/test/mini-lr', <ThunderboltOutlined key="a" />, 'Mini test LR', '~50 câu · 40 phút · làm cuối mỗi tuần'],
+    ['/test/full-lr', <TrophyOutlined key="b" />, 'Full test LR', '200 câu · 120 phút · tuần 11–12'],
+    ['/test/sw', <AudioOutlined key="c" />, 'Speaking & Writing', '11 + 8 câu · ~80 phút'],
+  ]
+  const max = 990
   return (
     <div>
-      <PageHeader title="🏁 Thi thử" subtitle="Đề được ghép ngẫu nhiên từ ngân hàng câu hỏi theo đúng cấu trúc ETS, ưu tiên câu bạn chưa làm." />
-      <div className="grid-3">
-        <Link to="/test/mini-lr" className="card skill-card"><span className="skill-icon">⚡</span><b>Mini test LR</b><small className="muted">~50 câu · 40 phút · làm cuối mỗi tuần</small></Link>
-        <Link to="/test/full-lr" className="card skill-card"><span className="skill-icon">🏆</span><b>Full test LR</b><small className="muted">200 câu · 120 phút · tuần 11–12</small></Link>
-        <Link to="/test/sw" className="card skill-card"><span className="skill-icon">🎙️</span><b>Speaking & Writing</b><small className="muted">11 + 8 câu · ~80 phút</small></Link>
-      </div>
-      <div className="card">
-        <h2>📈 Lịch sử điểm LR</h2>
-        {lr.length === 0 ? <p className="muted">Chưa có bài thi nào.</p> : (
+      <PageHeader title="🏁 Thi thử" subtitle="Đề ghép ngẫu nhiên từ ngân hàng câu hỏi theo đúng cấu trúc ETS, ưu tiên câu bạn chưa làm. Đề mẫu chính thức của ETS: xem trang Tài nguyên." />
+      <Row gutter={[16, 16]} className="mb">
+        {cards.map(([to, icon, t, d]) => (
+          <Col key={to} xs={24} md={8}><Link to={to}><Card hoverable className="skill-card"><span className="skill-icon">{icon}</span><b>{t}</b><Text type="secondary">{d}</Text></Card></Link></Col>
+        ))}
+      </Row>
+      <Card title="📈 Lịch sử điểm LR">
+        {lr.length === 0 ? <Text type="secondary">Chưa có bài thi nào.</Text> : (
           <>
-            <div className="chart">
+            <div style={{ display: 'flex', alignItems: 'flex-end', gap: 10, height: 200, padding: '10px 0', overflowX: 'auto' }}>
               {lr.slice(-12).map((t) => (
-                <div key={t.id} className="bar-col" title={`${t.scores.total}`}>
-                  <span className="bar-val">{t.scores.total}</span>
-                  <div className="bar" style={{ height: (t.scores.total / 990) * 160 + 'px' }} />
-                  <small>{t.date.slice(5, 10)}</small>
+                <div key={t.id} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4, minWidth: 44 }}>
+                  <Text strong style={{ fontSize: 12 }}>{t.scores.total}</Text>
+                  <div style={{ width: 28, height: (t.scores.total / max) * 150, background: 'linear-gradient(180deg,#ffc069,#fa8c16)', borderRadius: '6px 6px 0 0' }} />
+                  <Text type="secondary" style={{ fontSize: 11 }}>{t.date.slice(5, 10)}</Text>
                 </div>
               ))}
             </div>
-            <div className="table-wrap"><table><thead><tr><th>Ngày</th><th>Loại</th><th>L</th><th>R</th><th>Tổng</th></tr></thead><tbody>
-              {[...lr].reverse().map((t) => <tr key={t.id}><td>{t.date.slice(0, 10)}</td><td>{t.type === 'full-lr' ? 'Full' : 'Mini'}</td><td>{t.scores.L}</td><td>{t.scores.R}</td><td><b>{t.scores.total}</b></td></tr>)}
-            </tbody></table></div>
+            <Table size="small" rowKey="id" pagination={{ pageSize: 10 }} dataSource={[...lr].reverse()}
+              columns={[{ title: 'Ngày', render: (t) => t.date.slice(0, 10) }, { title: 'Loại', render: (t) => (t.type === 'full-lr' ? 'Full' : 'Mini') }, { title: 'L', render: (t) => t.scores.L }, { title: 'R', render: (t) => t.scores.R }, { title: 'Tổng', render: (t) => <b>{t.scores.total}</b> }]} />
           </>
         )}
-      </div>
+      </Card>
     </div>
   )
 }

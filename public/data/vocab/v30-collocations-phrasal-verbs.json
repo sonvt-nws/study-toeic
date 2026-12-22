@@ -12,7 +12,9 @@
       "example": "Full-time employees are eligible for health insurance.",
       "example_vi": "Nhân viên toàn thời gian đủ điều kiện hưởng bảo hiểm y tế.",
       "family": "eligibility (n)",
-      "note_vi": "be eligible FOR + N; be eligible TO + V."
+      "note_vi": "be eligible FOR + N; be eligible TO + V.",
+      "audio": "assets/audio/vocab/v30/be-eligible-for.mp3",
+      "example_audio": "assets/audio/vocab/v30/be-eligible-for-ex.mp3"
     },
     {
       "word": "in accordance with",
@@ -21,7 +23,9 @@
       "meaning_vi": "theo, phù hợp với (quy định)",
       "example": "All waste must be disposed of in accordance with local regulations.",
       "example_vi": "Mọi chất thải phải được xử lý theo quy định địa phương.",
-      "note_vi": "Đồng nghĩa: in compliance with, in line with, according to."
+      "note_vi": "Đồng nghĩa: in compliance with, in line with, according to.",
+      "audio": "assets/audio/vocab/v30/in-accordance-with.mp3",
+      "example_audio": "assets/audio/vocab/v30/in-accordance-with-ex.mp3"
     },
     {
       "word": "carry out",
@@ -30,7 +34,9 @@
       "meaning_vi": "tiến hành, thực hiện",
       "example": "The survey was carried out by an independent firm.",
       "example_vi": "Cuộc khảo sát được tiến hành bởi một công ty độc lập.",
-      "note_vi": "Đồng nghĩa: conduct, perform, implement."
+      "note_vi": "Đồng nghĩa: conduct, perform, implement.",
+      "audio": "assets/audio/vocab/v30/carry-out.mp3",
+      "example_audio": "assets/audio/vocab/v30/carry-out-ex.mp3"
     },
     {
       "word": "in conjunction with",
@@ -39,7 +45,9 @@
       "meaning_vi": "kết hợp với, cùng với",
       "example": "The event is organized in conjunction with the city council.",
       "example_vi": "Sự kiện được tổ chức cùng với hội đồng thành phố.",
-      "note_vi": "Đồng nghĩa: together with, in cooperation with."
+      "note_vi": "Đồng nghĩa: together with, in cooperation with.",
+      "audio": "assets/audio/vocab/v30/in-conjunction-with.mp3",
+      "example_audio": "assets/audio/vocab/v30/in-conjunction-with-ex.mp3"
     },
     {
       "word": "be responsible for",
@@ -49,7 +57,9 @@
       "example": "Mr. Diaz is responsible for coordinating the move.",
       "example_vi": "Ông Diaz chịu trách nhiệm điều phối việc chuyển văn phòng.",
       "family": "responsibility (n), responsibly (adv)",
-      "note_vi": "Sau 'for' dùng V-ing: responsible for managing."
+      "note_vi": "Sau 'for' dùng V-ing: responsible for managing.",
+      "audio": "assets/audio/vocab/v30/be-responsible-for.mp3",
+      "example_audio": "assets/audio/vocab/v30/be-responsible-for-ex.mp3"
     },
     {
       "word": "comply with",
@@ -58,7 +68,9 @@
       "meaning_vi": "tuân thủ",
       "example": "All vendors must comply with our environmental standards.",
       "example_vi": "Mọi nhà cung cấp phải tuân thủ tiêu chuẩn môi trường của chúng tôi.",
-      "note_vi": "Giới từ đúng là 'with', không phải 'to'."
+      "note_vi": "Giới từ đúng là 'with', không phải 'to'.",
+      "audio": "assets/audio/vocab/v30/comply-with.mp3",
+      "example_audio": "assets/audio/vocab/v30/comply-with-ex.mp3"
     },
     {
       "word": "abide by",
@@ -66,7 +78,9 @@
       "pos": "phrv",
       "meaning_vi": "tuân theo, chấp hành",
       "example": "Visitors must abide by the building's security rules.",
-      "example_vi": "Khách phải tuân theo quy định an ninh của tòa nhà."
+      "example_vi": "Khách phải tuân theo quy định an ninh của tòa nhà.",
+      "audio": "assets/audio/vocab/v30/abide-by.mp3",
+      "example_audio": "assets/audio/vocab/v30/abide-by-ex.mp3"
     },
     {
       "word": "account for",
@@ -75,7 +89,9 @@
       "meaning_vi": "chiếm (tỷ lệ); giải thích",
       "example": "Online sales account for 40% of our revenue.",
       "example_vi": "Doanh số trực tuyến chiếm 40% doanh thu của chúng tôi.",
-      "note_vi": "Hai nghĩa chính: chiếm tỷ lệ / giải thích lý do (account for the delay)."
+      "note_vi": "Hai nghĩa chính: chiếm tỷ lệ / giải thích lý do (account for the delay).",
+      "audio": "assets/audio/vocab/v30/account-for.mp3",
+      "example_audio": "assets/audio/vocab/v30/account-for-ex.mp3"
     },
     {
       "word": "be entitled to",
@@ -84,7 +100,9 @@
       "meaning_vi": "được quyền hưởng",
       "example": "Employees are entitled to 15 days of paid leave per year.",
       "example_vi": "Nhân viên được hưởng 15 ngày nghỉ phép có lương mỗi năm.",
-      "note_vi": "be entitled to + N (ở đây 'to' là giới từ) hoặc + V nguyên mẫu."
+      "note_vi": "be entitled to + N (ở đây 'to' là giới từ) hoặc + V nguyên mẫu.",
+      "audio": "assets/audio/vocab/v30/be-entitled-to.mp3",
+      "example_audio": "assets/audio/vocab/v30/be-entitled-to-ex.mp3"
     },
     {
       "word": "in light of",
@@ -93,7 +111,9 @@
       "meaning_vi": "xét đến, do (tình hình)",
       "example": "In light of recent feedback, we have revised our return policy.",
       "example_vi": "Xét đến phản hồi gần đây, chúng tôi đã sửa đổi chính sách đổi trả.",
-      "note_vi": "Đồng nghĩa: considering, because of."
+      "note_vi": "Đồng nghĩa: considering, because of.",
+      "audio": "assets/audio/vocab/v30/in-light-of.mp3",
+      "example_audio": "assets/audio/vocab/v30/in-light-of-ex.mp3"
     },
     {
       "word": "with regard to",
@@ -102,7 +122,9 @@
       "meaning_vi": "về, liên quan đến",
       "example": "I am writing with regard to your recent order.",
       "example_vi": "Tôi viết thư này liên quan đến đơn hàng gần đây của bạn.",
-      "note_vi": "Đồng nghĩa: regarding, concerning, in regard to. Không nói 'with regards to' trong văn trang trọng."
+      "note_vi": "Đồng nghĩa: regarding, concerning, in regard to. Không nói 'with regards to' trong văn trang trọng.",
+      "audio": "assets/audio/vocab/v30/with-regard-to.mp3",
+      "example_audio": "assets/audio/vocab/v30/with-regard-to-ex.mp3"
     },
     {
       "word": "in an effort to",
@@ -111,7 +133,9 @@
       "meaning_vi": "nhằm nỗ lực để",
       "example": "In an effort to reduce costs, the firm switched suppliers.",
       "example_vi": "Nhằm giảm chi phí, công ty đã đổi nhà cung cấp.",
-      "note_vi": "Theo sau là V nguyên mẫu; đồng nghĩa: in order to, so as to."
+      "note_vi": "Theo sau là V nguyên mẫu; đồng nghĩa: in order to, so as to.",
+      "audio": "assets/audio/vocab/v30/in-an-effort-to.mp3",
+      "example_audio": "assets/audio/vocab/v30/in-an-effort-to-ex.mp3"
     },
     {
       "word": "go over",
@@ -120,7 +144,9 @@
       "meaning_vi": "xem lại, rà soát",
       "example": "Let's go over the budget figures before the meeting.",
       "example_vi": "Hãy rà soát các số liệu ngân sách trước cuộc họp.",
-      "note_vi": "Đồng nghĩa: review, look over, check."
+      "note_vi": "Đồng nghĩa: review, look over, check.",
+      "audio": "assets/audio/vocab/v30/go-over.mp3",
+      "example_audio": "assets/audio/vocab/v30/go-over-ex.mp3"
     },
     {
       "word": "look into",
@@ -129,7 +155,9 @@
       "meaning_vi": "xem xét, điều tra",
       "example": "Our technical team will look into the problem right away.",
       "example_vi": "Đội kỹ thuật sẽ xem xét vấn đề ngay lập tức.",
-      "note_vi": "Đồng nghĩa: investigate, examine."
+      "note_vi": "Đồng nghĩa: investigate, examine.",
+      "audio": "assets/audio/vocab/v30/look-into.mp3",
+      "example_audio": "assets/audio/vocab/v30/look-into-ex.mp3"
     },
     {
       "word": "fill in for",
@@ -138,7 +166,9 @@
       "meaning_vi": "làm thay, thay thế (ai) tạm thời",
       "example": "Ms. Song will fill in for Mr. Ford while he is on vacation.",
       "example_vi": "Cô Song sẽ làm thay ông Ford trong khi ông đi nghỉ.",
-      "note_vi": "Đồng nghĩa: cover for, substitute for. Hay gặp trong Part 3."
+      "note_vi": "Đồng nghĩa: cover for, substitute for. Hay gặp trong Part 3.",
+      "audio": "assets/audio/vocab/v30/fill-in-for.mp3",
+      "example_audio": "assets/audio/vocab/v30/fill-in-for-ex.mp3"
     },
     {
       "word": "set up",
@@ -147,7 +177,9 @@
       "meaning_vi": "thiết lập, sắp đặt, thành lập",
       "example": "Can you help me set up the projector for the meeting?",
       "example_vi": "Bạn có thể giúp tôi lắp đặt máy chiếu cho cuộc họp không?",
-      "family": "setup (n)"
+      "family": "setup (n)",
+      "audio": "assets/audio/vocab/v30/set-up.mp3",
+      "example_audio": "assets/audio/vocab/v30/set-up-ex.mp3"
     },
     {
       "word": "take over",
@@ -156,7 +188,9 @@
       "meaning_vi": "tiếp quản, đảm nhận",
       "example": "Ms. Nguyen will take over as head of marketing next month.",
       "example_vi": "Cô Nguyễn sẽ tiếp quản vị trí trưởng phòng tiếp thị vào tháng tới.",
-      "family": "takeover (n)"
+      "family": "takeover (n)",
+      "audio": "assets/audio/vocab/v30/take-over.mp3",
+      "example_audio": "assets/audio/vocab/v30/take-over-ex.mp3"
     },
     {
       "word": "turn down",
@@ -165,7 +199,9 @@
       "meaning_vi": "từ chối; vặn nhỏ",
       "example": "She turned down the job offer because of the long commute.",
       "example_vi": "Cô ấy từ chối lời mời làm việc vì quãng đường đi lại xa.",
-      "note_vi": "Đồng nghĩa: decline, reject."
+      "note_vi": "Đồng nghĩa: decline, reject.",
+      "audio": "assets/audio/vocab/v30/turn-down.mp3",
+      "example_audio": "assets/audio/vocab/v30/turn-down-ex.mp3"
     },
     {
       "word": "put off",
@@ -174,7 +210,9 @@
       "meaning_vi": "trì hoãn",
       "example": "We had to put off the launch until the bugs were fixed.",
       "example_vi": "Chúng tôi phải hoãn buổi ra mắt cho đến khi sửa xong lỗi.",
-      "note_vi": "Đồng nghĩa: postpone, delay. Theo sau là V-ing: put off making a decision."
+      "note_vi": "Đồng nghĩa: postpone, delay. Theo sau là V-ing: put off making a decision.",
+      "audio": "assets/audio/vocab/v30/put-off.mp3",
+      "example_audio": "assets/audio/vocab/v30/put-off-ex.mp3"
     },
     {
       "word": "call off",
@@ -183,7 +221,9 @@
       "meaning_vi": "hủy bỏ",
       "example": "The outdoor event was called off due to heavy rain.",
       "example_vi": "Sự kiện ngoài trời đã bị hủy do mưa lớn.",
-      "note_vi": "call off = cancel (hủy hẳn) ≠ put off = postpone (hoãn)."
+      "note_vi": "call off = cancel (hủy hẳn) ≠ put off = postpone (hoãn).",
+      "audio": "assets/audio/vocab/v30/call-off.mp3",
+      "example_audio": "assets/audio/vocab/v30/call-off-ex.mp3"
     },
     {
       "word": "draw up",
@@ -191,7 +231,9 @@
       "pos": "phrv",
       "meaning_vi": "soạn thảo (hợp đồng, kế hoạch)",
       "example": "Our lawyer will draw up a new contract.",
-      "example_vi": "Luật sư của chúng tôi sẽ soạn thảo hợp đồng mới."
+      "example_vi": "Luật sư của chúng tôi sẽ soạn thảo hợp đồng mới.",
+      "audio": "assets/audio/vocab/v30/draw-up.mp3",
+      "example_audio": "assets/audio/vocab/v30/draw-up-ex.mp3"
     },
     {
       "word": "come up with",
@@ -199,7 +241,9 @@
       "pos": "phrv",
       "meaning_vi": "nghĩ ra, đưa ra (ý tưởng)",
       "example": "The team came up with a creative solution to the problem.",
-      "example_vi": "Nhóm đã nghĩ ra một giải pháp sáng tạo cho vấn đề."
+      "example_vi": "Nhóm đã nghĩ ra một giải pháp sáng tạo cho vấn đề.",
+      "audio": "assets/audio/vocab/v30/come-up-with.mp3",
+      "example_audio": "assets/audio/vocab/v30/come-up-with-ex.mp3"
     },
     {
       "word": "run out of",
@@ -207,7 +251,9 @@
       "pos": "phrv",
       "meaning_vi": "hết, cạn kiệt",
       "example": "We have run out of business cards, so I ordered more.",
-      "example_vi": "Chúng ta đã hết danh thiếp nên tôi đã đặt thêm."
+      "example_vi": "Chúng ta đã hết danh thiếp nên tôi đã đặt thêm.",
+      "audio": "assets/audio/vocab/v30/run-out-of.mp3",
+      "example_audio": "assets/audio/vocab/v30/run-out-of-ex.mp3"
     },
     {
       "word": "lay off",
@@ -216,7 +262,9 @@
       "meaning_vi": "cho thôi việc (do cắt giảm)",
       "example": "The factory laid off 200 workers last year.",
       "example_vi": "Nhà máy đã cho 200 công nhân nghỉ việc năm ngoái.",
-      "family": "layoff (n)"
+      "family": "layoff (n)",
+      "audio": "assets/audio/vocab/v30/lay-off.mp3",
+      "example_audio": "assets/audio/vocab/v30/lay-off-ex.mp3"
     },
     {
       "word": "in charge of",
@@ -225,7 +273,9 @@
       "meaning_vi": "phụ trách",
       "example": "Who is in charge of organizing the training session?",
       "example_vi": "Ai phụ trách tổ chức buổi đào tạo?",
-      "note_vi": "Đồng nghĩa: responsible for. Câu hỏi 'Who is in charge of...' rất phổ biến ở Part 2."
+      "note_vi": "Đồng nghĩa: responsible for. Câu hỏi 'Who is in charge of...' rất phổ biến ở Part 2.",
+      "audio": "assets/audio/vocab/v30/in-charge-of.mp3",
+      "example_audio": "assets/audio/vocab/v30/in-charge-of-ex.mp3"
     },
     {
       "word": "as of",
@@ -234,7 +284,9 @@
       "meaning_vi": "kể từ (ngày)",
       "example": "As of July 1, all employees must wear ID badges.",
       "example_vi": "Kể từ ngày 1 tháng 7, mọi nhân viên phải đeo thẻ nhân viên.",
-      "note_vi": "Đồng nghĩa: effective (July 1), starting."
+      "note_vi": "Đồng nghĩa: effective (July 1), starting.",
+      "audio": "assets/audio/vocab/v30/as-of.mp3",
+      "example_audio": "assets/audio/vocab/v30/as-of-ex.mp3"
     },
     {
       "word": "at one's earliest convenience",
@@ -242,7 +294,9 @@
       "pos": "phr",
       "meaning_vi": "sớm nhất có thể (khi thuận tiện)",
       "example": "Please contact me at your earliest convenience.",
-      "example_vi": "Vui lòng liên hệ tôi sớm nhất khi bạn có thể."
+      "example_vi": "Vui lòng liên hệ tôi sớm nhất khi bạn có thể.",
+      "audio": "assets/audio/vocab/v30/at-one-s-earliest-convenience.mp3",
+      "example_audio": "assets/audio/vocab/v30/at-one-s-earliest-convenience-ex.mp3"
     },
     {
       "word": "in the event of",
@@ -251,7 +305,9 @@
       "meaning_vi": "trong trường hợp",
       "example": "In the event of a fire, use the stairs instead of the elevator.",
       "example_vi": "Trong trường hợp hỏa hoạn, hãy dùng cầu thang thay vì thang máy.",
-      "note_vi": "in the event of + N; in the event that + mệnh đề."
+      "note_vi": "in the event of + N; in the event that + mệnh đề.",
+      "audio": "assets/audio/vocab/v30/in-the-event-of.mp3",
+      "example_audio": "assets/audio/vocab/v30/in-the-event-of-ex.mp3"
     },
     {
       "word": "be subject to",
@@ -263,7 +319,9 @@
       "collocations": [
         "subject to approval",
         "subject to availability"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v30/be-subject-to.mp3",
+      "example_audio": "assets/audio/vocab/v30/be-subject-to-ex.mp3"
     },
     {
       "word": "regardless of",
@@ -272,7 +330,9 @@
       "meaning_vi": "bất kể",
       "example": "The event will take place regardless of the weather.",
       "example_vi": "Sự kiện sẽ diễn ra bất kể thời tiết thế nào.",
-      "note_vi": "Đồng nghĩa: irrespective of. Không có 'irregardless' trong văn chuẩn."
+      "note_vi": "Đồng nghĩa: irrespective of. Không có 'irregardless' trong văn chuẩn.",
+      "audio": "assets/audio/vocab/v30/regardless-of.mp3",
+      "example_audio": "assets/audio/vocab/v30/regardless-of-ex.mp3"
     }
   ]
 }

@@ -1,11 +1,13 @@
 import React, { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { asset, useData, useManifest } from '../lib/data'
+import { Button, Card, Checkbox, Col, Input, Row, Space, Tag, Typography } from 'antd'
+import { useData, useManifest } from '../lib/data'
 import { getState, pickItems, recordAnswer, updateSilent, useStore } from '../lib/store'
 import { PART_NAMES, useTask } from '../lib/tasks'
 import Markdown from '../components/Markdown'
-import { Collapse, Empty, LevelBadge, Loading, PageHeader, Timer } from '../components/ui'
+import { Collapse, Empty, LevelBadge, Loading, PageHeader, SceneImage, Timer } from '../components/ui'
 
+const { Text, Paragraph, Title } = Typography
 const countWords = (t) => (String(t).trim().match(/\b[\w'-]+\b/g) || []).length
 
 const CHECKLIST = {
@@ -18,7 +20,7 @@ export function WritingEditor({ task, item, exam, onSubmit }) {
   const saved = getState().writing[item.id]
   const [text, setText] = useState(saved?.text || '')
   const [submitted, setSubmitted] = useState(false)
-  const [checks, setChecks] = useState({})
+  const [checks, setChecks] = useState([])
   const minutes = task.id === 'picture-sentence' ? 2 : task.minutes || 10
   useEffect(() => {
     const id = setTimeout(() => updateSilent((s) => { s.writing[item.id] = { ...(s.writing[item.id] || {}), text, ts: Date.now() } }), 500)
@@ -28,39 +30,36 @@ export function WritingEditor({ task, item, exam, onSubmit }) {
   const kwOk = item.keywords?.map((k) => new RegExp('\\b' + k.slice(0, Math.max(3, k.length - 2)), 'i').test(text))
   const list = CHECKLIST[task.id] || []
   return (
-    <div className="card writing-item">
-      <div className="row-between"><span className="muted">{item.id}</span><LevelBadge level={item.level} /></div>
-      {item.image && <img className="scene" src={asset(item.image)} alt="Tranh" />}
-      {item.keywords && <div className="keywords">Từ cho sẵn: {item.keywords.map((k, i) => <span key={k} className={'kw' + (kwOk?.[i] ? ' ok' : '')}>{k}</span>)}</div>}
+    <Card size="small" className="mb" title={<Text type="secondary" style={{ fontWeight: 400 }}>{item.id}</Text>} extra={<LevelBadge level={item.level} />}>
+      {item.image && <SceneImage src={item.image} alt="Tranh" />}
+      {item.keywords && <div className="keywords">Từ cho sẵn: {item.keywords.map((k, i) => <Tag key={k} color={kwOk?.[i] ? 'success' : 'orange'} style={{ fontSize: 14, padding: '2px 10px' }}>{k}</Tag>)}</div>}
       {item.prompt && <pre className="email-prompt">{item.prompt}</pre>}
-      {item.directions && <div className="directions"><b>Directions:</b> {item.directions}</div>}
-      <div className="row-between editor-bar">
+      {item.directions && <Paragraph style={{ background: 'var(--orange-soft)', padding: '8px 12px', borderRadius: 8 }}><b>Directions:</b> {item.directions}</Paragraph>}
+      <Space style={{ width: '100%', justifyContent: 'space-between', margin: '6px 0' }}>
         <Timer seconds={minutes * 60} running={!submitted} label="Còn" />
-        <span className={'wc' + (task.id === 'opinion-essay' && wc >= 300 ? ' ok' : '')}>{wc} từ</span>
+        <Tag color={task.id === 'opinion-essay' && wc >= 300 ? 'success' : 'default'}>{wc} từ</Tag>
+      </Space>
+      <Input.TextArea value={text} onChange={(e) => setText(e.target.value)} disabled={submitted && exam} spellCheck={false}
+        autoSize={{ minRows: task.id === 'picture-sentence' ? 2 : task.id === 'email-response' ? 8 : 14 }}
+        placeholder={task.id === 'picture-sentence' ? 'Viết 1 câu dùng cả hai từ…' : 'Bắt đầu viết…'} style={{ fontSize: 15 }} />
+      <div style={{ marginTop: 10 }}>
+        {!submitted ? <Button type="primary" onClick={() => { setSubmitted(true); onSubmit?.(text) }}>Nộp bài & xem mẫu</Button> : !exam && (
+          <>
+            <div className="checklist">
+              <b>Tự chấm theo tiêu chí:</b>
+              <Checkbox.Group value={checks} onChange={setChecks} style={{ display: 'flex', flexDirection: 'column', gap: 4 }} options={list.map((c, i) => ({ label: c, value: i }))} />
+              <Text type="secondary">Đạt {checks.length}/{list.length}</Text>
+            </div>
+            <div className="sample-block">
+              <Title level={5}>📗 Bài mẫu</Title>
+              {(item.samples || []).map((s, i) => <pre key={i} className="sample-text">{s}</pre>)}
+              {item.notes_vi && <Markdown text={item.notes_vi} />}
+            </div>
+            <Button style={{ marginTop: 10 }} onClick={() => setSubmitted(false)}>Sửa lại bài</Button>
+          </>
+        )}
       </div>
-      <textarea value={text} onChange={(e) => setText(e.target.value)} disabled={submitted && exam}
-        rows={task.id === 'picture-sentence' ? 3 : task.id === 'email-response' ? 10 : 18}
-        placeholder={task.id === 'picture-sentence' ? 'Viết 1 câu dùng cả hai từ…' : 'Bắt đầu viết…'} spellCheck={false} />
-      {!submitted ? (
-        <button className="btn" onClick={() => { setSubmitted(true); onSubmit?.(text) }}>Nộp bài & xem mẫu</button>
-      ) : !exam && (
-        <>
-          <div className="checklist">
-            <b>Tự chấm theo tiêu chí:</b>
-            {list.map((c, i) => (
-              <label key={i}><input type="checkbox" checked={!!checks[i]} onChange={() => setChecks({ ...checks, [i]: !checks[i] })} /> {c}</label>
-            ))}
-            <small className="muted">Đạt {Object.values(checks).filter(Boolean).length}/{list.length}</small>
-          </div>
-          <div className="sample-block">
-            <h4>📗 Bài mẫu</h4>
-            {(item.samples || []).map((s, i) => <pre key={i} className="sample-text">{s}</pre>)}
-            {item.notes_vi && <Markdown text={item.notes_vi} />}
-          </div>
-          <button className="btn ghost" onClick={() => setSubmitted(false)}>Sửa lại bài</button>
-        </>
-      )}
-    </div>
+    </Card>
   )
 }
 
@@ -70,20 +69,20 @@ export function WritingHome() {
   if (!m) return <Loading error={error} />
   return (
     <div>
-      <PageHeader title="📝 Writing" subtitle="8 câu · ~60 phút · thang 0–200. Viết trực tiếp, bản nháp tự lưu, tự chấm theo checklist và so sánh bài mẫu." />
-      <div className="grid-3">
+      <PageHeader title="📝 Writing" subtitle="8 câu · ~60 phút · 0–200 điểm. Bản nháp tự lưu, tự chấm theo checklist và so sánh bài mẫu." />
+      <Row gutter={[16, 16]}>
         {m.writing.map((t, k) => {
           const s = strat?.parts?.find((x) => x.key === 'W' + (k + 1))
           return (
-            <div key={t.id} className="card part-card">
-              <h3>{PART_NAMES.writing[t.id] || t.title_vi}</h3>
-              <p className="muted">{t.title} · {t.count} đề</p>
-              {s?.format_vi && <p><small>{s.format_vi}</small></p>}
-              <Link className="btn" to={`/writing/${t.id}`}>Luyện tập</Link>
-            </div>
+            <Col key={t.id} xs={24} md={8}>
+              <Card title={PART_NAMES.writing[t.id] || t.title_vi} extra={<Tag color="orange" bordered={false}>{t.count} đề</Tag>} style={{ height: '100%' }}>
+                <Paragraph type="secondary">{t.title}{s?.format_vi ? ' — ' + s.format_vi : ''}</Paragraph>
+                <Link to={`/writing/${t.id}`}><Button type="primary">Luyện tập</Button></Link>
+              </Card>
+            </Col>
           )
         })}
-      </div>
+      </Row>
     </div>
   )
 }
@@ -110,13 +109,12 @@ export function WritingPractice() {
         {task.strategy_vi && <><b>Chiến lược:</b><ul>{task.strategy_vi.map((x, i) => <li key={i}><Markdown text={x} /></li>)}</ul></>}
         {task.templates?.length > 0 && <><b>Mẫu câu:</b><ul>{task.templates.map((x, i) => <li key={i}><i>{x.label_vi}:</i> {x.en}</li>)}</ul></>}
       </Collapse>
-      {batch.map((item) => (
-        <WritingEditor key={item.id + idx} task={task} item={item} onSubmit={() => { recordAnswer(item.id, true); t.complete() }} />
-      ))}
-      <div className="row-between">
-        <span className="muted">{answers[batch[0].id] ? 'Đã luyện đề này' : ''}</span>
-        <button className="btn" onClick={() => setIdx(idx + per)}>Đề tiếp →</button>
-      </div>
+      <div style={{ height: 12 }} />
+      {batch.map((item) => <WritingEditor key={item.id + idx} task={task} item={item} onSubmit={() => { recordAnswer(item.id, true); t.complete() }} />)}
+      <Space style={{ width: '100%', justifyContent: 'space-between' }}>
+        <Text type="secondary">{answers[batch[0].id] ? 'Đã luyện đề này' : ''}</Text>
+        <Button type="primary" onClick={() => setIdx(idx + per)}>Đề tiếp →</Button>
+      </Space>
     </div>
   )
 }

@@ -11,7 +11,9 @@
       "meaning_vi": "bộ phận hỗ trợ",
       "example": "Contact the help desk if you cannot log in to your account.",
       "example_vi": "Hãy liên hệ bộ phận hỗ trợ nếu bạn không thể đăng nhập vào tài khoản.",
-      "note_vi": "Đồng nghĩa: customer support, service desk."
+      "note_vi": "Đồng nghĩa: customer support, service desk.",
+      "audio": "assets/audio/vocab/v20/help-desk.mp3",
+      "example_audio": "assets/audio/vocab/v20/help-desk-ex.mp3"
     },
     {
       "word": "complaint",
@@ -25,7 +27,9 @@
         "file a complaint",
         "handle complaints"
       ],
-      "note_vi": "complain about sth / complain to sb."
+      "note_vi": "complain about sth / complain to sb.",
+      "audio": "assets/audio/vocab/v20/complaint.mp3",
+      "example_audio": "assets/audio/vocab/v20/complaint-ex.mp3"
     },
     {
       "word": "assistance",
@@ -39,7 +43,9 @@
         "be of assistance",
         "technical assistance"
       ],
-      "note_vi": "assistance (sự giúp đỡ, không đếm được) vs assistant (người trợ lý) — bẫy Part 5."
+      "note_vi": "assistance (sự giúp đỡ, không đếm được) vs assistant (người trợ lý) — bẫy Part 5.",
+      "audio": "assets/audio/vocab/v20/assistance.mp3",
+      "example_audio": "assets/audio/vocab/v20/assistance-ex.mp3"
     },
     {
       "word": "customer base",
@@ -51,7 +57,9 @@
       "collocations": [
         "loyal customer base",
         "expand the customer base"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v20/customer-base.mp3",
+      "example_audio": "assets/audio/vocab/v20/customer-base-ex.mp3"
     },
     {
       "word": "goodwill",
@@ -63,7 +71,9 @@
       "collocations": [
         "gesture of goodwill",
         "goodwill gesture"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v20/goodwill.mp3",
+      "example_audio": "assets/audio/vocab/v20/goodwill-ex.mp3"
     },
     {
       "word": "replacement",
@@ -73,7 +83,9 @@
       "example": "We will send you a replacement at no additional cost.",
       "example_vi": "Chúng tôi sẽ gửi cho bạn sản phẩm thay thế mà không tính thêm phí.",
       "family": "replace (v), replaceable (adj)",
-      "note_vi": "replace A with B = thay A bằng B."
+      "note_vi": "replace A with B = thay A bằng B.",
+      "audio": "assets/audio/vocab/v20/replacement.mp3",
+      "example_audio": "assets/audio/vocab/v20/replacement-ex.mp3"
     },
     {
       "word": "rapport",
@@ -86,7 +98,9 @@
         "build rapport",
         "establish rapport with"
       ],
-      "note_vi": "Chữ t câm: /ræˈpɔːr/."
+      "note_vi": "Chữ t câm: /ræˈpɔːr/.",
+      "audio": "assets/audio/vocab/v20/rapport.mp3",
+      "example_audio": "assets/audio/vocab/v20/rapport-ex.mp3"
     },
     {
       "word": "resolve",
@@ -99,7 +113,9 @@
       "collocations": [
         "resolve an issue",
         "resolve a dispute"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v20/resolve.mp3",
+      "example_audio": "assets/audio/vocab/v20/resolve-ex.mp3"
     },
     {
       "word": "escalate",
@@ -108,7 +124,9 @@
       "meaning_vi": "chuyển lên cấp cao hơn; leo thang",
       "example": "If the problem continues, I will escalate it to my supervisor.",
       "example_vi": "Nếu vấn đề vẫn tiếp diễn, tôi sẽ chuyển nó lên cấp trên của tôi.",
-      "family": "escalation (n)"
+      "family": "escalation (n)",
+      "audio": "assets/audio/vocab/v20/escalate.mp3",
+      "example_audio": "assets/audio/vocab/v20/escalate-ex.mp3"
     },
     {
       "word": "representative",
@@ -118,7 +136,9 @@
       "example": "Please hold, and a customer service representative will assist you.",
       "example_vi": "Vui lòng giữ máy, nhân viên chăm sóc khách hàng sẽ hỗ trợ bạn.",
       "family": "represent (v), representation (n)",
-      "note_vi": "Đuôi -ive nhưng là danh từ chỉ người — bẫy Part 5 (thường 'a representative')."
+      "note_vi": "Đuôi -ive nhưng là danh từ chỉ người — bẫy Part 5 (thường 'a representative').",
+      "audio": "assets/audio/vocab/v20/representative.mp3",
+      "example_audio": "assets/audio/vocab/v20/representative-ex.mp3"
     },
     {
       "word": "courteous",
@@ -131,7 +151,9 @@
       "collocations": [
         "courtesy call",
         "courtesy shuttle"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v20/courteous.mp3",
+      "example_audio": "assets/audio/vocab/v20/courteous-ex.mp3"
     },
     {
       "word": "compensate",
@@ -144,7 +166,9 @@
       "collocations": [
         "compensate sb for sth",
         "compensation package"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v20/compensate.mp3",
+      "example_audio": "assets/audio/vocab/v20/compensate-ex.mp3"
     },
     {
       "word": "empathize",
@@ -156,7 +180,9 @@
       "family": "empathy (n), empathetic (adj)",
       "collocations": [
         "empathize with"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v20/empathize.mp3",
+      "example_audio": "assets/audio/vocab/v20/empathize-ex.mp3"
     },
     {
       "word": "retention",
@@ -169,7 +195,9 @@
       "collocations": [
         "customer retention",
         "employee retention"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v20/retention.mp3",
+      "example_audio": "assets/audio/vocab/v20/retention-ex.mp3"
     },
     {
       "word": "rebate",
@@ -182,7 +210,9 @@
         "mail-in rebate",
         "claim a rebate"
       ],
-      "note_vi": "rebate = hoàn một phần tiền sau khi mua; refund = hoàn lại toàn bộ khi trả hàng."
+      "note_vi": "rebate = hoàn một phần tiền sau khi mua; refund = hoàn lại toàn bộ khi trả hàng.",
+      "audio": "assets/audio/vocab/v20/rebate.mp3",
+      "example_audio": "assets/audio/vocab/v20/rebate-ex.mp3"
     },
     {
       "word": "toll-free",
@@ -190,7 +220,9 @@
       "pos": "adj",
       "meaning_vi": "miễn phí cuộc gọi",
       "example": "Call our toll-free number for 24-hour support.",
-      "example_vi": "Gọi số miễn phí của chúng tôi để được hỗ trợ 24 giờ."
+      "example_vi": "Gọi số miễn phí của chúng tôi để được hỗ trợ 24 giờ.",
+      "audio": "assets/audio/vocab/v20/toll-free.mp3",
+      "example_audio": "assets/audio/vocab/v20/toll-free-ex.mp3"
     },
     {
       "word": "callback",
@@ -200,7 +232,9 @@
       "example": "Leave your number and we will arrange a callback within an hour.",
       "example_vi": "Hãy để lại số điện thoại, chúng tôi sẽ gọi lại cho bạn trong vòng một giờ.",
       "family": "call back (phrv)",
-      "note_vi": "callback (n, viết liền) vs call back (động từ)."
+      "note_vi": "callback (n, viết liền) vs call back (động từ).",
+      "audio": "assets/audio/vocab/v20/callback.mp3",
+      "example_audio": "assets/audio/vocab/v20/callback-ex.mp3"
     },
     {
       "word": "dissatisfied",
@@ -212,7 +246,9 @@
       "family": "dissatisfaction (n)",
       "collocations": [
         "dissatisfied with"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v20/dissatisfied.mp3",
+      "example_audio": "assets/audio/vocab/v20/dissatisfied-ex.mp3"
     },
     {
       "word": "follow-up",
@@ -222,7 +258,9 @@
       "example": "A representative will make a follow-up call next week.",
       "example_vi": "Một nhân viên sẽ gọi lại để theo dõi vào tuần tới.",
       "family": "follow up (phrv)",
-      "note_vi": "follow-up (n/adj, có gạch nối) vs follow up (động từ, không gạch nối)."
+      "note_vi": "follow-up (n/adj, có gạch nối) vs follow up (động từ, không gạch nối).",
+      "audio": "assets/audio/vocab/v20/follow-up.mp3",
+      "example_audio": "assets/audio/vocab/v20/follow-up-ex.mp3"
     },
     {
       "word": "clientele",
@@ -232,7 +270,9 @@
       "example": "The boutique caters to a wealthy clientele.",
       "example_vi": "Cửa hàng phục vụ tập khách hàng giàu có.",
       "family": "client (n)",
-      "note_vi": "Danh từ tập hợp, không thêm -s."
+      "note_vi": "Danh từ tập hợp, không thêm -s.",
+      "audio": "assets/audio/vocab/v20/clientele.mp3",
+      "example_audio": "assets/audio/vocab/v20/clientele-ex.mp3"
     },
     {
       "word": "after-sales service",
@@ -243,7 +283,9 @@
       "example_vi": "Thương hiệu nổi tiếng với dịch vụ hậu mãi xuất sắc.",
       "collocations": [
         "after-sales support"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v20/after-sales-service.mp3",
+      "example_audio": "assets/audio/vocab/v20/after-sales-service-ex.mp3"
     },
     {
       "word": "sincere",
@@ -256,7 +298,9 @@
       "collocations": [
         "sincere apologies",
         "Sincerely yours"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v20/sincere.mp3",
+      "example_audio": "assets/audio/vocab/v20/sincere-ex.mp3"
     },
     {
       "word": "hassle-free",
@@ -265,7 +309,9 @@
       "meaning_vi": "không rắc rối, dễ dàng",
       "example": "We offer hassle-free returns within 60 days.",
       "example_vi": "Chúng tôi cho phép trả hàng dễ dàng trong vòng 60 ngày.",
-      "family": "hassle (n)"
+      "family": "hassle (n)",
+      "audio": "assets/audio/vocab/v20/hassle-free.mp3",
+      "example_audio": "assets/audio/vocab/v20/hassle-free-ex.mp3"
     },
     {
       "word": "patronage",
@@ -275,7 +321,9 @@
       "example": "Thank you for your continued patronage.",
       "example_vi": "Cảm ơn quý khách đã tiếp tục ủng hộ.",
       "family": "patron (n), patronize (v)",
-      "note_vi": "patron = khách quen (không phải 'người bảo trợ' trong ngữ cảnh nhà hàng/cửa hàng)."
+      "note_vi": "patron = khách quen (không phải 'người bảo trợ' trong ngữ cảnh nhà hàng/cửa hàng).",
+      "audio": "assets/audio/vocab/v20/patronage.mp3",
+      "example_audio": "assets/audio/vocab/v20/patronage-ex.mp3"
     },
     {
       "word": "attentive",
@@ -284,7 +332,9 @@
       "meaning_vi": "chu đáo, ân cần",
       "example": "The waiters were attentive without being intrusive.",
       "example_vi": "Những người phục vụ rất chu đáo mà không gây phiền.",
-      "family": "attention (n), attend (v), attentively (adv)"
+      "family": "attention (n), attend (v), attentively (adv)",
+      "audio": "assets/audio/vocab/v20/attentive.mp3",
+      "example_audio": "assets/audio/vocab/v20/attentive-ex.mp3"
     },
     {
       "word": "responsive",
@@ -296,7 +346,9 @@
       "family": "respond (v), response (n), responsiveness (n)",
       "collocations": [
         "responsive to"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v20/responsive.mp3",
+      "example_audio": "assets/audio/vocab/v20/responsive-ex.mp3"
     },
     {
       "word": "grievance",
@@ -308,7 +360,9 @@
       "collocations": [
         "file a grievance",
         "grievance procedure"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v20/grievance.mp3",
+      "example_audio": "assets/audio/vocab/v20/grievance-ex.mp3"
     },
     {
       "word": "turnaround time",
@@ -320,7 +374,9 @@
       "family": "turn around (phrv)",
       "collocations": [
         "quick turnaround"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v20/turnaround-time.mp3",
+      "example_audio": "assets/audio/vocab/v20/turnaround-time-ex.mp3"
     },
     {
       "word": "store credit",
@@ -328,7 +384,9 @@
       "pos": "n",
       "meaning_vi": "tín dụng mua hàng tại cửa hàng (thay vì hoàn tiền)",
       "example": "Returns without a receipt will receive store credit only.",
-      "example_vi": "Hàng trả lại không có hóa đơn chỉ được nhận tín dụng mua hàng."
+      "example_vi": "Hàng trả lại không có hóa đơn chỉ được nhận tín dụng mua hàng.",
+      "audio": "assets/audio/vocab/v20/store-credit.mp3",
+      "example_audio": "assets/audio/vocab/v20/store-credit-ex.mp3"
     },
     {
       "word": "on hold",
@@ -341,7 +399,9 @@
         "put sb on hold",
         "put a project on hold"
       ],
-      "note_vi": "'The project is on hold' = dự án tạm dừng."
+      "note_vi": "'The project is on hold' = dự án tạm dừng.",
+      "audio": "assets/audio/vocab/v20/on-hold.mp3",
+      "example_audio": "assets/audio/vocab/v20/on-hold-ex.mp3"
     }
   ]
 }

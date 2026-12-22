@@ -1,7 +1,7 @@
 # 🎯 TOEIC 900+ — Lộ trình tự học 4 kỹ năng
 
 Website tự học TOEIC **Listening · Reading · Speaking · Writing**, dành cho người mất gốc, đi từ cơ bản đến **900+ LR** và **180+ SW** trong 2–3 tháng.
-Chạy hoàn toàn tĩnh trên **GitHub Pages**: không cần server hay database. Nội dung để trong các file JSON, tiến độ học lưu trên trình duyệt.
+Chạy hoàn toàn tĩnh trên **GitHub Pages**: không cần server hay database. Giao diện React + **Ant Design** (theme cam, có chế độ tối). Nội dung để trong các file JSON, ảnh và audio là file tĩnh, tiến độ học lưu trên trình duyệt.
 
 👉 Bản online: https://sonvt-nws.github.io/study-toeic/
 
@@ -12,11 +12,12 @@ Chạy hoàn toàn tĩnh trên **GitHub Pages**: không cần server hay databas
 | 🗺️ **Lộ trình 12 tuần** | 84 ngày, 4 giai đoạn (Xây nền → Kỹ năng LR → Nâng cao & SW → Luyện đề). Mỗi ngày có danh sách nhiệm vụ; làm xong thì nhiệm vụ tự được đánh dấu. |
 | 📚 **Từ vựng** | 30 chủ đề × 30 từ (900 từ), có IPA, ví dụ, họ từ và bẫy TOEIC. Học bằng flashcard lặp lại ngắt quãng (Leitner), kèm quiz nghĩa/nghe. |
 | ✏️ **Ngữ pháp** | 24 chủ điểm, giải thích bằng tiếng Việt cho người mất gốc. Mỗi bài có 15 câu luyện kiểu Part 5 kèm giải thích. |
-| 🎧 **Listening** | Part 1–4 đúng format ETS (tranh, hỏi–đáp, hội thoại 3 người, câu hỏi biểu đồ, câu hỏi hàm ý). Audio đọc bằng giọng Mỹ/Anh/Úc/Canada, có transcript và bản dịch. |
-| 📖 **Reading** | Part 5 (150 câu, 5 set), Part 6 (12 đoạn, có câu chèn), Part 7 (đoạn đơn, chuỗi tin nhắn, đoạn đôi/ba). Có đồng hồ bấm giờ và giải thích dẫn chứng. |
+| 🎧 **Listening** | Part 1–4 đúng format ETS (ảnh chụp thật, hỏi–đáp, hội thoại 3 người, câu hỏi biểu đồ, câu hỏi hàm ý). Audio mp3 giọng neural theo 4 accent Mỹ/Anh/Úc(+NZ)/Canada, mỗi người nói một giọng; trình phát có tua, đổi tốc độ, bấm từng câu transcript để nghe lại (shadowing). |
+| 📖 **Reading** | Part 5 (300 câu, 10 set), Part 6 (28 đoạn, có câu chèn), Part 7 (40 đoạn đơn có chuỗi tin nhắn, 24 bộ đoạn đôi/ba). Có đồng hồ bấm giờ và giải thích dẫn chứng. |
 | 🎤 **Speaking** | 5 dạng câu hỏi (Q1–11), bấm giờ chuẩn bị và trả lời đúng như đề, ghi âm để nghe lại, nhận diện giọng nói, bài mẫu và ghi chú phát âm. |
 | 📝 **Writing** | Q1–5 viết câu theo tranh, Q6–7 trả lời email, Q8 bài luận. Có đồng hồ, đếm từ, checklist tự chấm và bài mẫu. |
 | 🏁 **Thi thử** | Mini test LR 50 câu, Full test LR 200 câu (ước tính điểm theo thang 990), thi thử SW đầy đủ. Có lịch sử điểm. |
+| 🔗 **Tài nguyên** | Link đề mẫu chính thức miễn phí của ETS/IIG và các trang luyện đề Việt Nam & quốc tế (làm trực tiếp trên trang gốc), ghi công ảnh. |
 | 💾 **Sao lưu** | Xuất/nhập tiến độ ra file JSON để chuyển sang máy khác. |
 
 ## Cấu trúc thư mục
@@ -58,15 +59,20 @@ npm run validate   # chỉ kiểm tra dữ liệu JSON
 
 `manifest.json` được sinh tự động, nên **không cần sửa tay**.
 
-## Audio
+## Audio & ảnh
 
-Mặc định, app dùng **Web Speech API** của trình duyệt để đọc. Edge có giọng "Natural" rất tự nhiên; Chrome và Safari cũng dùng tốt.
-Nếu muốn có file mp3 cố định, chạy script tùy chọn sau (cần Python và mạng):
+- **Audio**: file mp3 trong `public/assets/audio/`, tạo bằng giọng neural (Microsoft Edge Neural TTS) đúng 4 accent của đề TOEIC.
+  Khi thêm hoặc sửa nội dung nghe, chạy lại lệnh dưới đây; file đã có sẽ được bỏ qua:
 
-```bash
-pip install edge-tts
-python3 tools/gen_audio.py      # tạo public/assets/audio/*.mp3 và ghi trường "audio" vào JSON listening
-```
+  ```bash
+  pip install --target .pylib edge-tts imageio-ffmpeg
+  PYTHONPATH=.pylib python3 tools/gen_audio.py            # listening + vocab + speaking
+  PYTHONPATH=.pylib python3 tools/gen_audio.py listening  # chỉ listening
+  ```
+
+  Chỗ nào chưa có file mp3 thì app tự đọc bằng Text-to-Speech của trình duyệt.
+- **Ảnh**: ảnh chụp thật có giấy phép mở (CC0 / CC BY / CC BY-SA / Public Domain) lấy qua Openverse, ghi công trong `public/data/photos.json` và trang Tài nguyên.
+- **Đề / audio có bản quyền** (ETS, sách luyện thi): không đưa vào repo public này, chỉ dẫn link ở trang Tài nguyên.
 
 ## Nguồn tham khảo cấu trúc đề
 

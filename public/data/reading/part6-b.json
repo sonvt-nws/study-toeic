@@ -1,0 +1,1000 @@
+{
+  "part": 6,
+  "title": "Text Completion (Set B)",
+  "title_vi": "Điền vào đoạn văn (Bộ B)",
+  "directions_vi": "Đọc các đoạn văn dưới đây. Mỗi đoạn có 4 chỗ trống đánh dấu [1]–[4]. Chọn từ, cụm từ hoặc câu phù hợp nhất (A, B, C hoặc D) để hoàn thành đoạn văn. Mỗi đoạn có đúng một câu chèn cả câu – hãy đọc câu trước và sau chỗ trống để chọn câu nối mạch logic; với câu chia thì, chú ý mốc thời gian trong toàn đoạn.",
+  "items": [
+    {
+      "id": "r6-101",
+      "level": 1,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "Notice — Oakridge Community Pool",
+          "text": "Starting Monday, June 2, the Oakridge Community Pool will extend its [1] hours for the summer season. The pool will open at 6:00 A.M. and close at 9:00 P.M. every day.\n\nSwimming lessons for children will also begin that week. Classes are small, so we recommend that parents [2] their children early. [3]\n\nPlease remember that food and glass bottles are not allowed in the pool area. Lockers are available [4] the main entrance for a small fee.\n\nWe look forward to seeing you this summer!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "operating",
+            "operate",
+            "operation",
+            "operated"
+          ],
+          "answer": 0,
+          "explain_vi": "Cần một danh động từ/tính từ đứng trước danh từ 'hours' tạo cụm 'operating hours' (giờ hoạt động). 'operation' là danh từ nhưng cụm chuẩn là 'operating hours'.",
+          "type": "word-form"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "registers",
+            "register",
+            "registered",
+            "registering"
+          ],
+          "answer": 1,
+          "explain_vi": "Sau 'recommend that + chủ ngữ' dùng động từ nguyên mẫu (thể giả định): 'that parents register'.",
+          "type": "verb-tense"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "Our café sells sandwiches and cold drinks.",
+            "The pool was built more than thirty years ago.",
+            "Each class has a maximum of eight students.",
+            "The parking lot will be repaved in the fall."
+          ],
+          "answer": 2,
+          "explain_vi": "Câu trước: 'Classes are small, so we recommend that parents register their children early.' → câu tiếp giải thích lớp nhỏ thế nào: mỗi lớp tối đa 8 học viên. Lưu ý quán cà phê mâu thuẫn với quy định 'food ... not allowed'.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "until",
+            "during",
+            "among",
+            "near"
+          ],
+          "answer": 3,
+          "explain_vi": "Chỉ vị trí của tủ đồ: 'near the main entrance' (gần lối vào chính). 'during/until' chỉ thời gian; 'among' dùng cho nhiều vật.",
+          "type": "vocabulary"
+        }
+      ],
+      "translation_vi": "Thông báo của hồ bơi cộng đồng Oakridge: từ thứ Hai 2/6 kéo dài giờ hoạt động mùa hè (6h–21h hằng ngày). Lớp bơi cho trẻ em bắt đầu tuần đó, lớp nhỏ (tối đa 8 em) nên đăng ký sớm. Không mang đồ ăn, chai thủy tinh; có tủ khóa gần cổng chính, thu phí nhỏ."
+    },
+    {
+      "id": "r6-102",
+      "level": 1,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: Marcus Webb / From: Ellen Cho / Subject: Your order #48211 / Date: April 9",
+          "text": "Dear Mr. Webb,\n\nThank you for your recent order from Pinecrest Home Goods. Unfortunately, the blue table lamp you ordered is [1] out of stock. We expect to receive more lamps from our supplier at the end of the month.\n\n[2] , we can send you the same lamp in white, which is available now. [3] If you prefer to wait for the blue model, no action is needed. We will ship it as soon as it arrives.\n\nWe apologize for the delay and appreciate your [4].\n\nSincerely,\nEllen Cho\nCustomer Service, Pinecrest Home Goods"
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "currently",
+            "current",
+            "currency",
+            "currents"
+          ],
+          "answer": 0,
+          "explain_vi": "Chỗ trống đứng giữa 'is' và cụm tính từ 'out of stock' → cần trạng từ bổ nghĩa: 'currently' (hiện tại).",
+          "type": "word-form"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "Similarly",
+            "As a result",
+            "For example",
+            "Alternatively"
+          ],
+          "answer": 3,
+          "explain_vi": "Câu trước nói đèn xanh hết hàng; câu sau đưa ra lựa chọn khác (đèn trắng) → 'Alternatively' (Hoặc là/Thay vào đó).",
+          "type": "transition"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "Our store hours are posted on our Web site.",
+            "Simply reply to this e-mail if you would like this option.",
+            "The lamp comes with a five-year warranty on all parts.",
+            "We hope you enjoyed shopping at our new location."
+          ],
+          "answer": 1,
+          "explain_vi": "Câu trước đưa ra phương án đèn màu trắng; câu sau nói 'If you prefer to wait..., no action is needed' → câu chèn phải chỉ cách chọn phương án kia: trả lời email nếu muốn chọn ('this option').",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "patiently",
+            "patient",
+            "patience",
+            "patients"
+          ],
+          "answer": 2,
+          "explain_vi": "Sau tính từ sở hữu 'your' cần danh từ: 'appreciate your patience' (cảm ơn sự kiên nhẫn). 'patients' = bệnh nhân, sai nghĩa.",
+          "type": "word-form"
+        }
+      ],
+      "translation_vi": "Email từ bộ phận CSKH Pinecrest Home Goods: đèn bàn màu xanh ông Webb đặt hiện hết hàng, cuối tháng mới có. Có thể gửi ngay đèn cùng mẫu màu trắng – chỉ cần trả lời email nếu muốn; nếu chờ màu xanh thì không cần làm gì, hàng về sẽ gửi ngay."
+    },
+    {
+      "id": "r6-103",
+      "level": 1,
+      "doc_type": "advertisement",
+      "passages": [
+        {
+          "title": "Advertisement — Clearwater Car Wash",
+          "text": "Is your car ready for spring? Bring it to Clearwater Car Wash on Fulton Road! Our team uses only eco-friendly soaps that are [1] on your car's paint.\n\nThis month, we are offering a special deal. Customers who purchase a full-service wash will receive a free interior cleaning. [2]\n\nWe are open seven days a week, and no appointment is [3]. Most washes take less than twenty minutes, so you can wait in our comfortable lounge.\n\nVisit us today and [4] the Clearwater difference!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "gentle",
+            "gently",
+            "gentler",
+            "gentleness"
+          ],
+          "answer": 0,
+          "explain_vi": "Sau động từ 'are' cần tính từ làm vị ngữ: 'are gentle on your car's paint' (dịu nhẹ với lớp sơn).",
+          "type": "word-form"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "Car prices have risen this year.",
+            "Our employees wear blue uniforms.",
+            "Fulton Road is closed for construction.",
+            "This offer ends on April 30."
+          ],
+          "answer": 3,
+          "explain_vi": "Câu trước giới thiệu ưu đãi tháng này ('This month, we are offering a special deal...'). Câu chèn hợp lý cho biết thời hạn ưu đãi: 'This offer ends on April 30.'",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "necessity",
+            "necessary",
+            "necessarily",
+            "necessitate"
+          ],
+          "answer": 1,
+          "explain_vi": "'no appointment is ___' → cần tính từ sau 'is': 'necessary' (không cần đặt lịch).",
+          "type": "word-form"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "experiencing",
+            "experienced",
+            "experience",
+            "to experiencing"
+          ],
+          "answer": 2,
+          "explain_vi": "Cấu trúc song song với câu mệnh lệnh 'Visit us today and ___' → động từ nguyên mẫu 'experience'.",
+          "type": "verb-tense"
+        }
+      ],
+      "translation_vi": "Quảng cáo tiệm rửa xe Clearwater trên đường Fulton: dùng xà phòng thân thiện môi trường, dịu nhẹ với sơn xe. Tháng này mua gói rửa toàn diện được tặng vệ sinh nội thất (hết hạn 30/4). Mở cửa 7 ngày/tuần, không cần hẹn, rửa dưới 20 phút, có phòng chờ."
+    },
+    {
+      "id": "r6-104",
+      "level": 1,
+      "doc_type": "memo",
+      "passages": [
+        {
+          "title": "MEMO — To: All Staff / From: Rita Moreno, Office Manager / Re: Kitchen Refrigerator / Date: Friday, May 16",
+          "text": "Please note that the refrigerator in the staff kitchen will be cleaned out this Friday at 5:00 P.M. Any food that is still inside at that time will be [1] away.\n\nIf you want to keep your items, please take them home before the end of the day. [2]\n\nFrom now on, we will clean the refrigerator on the last Friday of every month. We ask that you label all food with your name and the date. This will help us [3] which items belong to whom.\n\nThank you for helping to keep our kitchen clean and [4]."
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "thrown",
+            "throw",
+            "threw",
+            "throwing"
+          ],
+          "answer": 0,
+          "explain_vi": "Bị động 'will be + V3': đồ ăn 'will be thrown away' (sẽ bị vứt bỏ).",
+          "type": "verb-tense"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "Lunch will be provided at the staff meeting.",
+            "The new microwave was delivered on Tuesday.",
+            "Containers left in the sink will also be removed.",
+            "Our office will be closed on Monday for a holiday."
+          ],
+          "answer": 2,
+          "explain_vi": "Đoạn văn nói về việc dọn dẹp và loại bỏ đồ ăn trong tủ lạnh; câu chèn bổ sung thêm đồ sẽ bị dọn ('will also be removed') – hộp đựng để trong bồn rửa. Các câu còn lại lạc đề.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "identity",
+            "identify",
+            "identical",
+            "identification"
+          ],
+          "answer": 1,
+          "explain_vi": "Cấu trúc 'help + O + V nguyên mẫu': 'help us identify which items belong to whom'.",
+          "type": "word-form"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "organization",
+            "organize",
+            "organizes",
+            "organized"
+          ],
+          "answer": 3,
+          "explain_vi": "Song song với tính từ 'clean' trong cụm 'keep our kitchen clean and ___' → tính từ 'organized' (ngăn nắp).",
+          "type": "word-form"
+        }
+      ],
+      "translation_vi": "Thông báo nội bộ: tủ lạnh phòng ăn nhân viên sẽ được dọn lúc 17h thứ Sáu này, đồ ăn còn lại sẽ bị bỏ; hộp để trong bồn rửa cũng bị dọn. Từ nay dọn vào thứ Sáu cuối mỗi tháng; nhân viên dán nhãn tên và ngày lên đồ ăn."
+    },
+    {
+      "id": "r6-105",
+      "level": 2,
+      "doc_type": "letter",
+      "passages": [
+        {
+          "title": "Letter — Hartwell Dental Group to Ms. Joanne Price",
+          "text": "Dear Ms. Price,\n\nOur records show that you are [1] for your six-month dental checkup. To make an appointment, please call our office at 555-0193 or use the online booking tool on our Web site.\n\nWe are also pleased to announce that Dr. Samuel Okafor has joined our practice. Dr. Okafor [2] patients for more than ten years at a clinic in Lakeside before moving to our area. [3]\n\nAs a reminder, we now accept most major insurance plans. If your insurance has changed since your last visit, please bring your new card with you. Our staff will be happy to [4] your coverage before your appointment.\n\nWe look forward to seeing you soon.\n\nSincerely,\nHartwell Dental Group"
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "due",
+            "late",
+            "ready",
+            "expected"
+          ],
+          "answer": 0,
+          "explain_vi": "Cụm 'be due for + checkup' = đến hạn khám định kỳ. Các từ còn lại không đi với 'for your checkup' theo nghĩa 'đến kỳ'.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "will treat",
+            "is treating",
+            "had treated",
+            "treats"
+          ],
+          "answer": 2,
+          "explain_vi": "Hành động điều trị bệnh nhân ở Lakeside xảy ra trước một hành động quá khứ khác ('before moving to our area') → quá khứ hoàn thành 'had treated'.",
+          "type": "verb-tense"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "Lakeside is known for its beautiful beaches.",
+            "He specializes in dental care for children.",
+            "Please arrive fifteen minutes early.",
+            "Our office will be painted next month."
+          ],
+          "answer": 1,
+          "explain_vi": "Đoạn văn giới thiệu bác sĩ mới Okafor; câu chèn tiếp tục giới thiệu chuyên môn của ông ('He specializes in...'). Câu về Lakeside lạc đề.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "attend",
+            "remind",
+            "decline",
+            "verify"
+          ],
+          "answer": 3,
+          "explain_vi": "'verify your coverage' = xác minh phạm vi bảo hiểm – hợp với ngữ cảnh mang thẻ bảo hiểm mới.",
+          "type": "vocabulary"
+        }
+      ],
+      "translation_vi": "Thư của nha khoa Hartwell nhắc bà Price đã đến hạn khám răng 6 tháng, đặt lịch qua điện thoại hoặc web. Giới thiệu bác sĩ mới Samuel Okafor (hơn 10 năm kinh nghiệm ở Lakeside, chuyên nha khoa trẻ em). Phòng khám nhận hầu hết bảo hiểm; nếu đổi bảo hiểm hãy mang thẻ mới để nhân viên xác minh."
+    },
+    {
+      "id": "r6-106",
+      "level": 2,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Brentford Daily — Business Briefs",
+          "text": "BRENTFORD (September 4) — Valley Fresh Markets announced yesterday that it will open its first store in Brentford next spring. The 3,000-square-meter supermarket will be located in the former Delta Electronics building on Grant Avenue, which has been [1] for nearly two years.\n\nThe company plans to hire about 80 full- and part-time employees. [2] , it will partner with local farms to supply fresh produce. \"We want our stores to reflect the communities they serve,\" said CEO Andrea Lindqvist.\n\n[3] A job fair will be held at the Brentford Public Library on October 12 for those interested in working at the new store. Applicants are encouraged to bring copies of their résumés.\n\nValley Fresh currently operates fourteen stores in the region and is known for its [4] prices."
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "vacant",
+            "vacancy",
+            "vacate",
+            "vacantly"
+          ],
+          "answer": 0,
+          "explain_vi": "Sau 'has been' cần tính từ: 'has been vacant' (bị bỏ trống).",
+          "type": "word-form"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "Nevertheless",
+            "Instead",
+            "In addition",
+            "Otherwise"
+          ],
+          "answer": 2,
+          "explain_vi": "Câu trước: tuyển 80 nhân viên; câu sau: hợp tác với nông trại địa phương → bổ sung thông tin cùng chiều: 'In addition'.",
+          "type": "transition"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "The supermarket will close permanently next year.",
+            "Hiring is expected to begin this fall.",
+            "Ms. Lindqvist declined to comment on the plan.",
+            "Delta Electronics has moved its headquarters overseas."
+          ],
+          "answer": 1,
+          "explain_vi": "Câu sau nói về hội chợ việc làm ngày 12/10 → câu chèn mở đầu chủ đề tuyển dụng: 'Hiring is expected to begin this fall.' Câu về việc đóng cửa vĩnh viễn mâu thuẫn; câu 'declined to comment' mâu thuẫn vì CEO đã phát biểu.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "competitively",
+            "competition",
+            "compete",
+            "competitive"
+          ],
+          "answer": 3,
+          "explain_vi": "Sau 'its' và trước danh từ 'prices' cần tính từ: 'competitive prices' (giá cạnh tranh).",
+          "type": "word-form"
+        }
+      ],
+      "translation_vi": "Tin kinh doanh: Chuỗi siêu thị Valley Fresh sẽ mở cửa hàng đầu tiên ở Brentford vào mùa xuân tới, tại tòa nhà Delta Electronics cũ (bỏ trống gần 2 năm). Dự kiến tuyển 80 nhân viên, hợp tác với nông trại địa phương. Tuyển dụng bắt đầu mùa thu, có hội chợ việc làm ở thư viện ngày 12/10. Chuỗi có 14 cửa hàng, nổi tiếng giá cạnh tranh."
+    },
+    {
+      "id": "r6-107",
+      "level": 2,
+      "doc_type": "web-page",
+      "passages": [
+        {
+          "title": "www.zenithfitnessapp.com/help/subscriptions",
+          "text": "Managing Your Zenith Fitness Subscription\n\nYour Zenith Fitness membership renews [1] at the end of each billing period. You will receive an e-mail reminder seven days before your card is charged.\n\nTo cancel your subscription, go to Settings and select \"Account.\" Then tap \"Cancel Membership\" and follow the instructions on the screen. [2] You will continue to have full access to all workouts until the end of your current billing period.\n\nIf you would like to take a short break instead, you can pause your membership for up to three months. [3] this period, your workout history and saved plans will be stored safely.\n\nFor further assistance, our support team can be [4] through the chat feature in the app."
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "automatically",
+            "automatic",
+            "automate",
+            "automation"
+          ],
+          "answer": 0,
+          "explain_vi": "Bổ nghĩa cho động từ 'renews' → trạng từ 'automatically' (tự động gia hạn).",
+          "type": "word-form"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "Our trainers have years of professional experience.",
+            "Please note that refunds are not given for partial months.",
+            "New workouts are added every Monday.",
+            "Download the app for free from any app store."
+          ],
+          "answer": 1,
+          "explain_vi": "Đoạn văn hướng dẫn hủy gói; câu sau nói vẫn dùng được đến hết kỳ thanh toán → câu chèn hợp lý về chính sách tiền khi hủy: không hoàn tiền cho tháng dùng dở.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "Since",
+            "While",
+            "During",
+            "Unless"
+          ],
+          "answer": 2,
+          "explain_vi": "Trước cụm danh từ 'this period' cần giới từ 'During'. 'While/Unless' là liên từ, cần mệnh đề.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "reaches",
+            "reach",
+            "reaching",
+            "reached"
+          ],
+          "answer": 3,
+          "explain_vi": "Bị động với động từ khuyết thiếu 'can be + V3': 'can be reached' (có thể liên hệ).",
+          "type": "verb-tense"
+        }
+      ],
+      "translation_vi": "Trang trợ giúp ứng dụng Zenith Fitness: gói hội viên tự động gia hạn cuối mỗi kỳ, có email nhắc trước 7 ngày. Hủy trong Settings > Account > Cancel Membership; không hoàn tiền tháng dùng dở, vẫn truy cập đến hết kỳ. Có thể tạm dừng tối đa 3 tháng, dữ liệu được lưu. Liên hệ hỗ trợ qua chat trong ứng dụng."
+    },
+    {
+      "id": "r6-108",
+      "level": 2,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: Conference Speakers / From: Hiroshi Tanaka / Subject: Presentation guidelines / Date: February 20",
+          "text": "Dear Speakers,\n\nThank you again for agreeing to present at the Northern Logistics Forum on March 14. To help everything run smoothly, we ask that you send us your presentation slides by March 7. This will give our technical team time to load them [1] the event.\n\nEach session room is equipped with a projector, a microphone, and a laptop. If you plan to show videos, please let us know in advance so we can test the sound. [2]\n\nSpeakers are asked to arrive at least 30 minutes before their scheduled session. A volunteer will meet you at the registration desk and [3] you to your room.\n\nWe will send the final program to all participants next week. Please review your session details carefully and inform us of any [4] as soon as possible.\n\nBest regards,\nHiroshi Tanaka\nEvent Coordinator"
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "ahead of",
+            "because of",
+            "instead of",
+            "in spite of"
+          ],
+          "answer": 0,
+          "explain_vi": "Gửi slide trước ngày 7/3 để kỹ thuật tải lên 'ahead of the event' (trước sự kiện).",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "Registration fees can be paid by credit card.",
+            "Lunch will be served in the main hall at noon.",
+            "Personal laptops may be used, but you must bring your own adapter.",
+            "The forum was first held ten years ago."
+          ],
+          "answer": 2,
+          "explain_vi": "Đoạn văn nói về thiết bị trong phòng (projector, microphone, laptop) → câu chèn tiếp tục chủ đề thiết bị: được dùng laptop riêng nhưng phải tự mang adapter.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "escorts",
+            "escort",
+            "escorted",
+            "escorting"
+          ],
+          "answer": 1,
+          "explain_vi": "Song song với 'will meet you ... and ___ you' → động từ nguyên mẫu 'escort' (sau 'will').",
+          "type": "verb-tense"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "audiences",
+            "invitations",
+            "payments",
+            "errors"
+          ],
+          "answer": 3,
+          "explain_vi": "'review your session details carefully and inform us of any errors' – xem kỹ chi tiết và báo lỗi sai. Các lựa chọn khác không hợp nghĩa.",
+          "type": "vocabulary"
+        }
+      ],
+      "translation_vi": "Email điều phối viên gửi diễn giả Diễn đàn Logistics phía Bắc (14/3): gửi slide trước 7/3; phòng có máy chiếu, micro, laptop – được dùng laptop riêng nhưng tự mang adapter; báo trước nếu chiếu video. Đến trước 30 phút, tình nguyện viên dẫn vào phòng. Tuần sau gửi chương trình; kiểm tra và báo lỗi sớm."
+    },
+    {
+      "id": "r6-109",
+      "level": 2,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "Notice to Tenants — Silverline Apartments",
+          "text": "Dear Tenants,\n\nThe management office is pleased to inform you that new energy-efficient windows will be installed in all units next month. The work is part of our ongoing effort to [1] heating costs for residents.\n\nInstallation will take place floor by floor, beginning with the top floor on October 6. Each unit will require approximately four hours of work. A detailed schedule will be posted in the lobby one week [2].\n\nPlease make sure that the area in front of your windows is clear of furniture and personal belongings. [3] If you are unable to be home on your scheduled day, a building staff member can let the workers in.\n\nWe appreciate your cooperation. Once the project is complete, we [4] residents to notice a significant difference in comfort."
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "reduce",
+            "reduces",
+            "reduction",
+            "reduced"
+          ],
+          "answer": 0,
+          "explain_vi": "Cấu trúc 'effort to + V nguyên mẫu': 'effort to reduce heating costs'.",
+          "type": "word-form"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "yet",
+            "already",
+            "lately",
+            "beforehand"
+          ],
+          "answer": 3,
+          "explain_vi": "'one week beforehand' = trước đó một tuần. 'already/lately/yet' không đứng sau cụm thời gian theo nghĩa này.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "Rent payments are due on the first of each month.",
+            "This will allow the workers to move around safely.",
+            "The fitness room is open to all residents.",
+            "Several units on the second floor are available."
+          ],
+          "answer": 1,
+          "explain_vi": "Câu trước yêu cầu dọn trống khu vực trước cửa sổ → câu chèn giải thích lý do: 'This will allow the workers to move around safely.' ('This' thay cho việc dọn trống).",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "are expected",
+            "expected",
+            "expect",
+            "had expected"
+          ],
+          "answer": 2,
+          "explain_vi": "Chủ ngữ 'we' chủ động mong đợi cư dân sẽ thấy khác biệt → 'we expect residents to notice'. 'are expected' là bị động, không có tân ngữ.",
+          "type": "verb-tense"
+        }
+      ],
+      "translation_vi": "Thông báo tòa Silverline: tháng tới lắp cửa sổ tiết kiệm năng lượng cho mọi căn để giảm chi phí sưởi. Lắp theo từng tầng từ tầng trên cùng ngày 6/10, mỗi căn khoảng 4 giờ; lịch dán ở sảnh trước 1 tuần. Dọn trống đồ trước cửa sổ để thợ làm việc an toàn; vắng nhà thì nhân viên tòa nhà mở cửa."
+    },
+    {
+      "id": "r6-110",
+      "level": 2,
+      "doc_type": "letter",
+      "passages": [
+        {
+          "title": "Letter — Fairmont Business Association to New Members",
+          "text": "Dear New Member,\n\nWelcome to the Fairmont Business Association! We are delighted that your company has decided to join our growing network of more than 300 local businesses.\n\nAs a member, you are now [1] to a range of benefits, including discounted advertising in our monthly newsletter and free admission to our quarterly networking events. [2]\n\nOur next networking event will take place on November 18 at the Lakeview Hotel. It will feature a talk by Grace Mbeki, [3] marketing firm has helped dozens of small companies expand online.\n\nEnclosed is your membership card. Please keep it in a safe place, as you will need to show it to [4] member discounts at participating stores.\n\nWarm regards,\nPaul Henderson\nMembership Director"
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "entitled",
+            "permitted",
+            "eligible",
+            "allowed"
+          ],
+          "answer": 0,
+          "explain_vi": "Cụm cố định 'be entitled to + danh từ' (được hưởng quyền lợi). 'eligible' đi với 'for'; 'permitted/allowed' đi với 'to + V'.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "The hotel offers a variety of room types.",
+            "Unfortunately, the event has been canceled due to low attendance.",
+            "Our office will relocate to Elm Street next year.",
+            "You can also list your business in our online directory at no charge."
+          ],
+          "answer": 3,
+          "explain_vi": "Câu trước liệt kê quyền lợi hội viên → câu chèn bổ sung quyền lợi khác ('also'): đăng thông tin doanh nghiệp miễn phí trong danh bạ online.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "who",
+            "whose",
+            "which",
+            "whom"
+          ],
+          "answer": 1,
+          "explain_vi": "Đại từ quan hệ chỉ sở hữu trước danh từ 'marketing firm' (công ty của bà ấy) → 'whose'.",
+          "type": "word-form"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "received",
+            "receiving",
+            "receive",
+            "receipt"
+          ],
+          "answer": 2,
+          "explain_vi": "'show it to + V' (để làm gì) – to chỉ mục đích → 'to receive member discounts'.",
+          "type": "verb-tense"
+        }
+      ],
+      "translation_vi": "Thư chào mừng hội viên mới của Hiệp hội Doanh nghiệp Fairmont (hơn 300 doanh nghiệp): quyền lợi gồm giảm giá quảng cáo trên bản tin, dự miễn phí sự kiện giao lưu hằng quý, đăng danh bạ online miễn phí. Sự kiện tiếp theo 18/11 tại khách sạn Lakeview với diễn giả Grace Mbeki. Kèm thẻ hội viên để nhận ưu đãi ở cửa hàng."
+    },
+    {
+      "id": "r6-111",
+      "level": 3,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Coastal Business Review — Industry Update",
+          "text": "After months of speculation, Norwood Shipping confirmed on Tuesday that it will merge with its long-time rival, Albany Freight. The combined company, which will operate under the Norwood name, is expected to become the third-largest cargo carrier in the region.\n\nExecutives from both firms say the merger will allow them to share warehouses and reduce [1] routes. [2] , some industry analysts have raised concerns that the deal could lead to higher shipping rates for small businesses.\n\n\"With fewer competitors in the market, customers may have less bargaining power,\" said economist Lena Haddad. [3]\n\nThe merger still requires approval from government regulators, a process that could take up to a year. Until then, both companies will continue to operate [4]."
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "overlapping",
+            "overlapped",
+            "overlap",
+            "overlaps"
+          ],
+          "answer": 0,
+          "explain_vi": "Tính từ dạng V-ing đứng trước danh từ 'routes': 'overlapping routes' (các tuyến trùng lặp).",
+          "type": "word-form"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "Therefore",
+            "However",
+            "Likewise",
+            "Accordingly"
+          ],
+          "answer": 1,
+          "explain_vi": "Câu trước nêu lợi ích của sáp nhập; câu sau nêu lo ngại của chuyên gia → đối lập: 'However'.",
+          "type": "transition"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "The new warehouse will feature solar panels on its roof.",
+            "Albany Freight was founded by two brothers in 1962.",
+            "Norwood's chief executive, however, insists that prices will remain stable.",
+            "Many of the company's trucks were purchased last year."
+          ],
+          "answer": 2,
+          "explain_vi": "Sau ý kiến lo ngại về giá của nhà kinh tế học, câu chèn đưa ra phản hồi đối lập từ phía công ty ('however... prices will remain stable') – tiếp nối mạch tranh luận về giá cước.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "depend",
+            "independent",
+            "independence",
+            "independently"
+          ],
+          "answer": 3,
+          "explain_vi": "Bổ nghĩa cho động từ 'operate' → trạng từ 'independently' (hoạt động độc lập) trong khi chờ phê duyệt.",
+          "type": "word-form"
+        }
+      ],
+      "translation_vi": "Bài báo: Norwood Shipping xác nhận sáp nhập với đối thủ Albany Freight, công ty mới mang tên Norwood, sẽ là hãng vận tải hàng lớn thứ 3 khu vực. Lợi ích: dùng chung kho, giảm tuyến trùng lặp; nhưng chuyên gia lo giá cước tăng cho doanh nghiệp nhỏ, trong khi CEO Norwood khẳng định giá ổn định. Cần cơ quan quản lý phê duyệt (tới 1 năm), trong lúc đó hai công ty hoạt động độc lập."
+    },
+    {
+      "id": "r6-112",
+      "level": 3,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: Department Heads / From: Olivia Grant, Finance Director / Subject: Budget proposals / Date: August 1",
+          "text": "Dear Department Heads,\n\nAs we begin planning for the next fiscal year, I would like to remind you that budget proposals are due on September 15. This year, we are introducing a new online template, which [1] the review process considerably.\n\nThe template requires you to justify any request that exceeds last year's budget by more than 5 percent. [2] Proposals without this information will be returned for revision.\n\nTo help you get familiar with the new system, the finance team will hold two training sessions next week. [3] session covers the same material, so you only need to attend one.\n\nShould you have any questions in the meantime, please do not hesitate to contact me directly. I appreciate your [4] attention to this matter.\n\nBest regards,\nOlivia Grant"
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "should simplify",
+            "has simplified",
+            "simplified",
+            "was simplifying"
+          ],
+          "answer": 0,
+          "explain_vi": "Mẫu mới vừa được giới thiệu ('we are introducing') nên tác dụng của nó nằm ở tương lai → 'should simplify' (hẳn sẽ đơn giản hóa). Các thì quá khứ/hoàn thành không hợp.",
+          "type": "verb-tense"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "Most employees prefer to work from home on Fridays.",
+            "Last year's company picnic was a great success.",
+            "The finance office is located on the third floor.",
+            "For example, you might explain the need for new equipment or additional staff."
+          ],
+          "answer": 3,
+          "explain_vi": "Câu trước yêu cầu giải trình khoản tăng >5%; câu chèn đưa ví dụ về lý do giải trình ('For example... new equipment or additional staff'). Câu sau 'this information' cũng ám chỉ phần giải trình.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "All",
+            "Each",
+            "Both",
+            "Several"
+          ],
+          "answer": 1,
+          "explain_vi": "Động từ 'covers' chia số ít và danh từ 'session' số ít → 'Each session'. 'All/Both/Several' đi với danh từ số nhiều.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "promptness",
+            "promptly",
+            "prompt",
+            "prompts"
+          ],
+          "answer": 2,
+          "explain_vi": "Đứng giữa 'your' và danh từ 'attention' → tính từ 'prompt' (sự quan tâm kịp thời).",
+          "type": "word-form"
+        }
+      ],
+      "translation_vi": "Email giám đốc tài chính nhắc các trưởng phòng nộp đề xuất ngân sách trước 15/9 bằng mẫu online mới. Khoản vượt ngân sách năm trước hơn 5% phải giải trình (ví dụ cần thiết bị mới, thêm nhân sự), thiếu sẽ bị trả lại. Tuần tới có 2 buổi tập huấn cùng nội dung, chỉ cần dự 1 buổi."
+    },
+    {
+      "id": "r6-113",
+      "level": 3,
+      "doc_type": "memo",
+      "passages": [
+        {
+          "title": "MEMO — To: All Production Staff, Kessler Manufacturing / From: Daniel Ruiz, Plant Manager / Re: Safety audit / Date: June 3",
+          "text": "An external safety audit of our plant has been scheduled for June 24. The auditors will inspect all production lines and review our records of employee training. Our goal is to pass the audit without any [1] findings.\n\nIn preparation, supervisors will conduct a walk-through of each work area next week. They will check that emergency exits are not blocked and that protective equipment is [2] available. [3]\n\nAll employees must also complete the online safety refresher course by June 20. Those who have not finished the course by then will not be permitted to work on the production floor [4] they do so.\n\nThank you for your commitment to maintaining a safe workplace."
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "significant",
+            "signify",
+            "significance",
+            "significantly"
+          ],
+          "answer": 0,
+          "explain_vi": "Trước danh từ 'findings' cần tính từ: 'significant findings' (phát hiện vi phạm nghiêm trọng).",
+          "type": "word-form"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "ready",
+            "readily",
+            "readiness",
+            "readier"
+          ],
+          "answer": 1,
+          "explain_vi": "Bổ nghĩa cho tính từ 'available' → trạng từ 'readily available' (sẵn có).",
+          "type": "word-form"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "New uniforms have been ordered for the sales team.",
+            "The plant will celebrate its 25th anniversary in July.",
+            "Any problems they identify must be corrected before the audit date.",
+            "The cafeteria menu changes every week."
+          ],
+          "answer": 2,
+          "explain_vi": "Câu trước mô tả giám sát kiểm tra lối thoát hiểm, thiết bị bảo hộ → câu chèn nói tiếp: vấn đề 'they identify' phải được khắc phục trước ngày kiểm toán. 'they' = supervisors.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "although",
+            "while",
+            "because",
+            "until"
+          ],
+          "answer": 3,
+          "explain_vi": "'will not be permitted to work ... until they do so' – không được làm cho đến khi hoàn thành khóa học. Liên từ chỉ thời gian 'until' phù hợp.",
+          "type": "vocabulary"
+        }
+      ],
+      "translation_vi": "Thông báo của quản lý nhà máy Kessler: kiểm toán an toàn bên ngoài ngày 24/6, kiểm tra dây chuyền và hồ sơ đào tạo. Tuần tới giám sát đi kiểm tra lối thoát hiểm và thiết bị bảo hộ; mọi vấn đề phải khắc phục trước ngày kiểm toán. Nhân viên phải hoàn thành khóa ôn tập an toàn online trước 20/6, nếu không sẽ không được vào xưởng cho đến khi hoàn thành."
+    },
+    {
+      "id": "r6-114",
+      "level": 3,
+      "doc_type": "web-page",
+      "passages": [
+        {
+          "title": "www.lumenarchitects.com/about",
+          "text": "About Lumen Architects\n\nFounded in 2004 by partners Sofia Reyes and Arjun Mehta, Lumen Architects has grown from a two-person studio into a firm of more than 60 designers, engineers, and planners. Our work ranges from private homes to large public buildings, but every project shares a common goal: creating spaces that are both beautiful and [1].\n\nWe believe that good design begins with listening. Before any drawings are made, our team meets with clients to understand how a space will actually be used. [2]\n\nOver the years, our projects have received [3] awards, including the National Design Prize for the Riverside Public Library. Most recently, we completed a renovation of the historic Carlton Theater, [4] original features were carefully preserved.\n\nTo learn more about our current projects, visit our Portfolio page."
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "functional",
+            "function",
+            "functionally",
+            "functioned"
+          ],
+          "answer": 0,
+          "explain_vi": "Song song với tính từ 'beautiful' trong 'both beautiful and ___' → tính từ 'functional' (tiện dụng).",
+          "type": "word-form"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "Construction costs have risen sharply this year.",
+            "Our main office is open from 9:00 A.M. to 6:00 P.M.",
+            "We also gather input from the people who will work or live there.",
+            "The firm's founders met while studying in Barcelona."
+          ],
+          "answer": 2,
+          "explain_vi": "Đoạn văn nói 'good design begins with listening' – gặp khách hàng để hiểu cách sử dụng không gian; câu chèn mở rộng việc lắng nghe: thu thập ý kiến của người sẽ làm việc/sống ở đó ('also').",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "much",
+            "numerous",
+            "every",
+            "a great deal of"
+          ],
+          "answer": 1,
+          "explain_vi": "Trước danh từ đếm được số nhiều 'awards' → 'numerous'. 'much / a great deal of' dùng cho không đếm được; 'every' đi với số ít.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "what",
+            "which",
+            "where",
+            "whose"
+          ],
+          "answer": 3,
+          "explain_vi": "'the historic Carlton Theater, ___ original features' – các đặc điểm nguyên bản CỦA nhà hát → đại từ sở hữu 'whose'.",
+          "type": "word-form"
+        }
+      ],
+      "translation_vi": "Trang giới thiệu Lumen Architects: thành lập năm 2004 bởi Sofia Reyes và Arjun Mehta, nay hơn 60 nhân sự; mục tiêu tạo không gian vừa đẹp vừa tiện dụng. Thiết kế bắt đầu từ việc lắng nghe khách hàng và người sử dụng. Đạt nhiều giải thưởng (Giải Thiết kế Quốc gia cho thư viện Riverside); gần đây cải tạo nhà hát lịch sử Carlton, giữ nguyên các chi tiết gốc."
+    },
+    {
+      "id": "r6-115",
+      "level": 3,
+      "doc_type": "letter",
+      "passages": [
+        {
+          "title": "Letter — Brightwater Utilities to Mr. Leonard Fisk",
+          "text": "Dear Mr. Fisk,\n\nThank you for contacting Brightwater Utilities regarding the unusually high water bill you received for the month of July. We have reviewed your account and found that the charge was the result of a [1] meter reading.\n\nA technician visited your property on August 12 and confirmed that your meter is working properly. Your actual usage for July was 14 cubic meters, not 41 as originally recorded. [2]\n\nA corrected bill reflecting the accurate amount will be issued within five business days. [3] you have already paid the original amount, the difference will be credited to your next statement.\n\nWe sincerely regret the error and any inconvenience it may have caused. We are reviewing our procedures to ensure that such mistakes [4] in the future.\n\nSincerely,\nKaren Doyle\nCustomer Accounts Department"
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "faulty",
+            "fault",
+            "faultless",
+            "faultily"
+          ],
+          "answer": 0,
+          "explain_vi": "Trước danh từ 'meter reading' cần tính từ: 'faulty' (bị sai). 'faultless' = hoàn hảo, ngược nghĩa.",
+          "type": "word-form"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "Our technicians are available seven days a week.",
+            "Water rates will increase slightly next year.",
+            "It appears that the numbers were accidentally reversed when they were entered.",
+            "Please conserve water during the dry summer months."
+          ],
+          "answer": 2,
+          "explain_vi": "Câu trước: dùng thực tế 14 m³, không phải 41 như ghi nhận → câu chèn giải thích nguyên nhân: các chữ số bị đảo ngược khi nhập (14 ↔ 41).",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "Unless",
+            "If",
+            "Whether",
+            "So that"
+          ],
+          "answer": 1,
+          "explain_vi": "Điều kiện: 'If you have already paid the original amount, the difference will be credited...' (Nếu đã trả số cũ, phần chênh lệch sẽ được cộng vào kỳ sau).",
+          "type": "transition"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "had not occurred",
+            "did not occur",
+            "have not occurred",
+            "do not occur"
+          ],
+          "answer": 3,
+          "explain_vi": "Sau 'ensure that' nói về tương lai ('in the future') dùng hiện tại đơn: 'such mistakes do not occur'.",
+          "type": "verb-tense"
+        }
+      ],
+      "translation_vi": "Thư của công ty nước Brightwater trả lời khiếu nại hóa đơn tháng 7 cao bất thường của ông Fisk: do đọc đồng hồ sai. Kỹ thuật viên kiểm tra ngày 12/8, đồng hồ bình thường; dùng thực tế 14 m³ chứ không phải 41 (số bị đảo khi nhập). Hóa đơn điều chỉnh gửi trong 5 ngày làm việc; nếu đã trả thì phần chênh được trừ vào kỳ sau."
+    },
+    {
+      "id": "r6-116",
+      "level": 3,
+      "doc_type": "advertisement",
+      "passages": [
+        {
+          "title": "Advertisement — Summit Language Institute",
+          "text": "Expand your career opportunities with Summit Language Institute! For over fifteen years, we have helped professionals [1] their communication skills in English, Spanish, Mandarin, and Japanese.\n\nOur courses are designed specifically for busy adults. Classes meet in the evenings and on weekends, and many are also offered online. [2] , students can choose between group lessons and private tutoring.\n\nAll of our instructors are certified and have extensive experience teaching business professionals. [3]\n\nNew courses begin on the first Monday of every month. Register before January 31 and receive a 10 percent discount on your first course. Space is limited, so we recommend enrolling [4]."
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "strengthen",
+            "strength",
+            "strong",
+            "strongly"
+          ],
+          "answer": 0,
+          "explain_vi": "'help + O + V nguyên mẫu': 'helped professionals strengthen their communication skills'.",
+          "type": "word-form"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "Consequently",
+            "In contrast",
+            "Furthermore",
+            "Even so"
+          ],
+          "answer": 2,
+          "explain_vi": "Liệt kê thêm ưu điểm về sự linh hoạt (học tối, cuối tuần, online; thêm lựa chọn học nhóm/kèm riêng) → 'Furthermore'.",
+          "type": "transition"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "The institute is closed on national holidays.",
+            "Many of them have also worked in international companies themselves.",
+            "Textbooks can be purchased at any bookstore.",
+            "Japanese is spoken by more than 120 million people."
+          ],
+          "answer": 1,
+          "explain_vi": "Đoạn văn nói về giáo viên có chứng chỉ và kinh nghiệm dạy người đi làm → câu chèn bổ sung về giáo viên ('Many of them') từng làm việc ở công ty quốc tế.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "barely",
+            "lately",
+            "shortly",
+            "early"
+          ],
+          "answer": 3,
+          "explain_vi": "'Space is limited, so we recommend enrolling early' – chỗ có hạn nên đăng ký sớm. 'lately' = gần đây; 'barely' = hầu như không.",
+          "type": "vocabulary"
+        }
+      ],
+      "translation_vi": "Quảng cáo Học viện Ngôn ngữ Summit: hơn 15 năm giúp người đi làm nâng cao giao tiếp tiếng Anh, Tây Ban Nha, Trung, Nhật. Học tối, cuối tuần, online; chọn học nhóm hoặc kèm riêng. Giáo viên có chứng chỉ, nhiều người từng làm ở công ty quốc tế. Khóa mới khai giảng thứ Hai đầu mỗi tháng; đăng ký trước 31/1 giảm 10%."
+    }
+  ]
+}

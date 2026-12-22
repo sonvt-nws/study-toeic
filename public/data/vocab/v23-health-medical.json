@@ -11,7 +11,9 @@
       "meaning_vi": "bác sĩ (nội khoa)",
       "example": "Consult your physician before starting a new exercise program.",
       "example_vi": "Hãy hỏi ý kiến bác sĩ trước khi bắt đầu chương trình tập luyện mới.",
-      "note_vi": "physician (bác sĩ) ≠ physicist (nhà vật lý)."
+      "note_vi": "physician (bác sĩ) ≠ physicist (nhà vật lý).",
+      "audio": "assets/audio/vocab/v23/physician.mp3",
+      "example_audio": "assets/audio/vocab/v23/physician-ex.mp3"
     },
     {
       "word": "clinic",
@@ -23,7 +25,9 @@
       "family": "clinical (adj)",
       "collocations": [
         "clinical trial"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v23/clinic.mp3",
+      "example_audio": "assets/audio/vocab/v23/clinic-ex.mp3"
     },
     {
       "word": "pharmacy",
@@ -32,7 +36,9 @@
       "meaning_vi": "hiệu thuốc",
       "example": "You can pick up your medicine at the pharmacy downstairs.",
       "example_vi": "Bạn có thể lấy thuốc ở hiệu thuốc tầng dưới.",
-      "family": "pharmacist (n)"
+      "family": "pharmacist (n)",
+      "audio": "assets/audio/vocab/v23/pharmacy.mp3",
+      "example_audio": "assets/audio/vocab/v23/pharmacy-ex.mp3"
     },
     {
       "word": "prescription",
@@ -46,7 +52,9 @@
         "fill a prescription",
         "prescription drugs"
       ],
-      "note_vi": "'fill a prescription' = bán/lấy thuốc theo đơn."
+      "note_vi": "'fill a prescription' = bán/lấy thuốc theo đơn.",
+      "audio": "assets/audio/vocab/v23/prescription.mp3",
+      "example_audio": "assets/audio/vocab/v23/prescription-ex.mp3"
     },
     {
       "word": "symptom",
@@ -54,7 +62,9 @@
       "pos": "n",
       "meaning_vi": "triệu chứng",
       "example": "Employees with flu symptoms should stay home.",
-      "example_vi": "Nhân viên có triệu chứng cúm nên ở nhà."
+      "example_vi": "Nhân viên có triệu chứng cúm nên ở nhà.",
+      "audio": "assets/audio/vocab/v23/symptom.mp3",
+      "example_audio": "assets/audio/vocab/v23/symptom-ex.mp3"
     },
     {
       "word": "diagnosis",
@@ -64,7 +74,9 @@
       "example": "The doctor will give a diagnosis after reviewing the test results.",
       "example_vi": "Bác sĩ sẽ đưa ra chẩn đoán sau khi xem kết quả xét nghiệm.",
       "family": "diagnose (v), diagnostic (adj)",
-      "note_vi": "Số nhiều: diagnoses."
+      "note_vi": "Số nhiều: diagnoses.",
+      "audio": "assets/audio/vocab/v23/diagnosis.mp3",
+      "example_audio": "assets/audio/vocab/v23/diagnosis-ex.mp3"
     },
     {
       "word": "treatment",
@@ -73,7 +85,9 @@
       "meaning_vi": "sự điều trị; sự đối xử",
       "example": "The new treatment has shown promising results.",
       "example_vi": "Phương pháp điều trị mới đã cho thấy kết quả đầy hứa hẹn.",
-      "family": "treat (v)"
+      "family": "treat (v)",
+      "audio": "assets/audio/vocab/v23/treatment.mp3",
+      "example_audio": "assets/audio/vocab/v23/treatment-ex.mp3"
     },
     {
       "word": "checkup",
@@ -85,7 +99,9 @@
       "collocations": [
         "annual checkup",
         "routine checkup"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v23/checkup.mp3",
+      "example_audio": "assets/audio/vocab/v23/checkup-ex.mp3"
     },
     {
       "word": "medication",
@@ -94,7 +110,9 @@
       "meaning_vi": "thuốc (điều trị)",
       "example": "Take this medication twice a day after meals.",
       "example_vi": "Uống thuốc này hai lần mỗi ngày sau bữa ăn.",
-      "family": "medical (adj), medicine (n)"
+      "family": "medical (adj), medicine (n)",
+      "audio": "assets/audio/vocab/v23/medication.mp3",
+      "example_audio": "assets/audio/vocab/v23/medication-ex.mp3"
     },
     {
       "word": "dosage",
@@ -103,7 +121,9 @@
       "meaning_vi": "liều lượng",
       "example": "Do not exceed the recommended dosage.",
       "example_vi": "Không dùng quá liều lượng khuyến nghị.",
-      "family": "dose (n)"
+      "family": "dose (n)",
+      "audio": "assets/audio/vocab/v23/dosage.mp3",
+      "example_audio": "assets/audio/vocab/v23/dosage-ex.mp3"
     },
     {
       "word": "physical therapy",
@@ -112,7 +132,9 @@
       "meaning_vi": "vật lý trị liệu",
       "example": "She needs eight weeks of physical therapy after the injury.",
       "example_vi": "Cô ấy cần tám tuần vật lý trị liệu sau chấn thương.",
-      "family": "therapist (n), therapeutic (adj)"
+      "family": "therapist (n), therapeutic (adj)",
+      "audio": "assets/audio/vocab/v23/physical-therapy.mp3",
+      "example_audio": "assets/audio/vocab/v23/physical-therapy-ex.mp3"
     },
     {
       "word": "recover",
@@ -125,7 +147,9 @@
       "collocations": [
         "recover from",
         "make a full recovery"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v23/recover.mp3",
+      "example_audio": "assets/audio/vocab/v23/recover-ex.mp3"
     },
     {
       "word": "surgeon",
@@ -134,7 +158,9 @@
       "meaning_vi": "bác sĩ phẫu thuật",
       "example": "The surgeon has performed hundreds of similar operations.",
       "example_vi": "Bác sĩ phẫu thuật đã thực hiện hàng trăm ca mổ tương tự.",
-      "family": "surgery (n), surgical (adj)"
+      "family": "surgery (n), surgical (adj)",
+      "audio": "assets/audio/vocab/v23/surgeon.mp3",
+      "example_audio": "assets/audio/vocab/v23/surgeon-ex.mp3"
     },
     {
       "word": "patient",
@@ -144,7 +170,9 @@
       "example": "New patients should arrive 15 minutes early to fill out forms.",
       "example_vi": "Bệnh nhân mới nên đến sớm 15 phút để điền giấy tờ.",
       "family": "patience (n), patiently (adv)",
-      "note_vi": "Đa nghĩa: 'Thank you for being patient' = cảm ơn vì đã kiên nhẫn."
+      "note_vi": "Đa nghĩa: 'Thank you for being patient' = cảm ơn vì đã kiên nhẫn.",
+      "audio": "assets/audio/vocab/v23/patient.mp3",
+      "example_audio": "assets/audio/vocab/v23/patient-ex.mp3"
     },
     {
       "word": "outpatient",
@@ -153,7 +181,9 @@
       "meaning_vi": "ngoại trú",
       "example": "The procedure is done on an outpatient basis.",
       "example_vi": "Thủ thuật được thực hiện theo hình thức ngoại trú.",
-      "note_vi": "Trái nghĩa: inpatient (nội trú)."
+      "note_vi": "Trái nghĩa: inpatient (nội trú).",
+      "audio": "assets/audio/vocab/v23/outpatient.mp3",
+      "example_audio": "assets/audio/vocab/v23/outpatient-ex.mp3"
     },
     {
       "word": "wellness",
@@ -165,7 +195,9 @@
       "collocations": [
         "wellness program",
         "wellness center"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v23/wellness.mp3",
+      "example_audio": "assets/audio/vocab/v23/wellness-ex.mp3"
     },
     {
       "word": "nutrition",
@@ -174,7 +206,9 @@
       "meaning_vi": "dinh dưỡng",
       "example": "The cafeteria now displays nutrition information for every dish.",
       "example_vi": "Căng tin giờ hiển thị thông tin dinh dưỡng cho mọi món ăn.",
-      "family": "nutritious (adj), nutritional (adj), nutrient (n)"
+      "family": "nutritious (adj), nutritional (adj), nutrient (n)",
+      "audio": "assets/audio/vocab/v23/nutrition.mp3",
+      "example_audio": "assets/audio/vocab/v23/nutrition-ex.mp3"
     },
     {
       "word": "dental",
@@ -187,7 +221,9 @@
       "collocations": [
         "dental appointment",
         "dental clinic"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v23/dental.mp3",
+      "example_audio": "assets/audio/vocab/v23/dental-ex.mp3"
     },
     {
       "word": "immunization",
@@ -196,7 +232,9 @@
       "meaning_vi": "sự tiêm chủng",
       "example": "Staff traveling abroad should check immunization requirements.",
       "example_vi": "Nhân viên đi nước ngoài nên kiểm tra yêu cầu tiêm chủng.",
-      "family": "immunize (v), immune (adj)"
+      "family": "immunize (v), immune (adj)",
+      "audio": "assets/audio/vocab/v23/immunization.mp3",
+      "example_audio": "assets/audio/vocab/v23/immunization-ex.mp3"
     },
     {
       "word": "side effect",
@@ -204,7 +242,9 @@
       "pos": "n",
       "meaning_vi": "tác dụng phụ",
       "example": "Drowsiness is a common side effect of this medicine.",
-      "example_vi": "Buồn ngủ là tác dụng phụ thường gặp của thuốc này."
+      "example_vi": "Buồn ngủ là tác dụng phụ thường gặp của thuốc này.",
+      "audio": "assets/audio/vocab/v23/side-effect.mp3",
+      "example_audio": "assets/audio/vocab/v23/side-effect-ex.mp3"
     },
     {
       "word": "chronic",
@@ -217,7 +257,9 @@
       "collocations": [
         "chronic shortage",
         "chronic illness"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v23/chronic.mp3",
+      "example_audio": "assets/audio/vocab/v23/chronic-ex.mp3"
     },
     {
       "word": "contagious",
@@ -225,7 +267,9 @@
       "pos": "adj",
       "meaning_vi": "dễ lây",
       "example": "Please stay home if you have a contagious illness.",
-      "example_vi": "Vui lòng ở nhà nếu bạn mắc bệnh dễ lây."
+      "example_vi": "Vui lòng ở nhà nếu bạn mắc bệnh dễ lây.",
+      "audio": "assets/audio/vocab/v23/contagious.mp3",
+      "example_audio": "assets/audio/vocab/v23/contagious-ex.mp3"
     },
     {
       "word": "hygiene",
@@ -234,7 +278,9 @@
       "meaning_vi": "vệ sinh",
       "example": "Kitchen staff must follow strict hygiene standards.",
       "example_vi": "Nhân viên bếp phải tuân thủ tiêu chuẩn vệ sinh nghiêm ngặt.",
-      "family": "hygienic (adj)"
+      "family": "hygienic (adj)",
+      "audio": "assets/audio/vocab/v23/hygiene.mp3",
+      "example_audio": "assets/audio/vocab/v23/hygiene-ex.mp3"
     },
     {
       "word": "first aid",
@@ -246,7 +292,9 @@
       "collocations": [
         "first aid kit",
         "first aid training"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v23/first-aid.mp3",
+      "example_audio": "assets/audio/vocab/v23/first-aid-ex.mp3"
     },
     {
       "word": "ergonomic",
@@ -255,7 +303,9 @@
       "meaning_vi": "thiết kế công thái học (thoải mái, giảm mỏi)",
       "example": "All workstations are equipped with ergonomic chairs.",
       "example_vi": "Tất cả bàn làm việc đều được trang bị ghế công thái học.",
-      "family": "ergonomics (n), ergonomically (adv)"
+      "family": "ergonomics (n), ergonomically (adv)",
+      "audio": "assets/audio/vocab/v23/ergonomic.mp3",
+      "example_audio": "assets/audio/vocab/v23/ergonomic-ex.mp3"
     },
     {
       "word": "fatigue",
@@ -263,7 +313,9 @@
       "pos": "n",
       "meaning_vi": "sự mệt mỏi",
       "example": "Long shifts can lead to fatigue and mistakes.",
-      "example_vi": "Ca làm dài có thể dẫn đến mệt mỏi và sai sót."
+      "example_vi": "Ca làm dài có thể dẫn đến mệt mỏi và sai sót.",
+      "audio": "assets/audio/vocab/v23/fatigue.mp3",
+      "example_audio": "assets/audio/vocab/v23/fatigue-ex.mp3"
     },
     {
       "word": "referral",
@@ -277,7 +329,9 @@
         "referral program",
         "refer to"
       ],
-      "note_vi": "Cũng dùng trong tuyển dụng: 'employee referral' = nhân viên giới thiệu ứng viên."
+      "note_vi": "Cũng dùng trong tuyển dụng: 'employee referral' = nhân viên giới thiệu ứng viên.",
+      "audio": "assets/audio/vocab/v23/referral.mp3",
+      "example_audio": "assets/audio/vocab/v23/referral-ex.mp3"
     },
     {
       "word": "medical records",
@@ -285,7 +339,9 @@
       "pos": "n",
       "meaning_vi": "hồ sơ bệnh án",
       "example": "Patients can now view their medical records online.",
-      "example_vi": "Bệnh nhân giờ có thể xem hồ sơ bệnh án trực tuyến."
+      "example_vi": "Bệnh nhân giờ có thể xem hồ sơ bệnh án trực tuyến.",
+      "audio": "assets/audio/vocab/v23/medical-records.mp3",
+      "example_audio": "assets/audio/vocab/v23/medical-records-ex.mp3"
     },
     {
       "word": "pharmaceutical",
@@ -298,7 +354,9 @@
       "collocations": [
         "pharmaceutical company",
         "pharmaceutical industry"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v23/pharmaceutical.mp3",
+      "example_audio": "assets/audio/vocab/v23/pharmaceutical-ex.mp3"
     },
     {
       "word": "consult",
@@ -312,7 +370,9 @@
         "consult a doctor",
         "consult with"
       ],
-      "note_vi": "consult sb (không cần 'with' khi hỏi chuyên gia); consult a manual = tra cứu."
+      "note_vi": "consult sb (không cần 'with' khi hỏi chuyên gia); consult a manual = tra cứu.",
+      "audio": "assets/audio/vocab/v23/consult.mp3",
+      "example_audio": "assets/audio/vocab/v23/consult-ex.mp3"
     }
   ]
 }

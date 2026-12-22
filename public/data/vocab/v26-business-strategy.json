@@ -12,7 +12,12 @@
       "example": "The merger of the two airlines was approved by regulators.",
       "example_vi": "Thương vụ sáp nhập hai hãng hàng không đã được cơ quan quản lý phê duyệt.",
       "family": "merge (v)",
-      "collocations": ["mergers and acquisitions", "merge with"]
+      "collocations": [
+        "mergers and acquisitions",
+        "merge with"
+      ],
+      "audio": "assets/audio/vocab/v26/merger.mp3",
+      "example_audio": "assets/audio/vocab/v26/merger-ex.mp3"
     },
     {
       "word": "acquisition",
@@ -21,7 +26,9 @@
       "meaning_vi": "sự mua lại, thâu tóm; sự đạt được",
       "example": "The acquisition of the startup gave us access to new technology.",
       "example_vi": "Việc mua lại công ty khởi nghiệp giúp chúng tôi tiếp cận công nghệ mới.",
-      "family": "acquire (v)"
+      "family": "acquire (v)",
+      "audio": "assets/audio/vocab/v26/acquisition.mp3",
+      "example_audio": "assets/audio/vocab/v26/acquisition-ex.mp3"
     },
     {
       "word": "consolidate",
@@ -31,7 +38,12 @@
       "example": "The firm plans to consolidate its three regional offices into one.",
       "example_vi": "Công ty dự định hợp nhất ba văn phòng khu vực thành một.",
       "family": "consolidation (n), consolidated (adj)",
-      "collocations": ["consolidate operations", "consolidate one's position"]
+      "collocations": [
+        "consolidate operations",
+        "consolidate one's position"
+      ],
+      "audio": "assets/audio/vocab/v26/consolidate.mp3",
+      "example_audio": "assets/audio/vocab/v26/consolidate-ex.mp3"
     },
     {
       "word": "restructure",
@@ -40,7 +52,9 @@
       "meaning_vi": "tái cấu trúc",
       "example": "The company was restructured to reduce costs.",
       "example_vi": "Công ty đã được tái cấu trúc để giảm chi phí.",
-      "family": "restructuring (n)"
+      "family": "restructuring (n)",
+      "audio": "assets/audio/vocab/v26/restructure.mp3",
+      "example_audio": "assets/audio/vocab/v26/restructure-ex.mp3"
     },
     {
       "word": "diversify",
@@ -50,7 +64,11 @@
       "example": "We need to diversify our product line to reach younger customers.",
       "example_vi": "Chúng ta cần đa dạng hóa dòng sản phẩm để tiếp cận khách hàng trẻ.",
       "family": "diversification (n), diverse (adj), diversity (n)",
-      "collocations": ["diversify into"]
+      "collocations": [
+        "diversify into"
+      ],
+      "audio": "assets/audio/vocab/v26/diversify.mp3",
+      "example_audio": "assets/audio/vocab/v26/diversify-ex.mp3"
     },
     {
       "word": "leverage",
@@ -58,7 +76,9 @@
       "pos": "v",
       "meaning_vi": "tận dụng, khai thác; (n) đòn bẩy, lợi thế",
       "example": "We should leverage our strong brand to enter new markets.",
-      "example_vi": "Chúng ta nên tận dụng thương hiệu mạnh để thâm nhập thị trường mới."
+      "example_vi": "Chúng ta nên tận dụng thương hiệu mạnh để thâm nhập thị trường mới.",
+      "audio": "assets/audio/vocab/v26/leverage.mp3",
+      "example_audio": "assets/audio/vocab/v26/leverage-ex.mp3"
     },
     {
       "word": "benchmark",
@@ -67,7 +87,12 @@
       "meaning_vi": "tiêu chuẩn so sánh, chuẩn mực",
       "example": "Our service has become the benchmark for the industry.",
       "example_vi": "Dịch vụ của chúng tôi đã trở thành chuẩn mực của ngành.",
-      "collocations": ["set a benchmark", "industry benchmark"]
+      "collocations": [
+        "set a benchmark",
+        "industry benchmark"
+      ],
+      "audio": "assets/audio/vocab/v26/benchmark.mp3",
+      "example_audio": "assets/audio/vocab/v26/benchmark-ex.mp3"
     },
     {
       "word": "initiative",
@@ -77,8 +102,13 @@
       "example": "The recycling initiative was proposed by a junior employee.",
       "example_vi": "Sáng kiến tái chế do một nhân viên trẻ đề xuất.",
       "family": "initiate (v), initial (adj), initially (adv)",
-      "collocations": ["take the initiative", "launch an initiative"],
-      "note_vi": "Đuôi -ive nhưng là danh từ — bẫy word-form Part 5."
+      "collocations": [
+        "take the initiative",
+        "launch an initiative"
+      ],
+      "note_vi": "Đuôi -ive nhưng là danh từ — bẫy word-form Part 5.",
+      "audio": "assets/audio/vocab/v26/initiative.mp3",
+      "example_audio": "assets/audio/vocab/v26/initiative-ex.mp3"
     },
     {
       "word": "objective",
@@ -88,7 +118,9 @@
       "example": "Our main objective this year is to expand into Asia.",
       "example_vi": "Mục tiêu chính năm nay của chúng tôi là mở rộng sang châu Á.",
       "family": "objectively (adv), objectivity (n)",
-      "note_vi": "Vừa là danh từ (mục tiêu) vừa là tính từ (khách quan)."
+      "note_vi": "Vừa là danh từ (mục tiêu) vừa là tính từ (khách quan).",
+      "audio": "assets/audio/vocab/v26/objective.mp3",
+      "example_audio": "assets/audio/vocab/v26/objective-ex.mp3"
     },
     {
       "word": "feasibility",
@@ -98,7 +130,11 @@
       "example": "A feasibility study will be completed before any investment.",
       "example_vi": "Một nghiên cứu khả thi sẽ được hoàn thành trước khi đầu tư.",
       "family": "feasible (adj)",
-      "collocations": ["feasibility study"]
+      "collocations": [
+        "feasibility study"
+      ],
+      "audio": "assets/audio/vocab/v26/feasibility.mp3",
+      "example_audio": "assets/audio/vocab/v26/feasibility-ex.mp3"
     },
     {
       "word": "contingency",
@@ -108,8 +144,13 @@
       "example": "We have a contingency plan in case the supplier fails to deliver.",
       "example_vi": "Chúng tôi có kế hoạch dự phòng nếu nhà cung cấp không giao hàng.",
       "family": "contingent (adj)",
-      "collocations": ["contingency plan", "contingent on/upon"],
-      "note_vi": "'contingent upon approval' = tùy thuộc vào sự phê duyệt."
+      "collocations": [
+        "contingency plan",
+        "contingent on/upon"
+      ],
+      "note_vi": "'contingent upon approval' = tùy thuộc vào sự phê duyệt.",
+      "audio": "assets/audio/vocab/v26/contingency.mp3",
+      "example_audio": "assets/audio/vocab/v26/contingency-ex.mp3"
     },
     {
       "word": "delegate",
@@ -119,7 +160,9 @@
       "example": "Good managers know how to delegate tasks effectively.",
       "example_vi": "Người quản lý giỏi biết cách giao việc hiệu quả.",
       "family": "delegation (n)",
-      "note_vi": "Danh từ /ˈdelɪɡət/ = đại biểu hội nghị; động từ /ˈdelɪɡeɪt/."
+      "note_vi": "Danh từ /ˈdelɪɡət/ = đại biểu hội nghị; động từ /ˈdelɪɡeɪt/.",
+      "audio": "assets/audio/vocab/v26/delegate.mp3",
+      "example_audio": "assets/audio/vocab/v26/delegate-ex.mp3"
     },
     {
       "word": "oversee",
@@ -129,7 +172,9 @@
       "example": "Ms. Wong will oversee the expansion project.",
       "example_vi": "Cô Wong sẽ giám sát dự án mở rộng.",
       "family": "overseer (n)",
-      "note_vi": "Bất quy tắc: oversee – oversaw – overseen. Đừng nhầm với overseas (hải ngoại)."
+      "note_vi": "Bất quy tắc: oversee – oversaw – overseen. Đừng nhầm với overseas (hải ngoại).",
+      "audio": "assets/audio/vocab/v26/oversee.mp3",
+      "example_audio": "assets/audio/vocab/v26/oversee-ex.mp3"
     },
     {
       "word": "implement",
@@ -139,7 +184,12 @@
       "example": "The new policy will be implemented starting in January.",
       "example_vi": "Chính sách mới sẽ được thực hiện bắt đầu từ tháng Một.",
       "family": "implementation (n)",
-      "collocations": ["implement a plan", "implement changes"]
+      "collocations": [
+        "implement a plan",
+        "implement changes"
+      ],
+      "audio": "assets/audio/vocab/v26/implement.mp3",
+      "example_audio": "assets/audio/vocab/v26/implement-ex.mp3"
     },
     {
       "word": "synergy",
@@ -147,7 +197,9 @@
       "pos": "n",
       "meaning_vi": "sức mạnh cộng hưởng",
       "example": "The merger is expected to create synergies in research and marketing.",
-      "example_vi": "Thương vụ sáp nhập dự kiến tạo ra sức mạnh cộng hưởng trong nghiên cứu và tiếp thị."
+      "example_vi": "Thương vụ sáp nhập dự kiến tạo ra sức mạnh cộng hưởng trong nghiên cứu và tiếp thị.",
+      "audio": "assets/audio/vocab/v26/synergy.mp3",
+      "example_audio": "assets/audio/vocab/v26/synergy-ex.mp3"
     },
     {
       "word": "stakeholder",
@@ -155,7 +207,9 @@
       "pos": "n",
       "meaning_vi": "bên liên quan",
       "example": "All stakeholders were consulted before the decision was made.",
-      "example_vi": "Tất cả các bên liên quan đã được tham vấn trước khi ra quyết định."
+      "example_vi": "Tất cả các bên liên quan đã được tham vấn trước khi ra quyết định.",
+      "audio": "assets/audio/vocab/v26/stakeholder.mp3",
+      "example_audio": "assets/audio/vocab/v26/stakeholder-ex.mp3"
     },
     {
       "word": "viable",
@@ -165,7 +219,12 @@
       "example": "Opening a second branch is not financially viable at this time.",
       "example_vi": "Mở chi nhánh thứ hai hiện chưa khả thi về mặt tài chính.",
       "family": "viability (n)",
-      "collocations": ["viable option", "commercially viable"]
+      "collocations": [
+        "viable option",
+        "commercially viable"
+      ],
+      "audio": "assets/audio/vocab/v26/viable.mp3",
+      "example_audio": "assets/audio/vocab/v26/viable-ex.mp3"
     },
     {
       "word": "competitive edge",
@@ -174,7 +233,9 @@
       "meaning_vi": "lợi thế cạnh tranh",
       "example": "Fast delivery gives us a competitive edge over our rivals.",
       "example_vi": "Giao hàng nhanh mang lại cho chúng tôi lợi thế cạnh tranh so với đối thủ.",
-      "family": "compete (v), competition (n), competitor (n), competitive (adj)"
+      "family": "compete (v), competition (n), competitor (n), competitive (adj)",
+      "audio": "assets/audio/vocab/v26/competitive-edge.mp3",
+      "example_audio": "assets/audio/vocab/v26/competitive-edge-ex.mp3"
     },
     {
       "word": "outsource",
@@ -183,7 +244,9 @@
       "meaning_vi": "thuê ngoài",
       "example": "We outsource our IT support to a specialized firm.",
       "example_vi": "Chúng tôi thuê ngoài dịch vụ hỗ trợ IT cho một công ty chuyên môn.",
-      "family": "outsourcing (n)"
+      "family": "outsourcing (n)",
+      "audio": "assets/audio/vocab/v26/outsource.mp3",
+      "example_audio": "assets/audio/vocab/v26/outsource-ex.mp3"
     },
     {
       "word": "downsize",
@@ -192,7 +255,9 @@
       "meaning_vi": "cắt giảm quy mô (nhân sự)",
       "example": "The company was forced to downsize after losing its largest client.",
       "example_vi": "Công ty buộc phải cắt giảm quy mô sau khi mất khách hàng lớn nhất.",
-      "family": "downsizing (n)"
+      "family": "downsizing (n)",
+      "audio": "assets/audio/vocab/v26/downsize.mp3",
+      "example_audio": "assets/audio/vocab/v26/downsize-ex.mp3"
     },
     {
       "word": "spearhead",
@@ -200,7 +265,9 @@
       "pos": "v",
       "meaning_vi": "dẫn đầu, khởi xướng",
       "example": "Mr. Kato spearheaded the company's move into online sales.",
-      "example_vi": "Ông Kato đã dẫn đầu việc đưa công ty sang bán hàng trực tuyến."
+      "example_vi": "Ông Kato đã dẫn đầu việc đưa công ty sang bán hàng trực tuyến.",
+      "audio": "assets/audio/vocab/v26/spearhead.mp3",
+      "example_audio": "assets/audio/vocab/v26/spearhead-ex.mp3"
     },
     {
       "word": "prioritize",
@@ -210,7 +277,12 @@
       "example": "Please prioritize the client's request over internal tasks.",
       "example_vi": "Vui lòng ưu tiên yêu cầu của khách hàng hơn các việc nội bộ.",
       "family": "priority (n)",
-      "collocations": ["top priority", "give priority to"]
+      "collocations": [
+        "top priority",
+        "give priority to"
+      ],
+      "audio": "assets/audio/vocab/v26/prioritize.mp3",
+      "example_audio": "assets/audio/vocab/v26/prioritize-ex.mp3"
     },
     {
       "word": "milestone",
@@ -219,7 +291,12 @@
       "meaning_vi": "cột mốc quan trọng",
       "example": "Reaching one million users was a major milestone for the company.",
       "example_vi": "Đạt một triệu người dùng là cột mốc quan trọng của công ty.",
-      "collocations": ["reach a milestone", "project milestones"]
+      "collocations": [
+        "reach a milestone",
+        "project milestones"
+      ],
+      "audio": "assets/audio/vocab/v26/milestone.mp3",
+      "example_audio": "assets/audio/vocab/v26/milestone-ex.mp3"
     },
     {
       "word": "mission statement",
@@ -227,7 +304,9 @@
       "pos": "n",
       "meaning_vi": "tuyên bố sứ mệnh",
       "example": "Our mission statement emphasizes quality and sustainability.",
-      "example_vi": "Tuyên bố sứ mệnh của chúng tôi nhấn mạnh chất lượng và tính bền vững."
+      "example_vi": "Tuyên bố sứ mệnh của chúng tôi nhấn mạnh chất lượng và tính bền vững.",
+      "audio": "assets/audio/vocab/v26/mission-statement.mp3",
+      "example_audio": "assets/audio/vocab/v26/mission-statement-ex.mp3"
     },
     {
       "word": "imperative",
@@ -236,7 +315,9 @@
       "meaning_vi": "cấp bách, bắt buộc; (n) điều bắt buộc",
       "example": "It is imperative that the report be submitted by Friday.",
       "example_vi": "Bắt buộc báo cáo phải được nộp trước thứ Sáu.",
-      "note_vi": "Sau 'It is imperative that' dùng động từ nguyên mẫu (giả định): 'that he be / that she submit'."
+      "note_vi": "Sau 'It is imperative that' dùng động từ nguyên mẫu (giả định): 'that he be / that she submit'.",
+      "audio": "assets/audio/vocab/v26/imperative.mp3",
+      "example_audio": "assets/audio/vocab/v26/imperative-ex.mp3"
     },
     {
       "word": "foresee",
@@ -246,7 +327,12 @@
       "example": "We do not foresee any problems with the new schedule.",
       "example_vi": "Chúng tôi không lường trước vấn đề nào với lịch trình mới.",
       "family": "foreseeable (adj), unforeseen (adj)",
-      "collocations": ["for the foreseeable future", "unforeseen circumstances"]
+      "collocations": [
+        "for the foreseeable future",
+        "unforeseen circumstances"
+      ],
+      "audio": "assets/audio/vocab/v26/foresee.mp3",
+      "example_audio": "assets/audio/vocab/v26/foresee-ex.mp3"
     },
     {
       "word": "alliance",
@@ -256,7 +342,12 @@
       "example": "The two firms formed a strategic alliance to share distribution networks.",
       "example_vi": "Hai công ty đã thành lập liên minh chiến lược để chia sẻ mạng lưới phân phối.",
       "family": "ally (n, v)",
-      "collocations": ["strategic alliance", "form an alliance"]
+      "collocations": [
+        "strategic alliance",
+        "form an alliance"
+      ],
+      "audio": "assets/audio/vocab/v26/alliance.mp3",
+      "example_audio": "assets/audio/vocab/v26/alliance-ex.mp3"
     },
     {
       "word": "subsidiary",
@@ -265,7 +356,9 @@
       "meaning_vi": "công ty con",
       "example": "The company operates subsidiaries in five countries.",
       "example_vi": "Công ty vận hành các công ty con ở năm quốc gia.",
-      "note_vi": "Trái nghĩa: parent company (công ty mẹ)."
+      "note_vi": "Trái nghĩa: parent company (công ty mẹ).",
+      "audio": "assets/audio/vocab/v26/subsidiary.mp3",
+      "example_audio": "assets/audio/vocab/v26/subsidiary-ex.mp3"
     },
     {
       "word": "conglomerate",
@@ -273,7 +366,9 @@
       "pos": "n",
       "meaning_vi": "tập đoàn đa ngành",
       "example": "The brewery was bought by a large media conglomerate.",
-      "example_vi": "Nhà máy bia đã được một tập đoàn truyền thông lớn mua lại."
+      "example_vi": "Nhà máy bia đã được một tập đoàn truyền thông lớn mua lại.",
+      "audio": "assets/audio/vocab/v26/conglomerate.mp3",
+      "example_audio": "assets/audio/vocab/v26/conglomerate-ex.mp3"
     },
     {
       "word": "scalable",
@@ -283,7 +378,12 @@
       "example": "Investors prefer business models that are easily scalable.",
       "example_vi": "Nhà đầu tư ưa chuộng mô hình kinh doanh dễ mở rộng quy mô.",
       "family": "scale (n, v), scalability (n)",
-      "collocations": ["scale up", "on a large scale"]
+      "collocations": [
+        "scale up",
+        "on a large scale"
+      ],
+      "audio": "assets/audio/vocab/v26/scalable.mp3",
+      "example_audio": "assets/audio/vocab/v26/scalable-ex.mp3"
     }
   ]
 }

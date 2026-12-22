@@ -11,8 +11,13 @@
       "meaning_vi": "chương trình nghị sự, nội dung cuộc họp",
       "example": "The first item on the agenda is the budget.",
       "example_vi": "Mục đầu tiên trong chương trình họp là ngân sách.",
-      "collocations": ["on the agenda", "item on the agenda"],
-      "note_vi": "Dùng giới từ ON: on the agenda. Đừng nhầm với 'schedule' (lịch thời gian)."
+      "collocations": [
+        "on the agenda",
+        "item on the agenda"
+      ],
+      "note_vi": "Dùng giới từ ON: on the agenda. Đừng nhầm với 'schedule' (lịch thời gian).",
+      "audio": "assets/audio/vocab/v06/agenda.mp3",
+      "example_audio": "assets/audio/vocab/v06/agenda-ex.mp3"
     },
     {
       "word": "schedule",
@@ -22,8 +27,14 @@
       "example": "The meeting is scheduled for 2 p.m. on Thursday.",
       "example_vi": "Cuộc họp được lên lịch lúc 2 giờ chiều thứ Năm.",
       "family": "schedule (n), scheduled (adj)",
-      "collocations": ["be scheduled for", "be scheduled to do", "on schedule"],
-      "note_vi": "be scheduled FOR + thời gian / be scheduled TO + V. 'on schedule' = đúng tiến độ; 'behind schedule' = chậm tiến độ."
+      "collocations": [
+        "be scheduled for",
+        "be scheduled to do",
+        "on schedule"
+      ],
+      "note_vi": "be scheduled FOR + thời gian / be scheduled TO + V. 'on schedule' = đúng tiến độ; 'behind schedule' = chậm tiến độ.",
+      "audio": "assets/audio/vocab/v06/schedule.mp3",
+      "example_audio": "assets/audio/vocab/v06/schedule-ex.mp3"
     },
     {
       "word": "postpone",
@@ -33,8 +44,13 @@
       "example": "The workshop has been postponed until next month.",
       "example_vi": "Buổi hội thảo đã bị hoãn đến tháng sau.",
       "family": "postponement (n)",
-      "collocations": ["postpone until", "postpone a meeting"],
-      "note_vi": "postpone + V-ing (không dùng to V). Đồng nghĩa: put off, delay. postpone UNTIL (đến), không phải 'to'."
+      "collocations": [
+        "postpone until",
+        "postpone a meeting"
+      ],
+      "note_vi": "postpone + V-ing (không dùng to V). Đồng nghĩa: put off, delay. postpone UNTIL (đến), không phải 'to'.",
+      "audio": "assets/audio/vocab/v06/postpone.mp3",
+      "example_audio": "assets/audio/vocab/v06/postpone-ex.mp3"
     },
     {
       "word": "reschedule",
@@ -43,8 +59,13 @@
       "meaning_vi": "dời lịch, sắp xếp lại lịch",
       "example": "Could we reschedule our appointment for Friday?",
       "example_vi": "Chúng ta có thể dời cuộc hẹn sang thứ Sáu không?",
-      "collocations": ["reschedule for", "reschedule an appointment"],
-      "note_vi": "Chủ đề cực kỳ phổ biến trong Part 3: lý do dời lịch và thời gian mới."
+      "collocations": [
+        "reschedule for",
+        "reschedule an appointment"
+      ],
+      "note_vi": "Chủ đề cực kỳ phổ biến trong Part 3: lý do dời lịch và thời gian mới.",
+      "audio": "assets/audio/vocab/v06/reschedule.mp3",
+      "example_audio": "assets/audio/vocab/v06/reschedule-ex.mp3"
     },
     {
       "word": "cancel",
@@ -54,8 +75,13 @@
       "example": "The flight was canceled due to bad weather.",
       "example_vi": "Chuyến bay bị hủy do thời tiết xấu.",
       "family": "cancellation (n)",
-      "collocations": ["cancellation fee", "cancel an order"],
-      "note_vi": "Anh-Mỹ: canceled; Anh-Anh: cancelled. Danh từ cancellation luôn có 'll'."
+      "collocations": [
+        "cancellation fee",
+        "cancel an order"
+      ],
+      "note_vi": "Anh-Mỹ: canceled; Anh-Anh: cancelled. Danh từ cancellation luôn có 'll'.",
+      "audio": "assets/audio/vocab/v06/cancel.mp3",
+      "example_audio": "assets/audio/vocab/v06/cancel-ex.mp3"
     },
     {
       "word": "conference",
@@ -65,8 +91,14 @@
       "example": "She is giving a talk at the international marketing conference.",
       "example_vi": "Cô ấy sẽ phát biểu tại hội nghị marketing quốc tế.",
       "family": "confer (v)",
-      "collocations": ["conference room", "conference call", "hold a conference"],
-      "note_vi": "conference call = cuộc gọi hội nghị (nhiều người)."
+      "collocations": [
+        "conference room",
+        "conference call",
+        "hold a conference"
+      ],
+      "note_vi": "conference call = cuộc gọi hội nghị (nhiều người).",
+      "audio": "assets/audio/vocab/v06/conference.mp3",
+      "example_audio": "assets/audio/vocab/v06/conference-ex.mp3"
     },
     {
       "word": "attendee",
@@ -76,8 +108,12 @@
       "example": "Each attendee will receive a welcome package.",
       "example_vi": "Mỗi người tham dự sẽ nhận một gói quà chào mừng.",
       "family": "attend (v), attendance (n)",
-      "collocations": ["conference attendees"],
-      "note_vi": "Part 5: Đếm người → attendee(s); số lượng tham dự → attendance (high attendance)."
+      "collocations": [
+        "conference attendees"
+      ],
+      "note_vi": "Part 5: Đếm người → attendee(s); số lượng tham dự → attendance (high attendance).",
+      "audio": "assets/audio/vocab/v06/attendee.mp3",
+      "example_audio": "assets/audio/vocab/v06/attendee-ex.mp3"
     },
     {
       "word": "participant",
@@ -87,8 +123,13 @@
       "example": "Participants should bring a laptop to the training.",
       "example_vi": "Người tham gia nên mang theo máy tính xách tay đến buổi đào tạo.",
       "family": "participate (v), participation (n)",
-      "collocations": ["participate in", "workshop participants"],
-      "note_vi": "participate IN sth (luôn đi với IN). Đồng nghĩa: take part in."
+      "collocations": [
+        "participate in",
+        "workshop participants"
+      ],
+      "note_vi": "participate IN sth (luôn đi với IN). Đồng nghĩa: take part in.",
+      "audio": "assets/audio/vocab/v06/participant.mp3",
+      "example_audio": "assets/audio/vocab/v06/participant-ex.mp3"
     },
     {
       "word": "minutes",
@@ -97,8 +138,13 @@
       "meaning_vi": "biên bản cuộc họp",
       "example": "Mr. Hong will take the minutes at today's meeting.",
       "example_vi": "Ông Hong sẽ ghi biên bản cuộc họp hôm nay.",
-      "collocations": ["take the minutes", "meeting minutes"],
-      "note_vi": "Nghĩa biên bản luôn ở số nhiều: take the minutes. Không nhầm với 'phút'."
+      "collocations": [
+        "take the minutes",
+        "meeting minutes"
+      ],
+      "note_vi": "Nghĩa biên bản luôn ở số nhiều: take the minutes. Không nhầm với 'phút'.",
+      "audio": "assets/audio/vocab/v06/minutes.mp3",
+      "example_audio": "assets/audio/vocab/v06/minutes-ex.mp3"
     },
     {
       "word": "chairperson",
@@ -108,8 +154,13 @@
       "example": "The chairperson opened the meeting at 9 a.m.",
       "example_vi": "Chủ tọa khai mạc cuộc họp lúc 9 giờ sáng.",
       "family": "chair (n, v)",
-      "collocations": ["chair a meeting", "board chairperson"],
-      "note_vi": "Động từ chair = chủ trì: Ms. Lee will chair the meeting."
+      "collocations": [
+        "chair a meeting",
+        "board chairperson"
+      ],
+      "note_vi": "Động từ chair = chủ trì: Ms. Lee will chair the meeting.",
+      "audio": "assets/audio/vocab/v06/chairperson.mp3",
+      "example_audio": "assets/audio/vocab/v06/chairperson-ex.mp3"
     },
     {
       "word": "presentation",
@@ -119,8 +170,13 @@
       "example": "He gave a presentation on the new sales strategy.",
       "example_vi": "Anh ấy đã thuyết trình về chiến lược bán hàng mới.",
       "family": "present (v), presenter (n)",
-      "collocations": ["give a presentation", "presentation on"],
-      "note_vi": "give/make/deliver a presentation ON + chủ đề."
+      "collocations": [
+        "give a presentation",
+        "presentation on"
+      ],
+      "note_vi": "give/make/deliver a presentation ON + chủ đề.",
+      "audio": "assets/audio/vocab/v06/presentation.mp3",
+      "example_audio": "assets/audio/vocab/v06/presentation-ex.mp3"
     },
     {
       "word": "proposal",
@@ -130,8 +186,13 @@
       "example": "The board will vote on the proposal next week.",
       "example_vi": "Hội đồng sẽ biểu quyết đề xuất vào tuần tới.",
       "family": "propose (v)",
-      "collocations": ["submit a proposal", "budget proposal"],
-      "note_vi": "propose + V-ing hoặc propose that S + V nguyên mẫu."
+      "collocations": [
+        "submit a proposal",
+        "budget proposal"
+      ],
+      "note_vi": "propose + V-ing hoặc propose that S + V nguyên mẫu.",
+      "audio": "assets/audio/vocab/v06/proposal.mp3",
+      "example_audio": "assets/audio/vocab/v06/proposal-ex.mp3"
     },
     {
       "word": "discuss",
@@ -141,8 +202,13 @@
       "example": "We need to discuss the marketing budget.",
       "example_vi": "Chúng ta cần thảo luận về ngân sách marketing.",
       "family": "discussion (n)",
-      "collocations": ["discuss a plan", "under discussion"],
-      "note_vi": "discuss + tân ngữ trực tiếp, KHÔNG có 'about'. Danh từ thì có: a discussion about/on."
+      "collocations": [
+        "discuss a plan",
+        "under discussion"
+      ],
+      "note_vi": "discuss + tân ngữ trực tiếp, KHÔNG có 'about'. Danh từ thì có: a discussion about/on.",
+      "audio": "assets/audio/vocab/v06/discuss.mp3",
+      "example_audio": "assets/audio/vocab/v06/discuss-ex.mp3"
     },
     {
       "word": "consensus",
@@ -151,7 +217,12 @@
       "meaning_vi": "sự đồng thuận",
       "example": "The team finally reached a consensus on the design.",
       "example_vi": "Nhóm cuối cùng đã đạt được sự đồng thuận về thiết kế.",
-      "collocations": ["reach a consensus", "general consensus"]
+      "collocations": [
+        "reach a consensus",
+        "general consensus"
+      ],
+      "audio": "assets/audio/vocab/v06/consensus.mp3",
+      "example_audio": "assets/audio/vocab/v06/consensus-ex.mp3"
     },
     {
       "word": "brainstorm",
@@ -161,7 +232,12 @@
       "example": "Let's brainstorm ideas for the product launch.",
       "example_vi": "Hãy cùng đưa ra ý tưởng cho buổi ra mắt sản phẩm.",
       "family": "brainstorming (n)",
-      "collocations": ["brainstorm ideas", "brainstorming session"]
+      "collocations": [
+        "brainstorm ideas",
+        "brainstorming session"
+      ],
+      "audio": "assets/audio/vocab/v06/brainstorm.mp3",
+      "example_audio": "assets/audio/vocab/v06/brainstorm-ex.mp3"
     },
     {
       "word": "ahead of schedule",
@@ -170,8 +246,13 @@
       "meaning_vi": "sớm hơn kế hoạch",
       "example": "The construction project was completed ahead of schedule.",
       "example_vi": "Dự án xây dựng đã hoàn thành sớm hơn kế hoạch.",
-      "collocations": ["ahead of time", "behind schedule"],
-      "note_vi": "Ba cụm cần nhớ: ahead of schedule (sớm), on schedule (đúng hạn), behind schedule (trễ)."
+      "collocations": [
+        "ahead of time",
+        "behind schedule"
+      ],
+      "note_vi": "Ba cụm cần nhớ: ahead of schedule (sớm), on schedule (đúng hạn), behind schedule (trễ).",
+      "audio": "assets/audio/vocab/v06/ahead-of-schedule.mp3",
+      "example_audio": "assets/audio/vocab/v06/ahead-of-schedule-ex.mp3"
     },
     {
       "word": "convene",
@@ -181,8 +262,12 @@
       "example": "The committee will convene again next Tuesday.",
       "example_vi": "Ủy ban sẽ nhóm họp lại vào thứ Ba tới.",
       "family": "convention (n)",
-      "collocations": ["convene a meeting"],
-      "note_vi": "convention = hội nghị lớn (convention center)."
+      "collocations": [
+        "convene a meeting"
+      ],
+      "note_vi": "convention = hội nghị lớn (convention center).",
+      "audio": "assets/audio/vocab/v06/convene.mp3",
+      "example_audio": "assets/audio/vocab/v06/convene-ex.mp3"
     },
     {
       "word": "adjourn",
@@ -192,7 +277,11 @@
       "example": "The meeting was adjourned at 5 p.m.",
       "example_vi": "Cuộc họp kết thúc lúc 5 giờ chiều.",
       "family": "adjournment (n)",
-      "collocations": ["adjourn a meeting"]
+      "collocations": [
+        "adjourn a meeting"
+      ],
+      "audio": "assets/audio/vocab/v06/adjourn.mp3",
+      "example_audio": "assets/audio/vocab/v06/adjourn-ex.mp3"
     },
     {
       "word": "venue",
@@ -201,8 +290,13 @@
       "meaning_vi": "địa điểm (tổ chức sự kiện)",
       "example": "The hotel ballroom is the venue for this year's awards dinner.",
       "example_vi": "Phòng khiêu vũ khách sạn là địa điểm tổ chức tiệc trao giải năm nay.",
-      "collocations": ["event venue", "change of venue"],
-      "note_vi": "Paraphrase: location, site. Part 7 hay hỏi 'Where will the event take place?'."
+      "collocations": [
+        "event venue",
+        "change of venue"
+      ],
+      "note_vi": "Paraphrase: location, site. Part 7 hay hỏi 'Where will the event take place?'.",
+      "audio": "assets/audio/vocab/v06/venue.mp3",
+      "example_audio": "assets/audio/vocab/v06/venue-ex.mp3"
     },
     {
       "word": "session",
@@ -211,7 +305,12 @@
       "meaning_vi": "phiên, buổi",
       "example": "The afternoon session will focus on customer service.",
       "example_vi": "Phiên buổi chiều sẽ tập trung vào dịch vụ khách hàng.",
-      "collocations": ["training session", "question-and-answer session"]
+      "collocations": [
+        "training session",
+        "question-and-answer session"
+      ],
+      "audio": "assets/audio/vocab/v06/session.mp3",
+      "example_audio": "assets/audio/vocab/v06/session-ex.mp3"
     },
     {
       "word": "workshop",
@@ -220,8 +319,13 @@
       "meaning_vi": "hội thảo thực hành, buổi tập huấn",
       "example": "The workshop on time management is open to all staff.",
       "example_vi": "Buổi tập huấn về quản lý thời gian dành cho tất cả nhân viên.",
-      "collocations": ["hold a workshop", "attend a workshop"],
-      "note_vi": "workshop còn nghĩa là xưởng (thợ)."
+      "collocations": [
+        "hold a workshop",
+        "attend a workshop"
+      ],
+      "note_vi": "workshop còn nghĩa là xưởng (thợ).",
+      "audio": "assets/audio/vocab/v06/workshop.mp3",
+      "example_audio": "assets/audio/vocab/v06/workshop-ex.mp3"
     },
     {
       "word": "seminar",
@@ -230,7 +334,12 @@
       "meaning_vi": "hội thảo chuyên đề",
       "example": "Registration for the leadership seminar closes on Friday.",
       "example_vi": "Đăng ký hội thảo về lãnh đạo sẽ đóng vào thứ Sáu.",
-      "collocations": ["seminar on", "register for a seminar"]
+      "collocations": [
+        "seminar on",
+        "register for a seminar"
+      ],
+      "audio": "assets/audio/vocab/v06/seminar.mp3",
+      "example_audio": "assets/audio/vocab/v06/seminar-ex.mp3"
     },
     {
       "word": "summarize",
@@ -240,7 +349,12 @@
       "example": "Could you summarize the main points of the report?",
       "example_vi": "Bạn có thể tóm tắt các ý chính của báo cáo không?",
       "family": "summary (n)",
-      "collocations": ["summarize the findings", "in summary"]
+      "collocations": [
+        "summarize the findings",
+        "in summary"
+      ],
+      "audio": "assets/audio/vocab/v06/summarize.mp3",
+      "example_audio": "assets/audio/vocab/v06/summarize-ex.mp3"
     },
     {
       "word": "handout",
@@ -250,8 +364,13 @@
       "example": "Please refer to the handout for the sales figures.",
       "example_vi": "Vui lòng xem tài liệu phát tay để biết số liệu bán hàng.",
       "family": "hand out (phrv)",
-      "collocations": ["distribute handouts", "hand out materials"],
-      "note_vi": "Danh từ viết liền handout; cụm động từ tách rời hand out (phát)."
+      "collocations": [
+        "distribute handouts",
+        "hand out materials"
+      ],
+      "note_vi": "Danh từ viết liền handout; cụm động từ tách rời hand out (phát).",
+      "audio": "assets/audio/vocab/v06/handout.mp3",
+      "example_audio": "assets/audio/vocab/v06/handout-ex.mp3"
     },
     {
       "word": "projector",
@@ -261,8 +380,12 @@
       "example": "The projector in Room B is not working.",
       "example_vi": "Máy chiếu ở phòng B không hoạt động.",
       "family": "project (v), projection (n)",
-      "collocations": ["set up the projector"],
-      "note_vi": "Sự cố máy chiếu trước buổi thuyết trình là tình huống kinh điển trong Part 3."
+      "collocations": [
+        "set up the projector"
+      ],
+      "note_vi": "Sự cố máy chiếu trước buổi thuyết trình là tình huống kinh điển trong Part 3.",
+      "audio": "assets/audio/vocab/v06/projector.mp3",
+      "example_audio": "assets/audio/vocab/v06/projector-ex.mp3"
     },
     {
       "word": "overlap",
@@ -272,7 +395,11 @@
       "example": "The two sessions overlap, so you can only attend one.",
       "example_vi": "Hai phiên bị trùng giờ nên bạn chỉ có thể tham dự một.",
       "family": "overlap (n)",
-      "collocations": ["overlap with"]
+      "collocations": [
+        "overlap with"
+      ],
+      "audio": "assets/audio/vocab/v06/overlap.mp3",
+      "example_audio": "assets/audio/vocab/v06/overlap-ex.mp3"
     },
     {
       "word": "conflict",
@@ -282,8 +409,13 @@
       "example": "I have a scheduling conflict on Monday afternoon.",
       "example_vi": "Tôi bị trùng lịch vào chiều thứ Hai.",
       "family": "conflict (v), conflicting (adj)",
-      "collocations": ["scheduling conflict", "conflict with"],
-      "note_vi": "'scheduling conflict' = trùng lịch, lý do phổ biến để dời cuộc hẹn trong Part 3."
+      "collocations": [
+        "scheduling conflict",
+        "conflict with"
+      ],
+      "note_vi": "'scheduling conflict' = trùng lịch, lý do phổ biến để dời cuộc hẹn trong Part 3.",
+      "audio": "assets/audio/vocab/v06/conflict.mp3",
+      "example_audio": "assets/audio/vocab/v06/conflict-ex.mp3"
     },
     {
       "word": "keynote",
@@ -292,7 +424,12 @@
       "meaning_vi": "bài phát biểu chính (hội nghị)",
       "example": "Dr. Patel will deliver the keynote address.",
       "example_vi": "Tiến sĩ Patel sẽ trình bày bài phát biểu chính.",
-      "collocations": ["keynote speaker", "keynote address"]
+      "collocations": [
+        "keynote speaker",
+        "keynote address"
+      ],
+      "audio": "assets/audio/vocab/v06/keynote.mp3",
+      "example_audio": "assets/audio/vocab/v06/keynote-ex.mp3"
     },
     {
       "word": "address",
@@ -302,8 +439,13 @@
       "example": "The manager promised to address the customers' concerns.",
       "example_vi": "Quản lý hứa sẽ giải quyết những lo ngại của khách hàng.",
       "family": "address (n)",
-      "collocations": ["address an issue", "address the audience"],
-      "note_vi": "Động từ address KHÔNG đi với giới từ: address the problem (không phải 'address to')."
+      "collocations": [
+        "address an issue",
+        "address the audience"
+      ],
+      "note_vi": "Động từ address KHÔNG đi với giới từ: address the problem (không phải 'address to').",
+      "audio": "assets/audio/vocab/v06/address.mp3",
+      "example_audio": "assets/audio/vocab/v06/address-ex.mp3"
     },
     {
       "word": "coordinate",
@@ -313,7 +455,12 @@
       "example": "Ms. Sato is coordinating the schedule for the trade show.",
       "example_vi": "Cô Sato đang điều phối lịch trình cho triển lãm thương mại.",
       "family": "coordinator (n), coordination (n)",
-      "collocations": ["event coordinator", "coordinate with"]
+      "collocations": [
+        "event coordinator",
+        "coordinate with"
+      ],
+      "audio": "assets/audio/vocab/v06/coordinate.mp3",
+      "example_audio": "assets/audio/vocab/v06/coordinate-ex.mp3"
     }
   ]
 }

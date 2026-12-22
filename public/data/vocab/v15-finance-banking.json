@@ -12,8 +12,14 @@
       "example": "The project was completed under budget.",
       "example_vi": "Dự án đã hoàn thành dưới mức ngân sách.",
       "family": "budget (v), budgetary (adj)",
-      "collocations": ["within budget", "over budget", "budget cuts"],
-      "note_vi": "within/under budget (trong/dưới ngân sách) vs over budget (vượt ngân sách)."
+      "collocations": [
+        "within budget",
+        "over budget",
+        "budget cuts"
+      ],
+      "note_vi": "within/under budget (trong/dưới ngân sách) vs over budget (vượt ngân sách).",
+      "audio": "assets/audio/vocab/v15/budget.mp3",
+      "example_audio": "assets/audio/vocab/v15/budget-ex.mp3"
     },
     {
       "word": "revenue",
@@ -22,8 +28,13 @@
       "meaning_vi": "doanh thu",
       "example": "Annual revenue rose to $4 million last year.",
       "example_vi": "Doanh thu hằng năm đã tăng lên 4 triệu đô la vào năm ngoái.",
-      "collocations": ["generate revenue", "advertising revenue"],
-      "note_vi": "revenue (doanh thu, tổng tiền thu) ≠ profit (lợi nhuận = doanh thu – chi phí)."
+      "collocations": [
+        "generate revenue",
+        "advertising revenue"
+      ],
+      "note_vi": "revenue (doanh thu, tổng tiền thu) ≠ profit (lợi nhuận = doanh thu – chi phí).",
+      "audio": "assets/audio/vocab/v15/revenue.mp3",
+      "example_audio": "assets/audio/vocab/v15/revenue-ex.mp3"
     },
     {
       "word": "profit",
@@ -33,8 +44,14 @@
       "example": "The company made a record profit this quarter.",
       "example_vi": "Công ty đạt lợi nhuận kỷ lục trong quý này.",
       "family": "profitable (adj), profitability (n), profit (v)",
-      "collocations": ["make a profit", "net profit", "non-profit organization"],
-      "note_vi": "profitable = có lãi. 'non-profit' = phi lợi nhuận."
+      "collocations": [
+        "make a profit",
+        "net profit",
+        "non-profit organization"
+      ],
+      "note_vi": "profitable = có lãi. 'non-profit' = phi lợi nhuận.",
+      "audio": "assets/audio/vocab/v15/profit.mp3",
+      "example_audio": "assets/audio/vocab/v15/profit-ex.mp3"
     },
     {
       "word": "expense",
@@ -44,8 +61,14 @@
       "example": "Travel expenses will be paid by the company.",
       "example_vi": "Chi phí đi lại sẽ do công ty chi trả.",
       "family": "expend (v), expenditure (n), expensive (adj)",
-      "collocations": ["travel expenses", "expense report", "at the expense of"],
-      "note_vi": "expenses (số nhiều) = các khoản chi. expenditure = tổng chi tiêu (trang trọng)."
+      "collocations": [
+        "travel expenses",
+        "expense report",
+        "at the expense of"
+      ],
+      "note_vi": "expenses (số nhiều) = các khoản chi. expenditure = tổng chi tiêu (trang trọng).",
+      "audio": "assets/audio/vocab/v15/expense.mp3",
+      "example_audio": "assets/audio/vocab/v15/expense-ex.mp3"
     },
     {
       "word": "account",
@@ -55,8 +78,14 @@
       "example": "You can open a savings account online.",
       "example_vi": "Bạn có thể mở tài khoản tiết kiệm trực tuyến.",
       "family": "account for (phrv), accounting (n), accountable (adj)",
-      "collocations": ["open an account", "checking account", "account for"],
-      "note_vi": "'account for' = chiếm (tỷ lệ) / giải thích: Online sales account for 40% of revenue. 'take into account' = tính đến."
+      "collocations": [
+        "open an account",
+        "checking account",
+        "account for"
+      ],
+      "note_vi": "'account for' = chiếm (tỷ lệ) / giải thích: Online sales account for 40% of revenue. 'take into account' = tính đến.",
+      "audio": "assets/audio/vocab/v15/account.mp3",
+      "example_audio": "assets/audio/vocab/v15/account-ex.mp3"
     },
     {
       "word": "deposit",
@@ -66,8 +95,14 @@
       "example": "Your salary will be deposited directly into your account.",
       "example_vi": "Lương của bạn sẽ được chuyển thẳng vào tài khoản.",
       "family": "deposit (n)",
-      "collocations": ["direct deposit", "security deposit", "make a deposit"],
-      "note_vi": "deposit (n) còn nghĩa là tiền đặt cọc (a non-refundable deposit)."
+      "collocations": [
+        "direct deposit",
+        "security deposit",
+        "make a deposit"
+      ],
+      "note_vi": "deposit (n) còn nghĩa là tiền đặt cọc (a non-refundable deposit).",
+      "audio": "assets/audio/vocab/v15/deposit.mp3",
+      "example_audio": "assets/audio/vocab/v15/deposit-ex.mp3"
     },
     {
       "word": "withdraw",
@@ -77,8 +112,13 @@
       "example": "You can withdraw up to $500 a day from the ATM.",
       "example_vi": "Bạn có thể rút tối đa 500 đô la mỗi ngày từ cây ATM.",
       "family": "withdrawal (n)",
-      "collocations": ["withdraw money", "make a withdrawal"],
-      "note_vi": "Bất quy tắc: withdraw – withdrew – withdrawn. Danh từ withdrawal."
+      "collocations": [
+        "withdraw money",
+        "make a withdrawal"
+      ],
+      "note_vi": "Bất quy tắc: withdraw – withdrew – withdrawn. Danh từ withdrawal.",
+      "audio": "assets/audio/vocab/v15/withdraw.mp3",
+      "example_audio": "assets/audio/vocab/v15/withdraw-ex.mp3"
     },
     {
       "word": "loan",
@@ -88,8 +128,14 @@
       "example": "The bank approved a loan for the new factory.",
       "example_vi": "Ngân hàng đã duyệt khoản vay cho nhà máy mới.",
       "family": "loan (v)",
-      "collocations": ["apply for a loan", "repay a loan", "on loan"],
-      "note_vi": "'on loan' = được cho mượn (tranh trong bảo tàng)."
+      "collocations": [
+        "apply for a loan",
+        "repay a loan",
+        "on loan"
+      ],
+      "note_vi": "'on loan' = được cho mượn (tranh trong bảo tàng).",
+      "audio": "assets/audio/vocab/v15/loan.mp3",
+      "example_audio": "assets/audio/vocab/v15/loan-ex.mp3"
     },
     {
       "word": "interest",
@@ -99,8 +145,13 @@
       "example": "The account pays 3 percent interest per year.",
       "example_vi": "Tài khoản trả lãi 3 phần trăm mỗi năm.",
       "family": "interested (adj), interesting (adj)",
-      "collocations": ["interest rate", "low interest"],
-      "note_vi": "interested IN (người quan tâm) vs interesting (thú vị). Trong tài chính: interest rate = lãi suất."
+      "collocations": [
+        "interest rate",
+        "low interest"
+      ],
+      "note_vi": "interested IN (người quan tâm) vs interesting (thú vị). Trong tài chính: interest rate = lãi suất.",
+      "audio": "assets/audio/vocab/v15/interest.mp3",
+      "example_audio": "assets/audio/vocab/v15/interest-ex.mp3"
     },
     {
       "word": "balance",
@@ -110,7 +161,12 @@
       "example": "Please pay the remaining balance by June 30.",
       "example_vi": "Vui lòng thanh toán số tiền còn lại trước ngày 30 tháng 6.",
       "family": "balance (v), balanced (adj)",
-      "collocations": ["account balance", "outstanding balance"]
+      "collocations": [
+        "account balance",
+        "outstanding balance"
+      ],
+      "audio": "assets/audio/vocab/v15/balance.mp3",
+      "example_audio": "assets/audio/vocab/v15/balance-ex.mp3"
     },
     {
       "word": "transaction",
@@ -120,7 +176,12 @@
       "example": "A small fee is charged for each international transaction.",
       "example_vi": "Mỗi giao dịch quốc tế bị tính một khoản phí nhỏ.",
       "family": "transact (v)",
-      "collocations": ["online transaction", "transaction fee"]
+      "collocations": [
+        "online transaction",
+        "transaction fee"
+      ],
+      "audio": "assets/audio/vocab/v15/transaction.mp3",
+      "example_audio": "assets/audio/vocab/v15/transaction-ex.mp3"
     },
     {
       "word": "invoice",
@@ -130,8 +191,13 @@
       "example": "Payment is due within 30 days of the invoice date.",
       "example_vi": "Thanh toán đến hạn trong vòng 30 ngày kể từ ngày lập hóa đơn.",
       "family": "invoice (v)",
-      "collocations": ["send an invoice", "pay an invoice"],
-      "note_vi": "invoice (đòi tiền, gửi trước khi trả) ≠ receipt (biên lai, sau khi đã trả)."
+      "collocations": [
+        "send an invoice",
+        "pay an invoice"
+      ],
+      "note_vi": "invoice (đòi tiền, gửi trước khi trả) ≠ receipt (biên lai, sau khi đã trả).",
+      "audio": "assets/audio/vocab/v15/invoice.mp3",
+      "example_audio": "assets/audio/vocab/v15/invoice-ex.mp3"
     },
     {
       "word": "statement",
@@ -141,7 +207,12 @@
       "example": "Monthly bank statements are now available online.",
       "example_vi": "Sao kê ngân hàng hằng tháng giờ có sẵn trực tuyến.",
       "family": "state (v)",
-      "collocations": ["bank statement", "financial statement"]
+      "collocations": [
+        "bank statement",
+        "financial statement"
+      ],
+      "audio": "assets/audio/vocab/v15/statement.mp3",
+      "example_audio": "assets/audio/vocab/v15/statement-ex.mp3"
     },
     {
       "word": "audit",
@@ -151,7 +222,12 @@
       "example": "An external firm will conduct the annual audit.",
       "example_vi": "Một công ty bên ngoài sẽ tiến hành kiểm toán hằng năm.",
       "family": "audit (v), auditor (n)",
-      "collocations": ["conduct an audit", "financial audit"]
+      "collocations": [
+        "conduct an audit",
+        "financial audit"
+      ],
+      "audio": "assets/audio/vocab/v15/audit.mp3",
+      "example_audio": "assets/audio/vocab/v15/audit-ex.mp3"
     },
     {
       "word": "accountant",
@@ -161,8 +237,13 @@
       "example": "Our accountant prepares the tax returns every spring.",
       "example_vi": "Kế toán của chúng tôi chuẩn bị hồ sơ khai thuế mỗi mùa xuân.",
       "family": "accounting (n), account (n)",
-      "collocations": ["certified accountant", "accounting department"],
-      "note_vi": "accountant (người) vs accounting (nghề/phòng kế toán)."
+      "collocations": [
+        "certified accountant",
+        "accounting department"
+      ],
+      "note_vi": "accountant (người) vs accounting (nghề/phòng kế toán).",
+      "audio": "assets/audio/vocab/v15/accountant.mp3",
+      "example_audio": "assets/audio/vocab/v15/accountant-ex.mp3"
     },
     {
       "word": "asset",
@@ -171,8 +252,13 @@
       "meaning_vi": "tài sản; người/điều có giá trị",
       "example": "Ms. Garcia's language skills are a great asset to the team.",
       "example_vi": "Kỹ năng ngôn ngữ của cô Garcia là tài sản lớn của nhóm.",
-      "collocations": ["valuable asset", "company assets"],
-      "note_vi": "'be an asset to sb' = là người/điều quý giá — rất hay gặp trong thư giới thiệu."
+      "collocations": [
+        "valuable asset",
+        "company assets"
+      ],
+      "note_vi": "'be an asset to sb' = là người/điều quý giá — rất hay gặp trong thư giới thiệu.",
+      "audio": "assets/audio/vocab/v15/asset.mp3",
+      "example_audio": "assets/audio/vocab/v15/asset-ex.mp3"
     },
     {
       "word": "invest",
@@ -182,8 +268,13 @@
       "example": "The company plans to invest heavily in new technology.",
       "example_vi": "Công ty dự định đầu tư mạnh vào công nghệ mới.",
       "family": "investment (n), investor (n)",
-      "collocations": ["invest in", "return on investment"],
-      "note_vi": "invest IN sth (bắt buộc có IN)."
+      "collocations": [
+        "invest in",
+        "return on investment"
+      ],
+      "note_vi": "invest IN sth (bắt buộc có IN).",
+      "audio": "assets/audio/vocab/v15/invest.mp3",
+      "example_audio": "assets/audio/vocab/v15/invest-ex.mp3"
     },
     {
       "word": "tax",
@@ -193,7 +284,13 @@
       "example": "All prices include sales tax.",
       "example_vi": "Tất cả giá đã bao gồm thuế bán hàng.",
       "family": "tax (v), taxable (adj), taxation (n)",
-      "collocations": ["sales tax", "tax return", "tax deduction"]
+      "collocations": [
+        "sales tax",
+        "tax return",
+        "tax deduction"
+      ],
+      "audio": "assets/audio/vocab/v15/tax.mp3",
+      "example_audio": "assets/audio/vocab/v15/tax-ex.mp3"
     },
     {
       "word": "reimburse",
@@ -203,8 +300,13 @@
       "example": "Employees will be reimbursed for travel expenses.",
       "example_vi": "Nhân viên sẽ được hoàn trả chi phí đi lại.",
       "family": "reimbursement (n)",
-      "collocations": ["be reimbursed for", "request reimbursement"],
-      "note_vi": "reimburse sb FOR sth. Paraphrase: pay back, refund."
+      "collocations": [
+        "be reimbursed for",
+        "request reimbursement"
+      ],
+      "note_vi": "reimburse sb FOR sth. Paraphrase: pay back, refund.",
+      "audio": "assets/audio/vocab/v15/reimburse.mp3",
+      "example_audio": "assets/audio/vocab/v15/reimburse-ex.mp3"
     },
     {
       "word": "fund",
@@ -214,8 +316,14 @@
       "example": "The city has set aside funds to repair the park.",
       "example_vi": "Thành phố đã dành nguồn vốn để sửa chữa công viên.",
       "family": "fund (v), funding (n)",
-      "collocations": ["raise funds", "insufficient funds", "receive funding"],
-      "note_vi": "funding (không đếm được) = nguồn tài trợ. 'fund-raising event' = sự kiện gây quỹ."
+      "collocations": [
+        "raise funds",
+        "insufficient funds",
+        "receive funding"
+      ],
+      "note_vi": "funding (không đếm được) = nguồn tài trợ. 'fund-raising event' = sự kiện gây quỹ.",
+      "audio": "assets/audio/vocab/v15/fund.mp3",
+      "example_audio": "assets/audio/vocab/v15/fund-ex.mp3"
     },
     {
       "word": "currency",
@@ -224,7 +332,12 @@
       "meaning_vi": "tiền tệ",
       "example": "You can exchange foreign currency at the airport.",
       "example_vi": "Bạn có thể đổi ngoại tệ ở sân bay.",
-      "collocations": ["foreign currency", "local currency"]
+      "collocations": [
+        "foreign currency",
+        "local currency"
+      ],
+      "audio": "assets/audio/vocab/v15/currency.mp3",
+      "example_audio": "assets/audio/vocab/v15/currency-ex.mp3"
     },
     {
       "word": "exchange rate",
@@ -233,7 +346,12 @@
       "meaning_vi": "tỷ giá hối đoái",
       "example": "Changes in the exchange rate affected our profits.",
       "example_vi": "Biến động tỷ giá hối đoái đã ảnh hưởng đến lợi nhuận của chúng tôi.",
-      "collocations": ["favorable exchange rate", "current exchange rate"]
+      "collocations": [
+        "favorable exchange rate",
+        "current exchange rate"
+      ],
+      "audio": "assets/audio/vocab/v15/exchange-rate.mp3",
+      "example_audio": "assets/audio/vocab/v15/exchange-rate-ex.mp3"
     },
     {
       "word": "mortgage",
@@ -242,8 +360,13 @@
       "meaning_vi": "khoản vay thế chấp (mua nhà)",
       "example": "They took out a mortgage to buy their first home.",
       "example_vi": "Họ đã vay thế chấp để mua căn nhà đầu tiên.",
-      "collocations": ["mortgage payment", "take out a mortgage"],
-      "note_vi": "Chữ t câm: /ˈmɔːrɡɪdʒ/."
+      "collocations": [
+        "mortgage payment",
+        "take out a mortgage"
+      ],
+      "note_vi": "Chữ t câm: /ˈmɔːrɡɪdʒ/.",
+      "audio": "assets/audio/vocab/v15/mortgage.mp3",
+      "example_audio": "assets/audio/vocab/v15/mortgage-ex.mp3"
     },
     {
       "word": "credit",
@@ -253,8 +376,14 @@
       "example": "A credit of $20 has been applied to your account.",
       "example_vi": "Khoản ghi có 20 đô la đã được cộng vào tài khoản của bạn.",
       "family": "credit (v), creditor (n)",
-      "collocations": ["credit card", "store credit", "give credit to"],
-      "note_vi": "'store credit' = tiền tích vào tài khoản cửa hàng thay vì hoàn tiền mặt. 'be credited with' = được ghi nhận công."
+      "collocations": [
+        "credit card",
+        "store credit",
+        "give credit to"
+      ],
+      "note_vi": "'store credit' = tiền tích vào tài khoản cửa hàng thay vì hoàn tiền mặt. 'be credited with' = được ghi nhận công.",
+      "audio": "assets/audio/vocab/v15/credit.mp3",
+      "example_audio": "assets/audio/vocab/v15/credit-ex.mp3"
     },
     {
       "word": "debt",
@@ -264,8 +393,13 @@
       "example": "The company has paid off most of its debt.",
       "example_vi": "Công ty đã trả hết phần lớn khoản nợ.",
       "family": "debtor (n), indebted (adj)",
-      "collocations": ["pay off a debt", "in debt"],
-      "note_vi": "Chữ b câm: /det/."
+      "collocations": [
+        "pay off a debt",
+        "in debt"
+      ],
+      "note_vi": "Chữ b câm: /det/.",
+      "audio": "assets/audio/vocab/v15/debt.mp3",
+      "example_audio": "assets/audio/vocab/v15/debt-ex.mp3"
     },
     {
       "word": "earnings",
@@ -275,8 +409,13 @@
       "example": "Quarterly earnings exceeded analysts' expectations.",
       "example_vi": "Lợi nhuận hằng quý vượt kỳ vọng của các nhà phân tích.",
       "family": "earn (v)",
-      "collocations": ["quarterly earnings", "annual earnings"],
-      "note_vi": "Luôn dùng số nhiều với nghĩa thu nhập."
+      "collocations": [
+        "quarterly earnings",
+        "annual earnings"
+      ],
+      "note_vi": "Luôn dùng số nhiều với nghĩa thu nhập.",
+      "audio": "assets/audio/vocab/v15/earnings.mp3",
+      "example_audio": "assets/audio/vocab/v15/earnings-ex.mp3"
     },
     {
       "word": "deduct",
@@ -286,8 +425,13 @@
       "example": "Taxes are automatically deducted from your paycheck.",
       "example_vi": "Thuế được tự động khấu trừ từ lương của bạn.",
       "family": "deduction (n), deductible (adj)",
-      "collocations": ["deduct from", "tax-deductible"],
-      "note_vi": "deduct A FROM B."
+      "collocations": [
+        "deduct from",
+        "tax-deductible"
+      ],
+      "note_vi": "deduct A FROM B.",
+      "audio": "assets/audio/vocab/v15/deduct.mp3",
+      "example_audio": "assets/audio/vocab/v15/deduct-ex.mp3"
     },
     {
       "word": "outstanding",
@@ -296,8 +440,13 @@
       "meaning_vi": "chưa thanh toán; xuất sắc",
       "example": "Please pay all outstanding invoices immediately.",
       "example_vi": "Vui lòng thanh toán ngay tất cả hóa đơn chưa trả.",
-      "collocations": ["outstanding balance", "outstanding performance"],
-      "note_vi": "Hai nghĩa trái ngược hoàn toàn theo ngữ cảnh: tài chính = chưa thanh toán; đánh giá = xuất sắc."
+      "collocations": [
+        "outstanding balance",
+        "outstanding performance"
+      ],
+      "note_vi": "Hai nghĩa trái ngược hoàn toàn theo ngữ cảnh: tài chính = chưa thanh toán; đánh giá = xuất sắc.",
+      "audio": "assets/audio/vocab/v15/outstanding.mp3",
+      "example_audio": "assets/audio/vocab/v15/outstanding-ex.mp3"
     },
     {
       "word": "financial",
@@ -307,8 +456,13 @@
       "example": "The financial report will be released next week.",
       "example_vi": "Báo cáo tài chính sẽ được công bố vào tuần tới.",
       "family": "finance (n, v), financially (adv), financing (n)",
-      "collocations": ["financial advisor", "financial statement"],
-      "note_vi": "finance (v) = tài trợ vốn (finance a project); financing = nguồn vốn."
+      "collocations": [
+        "financial advisor",
+        "financial statement"
+      ],
+      "note_vi": "finance (v) = tài trợ vốn (finance a project); financing = nguồn vốn.",
+      "audio": "assets/audio/vocab/v15/financial.mp3",
+      "example_audio": "assets/audio/vocab/v15/financial-ex.mp3"
     },
     {
       "word": "economical",
@@ -318,8 +472,13 @@
       "example": "Buying in large quantities is more economical.",
       "example_vi": "Mua số lượng lớn thì tiết kiệm hơn.",
       "family": "economy (n), economic (adj), economically (adv), economist (n)",
-      "collocations": ["economical car", "economic growth"],
-      "note_vi": "Bẫy kinh điển: economical = tiết kiệm; economic = thuộc kinh tế (economic growth)."
+      "collocations": [
+        "economical car",
+        "economic growth"
+      ],
+      "note_vi": "Bẫy kinh điển: economical = tiết kiệm; economic = thuộc kinh tế (economic growth).",
+      "audio": "assets/audio/vocab/v15/economical.mp3",
+      "example_audio": "assets/audio/vocab/v15/economical-ex.mp3"
     }
   ]
 }

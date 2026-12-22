@@ -52,7 +52,11 @@
           "explain_vi": "\"if you sign up for our free FreshMart rewards card ... you'll receive a coupon\" → đăng ký chương trình khách hàng thân thiết."
         }
       ],
-      "translation_vi": "Kính chào quý khách. Cảm ơn đã mua sắm tại FreshMart. Cửa hàng sẽ đóng cửa sau 15 phút nữa, lúc 10 giờ. Vui lòng mang hàng đến quầy thanh toán phía trước; tối nay chỉ mở quầy 1 đến 4. Đừng quên đợt giảm giá cuối tuần: từ sáng mai, toàn bộ rau quả giảm 20%. Đăng ký thẻ thành viên miễn phí ở quầy dịch vụ khách hàng sẽ nhận phiếu giảm 5 đô cho lần mua sau."
+      "translation_vi": "Kính chào quý khách. Cảm ơn đã mua sắm tại FreshMart. Cửa hàng sẽ đóng cửa sau 15 phút nữa, lúc 10 giờ. Vui lòng mang hàng đến quầy thanh toán phía trước; tối nay chỉ mở quầy 1 đến 4. Đừng quên đợt giảm giá cuối tuần: từ sáng mai, toàn bộ rau quả giảm 20%. Đăng ký thẻ thành viên miễn phí ở quầy dịch vụ khách hàng sẽ nhận phiếu giảm 5 đô cho lần mua sau.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-001.mp3"
     },
     {
       "id": "l4-002",
@@ -102,7 +106,11 @@
           "explain_vi": "\"You have a better relationship with her than I do.\" → Claire thân với người quản lý hơn."
         }
       ],
-      "translation_vi": "Chào Claire, tôi là Martin ở phòng thiết kế. Tôi gọi về tờ quảng cáo cho khách hàng khách sạn mới. Tôi đã gửi email bản mới nhất, nhờ chị xem phần chữ trước thứ Năm vì khách muốn gửi in sáng thứ Sáu. Ngoài ra, họ muốn thêm ảnh nhà hàng sân thượng — nhưng nhà hàng tháng sau mới mở, nên tôi không rõ họ muốn dùng ảnh gì. Chị gọi cho quản lý bên đó hỏi giúp nhé, chị thân với bà ấy hơn tôi. Cảm ơn."
+      "translation_vi": "Chào Claire, tôi là Martin ở phòng thiết kế. Tôi gọi về tờ quảng cáo cho khách hàng khách sạn mới. Tôi đã gửi email bản mới nhất, nhờ chị xem phần chữ trước thứ Năm vì khách muốn gửi in sáng thứ Sáu. Ngoài ra, họ muốn thêm ảnh nhà hàng sân thượng — nhưng nhà hàng tháng sau mới mở, nên tôi không rõ họ muốn dùng ảnh gì. Chị gọi cho quản lý bên đó hỏi giúp nhé, chị thân với bà ấy hơn tôi. Cảm ơn.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-002.mp3"
     },
     {
       "id": "l4-003",
@@ -152,7 +160,11 @@
           "explain_vi": "\"located on Bridge Road, right next to the city library\"."
         }
       ],
-      "translation_vi": "Văn phòng tại nhà của bạn quá chật hay không thoải mái? Hãy đến Comfort Furniture cuối tuần này! Chúng tôi có mọi thứ từ bàn chỉnh độ cao đến ghế văn phòng êm ái. Chỉ thứ Bảy và Chủ nhật, tất cả bàn giảm 30%. Đặc biệt, mua bất kỳ ghế nào được giao hàng miễn phí. Nhân viên sẽ giúp bạn bố trí không gian. Cửa hàng ở đường Bridge, ngay cạnh thư viện thành phố, mở cửa 9 giờ sáng đến 8 giờ tối."
+      "translation_vi": "Văn phòng tại nhà của bạn quá chật hay không thoải mái? Hãy đến Comfort Furniture cuối tuần này! Chúng tôi có mọi thứ từ bàn chỉnh độ cao đến ghế văn phòng êm ái. Chỉ thứ Bảy và Chủ nhật, tất cả bàn giảm 30%. Đặc biệt, mua bất kỳ ghế nào được giao hàng miễn phí. Nhân viên sẽ giúp bạn bố trí không gian. Cửa hàng ở đường Bridge, ngay cạnh thư viện thành phố, mở cửa 9 giờ sáng đến 8 giờ tối.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-003.mp3"
     },
     {
       "id": "l4-004",
@@ -202,7 +214,11 @@
           "explain_vi": "\"Anyone interested in applying can find job listings on the bakery's website starting next Monday.\""
         }
       ],
-      "translation_vi": "Tin kinh doanh địa phương: tiệm bánh Northwood, doanh nghiệp gia đình hoạt động hơn 40 năm, hôm nay thông báo sẽ mở chi nhánh thứ hai ở quận Riverside vào mùa thu. Cửa hàng mới rộng gấp đôi, có quán cà phê 60 chỗ. Theo chủ tiệm Paul Northwood, việc mở rộng là để đáp ứng nhu cầu ngày càng tăng với bánh mì nguyên cám. Công ty dự kiến tuyển khoảng 25 nhân viên; thông tin tuyển dụng sẽ đăng trên website từ thứ Hai tới."
+      "translation_vi": "Tin kinh doanh địa phương: tiệm bánh Northwood, doanh nghiệp gia đình hoạt động hơn 40 năm, hôm nay thông báo sẽ mở chi nhánh thứ hai ở quận Riverside vào mùa thu. Cửa hàng mới rộng gấp đôi, có quán cà phê 60 chỗ. Theo chủ tiệm Paul Northwood, việc mở rộng là để đáp ứng nhu cầu ngày càng tăng với bánh mì nguyên cám. Công ty dự kiến tuyển khoảng 25 nhân viên; thông tin tuyển dụng sẽ đăng trên website từ thứ Hai tới.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-004.mp3"
     },
     {
       "id": "l4-005",
@@ -277,7 +293,11 @@
           "explain_vi": "\"some of our upcoming products are confidential\" → confidential = secret."
         }
       ],
-      "translation_vi": "Chào mừng quý vị đến Solaris Electronics. Tôi là Jason, sẽ hướng dẫn quý vị tham quan khu sản xuất chính. Trước khi bắt đầu, vui lòng đeo kính bảo hộ được phát ở lễ tân, bắt buộc ở mọi khu vực trừ phòng chờ khách. Lịch trình có thay đổi nhỏ: phòng thử nghiệm đang được vệ sinh sáng nay nên sẽ tham quan cuối cùng, trước bữa trưa, thay vì đầu tiên; chúng ta bắt đầu ngay với điểm tiếp theo trong lịch. Được chụp ảnh ở hầu hết khu vực, trừ xưởng thiết kế vì một số sản phẩm sắp ra mắt cần bảo mật."
+      "translation_vi": "Chào mừng quý vị đến Solaris Electronics. Tôi là Jason, sẽ hướng dẫn quý vị tham quan khu sản xuất chính. Trước khi bắt đầu, vui lòng đeo kính bảo hộ được phát ở lễ tân, bắt buộc ở mọi khu vực trừ phòng chờ khách. Lịch trình có thay đổi nhỏ: phòng thử nghiệm đang được vệ sinh sáng nay nên sẽ tham quan cuối cùng, trước bữa trưa, thay vì đầu tiên; chúng ta bắt đầu ngay với điểm tiếp theo trong lịch. Được chụp ảnh ở hầu hết khu vực, trừ xưởng thiết kế vì một số sản phẩm sắp ra mắt cần bảo mật.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-005.mp3"
     },
     {
       "id": "l4-006",
@@ -327,7 +347,11 @@
           "explain_vi": "Ngay trước đó cô nói \"some of you have had trouble logging in to the portal\" → nhắc buổi đào tạo là để đưa ra giải pháp cho vấn đề đăng nhập."
         }
       ],
-      "translation_vi": "Trước khi kết thúc cuộc họp, tôi muốn nói về hệ thống báo cáo chi phí mới. Từ tháng sau, mọi chi phí công tác phải nộp qua cổng trực tuyến thay vì phiếu giấy. Bộ phận tài chính nói thời gian xử lý sẽ giảm từ 3 tuần xuống khoảng 5 ngày. Tôi biết vài người gặp khó khăn khi đăng nhập. Phòng IT có buổi đào tạo lúc 2 giờ thứ Tư này, tôi rất khuyến khích tham dự, nhất là ai hay đi công tác. Nếu không đến được, có video hướng dẫn trên mạng nội bộ. Thắc mắc xin gửi Ben bên tài chính."
+      "translation_vi": "Trước khi kết thúc cuộc họp, tôi muốn nói về hệ thống báo cáo chi phí mới. Từ tháng sau, mọi chi phí công tác phải nộp qua cổng trực tuyến thay vì phiếu giấy. Bộ phận tài chính nói thời gian xử lý sẽ giảm từ 3 tuần xuống khoảng 5 ngày. Tôi biết vài người gặp khó khăn khi đăng nhập. Phòng IT có buổi đào tạo lúc 2 giờ thứ Tư này, tôi rất khuyến khích tham dự, nhất là ai hay đi công tác. Nếu không đến được, có video hướng dẫn trên mạng nội bộ. Thắc mắc xin gửi Ben bên tài chính.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-006.mp3"
     },
     {
       "id": "l4-007",
@@ -377,7 +401,11 @@
           "explain_vi": "\"The prize money ... will go directly toward opening a sixth center\" → mở cơ sở mới."
         }
       ],
-      "translation_vi": "Cảm ơn rất nhiều. Tôi vô cùng vinh dự nhận Giải Lãnh đạo Cộng đồng năm nay. Tám năm trước, ngân hàng thực phẩm đầu tiên chỉ là một căn phòng nhỏ dưới tầng hầm nhà thờ, phục vụ khoảng 30 gia đình mỗi tuần. Nay chúng tôi có 5 trung tâm, giúp hơn 2.000 gia đình mỗi tháng. Nhưng tôi không làm điều này một mình — các tình nguyện viên mới là lý do thành công. Cảm ơn Harlow Supermarkets đã quyên góp rau quả tươi. Tiền thưởng sẽ dùng để mở trung tâm thứ sáu ở ngoại ô phía bắc vào năm tới."
+      "translation_vi": "Cảm ơn rất nhiều. Tôi vô cùng vinh dự nhận Giải Lãnh đạo Cộng đồng năm nay. Tám năm trước, ngân hàng thực phẩm đầu tiên chỉ là một căn phòng nhỏ dưới tầng hầm nhà thờ, phục vụ khoảng 30 gia đình mỗi tuần. Nay chúng tôi có 5 trung tâm, giúp hơn 2.000 gia đình mỗi tháng. Nhưng tôi không làm điều này một mình — các tình nguyện viên mới là lý do thành công. Cảm ơn Harlow Supermarkets đã quyên góp rau quả tươi. Tiền thưởng sẽ dùng để mở trung tâm thứ sáu ở ngoại ô phía bắc vào năm tới.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-007.mp3"
     },
     {
       "id": "l4-008",
@@ -427,7 +455,11 @@
           "explain_vi": "\"After a short break, we'll have the latest sports news.\""
         }
       ],
-      "translation_vi": "Chào buổi sáng, đây là bản tin thời tiết trên Radio 98. Buổi sáng nhiều mây và mát, khoảng 10 độ. Mưa lớn dự kiến đến vào đầu giờ chiều, nếu ra ngoài nhớ mang ô. Mưa kéo dài đến tối, tài xế cần cẩn thận vì một số đường gần sông có thể ngập. Tin vui là cuối tuần nắng ấm, rất hợp cho lễ hội âm nhạc ngoài trời ở công viên Trung tâm. Sau giờ nghỉ ngắn là tin thể thao mới nhất."
+      "translation_vi": "Chào buổi sáng, đây là bản tin thời tiết trên Radio 98. Buổi sáng nhiều mây và mát, khoảng 10 độ. Mưa lớn dự kiến đến vào đầu giờ chiều, nếu ra ngoài nhớ mang ô. Mưa kéo dài đến tối, tài xế cần cẩn thận vì một số đường gần sông có thể ngập. Tin vui là cuối tuần nắng ấm, rất hợp cho lễ hội âm nhạc ngoài trời ở công viên Trung tâm. Sau giờ nghỉ ngắn là tin thể thao mới nhất.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-008.mp3"
     },
     {
       "id": "l4-009",
@@ -512,7 +544,11 @@
           "explain_vi": "\"all passengers on this flight will receive a ten-dollar meal voucher\" → phiếu ăn."
         }
       ],
-      "translation_vi": "Xin chào quý hành khách. Thông báo về chuyến bay 712 của Skyway Airlines đi Denver. Do máy bay ban đầu gặp sự cố kỹ thuật, chuyến bay sẽ khởi hành từ cổng khác. Chúng tôi dùng máy bay vốn dành cho chuyến đi Phoenix, nên quý khách sẽ lên máy bay tại cổng đó. Giờ khởi hành mới là 4:50. Xin lỗi vì sự bất tiện. Để cảm ơn sự kiên nhẫn, mỗi hành khách nhận phiếu ăn 10 đô; vui lòng xuất trình thẻ lên máy bay tại quầy dịch vụ Skyway Airlines."
+      "translation_vi": "Xin chào quý hành khách. Thông báo về chuyến bay 712 của Skyway Airlines đi Denver. Do máy bay ban đầu gặp sự cố kỹ thuật, chuyến bay sẽ khởi hành từ cổng khác. Chúng tôi dùng máy bay vốn dành cho chuyến đi Phoenix, nên quý khách sẽ lên máy bay tại cổng đó. Giờ khởi hành mới là 4:50. Xin lỗi vì sự bất tiện. Để cảm ơn sự kiên nhẫn, mỗi hành khách nhận phiếu ăn 10 đô; vui lòng xuất trình thẻ lên máy bay tại quầy dịch vụ Skyway Airlines.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-009.mp3"
     },
     {
       "id": "l4-010",
@@ -562,7 +598,11 @@
           "explain_vi": "\"I can bring a sample to your office tomorrow so you can try it yourself.\""
         }
       ],
-      "translation_vi": "Chào ông Hughes, tôi là Fiona Grant ở Greenfield Office Supplies, gọi lại về đơn 200 ghế công thái học. Hiện kho chỉ còn khoảng 80 chiếc, nhà sản xuất đến cuối tháng sau mới gửi thêm. Tôi biết ông nói văn phòng mới khai trương vào ngày mùng 1. Chúng tôi có mẫu tương tự của hãng khác, cùng tính năng điều chỉnh và rẻ hơn một chút. Nếu muốn, mai tôi mang mẫu đến để ông dùng thử. Vui lòng gọi lại số 555-0148 trước 5 giờ hôm nay."
+      "translation_vi": "Chào ông Hughes, tôi là Fiona Grant ở Greenfield Office Supplies, gọi lại về đơn 200 ghế công thái học. Hiện kho chỉ còn khoảng 80 chiếc, nhà sản xuất đến cuối tháng sau mới gửi thêm. Tôi biết ông nói văn phòng mới khai trương vào ngày mùng 1. Chúng tôi có mẫu tương tự của hãng khác, cùng tính năng điều chỉnh và rẻ hơn một chút. Nếu muốn, mai tôi mang mẫu đến để ông dùng thử. Vui lòng gọi lại số 555-0148 trước 5 giờ hôm nay.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-010.mp3"
     },
     {
       "id": "l4-011",
@@ -612,7 +652,11 @@
           "explain_vi": "\"everyone on today's tour gets ten percent off\" → giảm giá."
         }
       ],
-      "translation_vi": "Xin chào và chào mừng đến Bảo tàng Lịch sử thành phố Harbor. Tôi là Grace, hướng dẫn viên sáng nay. Chuyến tham quan khoảng một giờ: bắt đầu ở sảnh chính với bộ sưu tập tàu thuyền và bản đồ cổ, rồi lên lầu xem ảnh thành phố 100 năm trước. Không mang đồ ăn uống vào phòng trưng bày. Túi lớn có thể để ở tủ khóa cạnh lối vào. Cuối chuyến, mời ghé cửa hàng quà tặng, khách đoàn hôm nay được giảm 10%."
+      "translation_vi": "Xin chào và chào mừng đến Bảo tàng Lịch sử thành phố Harbor. Tôi là Grace, hướng dẫn viên sáng nay. Chuyến tham quan khoảng một giờ: bắt đầu ở sảnh chính với bộ sưu tập tàu thuyền và bản đồ cổ, rồi lên lầu xem ảnh thành phố 100 năm trước. Không mang đồ ăn uống vào phòng trưng bày. Túi lớn có thể để ở tủ khóa cạnh lối vào. Cuối chuyến, mời ghé cửa hàng quà tặng, khách đoàn hôm nay được giảm 10%.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-011.mp3"
     },
     {
       "id": "l4-012",
@@ -692,7 +736,11 @@
           "explain_vi": "\"To see which plans are available in your neighborhood, just visit our website\" → kiểm tra gói có sẵn ở khu vực."
         }
       ],
-      "translation_vi": "Chán Internet chậm? Chuyển sang StarLink Home ngay! Dù xem phim, làm việc tại nhà hay chơi game trực tuyến, chúng tôi đều có gói phù hợp. Hiện đang có khuyến mãi lớn nhất năm: đăng ký bất kỳ gói nào từ 500 megabit trở lên, miễn phí 3 tháng đầu. Kỹ thuật viên lắp đặt trong 48 giờ, nếu không phí lắp đặt được miễn. Để xem gói nào có ở khu vực bạn, hãy vào website và nhập mã bưu chính."
+      "translation_vi": "Chán Internet chậm? Chuyển sang StarLink Home ngay! Dù xem phim, làm việc tại nhà hay chơi game trực tuyến, chúng tôi đều có gói phù hợp. Hiện đang có khuyến mãi lớn nhất năm: đăng ký bất kỳ gói nào từ 500 megabit trở lên, miễn phí 3 tháng đầu. Kỹ thuật viên lắp đặt trong 48 giờ, nếu không phí lắp đặt được miễn. Để xem gói nào có ở khu vực bạn, hãy vào website và nhập mã bưu chính.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-012.mp3"
     },
     {
       "id": "l4-013",
@@ -742,7 +790,11 @@
           "explain_vi": "\"Vantage's chief executive will hold a press conference tomorrow morning\" → lãnh đạo nói chuyện với báo chí."
         }
       ],
-      "translation_vi": "Tin kinh doanh tối nay: cổ phiếu Vantage Motors tăng mạnh sau khi công ty thông báo sáp nhập với Kessler Batteries, nhà sản xuất pin xe điện hàng đầu. Thương vụ trị giá khoảng 4 tỷ đô, dự kiến hoàn tất cuối năm. Giới phân tích cho rằng việc sáp nhập giúp Vantage giảm chi phí sản xuất và ra mắt mẫu sedan chạy điện hoàn toàn sớm hơn dự kiến. Tuy nhiên, một số chuyên gia lo ngại: Kessler hiện cung cấp pin cho ba đối thủ của Vantage, các công ty này có thể phải tìm nhà cung cấp mới. Giám đốc điều hành Vantage sẽ họp báo sáng mai."
+      "translation_vi": "Tin kinh doanh tối nay: cổ phiếu Vantage Motors tăng mạnh sau khi công ty thông báo sáp nhập với Kessler Batteries, nhà sản xuất pin xe điện hàng đầu. Thương vụ trị giá khoảng 4 tỷ đô, dự kiến hoàn tất cuối năm. Giới phân tích cho rằng việc sáp nhập giúp Vantage giảm chi phí sản xuất và ra mắt mẫu sedan chạy điện hoàn toàn sớm hơn dự kiến. Tuy nhiên, một số chuyên gia lo ngại: Kessler hiện cung cấp pin cho ba đối thủ của Vantage, các công ty này có thể phải tìm nhà cung cấp mới. Giám đốc điều hành Vantage sẽ họp báo sáng mai.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-013.mp3"
     },
     {
       "id": "l4-014",
@@ -822,7 +874,11 @@
           "explain_vi": "\"encourage their key customers to complete it\" (bản khảo sát) → khuyến khích khách hàng phản hồi."
         }
       ],
-      "translation_vi": "Chuyển sang kết quả kinh doanh quý. Như trên slide, tổng doanh số tăng khoảng 6% so với quý trước. Tôi đặc biệt ghi nhận đội của khu vực có doanh số thấp nhất quý trước — quý này họ vươn lên vị trí thứ hai, chủ yếu nhờ hai hợp đồng lớn với các bệnh viện địa phương. Mục tiêu tiếp theo là nâng cao sự hài lòng của khách hàng: tháng tới chúng ta gửi khảo sát trực tuyến ngắn cho tất cả khách hàng, mong mỗi quản lý khu vực khuyến khích khách hàng chính hoàn thành."
+      "translation_vi": "Chuyển sang kết quả kinh doanh quý. Như trên slide, tổng doanh số tăng khoảng 6% so với quý trước. Tôi đặc biệt ghi nhận đội của khu vực có doanh số thấp nhất quý trước — quý này họ vươn lên vị trí thứ hai, chủ yếu nhờ hai hợp đồng lớn với các bệnh viện địa phương. Mục tiêu tiếp theo là nâng cao sự hài lòng của khách hàng: tháng tới chúng ta gửi khảo sát trực tuyến ngắn cho tất cả khách hàng, mong mỗi quản lý khu vực khuyến khích khách hàng chính hoàn thành.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-014.mp3"
     },
     {
       "id": "l4-015",
@@ -872,7 +928,11 @@
           "explain_vi": "\"Our parking lot is being repaved this week\" → bãi xe đang sửa."
         }
       ],
-      "translation_vi": "Xin chào, tin nhắn gửi ông David Chen. Tôi là Kate ở phòng khám Parkview, gọi nhắc lịch hẹn với bác sĩ Patel vào 10:30 sáng mai, thứ Ba. Vui lòng đến sớm 15 phút để điền phiếu bệnh nhân mới, và nhớ mang thẻ bảo hiểm. Nếu cần đổi hoặc hủy, vui lòng gọi 555-0177 trước 5 giờ chiều nay. Tuần này bãi xe đang được trải lại mặt đường, ông nên đỗ xe ở phố Elm."
+      "translation_vi": "Xin chào, tin nhắn gửi ông David Chen. Tôi là Kate ở phòng khám Parkview, gọi nhắc lịch hẹn với bác sĩ Patel vào 10:30 sáng mai, thứ Ba. Vui lòng đến sớm 15 phút để điền phiếu bệnh nhân mới, và nhớ mang thẻ bảo hiểm. Nếu cần đổi hoặc hủy, vui lòng gọi 555-0177 trước 5 giờ chiều nay. Tuần này bãi xe đang được trải lại mặt đường, ông nên đỗ xe ở phố Elm.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-015.mp3"
     },
     {
       "id": "l4-016",
@@ -922,7 +982,11 @@
           "explain_vi": "Hàm ý: diễn giả vừa đến nên chưa sẵn sàng → bài phát biểu chính bị dời; anh nói tiếp \"we'll begin instead with the panel ... Dr. Okafor will join us after the coffee break\"."
         }
       ],
-      "translation_vi": "Chào buổi sáng và chào mừng đến Hội nghị Công trình Xanh thường niên lần thứ 10. Lần đầu tiên chỉ có 50 người trong một phòng họp khách sạn; năm nay hơn 2.000 kiến trúc sư, kỹ sư, nhà quy hoạch từ hơn 30 quốc gia đăng ký. Rõ ràng sự quan tâm đến xây dựng bền vững chưa bao giờ lớn hơn. Ba ngày tới quý vị sẽ nghe các chuyên gia về thiết kế tiết kiệm năng lượng và vật liệu tái chế. Tôi biết nhiều người mong nghe diễn giả chính, tiến sĩ Amara Okafor — chuyến bay của bà từ Lagos vừa hạ cánh một giờ trước. Vì vậy chúng ta bắt đầu với phiên thảo luận về nhà ở đô thị, và bà Okafor sẽ tham gia sau giờ nghỉ giải lao."
+      "translation_vi": "Chào buổi sáng và chào mừng đến Hội nghị Công trình Xanh thường niên lần thứ 10. Lần đầu tiên chỉ có 50 người trong một phòng họp khách sạn; năm nay hơn 2.000 kiến trúc sư, kỹ sư, nhà quy hoạch từ hơn 30 quốc gia đăng ký. Rõ ràng sự quan tâm đến xây dựng bền vững chưa bao giờ lớn hơn. Ba ngày tới quý vị sẽ nghe các chuyên gia về thiết kế tiết kiệm năng lượng và vật liệu tái chế. Tôi biết nhiều người mong nghe diễn giả chính, tiến sĩ Amara Okafor — chuyến bay của bà từ Lagos vừa hạ cánh một giờ trước. Vì vậy chúng ta bắt đầu với phiên thảo luận về nhà ở đô thị, và bà Okafor sẽ tham gia sau giờ nghỉ giải lao.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-016.mp3"
     },
     {
       "id": "l4-017",
@@ -972,7 +1036,11 @@
           "explain_vi": "\"later in the program, you can call in with your questions for Linda\"."
         }
       ],
-      "translation_vi": "Bạn đang nghe chương trình Business Today trên City Radio, tôi là Ryan Moore. Hôm nay chúng ta nói về doanh nghiệp nhỏ và mạng xã hội. Khách mời là Linda Park, người mở cửa hàng quần áo trực tuyến từ bàn bếp ba năm trước; nay công ty có 12 nhân viên, giao hàng tới 15 quốc gia. Linda cho biết phần lớn sự tăng trưởng đến từ video ngắn cô đăng mỗi ngày về quá trình thiết kế và may. Cô sẽ chia sẻ mẹo quảng bá trực tuyến, và sau đó thính giả có thể gọi đến đặt câu hỏi qua số 555-0123."
+      "translation_vi": "Bạn đang nghe chương trình Business Today trên City Radio, tôi là Ryan Moore. Hôm nay chúng ta nói về doanh nghiệp nhỏ và mạng xã hội. Khách mời là Linda Park, người mở cửa hàng quần áo trực tuyến từ bàn bếp ba năm trước; nay công ty có 12 nhân viên, giao hàng tới 15 quốc gia. Linda cho biết phần lớn sự tăng trưởng đến từ video ngắn cô đăng mỗi ngày về quá trình thiết kế và may. Cô sẽ chia sẻ mẹo quảng bá trực tuyến, và sau đó thính giả có thể gọi đến đặt câu hỏi qua số 555-0123.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-017.mp3"
     },
     {
       "id": "l4-018",
@@ -1022,7 +1090,11 @@
           "explain_vi": "\"Free tea and coffee are available at the station café\" → đồ uống miễn phí."
         }
       ],
-      "translation_vi": "Xin chào quý hành khách đang chờ tàu 8:15 đi Manchester. Tàu bị trễ khoảng 20 phút do sự cố tín hiệu gần Birmingham, dự kiến đến sân ga số 3 lúc khoảng 8:35. Lưu ý tàu sẽ khởi hành từ sân ga 3, không phải sân ga 5 như in trên vé. Trà và cà phê miễn phí tại quán cà phê của ga cho hành khách chuyến này. Xin lỗi vì sự bất tiện và cảm ơn sự kiên nhẫn của quý khách."
+      "translation_vi": "Xin chào quý hành khách đang chờ tàu 8:15 đi Manchester. Tàu bị trễ khoảng 20 phút do sự cố tín hiệu gần Birmingham, dự kiến đến sân ga số 3 lúc khoảng 8:35. Lưu ý tàu sẽ khởi hành từ sân ga 3, không phải sân ga 5 như in trên vé. Trà và cà phê miễn phí tại quán cà phê của ga cho hành khách chuyến này. Xin lỗi vì sự bất tiện và cảm ơn sự kiên nhẫn của quý khách.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-018.mp3"
     },
     {
       "id": "l4-019",
@@ -1072,7 +1144,11 @@
           "explain_vi": "\"If you'd like to get involved, you can sign up at the community center on Hill Street.\""
         }
       ],
-      "translation_vi": "Tin địa phương: tối qua Hội đồng thành phố Westfield đã biểu quyết biến bãi đất trống trên đại lộ Ocean thành vườn cộng đồng. Dự án do một nhóm cư dân đề xuất, họ thu được hơn 3.000 chữ ký mùa xuân năm ngoái. Khu vườn sẽ có 60 ô nhỏ cho cư dân thuê trồng rau và một sân chơi cho trẻ em. Thi công bắt đầu tháng 4, hoàn thành cuối hè. Hội đồng đang tìm tình nguyện viên trồng cây và làm luống; đăng ký tại trung tâm cộng đồng trên phố Hill."
+      "translation_vi": "Tin địa phương: tối qua Hội đồng thành phố Westfield đã biểu quyết biến bãi đất trống trên đại lộ Ocean thành vườn cộng đồng. Dự án do một nhóm cư dân đề xuất, họ thu được hơn 3.000 chữ ký mùa xuân năm ngoái. Khu vườn sẽ có 60 ô nhỏ cho cư dân thuê trồng rau và một sân chơi cho trẻ em. Thi công bắt đầu tháng 4, hoàn thành cuối hè. Hội đồng đang tìm tình nguyện viên trồng cây và làm luống; đăng ký tại trung tâm cộng đồng trên phố Hill.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-019.mp3"
     },
     {
       "id": "l4-020",
@@ -1122,7 +1198,11 @@
           "explain_vi": "\"Please download it before the end of this week\" (ứng dụng đặt chỗ) → download = install."
         }
       ],
-      "translation_vi": "Cảm ơn mọi người. Mục cuối của cuộc họp là chính sách làm việc kết hợp mới. Sau khi xem kết quả khảo sát nhân viên tháng trước, ban lãnh đạo quyết định từ tháng 3 nhân viên được làm việc tại nhà tối đa 2 ngày/tuần. Tuy nhiên, thứ Ba và thứ Năm bắt buộc lên văn phòng vì đó là lúc diễn ra hầu hết các cuộc họp nhóm và tiếp khách. Tầng 4 sẽ chuyển sang hệ thống bàn dùng chung, không còn bàn cố định, mọi người cần đặt chỗ qua ứng dụng mới. Vui lòng tải ứng dụng trước cuối tuần và gửi thắc mắc cho Olivia bên nhân sự."
+      "translation_vi": "Cảm ơn mọi người. Mục cuối của cuộc họp là chính sách làm việc kết hợp mới. Sau khi xem kết quả khảo sát nhân viên tháng trước, ban lãnh đạo quyết định từ tháng 3 nhân viên được làm việc tại nhà tối đa 2 ngày/tuần. Tuy nhiên, thứ Ba và thứ Năm bắt buộc lên văn phòng vì đó là lúc diễn ra hầu hết các cuộc họp nhóm và tiếp khách. Tầng 4 sẽ chuyển sang hệ thống bàn dùng chung, không còn bàn cố định, mọi người cần đặt chỗ qua ứng dụng mới. Vui lòng tải ứng dụng trước cuối tuần và gửi thắc mắc cho Olivia bên nhân sự.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-020.mp3"
     }
   ]
 }

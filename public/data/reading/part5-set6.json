@@ -1,0 +1,307 @@
+{
+  "part": 5,
+  "set": 6,
+  "title": "Set 6 – Word forms intensive",
+  "items": [
+    {
+      "id": "r5-151",
+      "level": 1,
+      "q": "The new branch manager is ------- about expanding into overseas markets.",
+      "options": ["enthusiasm", "enthusiastic", "enthusiastically", "enthuse"],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "Sau động từ to be 'is' cần tính từ làm bổ ngữ → 'enthusiastic' (đuôi -ic là tính từ), cấu trúc 'be enthusiastic about'. 'enthusiasm' là danh từ (sẽ cần 'has enthusiasm for'), 'enthusiastically' là trạng từ, không đứng một mình sau 'is'.",
+      "translation_vi": "Giám đốc chi nhánh mới rất hào hứng về việc mở rộng sang các thị trường nước ngoài."
+    },
+    {
+      "id": "r5-152",
+      "level": 2,
+      "q": "Ms. Okafor's proposal was rejected because the cost estimates were ------- unrealistic.",
+      "options": ["clear", "clearer", "clearly", "clearness"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Chỗ trống đứng trước tính từ 'unrealistic' → cần trạng từ bổ nghĩa cho tính từ: 'clearly unrealistic' (rõ ràng là phi thực tế). Bẫy: 'clear' đứng ngay sau 'were' dễ khiến chọn tính từ, nhưng đã có tính từ 'unrealistic' làm bổ ngữ rồi.",
+      "translation_vi": "Đề xuất của cô Okafor bị bác bỏ vì các ước tính chi phí rõ ràng là phi thực tế."
+    },
+    {
+      "id": "r5-153",
+      "level": 1,
+      "q": "Kestrel Logistics has hired three consultants to improve the ------- of its delivery routes.",
+      "options": ["efficient", "efficiently", "efficiency", "more efficient"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Cấu trúc 'the ___ of' → cần danh từ. 'efficiency' (đuôi -cy là danh từ) = hiệu quả. 'efficient' là tính từ, 'efficiently' là trạng từ, không đứng sau mạo từ 'the' khi không có danh từ theo sau.",
+      "translation_vi": "Kestrel Logistics đã thuê ba chuyên gia tư vấn để cải thiện hiệu quả của các tuyến giao hàng."
+    },
+    {
+      "id": "r5-154",
+      "level": 1,
+      "q": "All new hires must complete a ------- training program before they begin working on the production floor.",
+      "options": ["mandatory", "mandate", "mandatorily", "mandates"],
+      "answer": 0,
+      "category": "word-form",
+      "explain_vi": "Vị trí 'a ___ training program' (giữa mạo từ và cụm danh từ) → cần tính từ: 'mandatory' = bắt buộc (đuôi -ory là tính từ). 'mandate' là danh từ/động từ, 'mandatorily' là trạng từ.",
+      "translation_vi": "Tất cả nhân viên mới phải hoàn thành một chương trình đào tạo bắt buộc trước khi bắt đầu làm việc tại xưởng sản xuất."
+    },
+    {
+      "id": "r5-155",
+      "level": 1,
+      "q": "The hotel's renovated lobby has received ------- reviews from guests.",
+      "options": ["favor", "favorably", "favors", "favorable"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Trước danh từ 'reviews' cần tính từ → 'favorable reviews' (đánh giá tích cực, đuôi -able). 'favorably' là trạng từ, không bổ nghĩa cho danh từ; 'favor/favors' là danh từ/động từ.",
+      "translation_vi": "Sảnh khách sạn sau khi cải tạo đã nhận được những đánh giá tích cực từ khách."
+    },
+    {
+      "id": "r5-156",
+      "level": 1,
+      "q": "Applicants should describe their previous ------- in the cover letter.",
+      "options": ["achieve", "achievable", "achievements", "achieved"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "'their previous ___' : sau tính từ sở hữu + tính từ 'previous' cần danh từ làm tân ngữ của 'describe' → 'achievements' (đuôi -ment). 'achievable' là tính từ, 'achieve/achieved' là động từ.",
+      "translation_vi": "Ứng viên nên mô tả các thành tích trước đây của mình trong thư xin việc."
+    },
+    {
+      "id": "r5-157",
+      "level": 1,
+      "q": "The sales team worked ------- to finish the client presentation before the deadline.",
+      "options": ["tireless", "tirelessly", "tire", "tiredness"],
+      "answer": 1,
+      "category": "adverb",
+      "explain_vi": "Sau động từ thường 'worked' (nội động từ, không có tân ngữ) cần trạng từ chỉ cách thức → 'tirelessly' (không mệt mỏi). 'tireless' là tính từ, chỉ dùng trước danh từ hoặc sau linking verb (be, seem...).",
+      "translation_vi": "Đội bán hàng đã làm việc không biết mệt mỏi để hoàn thành bài thuyết trình cho khách hàng trước hạn chót."
+    },
+    {
+      "id": "r5-158",
+      "level": 2,
+      "q": "Rising fuel costs have made air freight ------- expensive for small exporters.",
+      "options": ["increase", "increasing", "increasingly", "increased"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Cấu trúc 'make + O + adj': tính từ 'expensive' đã có, chỗ trống đứng trước tính từ → trạng từ 'increasingly' (ngày càng). Bẫy: 'increasing' là tính từ nên không bổ nghĩa cho một tính từ khác.",
+      "translation_vi": "Chi phí nhiên liệu tăng đã khiến vận tải hàng không ngày càng đắt đỏ đối với các nhà xuất khẩu nhỏ."
+    },
+    {
+      "id": "r5-159",
+      "level": 2,
+      "q": "Mr. Haddad was praised for his ------- handling of the product recall.",
+      "options": ["skillful", "skill", "skillfully", "skills"],
+      "answer": 0,
+      "category": "word-form",
+      "explain_vi": "'handling' ở đây là danh từ (danh động từ có 'his' đứng trước, 'of' theo sau) → cần tính từ bổ nghĩa: 'his skillful handling'. Bẫy: thấy đuôi -ing tưởng động từ nên chọn trạng từ 'skillfully'; nhưng sau tính từ sở hữu 'his' thì -ing đóng vai danh từ.",
+      "translation_vi": "Ông Haddad được khen ngợi vì đã xử lý khéo léo vụ thu hồi sản phẩm."
+    },
+    {
+      "id": "r5-160",
+      "level": 2,
+      "q": "The ------- for the annual awards ceremony will be announced next week.",
+      "options": ["nominate", "nominated", "nominating", "nominees"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Sau 'The' và làm chủ ngữ của 'will be announced' → cần danh từ: 'nominees' (người được đề cử; đuôi -ee chỉ người nhận hành động). 'nominate' là động từ; 'nominated/nominating' là phân từ, cần danh từ đi kèm.",
+      "translation_vi": "Danh sách những người được đề cử cho lễ trao giải thường niên sẽ được công bố vào tuần tới."
+    },
+    {
+      "id": "r5-161",
+      "level": 2,
+      "q": "Although the merger was ------- approved by shareholders, several board members expressed concerns.",
+      "options": ["overwhelm", "overwhelmed", "overwhelming", "overwhelmingly"],
+      "answer": 3,
+      "category": "adverb",
+      "explain_vi": "Cấu trúc bị động 'was ___ approved': vị trí giữa trợ động từ 'was' và V3 là vị trí của trạng từ → 'overwhelmingly' (với đa số áp đảo). 'overwhelming' là tính từ, không chen vào giữa be + V3.",
+      "translation_vi": "Mặc dù vụ sáp nhập được các cổ đông thông qua với đa số áp đảo, một số thành viên hội đồng quản trị vẫn bày tỏ lo ngại."
+    },
+    {
+      "id": "r5-162",
+      "level": 2,
+      "q": "Please make sure the shipping labels are ------- before sending the packages.",
+      "options": ["legible", "legibly", "legibility", "legibleness"],
+      "answer": 0,
+      "category": "word-form",
+      "explain_vi": "Sau 'are' cần tính từ mô tả chủ ngữ 'labels' → 'legible' (dễ đọc, đuôi -ible). 'legibly' là trạng từ; 'legibility' là danh từ, 'labels are legibility' sai nghĩa.",
+      "translation_vi": "Vui lòng đảm bảo nhãn vận chuyển dễ đọc trước khi gửi các kiện hàng."
+    },
+    {
+      "id": "r5-163",
+      "level": 1,
+      "q": "Our technicians are available to provide ------- to customers 24 hours a day.",
+      "options": ["assist", "assistance", "assistant", "assisted"],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "'provide ___' cần danh từ làm tân ngữ. 'assistance' (sự hỗ trợ) là danh từ không đếm được nên đứng một mình được. Bẫy: 'assistant' (trợ lý) là danh từ đếm được số ít → phải có 'an' và sai nghĩa.",
+      "translation_vi": "Các kỹ thuật viên của chúng tôi luôn sẵn sàng hỗ trợ khách hàng 24 giờ mỗi ngày."
+    },
+    {
+      "id": "r5-164",
+      "level": 1,
+      "q": "The board approved a ------- increase in the research budget.",
+      "options": ["substance", "substantial", "substantially", "substantiate"],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "'a ___ increase': trước danh từ 'increase' cần tính từ → 'substantial' (đáng kể, đuôi -al). 'substantially' là trạng từ (dùng khi 'increase' là động từ: increase substantially).",
+      "translation_vi": "Hội đồng quản trị đã phê duyệt mức tăng đáng kể cho ngân sách nghiên cứu."
+    },
+    {
+      "id": "r5-165",
+      "level": 2,
+      "q": "The new scheduling software allows managers to assign shifts more -------.",
+      "options": ["flexible", "flexibility", "flexibly", "flex"],
+      "answer": 2,
+      "category": "adverb",
+      "explain_vi": "'assign shifts' là động từ + tân ngữ đã đủ; 'more ___' đứng cuối bổ nghĩa cho động từ 'assign' → trạng từ so sánh 'more flexibly'. Bẫy: 'more flexible' là tính từ, chỉ đúng nếu bổ nghĩa cho danh từ/chủ ngữ.",
+      "translation_vi": "Phần mềm xếp lịch mới cho phép các quản lý phân ca linh hoạt hơn."
+    },
+    {
+      "id": "r5-166",
+      "level": 2,
+      "q": "Inspectors asked factory staff to remain ------- throughout the safety demonstration.",
+      "options": ["attentive", "attention", "attentively", "attend"],
+      "answer": 0,
+      "category": "word-form",
+      "explain_vi": "'remain' là linking verb (giống be, stay, seem, become) → theo sau là tính từ: 'remain attentive' (giữ sự chú ý). Bẫy: thấy động từ tưởng cần trạng từ 'attentively', nhưng linking verb đi với tính từ.",
+      "translation_vi": "Các thanh tra viên yêu cầu nhân viên nhà máy giữ sự tập trung suốt buổi trình diễn an toàn."
+    },
+    {
+      "id": "r5-167",
+      "level": 3,
+      "q": "Ms. Lindqvist has been ------- in securing funding for the community arts project.",
+      "options": ["instruments", "instrumentally", "instrument", "instrumental"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Cụm cố định 'be instrumental in + V-ing' = đóng vai trò then chốt trong việc gì. Sau 'has been' cần tính từ; 'instrument' (danh từ đếm được) phải có mạo từ và sai nghĩa.",
+      "translation_vi": "Cô Lindqvist đã đóng vai trò then chốt trong việc huy động vốn cho dự án nghệ thuật cộng đồng."
+    },
+    {
+      "id": "r5-168",
+      "level": 1,
+      "q": "The ------- of the warehouse will allow us to store twice as much inventory.",
+      "options": ["expand", "expansive", "expansion", "expanded"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Cấu trúc 'The ___ of' làm chủ ngữ → danh từ 'expansion' (sự mở rộng, đuôi -sion). 'expansive' là tính từ, 'expand' là động từ.",
+      "translation_vi": "Việc mở rộng nhà kho sẽ giúp chúng tôi chứa được lượng hàng tồn kho gấp đôi."
+    },
+    {
+      "id": "r5-169",
+      "level": 2,
+      "q": "Customers who pay their bills ------- may be eligible for a loyalty discount.",
+      "options": ["prompt", "promptly", "promptness", "prompted"],
+      "answer": 1,
+      "category": "adverb",
+      "explain_vi": "Mệnh đề 'who pay their bills' đã đủ (V + O), chỗ trống bổ nghĩa cho 'pay' → trạng từ 'promptly' (đúng hạn). 'prompt' tính từ đứng sau danh từ 'bills' là sai vị trí.",
+      "translation_vi": "Khách hàng thanh toán hóa đơn đúng hạn có thể đủ điều kiện nhận giảm giá dành cho khách hàng thân thiết."
+    },
+    {
+      "id": "r5-170",
+      "level": 2,
+      "q": "The consultant's report offered several ------- recommendations for reducing overhead costs.",
+      "options": ["practicality", "practically", "practical", "practice"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "'several ___ recommendations': giữa lượng từ và danh từ cần tính từ → 'practical' (thiết thực). 'practically' là trạng từ (= gần như), 'practicality' là danh từ.",
+      "translation_vi": "Báo cáo của chuyên gia tư vấn đưa ra một số khuyến nghị thiết thực để giảm chi phí chung."
+    },
+    {
+      "id": "r5-171",
+      "level": 2,
+      "q": "To ensure -------, all survey responses will be stored without names.",
+      "options": ["confidentiality", "confidential", "confidentially", "confide"],
+      "answer": 0,
+      "category": "word-form",
+      "explain_vi": "'ensure + N' (đảm bảo điều gì) → cần danh từ: 'confidentiality' (tính bảo mật; đuôi -ity là danh từ). 'confidential' là tính từ, không làm tân ngữ một mình.",
+      "translation_vi": "Để đảm bảo tính bảo mật, tất cả câu trả lời khảo sát sẽ được lưu trữ không kèm tên."
+    },
+    {
+      "id": "r5-172",
+      "level": 3,
+      "q": "Despite the ------- of the negotiations, both parties left the meeting satisfied.",
+      "options": ["complex", "complexly", "complexes", "complexity"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "'the ___ of' → danh từ trừu tượng 'complexity' (sự phức tạp). Bẫy: 'complex' cũng có thể là danh từ nhưng nghĩa là 'khu phức hợp' (a shopping complex), sai nghĩa; 'complexes' là số nhiều của nghĩa đó.",
+      "translation_vi": "Mặc dù các cuộc đàm phán phức tạp, cả hai bên đều rời cuộc họp trong sự hài lòng."
+    },
+    {
+      "id": "r5-173",
+      "level": 1,
+      "q": "The new menu at Bistro Calla features a ------- selection of vegetarian dishes.",
+      "options": ["wide", "widely", "widen", "width"],
+      "answer": 0,
+      "category": "word-form",
+      "explain_vi": "'a ___ selection' → tính từ đứng trước danh từ: 'a wide selection' (nhiều lựa chọn) là collocation rất hay gặp. 'widely' là trạng từ, 'widen' là động từ, 'width' là danh từ.",
+      "translation_vi": "Thực đơn mới tại Bistro Calla có nhiều lựa chọn món chay."
+    },
+    {
+      "id": "r5-174",
+      "level": 3,
+      "q": "Representatives from each department met to discuss how to allocate resources more -------.",
+      "options": ["equity", "equities", "equitable", "equitably"],
+      "answer": 3,
+      "category": "adverb",
+      "explain_vi": "'allocate resources' (V + O) đã đủ → 'more ___' bổ nghĩa cho động từ 'allocate' nên cần trạng từ 'equitably' (một cách công bằng). 'more equitable' là tính từ, sai chức năng.",
+      "translation_vi": "Đại diện từ mỗi phòng ban đã họp để thảo luận cách phân bổ nguồn lực công bằng hơn."
+    },
+    {
+      "id": "r5-175",
+      "level": 1,
+      "q": "The ------- of the training session depends on active participation from attendees.",
+      "options": ["succeed", "successful", "success", "successfully"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Chủ ngữ dạng 'The ___ of ...' → danh từ 'success' (sự thành công). 'successful' là tính từ, 'successfully' là trạng từ, 'succeed' là động từ.",
+      "translation_vi": "Sự thành công của buổi đào tạo phụ thuộc vào sự tham gia tích cực của người dự."
+    },
+    {
+      "id": "r5-176",
+      "level": 2,
+      "q": "Ms. Duarte spoke ------- of her former colleagues at the retirement dinner.",
+      "options": ["fond", "fondly", "fondness", "fonder"],
+      "answer": 1,
+      "category": "adverb",
+      "explain_vi": "Bổ nghĩa cho động từ 'spoke' → trạng từ 'fondly'; cụm 'speak fondly of sb' = nói về ai với sự trìu mến. Bẫy: 'fond' là tính từ dùng trong 'be fond of', không theo sau động từ thường.",
+      "translation_vi": "Cô Duarte đã nói về các đồng nghiệp cũ một cách trìu mến tại bữa tiệc chia tay về hưu."
+    },
+    {
+      "id": "r5-177",
+      "level": 3,
+      "q": "Due to ------- demand, the factory will add a second production shift starting in March.",
+      "options": ["unprecedented", "unprecedentedly", "precedent", "precedence"],
+      "answer": 0,
+      "category": "word-form",
+      "explain_vi": "Trước danh từ 'demand' cần tính từ → 'unprecedented demand' (nhu cầu chưa từng có). 'precedent/precedence' là danh từ, 'unprecedentedly' là trạng từ.",
+      "translation_vi": "Do nhu cầu chưa từng có, nhà máy sẽ bổ sung ca sản xuất thứ hai bắt đầu từ tháng Ba."
+    },
+    {
+      "id": "r5-178",
+      "level": 1,
+      "q": "Mr. Varga reviewed the contract ------- and found two errors in the payment terms.",
+      "options": ["thoroughly", "thorough", "thoroughness", "more thorough"],
+      "answer": 0,
+      "category": "adverb",
+      "explain_vi": "'reviewed the contract' (V + O) đã hoàn chỉnh → chỗ trống bổ nghĩa cho động từ 'reviewed' → trạng từ 'thoroughly' (kỹ lưỡng). 'thorough' là tính từ, không đứng sau tân ngữ để bổ nghĩa cho hành động.",
+      "translation_vi": "Ông Varga đã xem xét hợp đồng kỹ lưỡng và phát hiện hai lỗi trong điều khoản thanh toán."
+    },
+    {
+      "id": "r5-179",
+      "level": 2,
+      "q": "The ------- of the two software systems took longer than the IT department had anticipated.",
+      "options": ["integrate", "integration", "integrated", "integrative"],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "'The ___ of' làm chủ ngữ của 'took' → danh từ 'integration' (sự tích hợp, đuôi -tion). 'integrated/integrative' là tính từ, cần danh từ đi sau.",
+      "translation_vi": "Việc tích hợp hai hệ thống phần mềm mất nhiều thời gian hơn bộ phận CNTT dự kiến."
+    },
+    {
+      "id": "r5-180",
+      "level": 3,
+      "q": "Gamma Foods' quarterly earnings were ------- higher than analysts had predicted.",
+      "options": ["considerable", "consideration", "considerate", "considerably"],
+      "answer": 3,
+      "category": "adverb",
+      "explain_vi": "Trước tính từ so sánh 'higher' cần trạng từ chỉ mức độ → 'considerably higher' (cao hơn đáng kể; tương tự much/far/significantly + so sánh hơn). 'considerable' là tính từ; 'considerate' (chu đáo) sai nghĩa.",
+      "translation_vi": "Lợi nhuận quý của Gamma Foods cao hơn đáng kể so với dự đoán của các nhà phân tích."
+    }
+  ]
+}

@@ -1,0 +1,1256 @@
+{
+  "part": 7,
+  "title": "Single Passages (Set B)",
+  "title_vi": "Đọc hiểu – đoạn đơn (Bộ B)",
+  "directions_vi": "Đọc từng văn bản (email, thông báo, quảng cáo, bài báo, tin nhắn, biểu mẫu, lịch trình...) và trả lời các câu hỏi bên dưới. Chọn đáp án đúng nhất (A, B, C hoặc D). Mẹo: đọc câu hỏi trước; với câu hỏi về hàm ý trong tin nhắn, đọc kỹ tin nhắn ngay trước và sau câu được trích; với câu 'NOT true' hãy loại trừ từng đáp án; với câu chèn câu [1]–[4], tìm đại từ/từ nối trong câu cần chèn.",
+  "items": [
+    {
+      "id": "r7s-101",
+      "level": 1,
+      "doc_type": "text-chain",
+      "passages": [
+        {
+          "title": "Text-message chain",
+          "text": "Priya Shah (2:05 P.M.): Hi Ben. The delivery truck with the new chairs just arrived at the loading dock.\nBen Alvarez (2:07 P.M.): Already? They weren't supposed to come until tomorrow.\nPriya Shah (2:08 P.M.): I know. The driver says there are 40 boxes. Should I have them taken to the training room?\nBen Alvarez (2:10 P.M.): That room is booked all afternoon. Put them in the storage area on the second floor for now.\nPriya Shah (2:11 P.M.): Will do. I'll ask maintenance to help with the cart.\nBen Alvarez (2:12 P.M.): Thanks. I'll come down and sign for them in a few minutes."
+        }
+      ],
+      "questions": [
+        {
+          "q": "At 2:07 P.M., what does Mr. Alvarez imply when he writes, \"Already?\"",
+          "options": [
+            "He has finished setting up the room.",
+            "He thinks the driver is late.",
+            "He wants the chairs returned.",
+            "He is surprised the delivery came early."
+          ],
+          "answer": 3,
+          "explain_vi": "Ngay sau đó ông viết: 'They weren't supposed to come until tomorrow.' → ngạc nhiên vì hàng đến sớm hơn dự kiến một ngày.",
+          "type": "implied-meaning"
+        },
+        {
+          "q": "Where will the chairs most likely be placed today?",
+          "options": [
+            "In the training room",
+            "At the loading dock",
+            "In Mr. Alvarez's office",
+            "In a storage area"
+          ],
+          "answer": 3,
+          "explain_vi": "'That room is booked all afternoon. Put them in the storage area on the second floor for now.' – Priya đáp 'Will do.'",
+          "type": "detail"
+        },
+        {
+          "q": "What will Mr. Alvarez do next?",
+          "options": [
+            "Sign for the delivery",
+            "Call the furniture company",
+            "Book the training room",
+            "Contact the maintenance staff"
+          ],
+          "answer": 0,
+          "explain_vi": "'I'll come down and sign for them in a few minutes.' Việc gọi bộ phận bảo trì là của Priya ('I'll ask maintenance to help').",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Tin nhắn: Priya báo xe giao 40 thùng ghế mới đã đến (sớm hơn 1 ngày). Ben bảo phòng đào tạo đã kín lịch chiều nay, tạm để ghế ở kho tầng 2. Priya nhờ bảo trì hỗ trợ xe đẩy; Ben sẽ xuống ký nhận."
+    },
+    {
+      "id": "r7s-102",
+      "level": 1,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "NOTICE — Elmwood Public Library",
+          "text": "Book Sale This Saturday!\n\nThe Friends of Elmwood Library will hold its annual used book sale on Saturday, May 10, from 10:00 A.M. to 4:00 P.M. in the library's community room.\n\nHardcover books will be sold for $2 each and paperbacks for $1. Children's books will be 50 cents. All proceeds will be used to purchase new computers for the library's study area.\n\nDonations of gently used books are still being accepted at the front desk until Wednesday, May 7. Please note that we cannot accept magazines or textbooks."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the purpose of the notice?",
+          "options": [
+            "To request volunteers for a program",
+            "To introduce new library hours",
+            "To announce a fundraising event",
+            "To advertise a computer class"
+          ],
+          "answer": 2,
+          "explain_vi": "Thông báo hội bán sách cũ thường niên; 'All proceeds will be used to purchase new computers' → sự kiện gây quỹ.",
+          "type": "main-idea"
+        },
+        {
+          "q": "How much does a paperback book cost?",
+          "options": [
+            "50 cents",
+            "$1",
+            "$2",
+            "$4"
+          ],
+          "answer": 1,
+          "explain_vi": "'Hardcover books will be sold for $2 each and paperbacks for $1.'",
+          "type": "detail"
+        },
+        {
+          "q": "What is NOT accepted as a donation?",
+          "options": [
+            "Magazines",
+            "Hardcover novels",
+            "Paperback books",
+            "Children's books"
+          ],
+          "answer": 0,
+          "explain_vi": "'Please note that we cannot accept magazines or textbooks.'",
+          "type": "not-true"
+        }
+      ],
+      "translation_vi": "Thông báo thư viện Elmwood: hội bán sách cũ thường niên thứ Bảy 10/5 (10h–16h) tại phòng cộng đồng. Sách bìa cứng 2 đô, bìa mềm 1 đô, sách thiếu nhi 50 xu; tiền thu được mua máy tính mới. Nhận sách quyên góp đến thứ Tư 7/5, không nhận tạp chí và sách giáo khoa."
+    },
+    {
+      "id": "r7s-103",
+      "level": 2,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Millbrook Herald — Community News",
+          "text": "MILLBROOK (April 22) — The city's first rooftop garden opened last week on top of the Millbrook Community Center. [1] The 500-square-meter garden includes vegetable beds, fruit trees, and a small greenhouse.\n\nThe project was proposed two years ago by local resident Hana Petrovic, a retired science teacher. [2] With support from the city council and several local businesses, construction finally began last autumn.\n\nResidents can rent one of 60 garden plots for $25 per season. [3] Any produce that plot holders do not use will be donated to the Millbrook Food Bank.\n\nMs. Petrovic hopes the garden will also serve as an outdoor classroom. Starting in June, she will lead free workshops on composting and growing herbs. [4]"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the article mainly about?",
+          "options": [
+            "A local food bank's history",
+            "The renovation of a school",
+            "A new community garden",
+            "A city council election"
+          ],
+          "answer": 2,
+          "explain_vi": "Câu đầu: 'The city's first rooftop garden opened last week...' – cả bài nói về khu vườn trên sân thượng.",
+          "type": "main-idea"
+        },
+        {
+          "q": "Who is Ms. Petrovic?",
+          "options": [
+            "A city council member",
+            "A former teacher",
+            "A business owner",
+            "A food bank manager"
+          ],
+          "answer": 1,
+          "explain_vi": "'local resident Hana Petrovic, a retired science teacher' → giáo viên đã nghỉ hưu.",
+          "type": "detail"
+        },
+        {
+          "q": "What is indicated about the garden plots?",
+          "options": [
+            "They are free for city residents.",
+            "They are all located in the greenhouse.",
+            "They are reserved for schools.",
+            "They can be rented for a fee."
+          ],
+          "answer": 3,
+          "explain_vi": "'Residents can rent one of 60 garden plots for $25 per season.'",
+          "type": "detail"
+        },
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"All of them were reserved within the first three days.\"",
+          "options": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 2,
+          "explain_vi": "'All of them' phải chỉ một nhóm vật được nêu ngay trước – '60 garden plots' (60 ô đất cho thuê) → vị trí [3].",
+          "type": "sentence-insert"
+        }
+      ],
+      "translation_vi": "Bài báo: Vườn trên sân thượng đầu tiên của thành phố khai trương trên nóc Trung tâm Cộng đồng Millbrook (500 m², luống rau, cây ăn quả, nhà kính). Dự án do cô giáo khoa học về hưu Hana Petrovic đề xuất 2 năm trước. 60 ô đất cho thuê 25 đô/mùa, được đặt hết trong 3 ngày; nông sản dư tặng ngân hàng thực phẩm. Từ tháng 6 có hội thảo miễn phí về ủ phân, trồng thảo mộc."
+    },
+    {
+      "id": "r7s-104",
+      "level": 2,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: Gregory Hale / From: Naomi Fields, Crestview Hotel / Subject: Your reservation / Date: July 2",
+          "text": "Dear Mr. Hale,\n\nThank you for choosing the Crestview Hotel for your stay from July 18 to July 21. We are writing to let you know that our outdoor swimming pool will be closed for repairs during the first two days of your visit.\n\nWe understand that this may affect your plans. To make up for the inconvenience, we would like to offer you complimentary access to the Harbor Fitness Club, located just across the street, for the duration of your stay. The club has an indoor pool, a sauna, and a full range of exercise equipment. Simply show your room key at the club's front desk.\n\nIn addition, breakfast will be included in your room rate at no extra charge.\n\nIf you have any questions, please feel free to contact me.\n\nBest regards,\nNaomi Fields\nGuest Relations Manager"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Ms. Fields write to Mr. Hale?",
+          "options": [
+            "To inform him about a facility closure",
+            "To confirm a change in his room type",
+            "To request payment for a reservation",
+            "To invite him to join a fitness club"
+          ],
+          "answer": 0,
+          "explain_vi": "'our outdoor swimming pool will be closed for repairs during the first two days of your visit' → thông báo một tiện ích đóng cửa.",
+          "type": "main-idea"
+        },
+        {
+          "q": "The word \"complimentary\" in paragraph 2, line 2, is closest in meaning to",
+          "options": [
+            "temporary",
+            "polite",
+            "limited",
+            "free"
+          ],
+          "answer": 3,
+          "explain_vi": "'complimentary access' = quyền vào cửa miễn phí, đi kèm ý bù đắp bất tiện → 'free'.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "What is NOT mentioned as being available at the Harbor Fitness Club?",
+          "options": [
+            "An indoor pool",
+            "Massage services",
+            "Exercise equipment",
+            "A sauna"
+          ],
+          "answer": 1,
+          "explain_vi": "'The club has an indoor pool, a sauna, and a full range of exercise equipment.' → không có dịch vụ massage.",
+          "type": "not-true"
+        }
+      ],
+      "translation_vi": "Email quản lý quan hệ khách hàng khách sạn Crestview gửi ông Hale (lưu trú 18–21/7): hồ bơi ngoài trời đóng cửa sửa chữa 2 ngày đầu. Để bù đắp, ông được vào miễn phí câu lạc bộ Harbor Fitness đối diện (hồ bơi trong nhà, xông hơi, thiết bị tập) – xuất trình chìa khóa phòng; bữa sáng được miễn phí."
+    },
+    {
+      "id": "r7s-105",
+      "level": 2,
+      "doc_type": "text-chain",
+      "passages": [
+        {
+          "title": "Online Chat — Delmar Design Team",
+          "text": "Fatima Noor (10:15 A.M.): The client from Orbit Coffee just called. They want to see three logo options on Thursday instead of Friday.\nJake Morrison (10:16 A.M.): Thursday? I still need to finish the color versions.\nLeila Grant (10:17 A.M.): I can help with that. I just wrapped up the brochure for Kimball Bank.\nJake Morrison (10:18 A.M.): That would be great. Could you take the green and orange versions?\nLeila Grant (10:19 A.M.): Sure. Send me the files, and I'll have them done by tomorrow afternoon.\nFatima Noor (10:21 A.M.): Thanks, both of you. I'll book the small conference room for the meeting at 11:00 on Thursday.\nJake Morrison (10:22 A.M.): Sounds good. I'll print some samples too."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What has the client requested?",
+          "options": [
+            "A lower price",
+            "A different logo designer",
+            "An earlier meeting date",
+            "Additional brochures"
+          ],
+          "answer": 2,
+          "explain_vi": "'They want to see three logo options on Thursday instead of Friday.' → dời cuộc gặp sớm hơn.",
+          "type": "detail"
+        },
+        {
+          "q": "At 10:17 A.M., why does Ms. Grant write, \"I just wrapped up the brochure for Kimball Bank\"?",
+          "options": [
+            "To indicate that she has time to help",
+            "To ask for feedback on her work",
+            "To explain why she missed a meeting",
+            "To suggest a new client"
+          ],
+          "answer": 0,
+          "explain_vi": "Câu trước cô viết 'I can help with that.' – việc vừa xong tờ rơi cho Kimball Bank cho thấy cô đang rảnh để giúp Jake.",
+          "type": "implied-meaning"
+        },
+        {
+          "q": "What will Ms. Noor most likely do next?",
+          "options": [
+            "Print logo samples",
+            "Call Kimball Bank",
+            "Reserve a meeting room",
+            "Send files to Ms. Grant"
+          ],
+          "answer": 2,
+          "explain_vi": "'I'll book the small conference room for the meeting at 11:00 on Thursday.' In mẫu là việc của Jake; gửi file cũng là Jake.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Chat nhóm thiết kế: Khách Orbit Coffee muốn xem 3 phương án logo vào thứ Năm thay vì thứ Sáu. Jake chưa làm xong bản màu; Leila vừa xong tờ rơi cho Kimball Bank nên nhận làm bản xanh lá và cam trước chiều mai. Fatima đặt phòng họp nhỏ 11h thứ Năm; Jake sẽ in mẫu."
+    },
+    {
+      "id": "r7s-106",
+      "level": 1,
+      "doc_type": "invoice",
+      "passages": [
+        {
+          "title": "INVOICE — Sparkle Pro Cleaning Services",
+          "text": "Invoice No.: 2291\nDate: March 31\nBill to: Tanaka & Ross Law Office, 15 Linden Street, Suite 400\n\nServices provided in March:\n- Weekly office cleaning (4 visits) ........ $480.00\n- Carpet shampooing (reception area) ........ $150.00\n- Window cleaning (interior only) ........ $90.00\n\nSubtotal: $720.00\nLoyalty discount (5%): -$36.00\nTotal due: $684.00\n\nPayment is due by April 15. Please make checks payable to Sparkle Pro Cleaning Services or pay online at www.sparklepro.com/pay. A late fee of $25 will be added to payments received after the due date."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many times was the office cleaned in March as part of the weekly service?",
+          "options": [
+            "Two",
+            "Four",
+            "Three",
+            "Five"
+          ],
+          "answer": 1,
+          "explain_vi": "'Weekly office cleaning (4 visits)'.",
+          "type": "detail"
+        },
+        {
+          "q": "Why was a discount applied?",
+          "options": [
+            "The customer paid early.",
+            "The windows were cleaned only inside.",
+            "A service was not completed.",
+            "The customer is a regular client."
+          ],
+          "answer": 3,
+          "explain_vi": "'Loyalty discount (5%)' – giảm giá cho khách hàng thân thiết, tức khách quen.",
+          "type": "inference"
+        },
+        {
+          "q": "What will happen if payment arrives after April 15?",
+          "options": [
+            "An extra charge will be added.",
+            "Services will be canceled.",
+            "The discount will be doubled.",
+            "A new invoice will be mailed."
+          ],
+          "answer": 0,
+          "explain_vi": "'A late fee of $25 will be added to payments received after the due date.' (hạn là 15/4).",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Hóa đơn của Sparkle Pro gửi văn phòng luật Tanaka & Ross tháng 3: dọn văn phòng hằng tuần (4 lần) 480 đô, giặt thảm khu lễ tân 150 đô, lau kính bên trong 90 đô; tạm tính 720, giảm 5% khách thân thiết còn 684 đô. Hạn trả 15/4, trả muộn phạt 25 đô."
+    },
+    {
+      "id": "r7s-107",
+      "level": 1,
+      "doc_type": "advertisement",
+      "passages": [
+        {
+          "title": "Advertisement — Rolling Pin Kitchen Supply",
+          "text": "GRAND REOPENING SALE!\n\nRolling Pin Kitchen Supply has moved to a bigger location at 220 Harbor Boulevard, next to Carter Bank. To celebrate, we are offering 20 percent off all cookware and baking tools from June 5 to June 12.\n\nThe first 50 customers on June 5 will also receive a free wooden cutting board.\n\nOur new store features a demonstration kitchen, where professional chefs will hold free cooking demonstrations every Saturday at 2:00 P.M. No reservation is required.\n\nStore hours: Monday–Saturday, 9:00 A.M.–7:00 P.M. Closed Sundays."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is being celebrated?",
+          "options": [
+            "A store's anniversary",
+            "A chef's award",
+            "The opening of a bank",
+            "The move to a new location"
+          ],
+          "answer": 3,
+          "explain_vi": "'Rolling Pin Kitchen Supply has moved to a bigger location... To celebrate...' → mừng chuyển đến địa điểm mới.",
+          "type": "main-idea"
+        },
+        {
+          "q": "How can customers get a free gift?",
+          "options": [
+            "By spending more than $50",
+            "By shopping early on June 5",
+            "By opening a bank account",
+            "By attending a Saturday demonstration"
+          ],
+          "answer": 1,
+          "explain_vi": "'The first 50 customers on June 5 will also receive a free wooden cutting board.' → đến sớm ngày 5/6.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Quảng cáo khai trương lại cửa hàng đồ bếp Rolling Pin tại 220 Harbor Boulevard (cạnh ngân hàng Carter): giảm 20% dụng cụ nấu và làm bánh 5–12/6; 50 khách đầu ngày 5/6 tặng thớt gỗ. Có bếp trình diễn, đầu bếp biểu diễn miễn phí 14h thứ Bảy hằng tuần. Mở thứ Hai–thứ Bảy 9h–19h."
+    },
+    {
+      "id": "r7s-108",
+      "level": 2,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: All Employees / From: Marco Bellini, IT Department / Subject: New password policy / Date: October 3",
+          "text": "Dear colleagues,\n\nStarting Monday, October 13, all employees will be required to change their computer passwords every 90 days. [1] You will receive an automatic reminder five days before your password expires.\n\nNew passwords must be at least twelve characters long and include at least one number and one symbol. [2] In addition, you will not be able to reuse any of your previous five passwords.\n\nWe are also introducing two-step verification for remote access to the company network. [3] After entering your password, you will be asked to type a code sent to your mobile phone.\n\nThese measures are designed to protect our systems and client data. [4] If you have trouble setting up your new password, please call the IT help desk at extension 330.\n\nThank you,\nMarco Bellini"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the purpose of the e-mail?",
+          "options": [
+            "To report a problem with the network",
+            "To introduce a new IT manager",
+            "To announce new security procedures",
+            "To request new mobile phones for staff"
+          ],
+          "answer": 2,
+          "explain_vi": "Email thông báo chính sách mật khẩu mới và xác minh 2 bước – 'These measures are designed to protect our systems and client data.'",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is NOT a requirement for new passwords?",
+          "options": [
+            "They must include a capital letter.",
+            "They must include a symbol.",
+            "They must contain a number.",
+            "They must be at least twelve characters long."
+          ],
+          "answer": 0,
+          "explain_vi": "'at least twelve characters long and include at least one number and one symbol' → không yêu cầu chữ in hoa.",
+          "type": "not-true"
+        },
+        {
+          "q": "When will employees need a code sent to their phones?",
+          "options": [
+            "When they log in at the office",
+            "When they call the help desk",
+            "When they reset a password",
+            "When they access the network remotely"
+          ],
+          "answer": 3,
+          "explain_vi": "'two-step verification for remote access to the company network... type a code sent to your mobile phone.'",
+          "type": "detail"
+        },
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"We appreciate your cooperation in keeping them safe.\"",
+          "options": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 3,
+          "explain_vi": "'them' phải chỉ 'our systems and client data' ở câu ngay trước vị trí [4] → câu cảm ơn hợp tác giữ an toàn hệ thống và dữ liệu.",
+          "type": "sentence-insert"
+        }
+      ],
+      "translation_vi": "Email phòng IT: từ thứ Hai 13/10 nhân viên phải đổi mật khẩu 90 ngày/lần (nhắc trước 5 ngày). Mật khẩu mới ≥12 ký tự, có số và ký hiệu, không trùng 5 mật khẩu cũ. Áp dụng xác minh 2 bước khi truy cập mạng từ xa (mã gửi về điện thoại). Gặp khó khăn gọi máy lẻ 330."
+    },
+    {
+      "id": "r7s-109",
+      "level": 2,
+      "doc_type": "text-chain",
+      "passages": [
+        {
+          "title": "Text-message chain",
+          "text": "Oscar Lindgren (8:32 A.M.): Morning, Grace. My train is stuck outside Fairview Station because of a signal problem.\nGrace Kim (8:34 A.M.): Oh no. The meeting with the Henley Group starts at 9:30.\nOscar Lindgren (8:35 A.M.): I know. They're saying it could be another 40 minutes.\nGrace Kim (8:36 A.M.): Then I'll start the presentation, and you can join for the budget part.\nOscar Lindgren (8:37 A.M.): Are you sure? The first section has a lot of technical details.\nGrace Kim (8:38 A.M.): I went over your notes last night.\nOscar Lindgren (8:39 A.M.): You're a lifesaver. I'll text you when I'm on my way from the station."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why is Mr. Lindgren delayed?",
+          "options": [
+            "He missed his train.",
+            "There is a problem with the train system.",
+            "His car broke down.",
+            "He went to the wrong station."
+          ],
+          "answer": 1,
+          "explain_vi": "'My train is stuck outside Fairview Station because of a signal problem.' → sự cố tín hiệu tàu.",
+          "type": "detail"
+        },
+        {
+          "q": "At 8:38 A.M., what does Ms. Kim mean when she writes, \"I went over your notes last night\"?",
+          "options": [
+            "She found some errors in his notes.",
+            "She did not have time to read his notes.",
+            "She feels prepared to present the technical section.",
+            "She wants him to send more information."
+          ],
+          "answer": 2,
+          "explain_vi": "Oscar lo ngại phần đầu 'has a lot of technical details'; Grace đáp đã xem ghi chú của anh tối qua → cô đã sẵn sàng trình bày phần đó.",
+          "type": "implied-meaning"
+        },
+        {
+          "q": "What part of the meeting will Mr. Lindgren most likely participate in?",
+          "options": [
+            "The budget discussion",
+            "The technical section",
+            "The introduction",
+            "The question-and-answer session"
+          ],
+          "answer": 0,
+          "explain_vi": "'I'll start the presentation, and you can join for the budget part.'",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Tin nhắn: Oscar kẹt tàu ngoài ga Fairview do lỗi tín hiệu, có thể trễ thêm 40 phút, trong khi họp với Henley Group lúc 9h30. Grace sẽ mở đầu bài thuyết trình (cô đã đọc ghi chú phần kỹ thuật của anh tối qua), Oscar tham gia phần ngân sách."
+    },
+    {
+      "id": "r7s-110",
+      "level": 2,
+      "doc_type": "schedule",
+      "passages": [
+        {
+          "title": "Westbridge Ferry — Winter Timetable (November 1–March 31)",
+          "text": "Departing Westbridge Pier → Arriving Corley Island\n7:00 A.M. → 7:45 A.M.\n9:30 A.M. → 10:15 A.M.\n12:30 P.M. → 1:15 P.M.\n4:00 P.M. → 4:45 P.M.*\n6:30 P.M. → 7:15 P.M.\n\n* The 4:00 P.M. ferry does not operate on Sundays.\n\nFares (one way): Adults $8 / Seniors (65+) $5 / Children under 12 $4 / Bicycles $2\n\nTickets may be purchased at the pier ticket office or on board (cash only on board). Vehicles are not permitted on winter sailings. Departures may be canceled in severe weather; check www.westbridgeferry.com for updates."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How long does the trip to Corley Island take?",
+          "options": [
+            "30 minutes",
+            "Ninety minutes",
+            "One hour",
+            "45 minutes"
+          ],
+          "answer": 3,
+          "explain_vi": "Mọi chuyến: khởi hành 7:00 → đến 7:45, 9:30 → 10:15... → 45 phút.",
+          "type": "detail"
+        },
+        {
+          "q": "What is indicated about the 4:00 P.M. ferry?",
+          "options": [
+            "It is the last ferry of the day.",
+            "It does not run on one day of the week.",
+            "It carries vehicles.",
+            "It costs more than other ferries."
+          ],
+          "answer": 1,
+          "explain_vi": "'* The 4:00 P.M. ferry does not operate on Sundays.'",
+          "type": "detail"
+        },
+        {
+          "q": "What is true about buying tickets on the ferry?",
+          "options": [
+            "It is not allowed.",
+            "It costs an extra $2.",
+            "Only cash is accepted.",
+            "It is available for seniors only."
+          ],
+          "answer": 2,
+          "explain_vi": "'Tickets may be purchased at the pier ticket office or on board (cash only on board).'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Lịch phà mùa đông Westbridge – đảo Corley (1/11–31/3): 5 chuyến/ngày, mỗi chuyến 45 phút; chuyến 16h không chạy Chủ nhật. Giá một chiều: người lớn 8, người cao tuổi 5, trẻ dưới 12 tuổi 4, xe đạp 2 đô. Mua vé ở bến hoặc trên phà (chỉ tiền mặt); không chở ô tô; thời tiết xấu có thể hủy chuyến."
+    },
+    {
+      "id": "r7s-111",
+      "level": 2,
+      "doc_type": "web-page",
+      "passages": [
+        {
+          "title": "www.greenleafgrocers.com/delivery — Home Delivery FAQ",
+          "text": "How does Greenleaf home delivery work?\nPlace your order on our Web site or mobile app, then choose a two-hour delivery window. Orders placed before 11:00 A.M. can be delivered the same day.\n\nIs there a delivery fee?\nDelivery is free for orders over $60. For smaller orders, a fee of $5.99 applies. Members of our Greenleaf Plus program receive free delivery on all orders.\n\nWhat if an item is out of stock?\nOur shoppers will substitute a similar product of equal or greater value at no extra cost. If you do not want substitutions, simply check the \"No substitutions\" box at checkout.\n\nWhat if I am not home?\nOur drivers can leave your groceries at your door. However, we do not leave frozen items unattended, so these will be returned to the store and refunded."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the deadline for same-day delivery orders?",
+          "options": [
+            "9:00 A.M.",
+            "11:00 A.M.",
+            "2:00 P.M.",
+            "6:00 P.M."
+          ],
+          "answer": 1,
+          "explain_vi": "'Orders placed before 11:00 A.M. can be delivered the same day.'",
+          "type": "detail"
+        },
+        {
+          "q": "Who can receive free delivery on a $30 order?",
+          "options": [
+            "Greenleaf Plus members",
+            "Any first-time customer",
+            "Customers who use the mobile app",
+            "Customers who pay in cash"
+          ],
+          "answer": 0,
+          "explain_vi": "Đơn dưới 60 đô bị tính phí 5,99 đô, trừ khi: 'Members of our Greenleaf Plus program receive free delivery on all orders.'",
+          "type": "detail"
+        },
+        {
+          "q": "The word \"substitute\" in paragraph 3, line 1, is closest in meaning to",
+          "options": [
+            "remove",
+            "pay for",
+            "deliver",
+            "replace with"
+          ],
+          "answer": 3,
+          "explain_vi": "'substitute a similar product' = thay bằng một sản phẩm tương tự khi hết hàng → 'replace with'.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "What is indicated about frozen items?",
+          "options": [
+            "They cannot be ordered online.",
+            "They are not left at a door if no one is home.",
+            "They are delivered in special boxes.",
+            "They are never substituted."
+          ],
+          "answer": 1,
+          "explain_vi": "'we do not leave frozen items unattended, so these will be returned to the store and refunded.'",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Trang FAQ giao hàng Greenleaf: đặt qua web/app, chọn khung giờ 2 tiếng; đặt trước 11h giao trong ngày. Miễn phí giao đơn trên 60 đô, dưới thì 5,99 đô; hội viên Greenleaf Plus miễn phí mọi đơn. Hết hàng sẽ thay sản phẩm tương tự giá bằng/cao hơn không tính thêm (có thể chọn không thay). Vắng nhà thì để hàng trước cửa, riêng đồ đông lạnh mang về cửa hàng và hoàn tiền."
+    },
+    {
+      "id": "r7s-112",
+      "level": 1,
+      "doc_type": "form",
+      "passages": [
+        {
+          "title": "Equipment Rental Request — Lakeshore University Media Center",
+          "text": "Name: Daniel Osei\nDepartment: Communications\nPhone: ext. 4417\n\nItem(s) requested:\n[X] Digital video camera\n[X] Tripod\n[ ] Laptop\n[X] Wireless microphone (2)\n\nPick-up date: Tuesday, February 11, 10:00 A.M.\nReturn date: Thursday, February 13, by 5:00 P.M.\n\nPurpose: Recording student interviews for a documentary project\n\nNote: Equipment returned late will result in a $10 per day charge to the borrower's department. Borrowers are responsible for any damage."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What item did Mr. Osei NOT request?",
+          "options": [
+            "A camera",
+            "A tripod",
+            "A laptop",
+            "Microphones"
+          ],
+          "answer": 2,
+          "explain_vi": "Ô 'Laptop' không được đánh dấu: '[ ] Laptop'.",
+          "type": "not-true"
+        },
+        {
+          "q": "Why does Mr. Osei need the equipment?",
+          "options": [
+            "To film interviews",
+            "To give a lecture",
+            "To record a concert",
+            "To photograph a campus event"
+          ],
+          "answer": 0,
+          "explain_vi": "'Purpose: Recording student interviews for a documentary project'.",
+          "type": "detail"
+        },
+        {
+          "q": "What will happen if the equipment is returned on February 14?",
+          "options": [
+            "Mr. Osei will lose his borrowing privileges.",
+            "The rental will be extended automatically.",
+            "The Communications Department will be charged.",
+            "Mr. Osei must pay for new equipment."
+          ],
+          "answer": 2,
+          "explain_vi": "Hạn trả 13/2; trả 14/2 là trễ: 'Equipment returned late will result in a $10 per day charge to the borrower's department' → khoa Communications bị tính phí.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Phiếu mượn thiết bị của Trung tâm Truyền thông ĐH Lakeshore: Daniel Osei (khoa Truyền thông) mượn máy quay, chân máy, 2 micro không dây; nhận 10h thứ Ba 11/2, trả trước 17h thứ Năm 13/2, để quay phỏng vấn sinh viên cho phim tài liệu. Trả muộn tính 10 đô/ngày vào khoa của người mượn; người mượn chịu trách nhiệm hư hỏng."
+    },
+    {
+      "id": "r7s-113",
+      "level": 3,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Regional Economy Weekly — Textile Maker Bets on Recycled Fibers",
+          "text": "For most of its 70-year history, Harrow Mills produced cotton fabric for clothing manufacturers. But when demand for its traditional products began to decline five years ago, the company's leadership made a bold decision: to invest heavily in fabrics made from recycled plastic bottles.\n\nThe transition was not easy. Harrow Mills spent nearly $12 million upgrading its equipment and retraining employees, and for two years the company operated at a loss. \"There were times when we wondered whether we had made the right call,\" admitted CEO Renata Vogel.\n\nToday, however, the gamble appears to be paying off. Recycled fabrics now account for 65 percent of the company's revenue, and Harrow Mills supplies several major sportswear brands. Last year, its workforce grew from 240 to 310 employees.\n\nThe company now plans to open a second factory in 2027. Ms. Vogel says the new site will focus on developing fabrics from recycled fishing nets, a material that is particularly difficult to process."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Harrow Mills change its products?",
+          "options": [
+            "It was ordered to by the government.",
+            "Sales of its original products were falling.",
+            "It lost a major sportswear client.",
+            "Its cotton supplier went out of business."
+          ],
+          "answer": 1,
+          "explain_vi": "'when demand for its traditional products began to decline five years ago' → doanh số sản phẩm truyền thống giảm.",
+          "type": "detail"
+        },
+        {
+          "q": "What does Ms. Vogel suggest about the company's early years of change?",
+          "options": [
+            "They were planned by an outside consultant.",
+            "They were highly profitable.",
+            "They required few new employees.",
+            "They were financially uncertain."
+          ],
+          "answer": 3,
+          "explain_vi": "'for two years the company operated at a loss' và lời bà Vogel 'There were times when we wondered whether we had made the right call' → giai đoạn đầu bấp bênh về tài chính.",
+          "type": "inference"
+        },
+        {
+          "q": "What is NOT stated about Harrow Mills?",
+          "options": [
+            "It sells clothing directly to consumers.",
+            "It hired more workers last year.",
+            "It has been in business for about 70 years.",
+            "It plans to build another factory."
+          ],
+          "answer": 0,
+          "explain_vi": "Công ty cung cấp vải cho các hãng ('supplies several major sportswear brands'), không nói bán quần áo trực tiếp cho người tiêu dùng. Các ý khác: '70-year history', '240 to 310 employees', 'open a second factory in 2027'.",
+          "type": "not-true"
+        }
+      ],
+      "translation_vi": "Bài báo: Hãng dệt Harrow Mills (70 năm làm vải cotton) chuyển sang vải từ chai nhựa tái chế khi nhu cầu sản phẩm truyền thống giảm. Đầu tư gần 12 triệu đô, lỗ 2 năm đầu. Nay vải tái chế chiếm 65% doanh thu, cung cấp cho nhiều hãng đồ thể thao, nhân sự tăng từ 240 lên 310. Năm 2027 sẽ mở nhà máy thứ hai chuyên vải từ lưới đánh cá tái chế."
+    },
+    {
+      "id": "r7s-114",
+      "level": 3,
+      "doc_type": "text-chain",
+      "passages": [
+        {
+          "title": "Online Chat — Ridgeway Events Planning",
+          "text": "Sandra Okoye (3:02 P.M.): Quick update on the Tremont Software retreat. The caterer just told me they can't do the vegetarian menu for 120 people on April 9.\nVictor Huang (3:04 P.M.): That's a problem. About a third of the guests asked for vegetarian meals.\nSandra Okoye (3:05 P.M.): They offered to cover 80 meals, and they suggested a partner restaurant for the rest.\nAmara Diallo (3:07 P.M.): I've worked with Basil & Thyme before. Their vegetarian dishes are excellent, and they deliver.\nVictor Huang (3:08 P.M.): Can they handle that size of order on short notice?\nAmara Diallo (3:09 P.M.): They did 60 lunches for us at the Pierce conference with two days' warning.\nVictor Huang (3:10 P.M.): OK, let's go with them. Amara, can you get a quote by tomorrow?\nAmara Diallo (3:11 P.M.): I'll call them this afternoon.\nSandra Okoye (3:12 P.M.): And I'll confirm the 80 meals with our caterer."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What problem does Ms. Okoye report?",
+          "options": [
+            "A venue is no longer available.",
+            "A client has canceled an event.",
+            "The number of guests has changed.",
+            "A caterer cannot fulfill an entire order."
+          ],
+          "answer": 3,
+          "explain_vi": "'The caterer just told me they can't do the vegetarian menu for 120 people' – chỉ lo được 80 suất.",
+          "type": "detail"
+        },
+        {
+          "q": "At 3:09 P.M., why does Ms. Diallo write, \"They did 60 lunches for us at the Pierce conference with two days' warning\"?",
+          "options": [
+            "To complain about a past event",
+            "To show that a restaurant can work quickly",
+            "To suggest reducing the order",
+            "To explain why a bill was high"
+          ],
+          "answer": 1,
+          "explain_vi": "Victor hỏi nhà hàng có lo được đơn lớn gấp không ('on short notice'); Amara dẫn chứng họ từng làm 60 suất chỉ với 2 ngày báo trước → chứng tỏ nhà hàng có thể làm nhanh.",
+          "type": "implied-meaning"
+        },
+        {
+          "q": "What will Ms. Diallo most likely do next?",
+          "options": [
+            "Visit the retreat venue",
+            "Confirm meals with the caterer",
+            "Contact Basil & Thyme",
+            "Update the guest list"
+          ],
+          "answer": 2,
+          "explain_vi": "Victor nhờ: 'Amara, can you get a quote by tomorrow?' – Amara: 'I'll call them this afternoon.' (them = Basil & Thyme). Xác nhận 80 suất là việc của Sandra.",
+          "type": "inference"
+        },
+        {
+          "q": "How many vegetarian meals will Basil & Thyme most likely provide?",
+          "options": [
+            "40",
+            "60",
+            "80",
+            "120"
+          ],
+          "answer": 0,
+          "explain_vi": "Cần 120 suất chay, nhà cung cấp hiện tại lo 80 ('They offered to cover 80 meals'), phần còn lại cho nhà hàng đối tác → 120 − 80 = 40.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Chat nhóm tổ chức sự kiện: Nhà cung cấp suất ăn không làm đủ 120 suất chay cho buổi retreat của Tremont Software ngày 9/4, chỉ lo được 80. Amara giới thiệu nhà hàng Basil & Thyme (từng làm 60 suất trưa chỉ với 2 ngày báo trước). Victor đồng ý, Amara gọi hỏi giá chiều nay; Sandra xác nhận 80 suất với bên cũ."
+    },
+    {
+      "id": "r7s-115",
+      "level": 2,
+      "doc_type": "review",
+      "passages": [
+        {
+          "title": "www.stayreviews.com — The Juniper Inn, Port Ellis",
+          "text": "Rating: ★★★★☆\nReviewed by: Thomas Brandt\n\nI stayed at the Juniper Inn for three nights during a business trip last month. The location is ideal: the inn is a five-minute walk from the Port Ellis Convention Center, where my conference was held, and there are several good restaurants nearby.\n\nMy room was spacious and very clean, and the bed was comfortable. The staff were friendly and helpful, especially Ms. Reyes at the front desk, who arranged a late checkout for me at no charge.\n\nThe only disappointment was the Wi-Fi, which was slow and disconnected frequently. This made it difficult to join video calls from my room, so I ended up working in the lobby, where the signal was stronger.\n\nOverall, I would definitely stay here again, though I hope the internet service will be improved."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Mr. Brandt visit Port Ellis?",
+          "options": [
+            "To attend a conference",
+            "To visit family",
+            "To open a restaurant",
+            "To interview for a job"
+          ],
+          "answer": 0,
+          "explain_vi": "'during a business trip... the Port Ellis Convention Center, where my conference was held'.",
+          "type": "detail"
+        },
+        {
+          "q": "What did Ms. Reyes do for Mr. Brandt?",
+          "options": [
+            "She upgraded his room.",
+            "She recommended a restaurant.",
+            "She fixed the Internet connection.",
+            "She let him check out later than usual."
+          ],
+          "answer": 3,
+          "explain_vi": "'Ms. Reyes at the front desk, who arranged a late checkout for me at no charge.'",
+          "type": "detail"
+        },
+        {
+          "q": "What is suggested about the inn's lobby?",
+          "options": [
+            "It was being renovated.",
+            "It had better Internet access than his room.",
+            "It was usually crowded.",
+            "It included a business center."
+          ],
+          "answer": 1,
+          "explain_vi": "'I ended up working in the lobby, where the signal was stronger.' → sảnh có Wi-Fi tốt hơn phòng.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Đánh giá 4 sao về Juniper Inn (Port Ellis) của Thomas Brandt: ở 3 đêm khi đi công tác, vị trí lý tưởng (đi bộ 5 phút đến trung tâm hội nghị), phòng rộng sạch, nhân viên thân thiện – cô Reyes cho trả phòng muộn miễn phí. Điểm trừ: Wi-Fi chậm, hay rớt, phải ra sảnh làm việc. Vẫn sẽ quay lại."
+    },
+    {
+      "id": "r7s-116",
+      "level": 3,
+      "doc_type": "letter",
+      "passages": [
+        {
+          "title": "Letter — Ashford Museum of Natural History to Ms. Clara Jennings",
+          "text": "Dear Ms. Jennings,\n\nOn behalf of the Ashford Museum of Natural History, I would like to thank you for your generous donation of fossil specimens collected by your late father, Professor Edwin Jennings. [1]\n\nOur curators have now completed their initial examination of the collection. They were particularly impressed by a nearly complete fish fossil, which appears to belong to a species that has never been documented in this region. [2] We are currently arranging for specialists from Halvorsen University to study it further.\n\nWe plan to display a selection of the specimens in a special exhibition opening next spring. [3] With your permission, we would like to name the exhibition in honor of your father.\n\nWe would also be delighted if you could attend a private preview of the exhibition before it opens to the public. [4] I will contact you again with further details as the date approaches.\n\nWith sincere gratitude,\nMalcolm Ortega\nDirector"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why was the letter written?",
+          "options": [
+            "To request a donation",
+            "To announce the museum's closing",
+            "To express thanks and share plans",
+            "To offer Ms. Jennings a job"
+          ],
+          "answer": 2,
+          "explain_vi": "Thư mở đầu cảm ơn khoản hiến tặng ('thank you for your generous donation') và sau đó nêu kế hoạch nghiên cứu, triển lãm.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is indicated about the fish fossil?",
+          "options": [
+            "It may be a significant discovery.",
+            "It was found by museum staff.",
+            "It will be sold to a university.",
+            "It was damaged during shipping."
+          ],
+          "answer": 0,
+          "explain_vi": "'appears to belong to a species that has never been documented in this region' và sẽ được chuyên gia nghiên cứu thêm → có thể là phát hiện quan trọng.",
+          "type": "inference"
+        },
+        {
+          "q": "What does Mr. Ortega ask Ms. Jennings for?",
+          "options": [
+            "Information about where the fossils were found",
+            "Help in contacting a university",
+            "Funding for a new exhibition hall",
+            "Permission to use her father's name"
+          ],
+          "answer": 3,
+          "explain_vi": "'With your permission, we would like to name the exhibition in honor of your father.'",
+          "type": "detail"
+        },
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"His lifelong dedication to research is evident in the care with which each item was labeled.\"",
+          "options": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 0,
+          "explain_vi": "'His' phải chỉ Giáo sư Edwin Jennings – được nhắc ngay ở câu trước vị trí [1]; câu chèn nói về sự tận tâm nghiên cứu của ông thể hiện qua việc ghi nhãn từng mẫu vật.",
+          "type": "sentence-insert"
+        }
+      ],
+      "translation_vi": "Thư giám đốc bảo tàng Lịch sử Tự nhiên Ashford cảm ơn bà Clara Jennings đã hiến tặng bộ sưu tập hóa thạch của cha bà (GS Edwin Jennings). Một hóa thạch cá gần như nguyên vẹn có thể thuộc loài chưa từng ghi nhận trong vùng, sẽ được chuyên gia ĐH Halvorsen nghiên cứu. Bảo tàng định triển lãm vào mùa xuân, xin phép đặt tên theo cha bà và mời bà dự buổi xem trước."
+    },
+    {
+      "id": "r7s-117",
+      "level": 2,
+      "doc_type": "memo",
+      "passages": [
+        {
+          "title": "MEMO — To: All Staff, Pembrook Insurance / From: Human Resources / Date: January 8 / Subject: Flexible work schedule pilot",
+          "text": "Beginning February 3, Pembrook Insurance will launch a three-month pilot program allowing employees to choose flexible working hours. Under the program, staff may start work at any time between 7:00 and 10:00 A.M., provided they complete eight hours each day.\n\nAll employees must be available during the core hours of 10:00 A.M. to 3:00 P.M. for meetings and client calls. Employees in the Customer Service Department are not eligible for the program because of the need to maintain consistent phone coverage.\n\nTo participate, submit the online request form to your supervisor by January 24. Supervisors will review requests based on team needs.\n\nAt the end of the pilot, we will ask all participants to complete a survey. Their feedback will help us decide whether to make the program permanent."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the memo mainly about?",
+          "options": [
+            "A change in vacation policy",
+            "A trial of flexible working hours",
+            "New hiring procedures",
+            "Extended office hours for clients"
+          ],
+          "answer": 1,
+          "explain_vi": "'Pembrook Insurance will launch a three-month pilot program allowing employees to choose flexible working hours.'",
+          "type": "main-idea"
+        },
+        {
+          "q": "Who is NOT able to participate in the program?",
+          "options": [
+            "New employees",
+            "Supervisors",
+            "Customer service staff",
+            "Part-time workers"
+          ],
+          "answer": 2,
+          "explain_vi": "'Employees in the Customer Service Department are not eligible for the program because of the need to maintain consistent phone coverage.'",
+          "type": "detail"
+        },
+        {
+          "q": "What will happen when the pilot program ends?",
+          "options": [
+            "Participants will be asked for their opinions.",
+            "All employees will return to working from home.",
+            "Supervisors will receive additional training.",
+            "Core hours will be extended."
+          ],
+          "answer": 0,
+          "explain_vi": "'At the end of the pilot, we will ask all participants to complete a survey.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Thông báo phòng Nhân sự Pembrook Insurance: từ 3/2 thử nghiệm 3 tháng giờ làm linh hoạt – bắt đầu từ 7h–10h, đủ 8 tiếng/ngày, phải có mặt giờ cốt lõi 10h–15h. Bộ phận CSKH không được tham gia (cần trực điện thoại). Nộp đơn online cho quản lý trước 24/1. Cuối đợt khảo sát ý kiến để quyết định áp dụng lâu dài."
+    },
+    {
+      "id": "r7s-118",
+      "level": 2,
+      "doc_type": "advertisement",
+      "passages": [
+        {
+          "title": "Advertisement — Horizon Coworking Space",
+          "text": "Need a professional workspace without the cost of a full office? Horizon Coworking Space, located on the fourth floor of the Meridian Building downtown, offers flexible plans for freelancers, start-ups, and remote workers.\n\nMembership Plans:\n• Day Pass — $25: Access to shared desks from 8 A.M. to 6 P.M.\n• Flex — $180/month: Up to 12 days per month, plus 2 hours of meeting room use\n• Resident — $350/month: Your own reserved desk, 24-hour access, and 10 hours of meeting room use\n\nAll plans include high-speed Internet, printing, and free coffee and tea. Resident members may also use our address for business mail.\n\nBook a free tour this month and receive your first week at half price!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is the advertisement intended for?",
+          "options": [
+            "Restaurant owners",
+            "Building maintenance companies",
+            "People seeking a place to work",
+            "Real estate agents"
+          ],
+          "answer": 2,
+          "explain_vi": "'offers flexible plans for freelancers, start-ups, and remote workers' → người cần không gian làm việc.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is offered only to Resident members?",
+          "options": [
+            "Free coffee",
+            "Use of a mailing address",
+            "High-speed Internet",
+            "Printing services"
+          ],
+          "answer": 1,
+          "explain_vi": "'Resident members may also use our address for business mail.' Các tiện ích khác 'All plans include...'.",
+          "type": "detail"
+        },
+        {
+          "q": "How can customers receive a discount?",
+          "options": [
+            "By paying for a full year",
+            "By referring a friend",
+            "By signing up online",
+            "By booking a tour this month"
+          ],
+          "answer": 3,
+          "explain_vi": "'Book a free tour this month and receive your first week at half price!'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Quảng cáo không gian làm việc chung Horizon (tầng 4 tòa Meridian): Gói ngày 25 đô (8h–18h); Flex 180 đô/tháng (12 ngày + 2 giờ phòng họp); Resident 350 đô/tháng (bàn riêng, ra vào 24/24, 10 giờ phòng họp, dùng địa chỉ nhận thư). Mọi gói có internet tốc độ cao, in ấn, cà phê trà miễn phí. Đặt tham quan tháng này giảm nửa giá tuần đầu."
+    },
+    {
+      "id": "r7s-119",
+      "level": 3,
+      "doc_type": "text-chain",
+      "passages": [
+        {
+          "title": "Text-message chain",
+          "text": "Hannah Brooks (11:20 A.M.): Rafael, are you at the Dunmore site today? The inspector wants to move tomorrow's visit to this afternoon.\nRafael Costa (11:22 A.M.): I'm here, but the electricians won't finish the wiring on the third floor until tomorrow morning.\nHannah Brooks (11:23 A.M.): He said he only needs to see the first two floors this time.\nRafael Costa (11:24 A.M.): In that case, we're in good shape.\nHannah Brooks (11:25 A.M.): Great. He'll be there around 2:30. Can you have the permits and the safety log ready?\nRafael Costa (11:26 A.M.): The permits are in the site office. The safety log is with Doug, but he's back from lunch at 1:00.\nHannah Brooks (11:27 A.M.): Perfect. Let me know how it goes."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the purpose of Ms. Brooks's first message?",
+          "options": [
+            "To inform Mr. Costa about a schedule change",
+            "To report a safety problem",
+            "To ask for an electrician's phone number",
+            "To cancel a building permit"
+          ],
+          "answer": 0,
+          "explain_vi": "'The inspector wants to move tomorrow's visit to this afternoon.' → báo đổi lịch kiểm tra.",
+          "type": "main-idea"
+        },
+        {
+          "q": "At 11:24 A.M., what does Mr. Costa mean when he writes, \"In that case, we're in good shape\"?",
+          "options": [
+            "The building is ahead of schedule.",
+            "The third floor wiring has been completed.",
+            "The inspection can take place as planned this afternoon.",
+            "The inspector must return tomorrow."
+          ],
+          "answer": 2,
+          "explain_vi": "Việc đi dây tầng 3 chưa xong, nhưng thanh tra chỉ cần xem 2 tầng đầu → 'we're in good shape' nghĩa là đã sẵn sàng cho buổi kiểm tra chiều nay.",
+          "type": "implied-meaning"
+        },
+        {
+          "q": "What is suggested about Doug?",
+          "options": [
+            "He is the building inspector.",
+            "He will have the safety log by the time of the inspection.",
+            "He is installing wiring on the third floor.",
+            "He works in Ms. Brooks's office."
+          ],
+          "answer": 1,
+          "explain_vi": "'The safety log is with Doug, but he's back from lunch at 1:00.' Thanh tra đến khoảng 2:30 → Doug sẽ về kịp với sổ an toàn.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Tin nhắn: Hannah báo thanh tra muốn dời buổi kiểm tra công trường Dunmore từ mai sang chiều nay. Rafael cho biết dây điện tầng 3 mai mới xong, nhưng thanh tra chỉ xem 2 tầng đầu nên ổn. Thanh tra đến khoảng 14h30; giấy phép để ở văn phòng công trường, sổ an toàn do Doug giữ (về lúc 13h)."
+    },
+    {
+      "id": "r7s-120",
+      "level": 3,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Tech & Trade Journal — Small Retailers Embrace Self-Checkout",
+          "text": "Self-checkout machines, once found mainly in large supermarket chains, are increasingly appearing in smaller shops. According to a recent survey by the Retail Owners Network, 28 percent of independent retailers now use at least one self-service terminal, up from just 9 percent three years ago.\n\nFalling equipment prices have been a major factor. Basic machines that cost more than $20,000 a decade ago can now be leased for less than $300 a month. Many owners say the terminals allow them to reassign staff to tasks such as stocking shelves and assisting customers on the sales floor.\n\nNot everyone is convinced, however. Some shoppers complain that the machines are difficult to use, while others simply prefer interacting with a cashier. \"We installed two terminals but kept our staffed counter open,\" said hardware store owner Michael Duarte. \"Our older customers in particular appreciate the personal touch.\"\n\nIndustry experts predict that the share of small retailers using self-checkout could reach 40 percent within five years."
+        }
+      ],
+      "questions": [
+        {
+          "q": "According to the article, what has contributed to the trend?",
+          "options": [
+            "Government grants",
+            "Customer demand for faster service",
+            "A shortage of workers",
+            "Lower equipment costs"
+          ],
+          "answer": 3,
+          "explain_vi": "'Falling equipment prices have been a major factor.'",
+          "type": "detail"
+        },
+        {
+          "q": "The word \"reassign\" in paragraph 2, line 3, is closest in meaning to",
+          "options": [
+            "give different duties to",
+            "pay more to",
+            "hire again",
+            "train for longer"
+          ],
+          "answer": 0,
+          "explain_vi": "'reassign staff to tasks such as stocking shelves' = điều chuyển nhân viên sang công việc khác → 'give different duties to'.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "Why does Mr. Duarte mention his older customers?",
+          "options": [
+            "To complain about machine prices",
+            "To describe his best-selling products",
+            "To explain why he kept a cashier",
+            "To announce a new discount"
+          ],
+          "answer": 2,
+          "explain_vi": "'We installed two terminals but kept our staffed counter open... Our older customers in particular appreciate the personal touch.' → giải thích lý do giữ quầy có thu ngân.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Bài báo: Máy tự thanh toán ngày càng phổ biến ở cửa hàng nhỏ – 28% nhà bán lẻ độc lập dùng ít nhất một máy (3 năm trước 9%). Nguyên nhân chính: giá thiết bị giảm (thuê dưới 300 đô/tháng), giúp điều chuyển nhân viên sang việc khác. Một số khách thấy khó dùng hoặc thích thu ngân; chủ cửa hàng Michael Duarte vẫn giữ quầy có người vì khách lớn tuổi. Dự báo đạt 40% trong 5 năm."
+    },
+    {
+      "id": "r7s-121",
+      "level": 1,
+      "doc_type": "web-page",
+      "passages": [
+        {
+          "title": "www.cityparkszoo.org/visit — Plan Your Visit",
+          "text": "Hours: Open daily 9:00 A.M.–5:00 P.M. (last entry at 4:00 P.M.). Closed on December 25.\n\nTickets: Adults $18 | Children (3–12) $12 | Children under 3 free | Members free\n\nSave time by purchasing tickets online. Online tickets are $2 cheaper than tickets bought at the gate.\n\nGetting here: Parking is available in the north lot for $6 per vehicle. The zoo can also be reached by Bus 14, which stops at the main entrance.\n\nDon't miss: The penguin feeding at 11:00 A.M. and the new Rainforest House, which opened this spring."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the latest time visitors can enter the zoo?",
+          "options": [
+            "9:00 A.M.",
+            "11:00 A.M.",
+            "4:00 P.M.",
+            "5:00 P.M."
+          ],
+          "answer": 2,
+          "explain_vi": "'(last entry at 4:00 P.M.)'.",
+          "type": "detail"
+        },
+        {
+          "q": "What is indicated about online tickets?",
+          "options": [
+            "They include free parking.",
+            "They are cheaper than gate tickets.",
+            "They must be printed at home.",
+            "They are only for members."
+          ],
+          "answer": 1,
+          "explain_vi": "'Online tickets are $2 cheaper than tickets bought at the gate.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Trang thông tin tham quan sở thú: mở cửa 9h–17h hằng ngày (vào cửa muộn nhất 16h), đóng cửa 25/12. Vé người lớn 18, trẻ 3–12 tuổi 12 đô, dưới 3 tuổi và hội viên miễn phí; mua online rẻ hơn 2 đô. Bãi đỗ xe phía bắc 6 đô/xe, xe buýt số 14 dừng tại cổng. Nổi bật: cho chim cánh cụt ăn 11h, khu Rừng mưa mới mở."
+    },
+    {
+      "id": "r7s-122",
+      "level": 3,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Riverside Courier — Local Theater Group Celebrates 25 Years",
+          "text": "RIVERSIDE (October 2) — When a handful of amateur actors staged their first play in a borrowed church hall in 1999, few people expected the Riverside Players to last. [1] This weekend, the company will mark its 25th anniversary with a performance at the newly renovated Grand Theater on Fifth Street.\n\nThe group has produced more than 80 plays over the years, ranging from classic comedies to original works by local writers. [2] Its annual summer performances in Wilton Park now regularly attract crowds of more than 2,000.\n\nArtistic director Yvonne Castillo, who joined as a teenage volunteer, credits the group's success to its strong ties with the community. [3] \"Many of our audience members have been coming for decades, and some of their children are now performing on our stage,\" she said.\n\nTickets for the anniversary performance are available at the Grand Theater box office. [4] Proceeds will go toward a scholarship fund for young performers."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the article mainly about?",
+          "options": [
+            "The renovation of a theater",
+            "A summer festival in Wilton Park",
+            "A new play by a local writer",
+            "The anniversary of a theater company"
+          ],
+          "answer": 3,
+          "explain_vi": "'the Riverside Players... will mark its 25th anniversary' – toàn bài nói về chặng đường 25 năm của đoàn kịch.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is indicated about Ms. Castillo?",
+          "options": [
+            "She has been involved with the group since she was young.",
+            "She founded the group in 1999.",
+            "She writes most of the group's plays.",
+            "She recently moved to Riverside."
+          ],
+          "answer": 0,
+          "explain_vi": "'Yvonne Castillo, who joined as a teenage volunteer' → gắn bó từ khi còn thiếu niên.",
+          "type": "inference"
+        },
+        {
+          "q": "How will money from ticket sales be used?",
+          "options": [
+            "To repair the Grand Theater",
+            "To hire a new director",
+            "To pay for a park event",
+            "To support young performers"
+          ],
+          "answer": 3,
+          "explain_vi": "'Proceeds will go toward a scholarship fund for young performers.'",
+          "type": "detail"
+        },
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Several of these have gone on to be performed by theater companies in other cities.\"",
+          "options": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 1,
+          "explain_vi": "'these' chỉ 'original works by local writers' ở câu ngay trước vị trí [2] → các vở gốc này sau đó được đoàn kịch thành phố khác dàn dựng.",
+          "type": "sentence-insert"
+        }
+      ],
+      "translation_vi": "Bài báo: Đoàn kịch nghiệp dư Riverside Players (thành lập năm 1999 trong hội trường mượn của nhà thờ) kỷ niệm 25 năm bằng buổi diễn tại nhà hát Grand vừa cải tạo. Đã dựng hơn 80 vở, nhiều vở gốc của tác giả địa phương được dàn dựng ở thành phố khác; diễn mùa hè ở công viên Wilton thu hút hơn 2.000 khán giả. Giám đốc nghệ thuật Yvonne Castillo (tham gia từ tuổi thiếu niên) cho rằng thành công nhờ gắn bó cộng đồng. Tiền vé dành cho quỹ học bổng."
+    },
+    {
+      "id": "r7s-123",
+      "level": 2,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: Lisa Monroe / From: Kevin Adeyemi / Subject: Quarterly report / Date: Thursday, June 26",
+          "text": "Hi Lisa,\n\nI've attached a draft of the quarterly sales report for the Northeast region. Could you take a look at the figures in Section 3 before I send it to Mr. Whitfield? I think the numbers for the Boston office may be incomplete, since their May data arrived late.\n\nAlso, the charts on pages 6 and 7 still use last year's color scheme. If you have time, could you update them to match the new company template?\n\nMr. Whitfield wants the final version by Monday morning, so I'd appreciate your comments by tomorrow afternoon if possible. I'll be out of the office on Friday morning for a dentist appointment, but I'll check my e-mail when I return around noon.\n\nThanks so much,\nKevin"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Mr. Adeyemi ask Ms. Monroe to do?",
+          "options": [
+            "Contact the Boston office",
+            "Review some data in a report",
+            "Schedule a meeting with Mr. Whitfield",
+            "Collect sales figures for May"
+          ],
+          "answer": 1,
+          "explain_vi": "'Could you take a look at the figures in Section 3 before I send it to Mr. Whitfield?'",
+          "type": "detail"
+        },
+        {
+          "q": "What is suggested about the charts in the report?",
+          "options": [
+            "They contain incorrect figures.",
+            "They were created by Mr. Whitfield.",
+            "They do not follow the current design.",
+            "They should be removed."
+          ],
+          "answer": 2,
+          "explain_vi": "'the charts on pages 6 and 7 still use last year's color scheme... update them to match the new company template' → chưa theo mẫu thiết kế hiện hành.",
+          "type": "inference"
+        },
+        {
+          "q": "When does Mr. Adeyemi hope to receive Ms. Monroe's comments?",
+          "options": [
+            "Friday afternoon",
+            "Thursday morning",
+            "Saturday",
+            "Monday morning"
+          ],
+          "answer": 0,
+          "explain_vi": "Email gửi thứ Năm: 'I'd appreciate your comments by tomorrow afternoon' → chiều thứ Sáu. Thứ Hai là hạn của ông Whitfield.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Email Kevin gửi Lisa bản nháp báo cáo doanh số quý vùng Đông Bắc, nhờ kiểm tra số liệu Mục 3 (số văn phòng Boston có thể thiếu vì dữ liệu tháng 5 đến muộn) và cập nhật biểu đồ trang 6–7 theo mẫu mới. Ông Whitfield cần bản cuối sáng thứ Hai, nên Kevin mong nhận góp ý trước chiều mai (thứ Sáu); sáng thứ Sáu anh đi nha sĩ, trưa về."
+    },
+    {
+      "id": "r7s-124",
+      "level": 3,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "NOTICE — Corbin County Transit Authority",
+          "text": "Changes to Route 22 Service\n\nEffective Monday, August 4, Route 22 buses will no longer stop at Maple Street and Fourth Avenue due to long-term road construction. Passengers who normally board at this stop should use the temporary stop on Fifth Avenue, one block east.\n\nIn addition, weekday service will be increased during morning rush hours. Buses will run every 10 minutes between 6:30 and 9:00 A.M., instead of every 15 minutes. Evening and weekend schedules will remain unchanged.\n\nThe construction is expected to be completed by the end of November, at which point the Maple Street stop will reopen. Updated timetables are available on our Web site and at all major stations. Riders can also sign up for text alerts about service changes by visiting www.corbintransit.gov/alerts."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why is a bus stop being closed?",
+          "options": [
+            "Few passengers use it.",
+            "A new station is opening.",
+            "A road is being worked on.",
+            "Bus routes are being combined."
+          ],
+          "answer": 2,
+          "explain_vi": "'will no longer stop at Maple Street and Fourth Avenue due to long-term road construction'.",
+          "type": "detail"
+        },
+        {
+          "q": "What is NOT mentioned about the service changes?",
+          "options": [
+            "Morning buses will run more often.",
+            "Fares will increase in November.",
+            "Weekend schedules will stay the same.",
+            "A temporary stop will be used."
+          ],
+          "answer": 1,
+          "explain_vi": "Thông báo không nhắc đến giá vé. Các ý khác: 'every 10 minutes... instead of every 15', 'Evening and weekend schedules will remain unchanged', 'temporary stop on Fifth Avenue'.",
+          "type": "not-true"
+        },
+        {
+          "q": "How can riders receive information about future changes?",
+          "options": [
+            "By calling a hotline",
+            "By asking bus drivers",
+            "By reading a newspaper",
+            "By registering for text messages"
+          ],
+          "answer": 3,
+          "explain_vi": "'Riders can also sign up for text alerts about service changes by visiting www.corbintransit.gov/alerts.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Thông báo Sở Giao thông hạt Corbin: từ thứ Hai 4/8, tuyến 22 không dừng ở Maple Street và Fourth Avenue do thi công đường dài hạn, dùng điểm dừng tạm ở Fifth Avenue. Sáng ngày thường (6h30–9h) xe chạy 10 phút/chuyến thay vì 15; buổi tối và cuối tuần giữ nguyên. Dự kiến cuối tháng 11 thi công xong, điểm dừng mở lại. Có thể đăng ký nhận tin nhắn thông báo trên web."
+    }
+  ]
+}

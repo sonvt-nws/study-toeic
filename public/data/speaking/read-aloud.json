@@ -60,7 +60,9 @@
         "Nối âm: stop_by, line_of, close_early, eight_o'clock /eɪt əˈklɒk/.",
         "Âm cuối: products /ˈprɒdʌkts/ (đọc rõ -cts), goods /ɡʊdz/, sandwiches /ˈsænwɪdʒɪz/.",
         "appreciate /əˈpriːʃieɪt/ — nhấn âm 2."
-      ]
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-001/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-001/sample.mp3"
     },
     {
       "id": "s-ra-002",
@@ -75,7 +77,9 @@
         "fastened /ˈfɑːsnd/ — chữ t câm; complimentary /ˌkɒmplɪˈmentri/ — nhấn âm 3.",
         "Nối âm: welcome_aboard, bags_are, after_takeoff.",
         "Ngắt sau cụm trạng ngữ đầu câu: 'Shortly after takeoff, /'."
-      ]
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-002/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-002/sample.mp3"
     },
     {
       "id": "s-ra-003",
@@ -90,7 +94,9 @@
         "corporations /ˌkɔːpəˈreɪʃnz/ nhấn âm 3; consulting /kənˈsʌltɪŋ/ nhấn âm 2.",
         "Nối âm: host_is → 'I'm your host, /', compete_with, Stay_with_us.",
         "Kết thúc 'Stay with us.' xuống giọng, thân thiện."
-      ]
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-003/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-003/sample.mp3"
     },
     {
       "id": "s-ra-004",
@@ -105,7 +111,9 @@
         "Nối âm: guided_tour, about_five, touch_any_of.",
         "Nhấn mạnh 'not' trong 'do NOT touch' và 'is NOT allowed' để thể hiện lệnh cấm.",
         "region /ˈriːdʒən/; hour /ˈaʊə(r)/ — h câm."
-      ]
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-004/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-004/sample.mp3"
     },
     {
       "id": "s-ra-005",
@@ -120,7 +128,9 @@
         "Âm cuối: meals /miːlz/, sizes /ˈsaɪzɪz/, menus /ˈmenjuːz/.",
         "Nối âm: take_care_of_everything, events_of_all.",
         "Slogan cuối đọc chậm, nhấn GREAT FOOD / made SIMPLE, giọng nhiệt tình như quảng cáo."
-      ]
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-005/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-005/sample.mp3"
     },
     {
       "id": "s-ra-006",
@@ -135,7 +145,9 @@
         "twelfth /twelfθ/ — cụm phụ âm khó, đọc rõ -lfθ.",
         "inconvenience /ˌɪnkənˈviːniəns/ nhấn âm 3; patience /ˈpeɪʃns/.",
         "Nối âm: east_area → 'the east parking area', apologize_for_any, expected_to."
-      ]
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-006/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-006/sample.mp3"
     },
     {
       "id": "s-ra-007",
@@ -150,7 +162,9 @@
         "affordable /əˈfɔːdəbl/, keynote /ˈkiːnəʊt/, categories /ˈkætəɡəriz/.",
         "Ngắt quanh cụm đồng vị: 'Our keynote speaker, / Dr. Priya Raman, / has spent...'.",
         "Nối âm: welcome_to_the_annual, hard_work_of, solar_energy."
-      ]
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-007/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-007/sample.mp3"
     },
     {
       "id": "s-ra-008",
@@ -165,7 +179,9 @@
         "dental /ˈdentl/, clinic /ˈklɪnɪk/, emergency /ɪˈmɜːdʒənsi/ nhấn âm 2.",
         "Nối âm: cancel_an_appointment, hang_up, office_is.",
         "Âm cuối: hours /ˈaʊəz/, directions /dəˈrekʃnz/."
-      ]
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-008/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-008/sample.mp3"
     },
     {
       "id": "s-ra-009",
@@ -180,7 +196,9 @@
         "scheduled /ˈʃedjuːld/ (Anh) hoặc /ˈskedʒuːld/ (Mỹ) — chọn một cách và giữ nguyên.",
         "temporary /ˈtemprəri/, residents /ˈrezɪdənts/ — đọc rõ -nts.",
         "Nối âm: approved_a_plan, outdoor_reading, books_from."
-      ]
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-009/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-009/sample.mp3"
     },
     {
       "id": "s-ra-010",
@@ -195,7 +213,213 @@
         "Nối âm: Welcome_aboard, sail_past, back_of_the boat, sit_back.",
         "Âm cuối: restrooms /ˈrestruːmz/, located /ləʊˈkeɪtɪd/ (-ed đọc /ɪd/), seated /ˈsiːtɪd/.",
         "Câu cuối đọc chậm, giọng thư giãn, xuống giọng ở 'view'."
-      ]
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-010/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-010/sample.mp3"
+    },
+    {
+      "id": "s-ra-011",
+      "level": 1,
+      "prompt": "Thank you for shopping at Maple Home Furnishings. Our store will be closing in fifteen minutes. Please bring your final selections to the checkout counters at the front of the store. If you would like to arrange delivery, our customer service desk is located next to the main entrance. We are open tomorrow from nine in the morning until eight in the evening. We hope to see you again soon.",
+      "sample": "Thank you for shopping at Maple Home Furnishings. / Our store will be closing in fifteen minutes. / Please bring your final selections / to the checkout counters / at the front of the store. / If you would like to arrange delivery, / our customer service desk is located / next to the main entrance. / We are open tomorrow / from nine in the morning / until eight in the evening. / We hope to see you again soon ↘.",
+      "sample_vi": "Thông báo cửa hàng nội thất sắp đóng cửa sau 15 phút; mang hàng ra quầy thanh toán; muốn giao hàng thì đến quầy dịch vụ khách hàng; ngày mai mở cửa 9h sáng đến 8h tối.",
+      "pronunciation_notes_vi": [
+        "Nhấn mạnh thông tin chính: FIFTEEN minutes, CHECKOUT counters, NINE in the morning, EIGHT in the evening.",
+        "fifteen /ˌfɪfˈtiːn/ — nhấn âm tiết sau, khác fifty /ˈfɪfti/.",
+        "furnishings /ˈfɜːnɪʃɪŋz/, selections /sɪˈlekʃənz/, delivery /dɪˈlɪvəri/, entrance /ˈentrəns/.",
+        "Nối âm: Thank_you, front_of_the store, located_next, hope_to see_you_again.",
+        "Câu điều kiện 'If you would like to arrange delivery,' lên giọng nhẹ ở 'delivery' rồi ngắt.",
+        "Câu cuối hạ giọng, thân thiện ở 'soon'."
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-011/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-011/sample.mp3"
+    },
+    {
+      "id": "s-ra-012",
+      "level": 2,
+      "prompt": "Good afternoon, everyone, and thank you for attending today's workshop on effective presentations. In the first session, we'll discuss how to organize your ideas clearly. After a short break, we'll look at ways to use visual aids, body language, and your voice to keep the audience interested. Finally, each of you will have a chance to give a two-minute practice talk and receive feedback from the group.",
+      "sample": "Good afternoon, everyone, / and thank you for attending today's workshop / on effective presentations. / In the first session, / we'll discuss how to organize your ideas clearly. / After a short break, / we'll look at ways to use visual aids ↗, / body language ↗, / and your voice ↘ / to keep the audience interested. / Finally, / each of you will have a chance / to give a two-minute practice talk / and receive feedback from the group ↘.",
+      "sample_vi": "Mở đầu buổi hội thảo về kỹ năng thuyết trình: phiên 1 sắp xếp ý tưởng; sau giải lao học dùng hình ảnh, ngôn ngữ cơ thể, giọng nói; cuối cùng mỗi người thực hành nói 2 phút.",
+      "pronunciation_notes_vi": [
+        "Danh sách 3: visual aids ↗ / body language ↗ / and your voice ↘.",
+        "effective /ɪˈfektɪv/, presentations /ˌpreznˈteɪʃənz/, organize /ˈɔːɡənaɪz/, audience /ˈɔːdiəns/.",
+        "visual /ˈvɪʒuəl/, language /ˈlæŋɡwɪdʒ/, feedback /ˈfiːdbæk/ (nhấn âm đầu).",
+        "Nối âm: thank_you, look_at, each_of_you, chance_to.",
+        "Âm cuối: discuss /dɪˈskʌs/, ideas /aɪˈdɪəz/, aids /eɪdz/ — đừng nuốt âm /z/.",
+        "Ngắt sau các từ nối: 'In the first session, /', 'After a short break, /', 'Finally, /'."
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-012/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-012/sample.mp3"
+    },
+    {
+      "id": "s-ra-013",
+      "level": 2,
+      "prompt": "Here is your Sunday weather forecast. The morning will begin cloudy and cool, with temperatures around twelve degrees. By early afternoon, strong winds and heavy rain are expected to move into the area, so drivers should take extra care on the roads. The rain will clear overnight, and Monday should be sunny, dry, and much warmer. Stay tuned for traffic updates after the break.",
+      "sample": "Here is your Sunday weather forecast. / The morning will begin cloudy and cool, / with temperatures around twelve degrees. / By early afternoon, / strong winds and heavy rain / are expected to move into the area, / so drivers should take extra care on the roads. / The rain will clear overnight, / and Monday should be sunny ↗, / dry ↗, / and much warmer ↘. / Stay tuned for traffic updates / after the break.",
+      "sample_vi": "Bản tin thời tiết Chủ nhật: sáng nhiều mây, mát, khoảng 12 độ; đầu giờ chiều gió mạnh, mưa lớn; mưa tạnh trong đêm; thứ Hai nắng, khô, ấm hơn.",
+      "pronunciation_notes_vi": [
+        "Danh sách 3: sunny ↗ / dry ↗ / and much warmer ↘.",
+        "forecast /ˈfɔːkɑːst/, temperatures /ˈtemprətʃəz/, degrees /dɪˈɡriːz/, overnight /ˌəʊvəˈnaɪt/.",
+        "weather /ˈweðə/ — âm /ð/ đặt lưỡi giữa hai răng; warmer /ˈwɔːmə/ khác 'worker'.",
+        "Nối âm: move_into, take_extra, clear_overnight, after_the.",
+        "Cụm 'cloudy and cool' đọc liền: cloudy_and cool; nhấn CLOUDY và COOL.",
+        "Âm cuối: expected /ɪkˈspektɪd/, winds /wɪndz/, roads /rəʊdz/."
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-013/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-013/sample.mp3"
+    },
+    {
+      "id": "s-ra-014",
+      "level": 1,
+      "prompt": "Attention, passengers. The train now arriving on platform four is the eleven-fifteen express service to Brighton. This train will stop at Kingsford, Elmwood, and Brighton Central only. Passengers traveling to other stations should wait for the local service, which will depart from platform two in ten minutes. Please stand behind the yellow line and allow passengers to exit before boarding.",
+      "sample": "Attention, passengers. / The train now arriving on platform four / is the eleven-fifteen express service to Brighton. / This train will stop at Kingsford ↗, / Elmwood ↗, / and Brighton Central only ↘. / Passengers traveling to other stations / should wait for the local service, / which will depart from platform two / in ten minutes. / Please stand behind the yellow line / and allow passengers to exit / before boarding.",
+      "sample_vi": "Thông báo ga tàu: tàu tốc hành 11h15 đi Brighton đến sân ga 4, chỉ dừng Kingsford, Elmwood, Brighton Central; đi ga khác chờ tàu thường ở sân ga 2 sau 10 phút.",
+      "pronunciation_notes_vi": [
+        "Danh sách tên ga: Kingsford ↗ / Elmwood ↗ / and Brighton Central only ↘.",
+        "Nhấn số và địa điểm: platform FOUR, ELEVEN-FIFTEEN, platform TWO, TEN minutes.",
+        "passengers /ˈpæsɪndʒəz/, platform /ˈplætfɔːm/, express /ɪkˈspres/, depart /dɪˈpɑːt/.",
+        "Nối âm: Attention_passengers, stop_at, wait_for, allow_passengers_to_exit.",
+        "Mệnh đề 'which will depart...' đọc liền, ngắt trước 'which'.",
+        "allow /əˈlaʊ/ (vần với 'now', không đọc 'a-lô'); exit /ˈeksɪt/."
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-014/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-014/sample.mp3"
+    },
+    {
+      "id": "s-ra-015",
+      "level": 2,
+      "prompt": "Are you tired of slow internet and dropped calls? Switch to Skyline Mobile today. With our new unlimited plan, you'll enjoy faster download speeds, nationwide coverage, and free international texting, all for one low monthly price. Sign up before the end of the month, and we'll give you your first three months at half price. Visit any Skyline store or call us to learn more.",
+      "sample": "Are you tired of slow internet ↗ / and dropped calls ↘? / Switch to Skyline Mobile today. / With our new unlimited plan, / you'll enjoy faster download speeds ↗, / nationwide coverage ↗, / and free international texting ↘, / all for one low monthly price. / Sign up before the end of the month, / and we'll give you your first three months / at half price. / Visit any Skyline store / or call us to learn more.",
+      "sample_vi": "Quảng cáo nhà mạng: gói không giới hạn với tốc độ tải nhanh, phủ sóng toàn quốc, nhắn tin quốc tế miễn phí; đăng ký trước cuối tháng được giảm nửa giá 3 tháng đầu.",
+      "pronunciation_notes_vi": [
+        "Câu hỏi lựa chọn mở đầu: internet ↗ ... dropped calls ↘ (câu hỏi quảng cáo, giọng hào hứng).",
+        "Danh sách 3: download speeds ↗ / nationwide coverage ↗ / free international texting ↘.",
+        "unlimited /ʌnˈlɪmɪtɪd/, nationwide /ˌneɪʃənˈwaɪd/, coverage /ˈkʌvərɪdʒ/, international /ˌɪntəˈnæʃənəl/.",
+        "Nối âm: tired_of, Sign_up, end_of_the month, call_us.",
+        "Âm cuối: dropped /drɒpt/ (-ed đọc /t/), months /mʌnθs/ — cố gắng giữ /θs/.",
+        "Nhấn mạnh ưu đãi: FIRST THREE months at HALF price."
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-015/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-015/sample.mp3"
+    },
+    {
+      "id": "s-ra-016",
+      "level": 3,
+      "prompt": "Ladies and gentlemen, it is my pleasure to introduce our keynote speaker, Dr. Helen Ashford. Dr. Ashford is a professor of economics, a best-selling author, and an adviser to several international organizations. Her research focuses on how small businesses can compete in a global market. Today, she will share practical strategies that you can apply immediately. Please join me in giving her a warm welcome.",
+      "sample": "Ladies and gentlemen, / it is my pleasure / to introduce our keynote speaker, / Dr. Helen Ashford. / Dr. Ashford is a professor of economics ↗, / a best-selling author ↗, / and an adviser to several international organizations ↘. / Her research focuses on / how small businesses can compete / in a global market. / Today, / she will share practical strategies / that you can apply immediately. / Please join me / in giving her a warm welcome ↘.",
+      "sample_vi": "Lời giới thiệu diễn giả chính Tiến sĩ Helen Ashford: giáo sư kinh tế, tác giả sách bán chạy, cố vấn các tổ chức quốc tế; nghiên cứu cách doanh nghiệp nhỏ cạnh tranh toàn cầu.",
+      "pronunciation_notes_vi": [
+        "Danh sách 3 cụm dài: professor of economics ↗ / best-selling author ↗ / adviser ... organizations ↘.",
+        "economics /ˌiːkəˈnɒmɪks/ hoặc /ˌekəˈnɒmɪks/, organizations /ˌɔːɡənaɪˈzeɪʃənz/, immediately /ɪˈmiːdiətli/.",
+        "keynote /ˈkiːnəʊt/, adviser /ədˈvaɪzə/, research /rɪˈsɜːtʃ/, strategies /ˈstrætədʒiz/.",
+        "Nối âm: it_is, focuses_on, apply_immediately, join_me_in.",
+        "practical /ˈpræktɪkəl/ — nhấn âm đầu; global /ˈɡləʊbəl/.",
+        "Câu cuối mời vỗ tay: giọng ấm, chậm, hạ giọng ở 'welcome'."
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-016/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-016/sample.mp3"
+    },
+    {
+      "id": "s-ra-017",
+      "level": 1,
+      "prompt": "Hello, you've reached Oakridge Veterinary Hospital. If you are calling to make an appointment, please press one. For prescription refills, press two. For directions to our hospital, press three. If your pet needs emergency care, please hang up and call our twenty-four-hour emergency line. Thank you for your patience, and a staff member will be with you shortly.",
+      "sample": "Hello, / you've reached Oakridge Veterinary Hospital. / If you are calling to make an appointment, / please press one. / For prescription refills, / press two. / For directions to our hospital, / press three. / If your pet needs emergency care, / please hang up / and call our twenty-four-hour emergency line. / Thank you for your patience, / and a staff member will be with you shortly ↘.",
+      "sample_vi": "Lời nhắn tự động của bệnh viện thú y: đặt lịch bấm 1, mua lại thuốc theo đơn bấm 2, chỉ đường bấm 3; cấp cứu thì gọi đường dây 24 giờ.",
+      "pronunciation_notes_vi": [
+        "Mỗi lựa chọn là một cặp nhịp: 'For prescription refills, / press TWO.' — nhấn con số.",
+        "veterinary /ˈvetərənəri/ (Mỹ /ˈvetərəneri/) — từ khó, luyện chậm 4 âm tiết.",
+        "prescription /prɪˈskrɪpʃən/, refills /ˈriːfɪlz/, emergency /ɪˈmɜːdʒənsi/, patience /ˈpeɪʃəns/.",
+        "Nối âm: make_an_appointment, hang_up, call_our, with_you.",
+        "twenty-four-hour đọc liền: /ˌtwenti fɔːr ˈaʊə/ — 'hour' không đọc âm h.",
+        "Âm cuối: reached /riːtʃt/, needs /niːdz/."
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-017/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-017/sample.mp3"
+    },
+    {
+      "id": "s-ra-018",
+      "level": 2,
+      "prompt": "Good morning, team. Before we start, I have a few quick announcements. First, the new security badges will be distributed at the reception desk on Wednesday. Second, the cafeteria will be closed on Friday for cleaning, so please plan to bring your own lunch. And finally, congratulations to the sales department, which exceeded its quarterly target by fifteen percent. Excellent work, everyone.",
+      "sample": "Good morning, team. / Before we start, / I have a few quick announcements. / First, / the new security badges will be distributed / at the reception desk on Wednesday. / Second, / the cafeteria will be closed on Friday for cleaning, / so please plan to bring your own lunch. / And finally, / congratulations to the sales department, / which exceeded its quarterly target / by fifteen percent. / Excellent work, everyone ↘.",
+      "sample_vi": "Thông báo đầu cuộc họp: phát thẻ an ninh mới thứ Tư tại lễ tân; căng tin đóng cửa thứ Sáu để vệ sinh; chúc mừng phòng kinh doanh vượt chỉ tiêu quý 15%.",
+      "pronunciation_notes_vi": [
+        "Ngắt rõ sau từ đánh số: 'First, /', 'Second, /', 'And finally, /'.",
+        "Wednesday /ˈwenzdeɪ/ (âm d câm), cafeteria /ˌkæfəˈtɪəriə/, distributed /dɪˈstrɪbjuːtɪd/.",
+        "quarterly /ˈkwɔːtəli/, exceeded /ɪkˈsiːdɪd/, congratulations /kənˌɡrætʃuˈleɪʃənz/.",
+        "Nối âm: have_a few, badges_will, closed_on, bring_your_own.",
+        "security /sɪˈkjʊərəti/, announcements /əˈnaʊnsmənts/ — giữ cụm phụ âm cuối /nts/.",
+        "Nhấn FIFTEEN percent; câu cuối đọc với giọng khen ngợi."
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-018/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-018/sample.mp3"
+    },
+    {
+      "id": "s-ra-019",
+      "level": 3,
+      "prompt": "In business news, Northstar Foods announced today that it will open a new processing plant in the town of Millbrook. The facility, which is expected to cost about forty million dollars, will create nearly three hundred jobs. Company officials say construction will begin in the spring and should be completed within eighteen months. Local leaders welcomed the news, saying it would bring new opportunities to the region.",
+      "sample": "In business news, / Northstar Foods announced today / that it will open a new processing plant / in the town of Millbrook. / The facility, / which is expected to cost about forty million dollars, / will create nearly three hundred jobs. / Company officials say / construction will begin in the spring / and should be completed / within eighteen months. / Local leaders welcomed the news, / saying it would bring new opportunities / to the region ↘.",
+      "sample_vi": "Tin kinh tế: Northstar Foods sẽ mở nhà máy chế biến mới ở Millbrook, chi phí khoảng 40 triệu đô, tạo gần 300 việc làm; khởi công mùa xuân, hoàn thành trong 18 tháng.",
+      "pronunciation_notes_vi": [
+        "Mệnh đề chèn: 'The facility, / which is expected ... dollars, / will create...' — ngắt hai bên, hạ giọng ở phần chèn.",
+        "forty /ˈfɔːti/ vs fourteen; eighteen /ˌeɪˈtiːn/ (nhấn âm sau) vs eighty /ˈeɪti/.",
+        "processing /ˈprəʊsesɪŋ/, facility /fəˈsɪləti/, officials /əˈfɪʃəlz/, opportunities /ˌɒpəˈtjuːnətiz/.",
+        "Nối âm: announced_today, open_a new, cost_about, begin_in_the spring.",
+        "Âm cuối -ed: announced /əˈnaʊnst/, expected /ɪkˈspektɪd/, completed /kəmˈpliːtɪd/, welcomed /ˈwelkəmd/.",
+        "Giọng phát thanh viên: đều, rõ, nhấn số liệu FORTY MILLION, THREE HUNDRED, EIGHTEEN months."
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-019/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-019/sample.mp3"
+    },
+    {
+      "id": "s-ra-020",
+      "level": 2,
+      "prompt": "Welcome to the Silver Pines Botanical Garden. Our garden is home to more than two thousand species of plants from around the world. Be sure to visit the tropical greenhouse, the Japanese tea garden, and our new butterfly house. Maps are available at the visitor center, and guided walks leave every hour on the hour. Please stay on the marked paths and do not pick any flowers.",
+      "sample": "Welcome to the Silver Pines Botanical Garden. / Our garden is home to more than two thousand species of plants / from around the world. / Be sure to visit the tropical greenhouse ↗, / the Japanese tea garden ↗, / and our new butterfly house ↘. / Maps are available at the visitor center, / and guided walks leave every hour / on the hour. / Please stay on the marked paths / and do not pick any flowers ↘.",
+      "sample_vi": "Chào mừng đến vườn thực vật: hơn 2.000 loài cây; nên ghé nhà kính nhiệt đới, vườn trà Nhật, nhà bướm mới; bản đồ ở trung tâm du khách; tour đi bộ mỗi giờ.",
+      "pronunciation_notes_vi": [
+        "Danh sách 3: tropical greenhouse ↗ / Japanese tea garden ↗ / new butterfly house ↘.",
+        "botanical /bəˈtænɪkəl/, species /ˈspiːʃiːz/, tropical /ˈtrɒpɪkəl/, Japanese /ˌdʒæpəˈniːz/.",
+        "available /əˈveɪləbəl/, guided /ˈɡaɪdɪd/, marked /mɑːkt/ (-ed đọc /t/).",
+        "Nối âm: home_to, from_around, every_hour_on_the hour, pick_any.",
+        "hour /ˈaʊə/ — h câm; 'every hour on the hour' đọc liền như một cụm.",
+        "Câu cuối là lời nhắc nhở: giọng lịch sự, rõ ràng, nhấn NOT."
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-020/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-020/sample.mp3"
+    },
+    {
+      "id": "s-ra-021",
+      "level": 3,
+      "prompt": "Thank you all for coming to the grand opening of our new research center. This building represents three years of planning, hard work, and teamwork. It contains modern laboratories, flexible meeting spaces, and an energy-efficient design that reduces our electricity use by nearly forty percent. I would especially like to thank our architects, our engineers, and, of course, our dedicated staff, who made this day possible.",
+      "sample": "Thank you all for coming / to the grand opening of our new research center. / This building represents three years of planning ↗, / hard work ↗, / and teamwork ↘. / It contains modern laboratories ↗, / flexible meeting spaces ↗, / and an energy-efficient design / that reduces our electricity use / by nearly forty percent ↘. / I would especially like to thank our architects ↗, / our engineers ↗, / and, of course, / our dedicated staff ↘, / who made this day possible.",
+      "sample_vi": "Phát biểu khai trương trung tâm nghiên cứu: 3 năm lên kế hoạch; có phòng thí nghiệm hiện đại, phòng họp linh hoạt, thiết kế tiết kiệm năng lượng giảm gần 40% điện; cảm ơn kiến trúc sư, kỹ sư, nhân viên.",
+      "pronunciation_notes_vi": [
+        "Ba danh sách liên tiếp, mỗi danh sách ↗ ↗ ↘ — đây là điểm chấm ngữ điệu chính.",
+        "laboratories /ləˈbɒrətəriz/ (Mỹ /ˈlæbrətɔːriz/), architects /ˈɑːkɪtekts/ (ch đọc /k/), engineers /ˌendʒɪˈnɪəz/.",
+        "energy-efficient /ˈenədʒi ɪˈfɪʃənt/, electricity /ɪˌlekˈtrɪsəti/, dedicated /ˈdedɪkeɪtɪd/.",
+        "Nối âm: Thank_you_all, opening_of_our, contains_modern, made_this.",
+        "'and, of course, /' — ngắt ngắn trước và sau 'of course'.",
+        "represents /ˌreprɪˈzents/, possible /ˈpɒsəbəl/; giữ âm cuối /ts/ trong architects, represents."
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-021/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-021/sample.mp3"
+    },
+    {
+      "id": "s-ra-022",
+      "level": 1,
+      "prompt": "Welcome to Fresh Start Café. We're happy to announce our new breakfast menu, served every day from seven to eleven. Try our homemade pancakes, our vegetable omelets, or our fresh fruit bowls. All breakfast meals come with a free cup of coffee or tea. If you sign up for our rewards card today, your next breakfast is on us. Thank you, and enjoy your meal.",
+      "sample": "Welcome to Fresh Start Café. / We're happy to announce our new breakfast menu, / served every day from seven to eleven. / Try our homemade pancakes ↗, / our vegetable omelets ↗, / or our fresh fruit bowls ↘. / All breakfast meals come with a free cup of coffee ↗ / or tea ↘. / If you sign up for our rewards card today, / your next breakfast is on us. / Thank you, / and enjoy your meal ↘.",
+      "sample_vi": "Quảng cáo quán cà phê: thực đơn sáng mới từ 7h đến 11h; bánh kếp tự làm, trứng ốp rau, bát trái cây; mỗi suất kèm cà phê hoặc trà miễn phí; đăng ký thẻ thành viên được tặng bữa sáng tiếp theo.",
+      "pronunciation_notes_vi": [
+        "Danh sách 3 với 'or': pancakes ↗ / omelets ↗ / or fresh fruit bowls ↘; lựa chọn đôi: coffee ↗ / or tea ↘.",
+        "café /ˈkæfeɪ/, breakfast /ˈbrekfəst/, homemade /ˌhəʊmˈmeɪd/, omelets /ˈɒmləts/.",
+        "vegetable /ˈvedʒtəbəl/ — 3 âm tiết, không đọc 've-giê-tê-bồ'.",
+        "Nối âm: cup_of coffee, sign_up_for, is_on_us, enjoy_your.",
+        "rewards /rɪˈwɔːdz/, served /sɜːvd/, meals /miːlz/ — giữ âm cuối /dz/, /d/, /z/.",
+        "'your next breakfast is on us' — nhấn ON US, giọng vui vẻ."
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ra-022/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-ra-022/sample.mp3"
     }
   ]
 }

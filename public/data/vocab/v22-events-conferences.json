@@ -16,7 +16,9 @@
         "convention center",
         "annual convention"
       ],
-      "note_vi": "conventional (adj) = thông thường, truyền thống — không liên quan nghĩa 'hội nghị'."
+      "note_vi": "conventional (adj) = thông thường, truyền thống — không liên quan nghĩa 'hội nghị'.",
+      "audio": "assets/audio/vocab/v22/convention.mp3",
+      "example_audio": "assets/audio/vocab/v22/convention-ex.mp3"
     },
     {
       "word": "plenary session",
@@ -24,7 +26,9 @@
       "pos": "n",
       "meaning_vi": "phiên họp toàn thể",
       "example": "All delegates are expected to attend the plenary session.",
-      "example_vi": "Tất cả đại biểu được yêu cầu tham dự phiên họp toàn thể."
+      "example_vi": "Tất cả đại biểu được yêu cầu tham dự phiên họp toàn thể.",
+      "audio": "assets/audio/vocab/v22/plenary-session.mp3",
+      "example_audio": "assets/audio/vocab/v22/plenary-session-ex.mp3"
     },
     {
       "word": "registration",
@@ -38,7 +42,9 @@
         "registration fee",
         "registration desk"
       ],
-      "note_vi": "register FOR an event."
+      "note_vi": "register FOR an event.",
+      "audio": "assets/audio/vocab/v22/registration.mp3",
+      "example_audio": "assets/audio/vocab/v22/registration-ex.mp3"
     },
     {
       "word": "keynote speaker",
@@ -50,7 +56,9 @@
       "collocations": [
         "keynote address",
         "keynote speech"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v22/keynote-speaker.mp3",
+      "example_audio": "assets/audio/vocab/v22/keynote-speaker-ex.mp3"
     },
     {
       "word": "breakout session",
@@ -61,7 +69,9 @@
       "example_vi": "Sau bữa trưa, người tham dự sẽ chia vào các phiên thảo luận nhóm nhỏ.",
       "collocations": [
         "breakout room"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v22/breakout-session.mp3",
+      "example_audio": "assets/audio/vocab/v22/breakout-session-ex.mp3"
     },
     {
       "word": "moderator",
@@ -73,7 +83,9 @@
       "family": "moderate (v, adj)",
       "collocations": [
         "panel moderator"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v22/moderator.mp3",
+      "example_audio": "assets/audio/vocab/v22/moderator-ex.mp3"
     },
     {
       "word": "exhibition",
@@ -82,7 +94,9 @@
       "meaning_vi": "triển lãm",
       "example": "The exhibition features products from over 200 companies.",
       "example_vi": "Cuộc triển lãm giới thiệu sản phẩm của hơn 200 công ty.",
-      "family": "exhibit (v, n), exhibitor (n)"
+      "family": "exhibit (v, n), exhibitor (n)",
+      "audio": "assets/audio/vocab/v22/exhibition.mp3",
+      "example_audio": "assets/audio/vocab/v22/exhibition-ex.mp3"
     },
     {
       "word": "exhibitor",
@@ -91,7 +105,9 @@
       "meaning_vi": "đơn vị trưng bày, người triển lãm",
       "example": "Exhibitors may set up their booths starting at 7 A.M.",
       "example_vi": "Các đơn vị trưng bày có thể dựng gian hàng từ 7 giờ sáng.",
-      "note_vi": "Chữ h trong exhibit/exhibitor câm: /ɪɡˈzɪb-/."
+      "note_vi": "Chữ h trong exhibit/exhibitor câm: /ɪɡˈzɪb-/.",
+      "audio": "assets/audio/vocab/v22/exhibitor.mp3",
+      "example_audio": "assets/audio/vocab/v22/exhibitor-ex.mp3"
     },
     {
       "word": "master of ceremonies",
@@ -100,7 +116,9 @@
       "meaning_vi": "người dẫn chương trình (MC)",
       "example": "Mr. Banks will serve as master of ceremonies at the gala.",
       "example_vi": "Ông Banks sẽ làm người dẫn chương trình tại buổi dạ tiệc.",
-      "note_vi": "Viết tắt: MC, emcee."
+      "note_vi": "Viết tắt: MC, emcee.",
+      "audio": "assets/audio/vocab/v22/master-of-ceremonies.mp3",
+      "example_audio": "assets/audio/vocab/v22/master-of-ceremonies-ex.mp3"
     },
     {
       "word": "name tag",
@@ -108,7 +126,9 @@
       "pos": "n",
       "meaning_vi": "bảng tên",
       "example": "Please pick up your name tag at the registration desk.",
-      "example_vi": "Vui lòng nhận bảng tên tại bàn đăng ký."
+      "example_vi": "Vui lòng nhận bảng tên tại bàn đăng ký.",
+      "audio": "assets/audio/vocab/v22/name-tag.mp3",
+      "example_audio": "assets/audio/vocab/v22/name-tag-ex.mp3"
     },
     {
       "word": "proceedings",
@@ -118,7 +138,9 @@
       "example": "The conference proceedings will be published online.",
       "example_vi": "Kỷ yếu hội nghị sẽ được đăng tải trực tuyến.",
       "family": "proceed (v), procedure (n)",
-      "note_vi": "proceed (tiến hành) ≠ precede (đi trước); 'proceeds' = tiền thu được."
+      "note_vi": "proceed (tiến hành) ≠ precede (đi trước); 'proceeds' = tiền thu được.",
+      "audio": "assets/audio/vocab/v22/proceedings.mp3",
+      "example_audio": "assets/audio/vocab/v22/proceedings-ex.mp3"
     },
     {
       "word": "symposium",
@@ -126,7 +148,9 @@
       "pos": "n",
       "meaning_vi": "hội nghị chuyên đề (học thuật)",
       "example": "Dr. Han will present her research at the medical symposium.",
-      "example_vi": "Tiến sĩ Han sẽ trình bày nghiên cứu tại hội nghị chuyên đề y khoa."
+      "example_vi": "Tiến sĩ Han sẽ trình bày nghiên cứu tại hội nghị chuyên đề y khoa.",
+      "audio": "assets/audio/vocab/v22/symposium.mp3",
+      "example_audio": "assets/audio/vocab/v22/symposium-ex.mp3"
     },
     {
       "word": "fundraiser",
@@ -135,7 +159,9 @@
       "meaning_vi": "sự kiện gây quỹ",
       "example": "The fundraiser raised over $50,000 for the children's hospital.",
       "example_vi": "Sự kiện gây quỹ đã quyên được hơn 50.000 đô la cho bệnh viện nhi.",
-      "family": "fundraising (n), raise funds (phr)"
+      "family": "fundraising (n), raise funds (phr)",
+      "audio": "assets/audio/vocab/v22/fundraiser.mp3",
+      "example_audio": "assets/audio/vocab/v22/fundraiser-ex.mp3"
     },
     {
       "word": "luncheon",
@@ -147,7 +173,9 @@
       "collocations": [
         "awards luncheon",
         "business luncheon"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v22/luncheon.mp3",
+      "example_audio": "assets/audio/vocab/v22/luncheon-ex.mp3"
     },
     {
       "word": "catering",
@@ -161,7 +189,9 @@
         "cater to",
         "catering service"
       ],
-      "note_vi": "cater to = phục vụ, đáp ứng nhu cầu (nghĩa rộng)."
+      "note_vi": "cater to = phục vụ, đáp ứng nhu cầu (nghĩa rộng).",
+      "audio": "assets/audio/vocab/v22/catering.mp3",
+      "example_audio": "assets/audio/vocab/v22/catering-ex.mp3"
     },
     {
       "word": "organizer",
@@ -170,7 +200,9 @@
       "meaning_vi": "người/ban tổ chức",
       "example": "The organizers expect more than 3,000 visitors.",
       "example_vi": "Ban tổ chức dự kiến hơn 3.000 khách tham quan.",
-      "family": "organize (v), organization (n)"
+      "family": "organize (v), organization (n)",
+      "audio": "assets/audio/vocab/v22/organizer.mp3",
+      "example_audio": "assets/audio/vocab/v22/organizer-ex.mp3"
     },
     {
       "word": "lineup",
@@ -182,7 +214,9 @@
       "family": "line up (phrv)",
       "collocations": [
         "speaker lineup"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v22/lineup.mp3",
+      "example_audio": "assets/audio/vocab/v22/lineup-ex.mp3"
     },
     {
       "word": "panel discussion",
@@ -191,7 +225,9 @@
       "meaning_vi": "buổi thảo luận nhóm chuyên gia",
       "example": "The day ends with a panel discussion on digital marketing.",
       "example_vi": "Ngày kết thúc với buổi thảo luận chuyên gia về tiếp thị số.",
-      "family": "panelist (n)"
+      "family": "panelist (n)",
+      "audio": "assets/audio/vocab/v22/panel-discussion.mp3",
+      "example_audio": "assets/audio/vocab/v22/panel-discussion-ex.mp3"
     },
     {
       "word": "commemorate",
@@ -200,7 +236,9 @@
       "meaning_vi": "kỷ niệm, tưởng nhớ",
       "example": "A dinner will be held to commemorate the firm's 50th anniversary.",
       "example_vi": "Một bữa tối sẽ được tổ chức để kỷ niệm 50 năm thành lập công ty.",
-      "family": "commemoration (n), commemorative (adj)"
+      "family": "commemoration (n), commemorative (adj)",
+      "audio": "assets/audio/vocab/v22/commemorate.mp3",
+      "example_audio": "assets/audio/vocab/v22/commemorate-ex.mp3"
     },
     {
       "word": "ballroom",
@@ -211,7 +249,9 @@
       "example_vi": "Bữa tối trao giải sẽ diễn ra tại sảnh tiệc của khách sạn.",
       "collocations": [
         "grand ballroom"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v22/ballroom.mp3",
+      "example_audio": "assets/audio/vocab/v22/ballroom-ex.mp3"
     },
     {
       "word": "gala",
@@ -223,7 +263,9 @@
       "collocations": [
         "charity gala",
         "gala dinner"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v22/gala.mp3",
+      "example_audio": "assets/audio/vocab/v22/gala-ex.mp3"
     },
     {
       "word": "awards ceremony",
@@ -231,7 +273,9 @@
       "pos": "n",
       "meaning_vi": "lễ trao giải",
       "example": "Ms. Ito will be honored at the awards ceremony on Friday.",
-      "example_vi": "Cô Ito sẽ được vinh danh tại lễ trao giải vào thứ Sáu."
+      "example_vi": "Cô Ito sẽ được vinh danh tại lễ trao giải vào thứ Sáu.",
+      "audio": "assets/audio/vocab/v22/awards-ceremony.mp3",
+      "example_audio": "assets/audio/vocab/v22/awards-ceremony-ex.mp3"
     },
     {
       "word": "RSVP",
@@ -239,7 +283,9 @@
       "pos": "v",
       "meaning_vi": "hồi đáp lời mời (có tham dự hay không)",
       "example": "Please RSVP by June 1 so we can finalize the seating plan.",
-      "example_vi": "Vui lòng hồi đáp trước ngày 1 tháng 6 để chúng tôi hoàn tất sơ đồ chỗ ngồi."
+      "example_vi": "Vui lòng hồi đáp trước ngày 1 tháng 6 để chúng tôi hoàn tất sơ đồ chỗ ngồi.",
+      "audio": "assets/audio/vocab/v22/rsvp.mp3",
+      "example_audio": "assets/audio/vocab/v22/rsvp-ex.mp3"
     },
     {
       "word": "admission",
@@ -252,7 +298,9 @@
       "collocations": [
         "admission fee",
         "free admission"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v22/admission.mp3",
+      "example_audio": "assets/audio/vocab/v22/admission-ex.mp3"
     },
     {
       "word": "enroll",
@@ -264,7 +312,9 @@
       "family": "enrollment (n)",
       "collocations": [
         "enroll in"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v22/enroll.mp3",
+      "example_audio": "assets/audio/vocab/v22/enroll-ex.mp3"
     },
     {
       "word": "early-bird",
@@ -276,7 +326,9 @@
       "collocations": [
         "early-bird discount",
         "early-bird rate"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v22/early-bird.mp3",
+      "example_audio": "assets/audio/vocab/v22/early-bird-ex.mp3"
     },
     {
       "word": "networking",
@@ -289,7 +341,9 @@
       "collocations": [
         "networking event",
         "networking opportunities"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v22/networking.mp3",
+      "example_audio": "assets/audio/vocab/v22/networking-ex.mp3"
     },
     {
       "word": "trade show",
@@ -298,7 +352,9 @@
       "meaning_vi": "hội chợ thương mại",
       "example": "We will launch the product at the trade show in Singapore.",
       "example_vi": "Chúng tôi sẽ ra mắt sản phẩm tại hội chợ thương mại ở Singapore.",
-      "note_vi": "Đồng nghĩa: trade fair, expo."
+      "note_vi": "Đồng nghĩa: trade fair, expo.",
+      "audio": "assets/audio/vocab/v22/trade-show.mp3",
+      "example_audio": "assets/audio/vocab/v22/trade-show-ex.mp3"
     },
     {
       "word": "showcase",
@@ -309,7 +365,9 @@
       "example_vi": "Hội chợ giới thiệu sản phẩm của các nhà thiết kế địa phương.",
       "collocations": [
         "showcase new products"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v22/showcase.mp3",
+      "example_audio": "assets/audio/vocab/v22/showcase-ex.mp3"
     },
     {
       "word": "turnout",
@@ -322,7 +380,9 @@
       "collocations": [
         "high turnout",
         "low turnout"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v22/turnout.mp3",
+      "example_audio": "assets/audio/vocab/v22/turnout-ex.mp3"
     }
   ]
 }

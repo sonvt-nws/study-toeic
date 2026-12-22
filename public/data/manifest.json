@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T03:16:14.289Z",
+  "generated": "2026-12-22T04:08:58.018Z",
   "vocab": [
     {
       "id": "v01",
@@ -467,7 +467,15 @@
       "file": "listening/part1.json",
       "title": "Photographs",
       "title_vi": "Mô tả tranh",
-      "count": 24
+      "count": 40
+    },
+    {
+      "part": 2,
+      "key": "2",
+      "file": "listening/part2-b.json",
+      "title": "Question-Response (Set B)",
+      "title_vi": "Hỏi – đáp (Bộ B)",
+      "count": 120
     },
     {
       "part": 2,
@@ -480,9 +488,25 @@
     {
       "part": 3,
       "key": "3",
+      "file": "listening/part3-b.json",
+      "title": "Conversations (Set B)",
+      "title_vi": "Hội thoại (Bộ B)",
+      "count": 36
+    },
+    {
+      "part": 3,
+      "key": "3",
       "file": "listening/part3.json",
       "title": "Conversations",
       "title_vi": "Hội thoại",
+      "count": 24
+    },
+    {
+      "part": 4,
+      "key": "4",
+      "file": "listening/part4-b.json",
+      "title": "Talks (Set B)",
+      "title_vi": "Bài nói ngắn (Bộ B)",
       "count": 24
     },
     {
@@ -541,6 +565,60 @@
       "questions": 30
     },
     {
+      "part": 5,
+      "key": "5",
+      "set": 6,
+      "file": "reading/part5-set6.json",
+      "title": "Set 6 – Word forms intensive",
+      "count": 30,
+      "questions": 30
+    },
+    {
+      "part": 5,
+      "key": "5",
+      "set": 7,
+      "file": "reading/part5-set7.json",
+      "title": "Set 7 – Vocabulary & collocations",
+      "count": 30,
+      "questions": 30
+    },
+    {
+      "part": 5,
+      "key": "5",
+      "set": 8,
+      "file": "reading/part5-set8.json",
+      "title": "Set 8 – Grammar traps (tense, voice, agreement, conjunctions)",
+      "count": 30,
+      "questions": 30
+    },
+    {
+      "part": 5,
+      "key": "5",
+      "set": 9,
+      "file": "reading/part5-set9.json",
+      "title": "Set 9 – Mixed real-test A",
+      "count": 30,
+      "questions": 30
+    },
+    {
+      "part": 5,
+      "key": "5",
+      "set": 10,
+      "file": "reading/part5-set10.json",
+      "title": "Set 10 – Mixed real-test B (900+)",
+      "count": 30,
+      "questions": 30
+    },
+    {
+      "part": 6,
+      "key": "6",
+      "file": "reading/part6-b.json",
+      "title": "Text Completion (Set B)",
+      "title_vi": "Điền vào đoạn văn (Bộ B)",
+      "count": 16,
+      "questions": 64
+    },
+    {
       "part": 6,
       "key": "6",
       "file": "reading/part6.json",
@@ -552,11 +630,29 @@
     {
       "part": 7,
       "key": "7m",
+      "file": "reading/part7-multi-b.json",
+      "title": "Multiple Passages (Set B)",
+      "title_vi": "Đọc hiểu – nhiều đoạn (Bộ B)",
+      "count": 14,
+      "questions": 70
+    },
+    {
+      "part": 7,
+      "key": "7m",
       "file": "reading/part7-multi.json",
       "title": "Multiple Passages",
       "title_vi": "Đọc hiểu – nhiều đoạn",
       "count": 10,
       "questions": 50
+    },
+    {
+      "part": 7,
+      "key": "7s",
+      "file": "reading/part7-single-b.json",
+      "title": "Single Passages (Set B)",
+      "title_vi": "Đọc hiểu – đoạn đơn (Bộ B)",
+      "count": 24,
+      "questions": 76
     },
     {
       "part": 7,
@@ -575,7 +671,7 @@
       "title": "Read a Text Aloud",
       "title_vi": "Đọc to đoạn văn",
       "questions": "1-2",
-      "count": 10
+      "count": 22
     },
     {
       "id": "describe-picture",
@@ -583,7 +679,7 @@
       "title": "Describe a Picture",
       "title_vi": "Mô tả tranh",
       "questions": "3-4",
-      "count": 10
+      "count": 15
     },
     {
       "id": "respond-questions",
@@ -591,7 +687,7 @@
       "title": "Respond to Questions",
       "title_vi": "Trả lời câu hỏi",
       "questions": "5-7",
-      "count": 10
+      "count": 22
     },
     {
       "id": "respond-info",
@@ -599,7 +695,7 @@
       "title": "Respond to Questions Using Information Provided",
       "title_vi": "Trả lời câu hỏi dựa trên thông tin cho sẵn",
       "questions": "8-10",
-      "count": 8
+      "count": 18
     },
     {
       "id": "express-opinion",
@@ -607,7 +703,7 @@
       "title": "Express an Opinion",
       "title_vi": "Trình bày quan điểm",
       "questions": "11",
-      "count": 12
+      "count": 26
     }
   ],
   "writing": [
@@ -617,7 +713,7 @@
       "title": "Write a Sentence Based on a Picture",
       "title_vi": "Viết câu dựa vào tranh",
       "questions": "1-5",
-      "count": 24
+      "count": 30
     },
     {
       "id": "email-response",
@@ -625,7 +721,7 @@
       "title": "Respond to a Written Request",
       "title_vi": "Trả lời email",
       "questions": "6-7",
-      "count": 10
+      "count": 22
     },
     {
       "id": "opinion-essay",
@@ -633,7 +729,7 @@
       "title": "Write an Opinion Essay",
       "title_vi": "Viết bài luận nêu quan điểm",
       "questions": "8",
-      "count": 12
+      "count": 26
     }
   ]
 }

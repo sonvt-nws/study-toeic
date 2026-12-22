@@ -11,7 +11,9 @@
       "meaning_vi": "dây chuyền lắp ráp",
       "example": "The new assembly line can produce 500 units per hour.",
       "example_vi": "Dây chuyền lắp ráp mới có thể sản xuất 500 sản phẩm mỗi giờ.",
-      "family": "assemble (v), assembly (n)"
+      "family": "assemble (v), assembly (n)",
+      "audio": "assets/audio/vocab/v17/assembly-line.mp3",
+      "example_audio": "assets/audio/vocab/v17/assembly-line-ex.mp3"
     },
     {
       "word": "mass production",
@@ -23,7 +25,9 @@
       "family": "mass-produce (v), mass-produced (adj)",
       "collocations": [
         "go into mass production"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v17/mass-production.mp3",
+      "example_audio": "assets/audio/vocab/v17/mass-production-ex.mp3"
     },
     {
       "word": "plant",
@@ -36,7 +40,9 @@
         "manufacturing plant",
         "plant manager"
       ],
-      "note_vi": "Trong TOEIC, 'plant' thường là nhà máy, không phải cây."
+      "note_vi": "Trong TOEIC, 'plant' thường là nhà máy, không phải cây.",
+      "audio": "assets/audio/vocab/v17/plant.mp3",
+      "example_audio": "assets/audio/vocab/v17/plant-ex.mp3"
     },
     {
       "word": "output",
@@ -48,7 +54,9 @@
       "collocations": [
         "increase output",
         "annual output"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v17/output.mp3",
+      "example_audio": "assets/audio/vocab/v17/output-ex.mp3"
     },
     {
       "word": "capacity",
@@ -62,7 +70,9 @@
         "production capacity",
         "in one's capacity as"
       ],
-      "note_vi": "'in her capacity as manager' = với tư cách là quản lý."
+      "note_vi": "'in her capacity as manager' = với tư cách là quản lý.",
+      "audio": "assets/audio/vocab/v17/capacity.mp3",
+      "example_audio": "assets/audio/vocab/v17/capacity-ex.mp3"
     },
     {
       "word": "flaw",
@@ -76,7 +86,9 @@
         "design flaw",
         "minor flaw"
       ],
-      "note_vi": "flawless = hoàn hảo, không tì vết (không phải 'không có luật')."
+      "note_vi": "flawless = hoàn hảo, không tì vết (không phải 'không có luật').",
+      "audio": "assets/audio/vocab/v17/flaw.mp3",
+      "example_audio": "assets/audio/vocab/v17/flaw-ex.mp3"
     },
     {
       "word": "inspection",
@@ -89,7 +101,9 @@
       "collocations": [
         "safety inspection",
         "undergo an inspection"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v17/inspection.mp3",
+      "example_audio": "assets/audio/vocab/v17/inspection-ex.mp3"
     },
     {
       "word": "raw material",
@@ -97,7 +111,9 @@
       "pos": "n",
       "meaning_vi": "nguyên liệu thô",
       "example": "Rising raw material costs have forced us to raise prices.",
-      "example_vi": "Chi phí nguyên liệu thô tăng đã buộc chúng tôi phải tăng giá."
+      "example_vi": "Chi phí nguyên liệu thô tăng đã buộc chúng tôi phải tăng giá.",
+      "audio": "assets/audio/vocab/v17/raw-material.mp3",
+      "example_audio": "assets/audio/vocab/v17/raw-material-ex.mp3"
     },
     {
       "word": "component",
@@ -109,7 +125,9 @@
       "collocations": [
         "key component",
         "electronic components"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v17/component.mp3",
+      "example_audio": "assets/audio/vocab/v17/component-ex.mp3"
     },
     {
       "word": "prototype",
@@ -121,7 +139,9 @@
       "collocations": [
         "develop a prototype",
         "working prototype"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v17/prototype.mp3",
+      "example_audio": "assets/audio/vocab/v17/prototype-ex.mp3"
     },
     {
       "word": "specification",
@@ -134,7 +154,9 @@
       "collocations": [
         "meet specifications",
         "technical specifications"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v17/specification.mp3",
+      "example_audio": "assets/audio/vocab/v17/specification-ex.mp3"
     },
     {
       "word": "streamline",
@@ -147,7 +169,9 @@
       "collocations": [
         "streamline operations",
         "streamline the process"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v17/streamline.mp3",
+      "example_audio": "assets/audio/vocab/v17/streamline-ex.mp3"
     },
     {
       "word": "automate",
@@ -159,7 +183,9 @@
       "family": "automation (n), automated (adj), automatic (adj), automatically (adv)",
       "collocations": [
         "fully automated"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v17/automate.mp3",
+      "example_audio": "assets/audio/vocab/v17/automate-ex.mp3"
     },
     {
       "word": "machinery",
@@ -173,7 +199,9 @@
         "heavy machinery",
         "operate machinery"
       ],
-      "note_vi": "Danh từ không đếm được: không dùng 'machineries' hay 'a machinery'."
+      "note_vi": "Danh từ không đếm được: không dùng 'machineries' hay 'a machinery'.",
+      "audio": "assets/audio/vocab/v17/machinery.mp3",
+      "example_audio": "assets/audio/vocab/v17/machinery-ex.mp3"
     },
     {
       "word": "quality control",
@@ -185,7 +213,9 @@
       "collocations": [
         "quality control inspector",
         "strict quality control"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v17/quality-control.mp3",
+      "example_audio": "assets/audio/vocab/v17/quality-control-ex.mp3"
     },
     {
       "word": "productivity",
@@ -199,7 +229,9 @@
         "boost productivity",
         "increase productivity"
       ],
-      "note_vi": "Part 5 hay hỏi: production (sự sản xuất) vs productivity (năng suất) vs productive (adj)."
+      "note_vi": "Part 5 hay hỏi: production (sự sản xuất) vs productivity (năng suất) vs productive (adj).",
+      "audio": "assets/audio/vocab/v17/productivity.mp3",
+      "example_audio": "assets/audio/vocab/v17/productivity-ex.mp3"
     },
     {
       "word": "yield",
@@ -211,7 +243,9 @@
       "collocations": [
         "yield results",
         "high yield"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v17/yield.mp3",
+      "example_audio": "assets/audio/vocab/v17/yield-ex.mp3"
     },
     {
       "word": "batch",
@@ -223,7 +257,9 @@
       "collocations": [
         "a batch of",
         "batch number"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v17/batch.mp3",
+      "example_audio": "assets/audio/vocab/v17/batch-ex.mp3"
     },
     {
       "word": "manufacture",
@@ -233,7 +269,9 @@
       "example": "The company manufactures kitchen appliances for export.",
       "example_vi": "Công ty sản xuất đồ gia dụng nhà bếp để xuất khẩu.",
       "family": "manufacturer (n), manufacturing (n)",
-      "note_vi": "manufacturer = nhà sản xuất (người/công ty); manufacturing = ngành sản xuất."
+      "note_vi": "manufacturer = nhà sản xuất (người/công ty); manufacturing = ngành sản xuất.",
+      "audio": "assets/audio/vocab/v17/manufacture.mp3",
+      "example_audio": "assets/audio/vocab/v17/manufacture-ex.mp3"
     },
     {
       "word": "fabricate",
@@ -242,7 +280,9 @@
       "meaning_vi": "chế tạo, gia công (kim loại...); bịa đặt",
       "example": "The steel frames are fabricated at our plant in Hai Phong.",
       "example_vi": "Khung thép được gia công tại nhà máy của chúng tôi ở Hải Phòng.",
-      "family": "fabrication (n)"
+      "family": "fabrication (n)",
+      "audio": "assets/audio/vocab/v17/fabricate.mp3",
+      "example_audio": "assets/audio/vocab/v17/fabricate-ex.mp3"
     },
     {
       "word": "durable",
@@ -254,7 +294,9 @@
       "family": "durability (n)",
       "collocations": [
         "durable goods"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v17/durable.mp3",
+      "example_audio": "assets/audio/vocab/v17/durable-ex.mp3"
     },
     {
       "word": "assemble",
@@ -264,7 +306,9 @@
       "example": "The furniture is easy to assemble without special tools.",
       "example_vi": "Đồ nội thất dễ lắp ráp mà không cần dụng cụ đặc biệt.",
       "family": "assembly (n)",
-      "note_vi": "Cũng có nghĩa 'tập trung' — 'Staff assembled in the lobby.'"
+      "note_vi": "Cũng có nghĩa 'tập trung' — 'Staff assembled in the lobby.'",
+      "audio": "assets/audio/vocab/v17/assemble.mp3",
+      "example_audio": "assets/audio/vocab/v17/assemble-ex.mp3"
     },
     {
       "word": "operator",
@@ -273,7 +317,9 @@
       "meaning_vi": "người vận hành (máy)",
       "example": "Machine operators must wear safety goggles at all times.",
       "example_vi": "Người vận hành máy phải luôn đeo kính bảo hộ.",
-      "family": "operate (v), operation (n), operational (adj)"
+      "family": "operate (v), operation (n), operational (adj)",
+      "audio": "assets/audio/vocab/v17/operator.mp3",
+      "example_audio": "assets/audio/vocab/v17/operator-ex.mp3"
     },
     {
       "word": "throughput",
@@ -281,7 +327,9 @@
       "pos": "n",
       "meaning_vi": "năng suất xử lý, lưu lượng đầu ra",
       "example": "The upgrade doubled the throughput of the packaging line.",
-      "example_vi": "Việc nâng cấp đã tăng gấp đôi năng suất của dây chuyền đóng gói."
+      "example_vi": "Việc nâng cấp đã tăng gấp đôi năng suất của dây chuyền đóng gói.",
+      "audio": "assets/audio/vocab/v17/throughput.mp3",
+      "example_audio": "assets/audio/vocab/v17/throughput-ex.mp3"
     },
     {
       "word": "calibrate",
@@ -290,7 +338,9 @@
       "meaning_vi": "hiệu chỉnh, cân chỉnh",
       "example": "Technicians calibrate the scales every morning.",
       "example_vi": "Kỹ thuật viên hiệu chỉnh cân mỗi sáng.",
-      "family": "calibration (n)"
+      "family": "calibration (n)",
+      "audio": "assets/audio/vocab/v17/calibrate.mp3",
+      "example_audio": "assets/audio/vocab/v17/calibrate-ex.mp3"
     },
     {
       "word": "hazardous",
@@ -303,7 +353,9 @@
       "collocations": [
         "hazardous waste",
         "hazardous materials"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v17/hazardous.mp3",
+      "example_audio": "assets/audio/vocab/v17/hazardous-ex.mp3"
     },
     {
       "word": "protective",
@@ -316,7 +368,9 @@
       "collocations": [
         "protective gear",
         "protective clothing"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v17/protective.mp3",
+      "example_audio": "assets/audio/vocab/v17/protective-ex.mp3"
     },
     {
       "word": "downtime",
@@ -327,7 +381,9 @@
       "example_vi": "Bảo trì thường xuyên giúp giảm thiểu thời gian ngừng máy.",
       "collocations": [
         "minimize downtime"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v17/downtime.mp3",
+      "example_audio": "assets/audio/vocab/v17/downtime-ex.mp3"
     },
     {
       "word": "conveyor belt",
@@ -336,7 +392,9 @@
       "meaning_vi": "băng chuyền",
       "example": "Boxes are moving along a conveyor belt.",
       "example_vi": "Những chiếc hộp đang di chuyển trên băng chuyền.",
-      "note_vi": "Hay xuất hiện trong Part 1 (mô tả tranh nhà máy, sân bay)."
+      "note_vi": "Hay xuất hiện trong Part 1 (mô tả tranh nhà máy, sân bay).",
+      "audio": "assets/audio/vocab/v17/conveyor-belt.mp3",
+      "example_audio": "assets/audio/vocab/v17/conveyor-belt-ex.mp3"
     },
     {
       "word": "precision",
@@ -349,7 +407,9 @@
       "collocations": [
         "with precision",
         "precision instruments"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v17/precision.mp3",
+      "example_audio": "assets/audio/vocab/v17/precision-ex.mp3"
     }
   ]
 }

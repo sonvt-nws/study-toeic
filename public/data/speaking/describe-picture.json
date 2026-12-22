@@ -69,82 +69,137 @@
     {
       "id": "s-dp-001",
       "level": 1,
-      "image": "assets/images/scenes/office-typing.svg",
+      "image": "assets/images/photos/p01-office-typing.jpg",
       "prompt": "Describe the picture on your screen in as much detail as you can.",
-      "sample": "This picture was taken in an office. The first thing I notice is a man who is sitting at his desk and typing on a laptop. He seems to be concentrating on his work. On the desk, there is a coffee mug and a stack of papers, so he might be preparing a report. Next to the desk, there is a potted plant, and behind him I can see a window. Overall, it looks like a quiet and comfortable place to work.",
-      "sample_vi": "Văn phòng: người đàn ông đang gõ laptop → cốc cà phê, xấp giấy → chậu cây, cửa sổ → không khí yên tĩnh."
+      "sample": "This picture was taken in an office or a work space. The first thing I notice is a man who is typing on a laptop at a long wooden table. He is wearing a dark red sweater. On the table, there is a glass vase with flowers, a small potted plant and a cup with pens. Next to his hand, I can see a glass of water and a dark mug. Behind the table, there is a large window. It looks like a quiet place to work.",
+      "sample_vi": "Không gian làm việc: người đàn ông gõ laptop → bình hoa, chậu cây nhỏ, cốc bút → ly nước, cốc → cửa sổ → yên tĩnh.",
+      "sample_audio": "assets/audio/speaking/s-dp-001/sample.mp3"
     },
     {
       "id": "s-dp-002",
       "level": 2,
-      "image": "assets/images/scenes/meeting-room.svg",
+      "image": "assets/images/photos/p04-cafe-meeting.jpg",
       "prompt": "Describe the picture on your screen in as much detail as you can.",
-      "sample": "This picture shows a business meeting in a conference room. At the front of the room, a woman is standing and pointing at a bar chart on a screen. She might be explaining sales results or a project update. Four people are seated around an oval table and listening to her. On the table, there are several notebooks and glasses of water, so it seems that the meeting will last for a while. Overall, the atmosphere looks professional and focused.",
-      "sample_vi": "Phòng họp: người phụ nữ đứng chỉ vào biểu đồ cột → 4 người ngồi quanh bàn oval → sổ, ly nước → không khí chuyên nghiệp."
+      "sample": "This picture shows two people sitting at a table in a cafe. On the left, a man in a gray suit and glasses is writing in a planner. Across from him, a woman with curly hair is also writing in a notebook, but I can only see her from behind. On the table, there are two cups of coffee and a tablet. The man is sitting on a brown leather seat. It seems that they are having a business meeting and taking notes together.",
+      "sample_vi": "Quán cà phê: người đàn ông vest xám viết vào sổ → người phụ nữ tóc xoăn (quay lưng) cũng viết → 2 tách cà phê, máy tính bảng → ghế da → có vẻ đang họp.",
+      "sample_audio": "assets/audio/speaking/s-dp-002/sample.mp3"
     },
     {
       "id": "s-dp-003",
-      "level": 2,
-      "image": "assets/images/scenes/warehouse-boxes.svg",
+      "level": 1,
+      "image": "assets/images/photos/p08-forklift-boxes.jpg",
       "prompt": "Describe the picture on your screen in as much detail as you can.",
-      "sample": "This picture was taken inside a warehouse. In the foreground, a worker wearing a hard hat is pushing a hand truck. The hand truck is loaded with several cardboard boxes, so he is probably moving products to another area. In the background, I can see tall shelves stacked with boxes. On one side, a forklift is parked, and nobody is operating it at the moment. Overall, the warehouse seems well organized, and it looks like a busy workplace.",
-      "sample_vi": "Kho hàng: công nhân đội mũ bảo hộ đẩy xe đẩy tay chở thùng → kệ chất đầy thùng → xe nâng đang đỗ → kho ngăn nắp."
+      "sample": "This picture was taken inside a large warehouse. In the middle of the picture, a man is driving a yellow forklift. He is wearing a safety vest and a face mask. The forklift is carrying a very tall stack of cardboard boxes on a blue pallet. In the background, I can see high metal shelves and many more boxes. The floor is gray and clean. It looks like the man is moving the boxes to a storage area.",
+      "sample_vi": "Nhà kho: người đàn ông lái xe nâng vàng → áo phản quang, khẩu trang → chồng thùng carton cao trên pallet → kệ kim loại, thùng hàng phía sau → đang chuyển hàng.",
+      "sample_audio": "assets/audio/speaking/s-dp-003/sample.mp3"
     },
     {
       "id": "s-dp-004",
       "level": 1,
-      "image": "assets/images/scenes/restaurant-waiter.svg",
+      "image": "assets/images/photos/p11-window-cleaning.jpg",
       "prompt": "Describe the picture on your screen in as much detail as you can.",
-      "sample": "This is a picture of a restaurant. In the middle of the picture, a waiter is pouring water into a glass. He is serving a couple who are seated at a table. There are menus on the table, so it seems that they haven't ordered their meal yet. Above the table, several lamps are hanging from the ceiling. The couple might be celebrating a special occasion. Overall, the restaurant looks cozy, and the service seems friendly.",
-      "sample_vi": "Nhà hàng: bồi bàn rót nước cho cặp đôi → thực đơn trên bàn (chưa gọi món) → đèn treo → ấm cúng."
+      "sample": "In this picture, I can see a woman cleaning a window. She is standing on a ladder in front of a large window with red frames. She is holding a white cloth in her right hand and wiping the glass. She has blond hair and is wearing dark clothes. On the left, one of the windows is open. On the right, there are glass doors. The wall of the building is yellow. It looks like a sunny day.",
+      "sample_vi": "Lau cửa kính: người phụ nữ đứng trên thang → khăn trắng lau kính → khung cửa đỏ, một cánh mở bên trái → cửa kính bên phải → tường vàng, trời nắng.",
+      "sample_audio": "assets/audio/speaking/s-dp-004/sample.mp3"
     },
     {
       "id": "s-dp-005",
       "level": 2,
-      "image": "assets/images/scenes/kitchen-chef.svg",
+      "image": "assets/images/photos/p16-fruit-stall.jpg",
       "prompt": "Describe the picture on your screen in as much detail as you can.",
-      "sample": "This picture was taken in a commercial kitchen, probably in a restaurant. The main person is a chef wearing a white hat. He is chopping vegetables on a cutting board, and he looks very skillful. Behind him, there are some pots on a stove, so he might be preparing a soup or a sauce. On the wall, various kitchen utensils are hanging neatly. Overall, the kitchen looks clean and well equipped, and the chef seems busy getting ready for customers.",
-      "sample_vi": "Bếp nhà hàng: đầu bếp đội mũ trắng thái rau → nồi trên bếp → dụng cụ treo tường → bếp sạch, đầy đủ."
+      "sample": "This picture was taken at a fruit market. Most of the picture is filled with a huge and colorful display of fruit, such as mangoes, oranges, apples and pears. In the center, a woman in a black top and jeans is leaning over the display and reaching for some fruit. Above her, there is a scale hanging from the ceiling. In the background, another woman in a red top and a black apron is standing. The fruit looks very fresh.",
+      "sample_vi": "Chợ trái cây: quầy trái cây đầy màu sắc → người phụ nữ áo đen cúi người với lấy trái cây → cái cân treo → người phụ nữ áo đỏ, tạp dề đen phía sau → trái cây tươi.",
+      "sample_audio": "assets/audio/speaking/s-dp-005/sample.mp3"
     },
     {
       "id": "s-dp-006",
       "level": 2,
-      "image": "assets/images/scenes/train-platform.svg",
+      "image": "assets/images/photos/p19-sidewalk-cafe.jpg",
       "prompt": "Describe the picture on your screen in as much detail as you can.",
-      "sample": "This picture shows a train station platform. Several passengers are waiting for their train. On one side, a man is looking up at the departure board, perhaps checking the time or his platform number. Near him, a woman is standing with a rolling suitcase, so she might be going on a trip. On the track, a train is arriving at the station. Overall, it looks like an ordinary busy day for commuters and travelers.",
-      "sample_vi": "Sân ga: hành khách chờ tàu → người đàn ông nhìn bảng giờ tàu → người phụ nữ với vali kéo → tàu đang vào ga."
+      "sample": "This is a picture of a busy outdoor cafe on a narrow street. Many people are sitting at small round tables on wicker chairs, and some of them are drinking. In the middle, a waiter in a white shirt and a black vest is holding a round tray. On the left, a man is walking down the street. Along the sidewalk, there are several black posts. There is a long awning above the cafe. It seems like a warm summer day.",
+      "sample_vi": "Quán cà phê vỉa hè: nhiều người ngồi bàn tròn, ghế mây, uống nước → bồi bàn áo trắng gile đen cầm khay → người đàn ông đi bộ bên trái → cột đen dọc vỉa hè → mái hiên → mùa hè.",
+      "sample_audio": "assets/audio/speaking/s-dp-006/sample.mp3"
     },
     {
       "id": "s-dp-007",
-      "level": 3,
-      "image": "assets/images/scenes/airport-checkin.svg",
+      "level": 1,
+      "image": "assets/images/photos/p21-cooking-class.jpg",
       "prompt": "Describe the picture on your screen in as much detail as you can.",
-      "sample": "This picture was taken at an airport check-in counter. In the foreground, a traveler is placing a suitcase on a scale, probably to check the weight of the bag before the flight. Behind the counter, an airline agent is looking at a computer screen. She might be printing a boarding pass or confirming the passenger's reservation. Above the counter, there is a departure sign. Overall, the scene looks organized, and it seems that the traveler is about to begin a journey.",
-      "sample_vi": "Quầy check-in sân bay: hành khách đặt vali lên cân → nhân viên hãng bay nhìn màn hình → biển khởi hành phía trên."
+      "sample": "This picture was taken in a kitchen. In the foreground, two women wearing aprons are chopping green vegetables with knives. The woman in front is wearing a red apron and smiling at the camera. The woman next to her is wearing a green apron. On the wooden counter, there are cutting boards, metal bowls and a yellow squeeze bottle. Behind them, there are pots on the stove. They might be taking a cooking class together.",
+      "sample_vi": "Nhà bếp: 2 phụ nữ đeo tạp dề thái rau → tạp dề đỏ (cười), tạp dề xanh → thớt, bát kim loại, chai bóp → nồi trên bếp → có thể là lớp nấu ăn.",
+      "sample_audio": "assets/audio/speaking/s-dp-007/sample.mp3"
     },
     {
       "id": "s-dp-008",
-      "level": 1,
-      "image": "assets/images/scenes/park-bench.svg",
+      "level": 2,
+      "image": "assets/images/photos/p23-platform-waiting.jpg",
       "prompt": "Describe the picture on your screen in as much detail as you can.",
-      "sample": "This is a picture of a park. On the left, an elderly man is sitting on a bench and reading a newspaper. He looks relaxed. On the path in front of him, a woman is jogging, so she is probably exercising in the morning. In the background, there are many trees and a fountain. It seems to be a nice day. Overall, the park looks peaceful, and it is a good place for people to relax or stay active.",
-      "sample_vi": "Công viên: ông cụ đọc báo trên ghế → người phụ nữ chạy bộ → cây và đài phun nước → yên bình."
+      "sample": "This picture shows a train platform. A group of passengers is waiting near the edge of the platform. Some of them are standing close together, and two men are sitting on a bench next to the wall. Their luggage is on the ground in front of them. There are some posters on the brick wall. On the right, I can see the railway tracks and another platform, but there is no train at the moment. They are probably waiting for the next train.",
+      "sample_vi": "Sân ga: nhóm hành khách đứng chờ gần mép → 2 người đàn ông ngồi ghế cạnh tường, hành lý dưới đất → áp phích trên tường gạch → đường ray, sân ga đối diện, chưa có tàu.",
+      "sample_audio": "assets/audio/speaking/s-dp-008/sample.mp3"
     },
     {
       "id": "s-dp-009",
-      "level": 2,
-      "image": "assets/images/scenes/hotel-lobby.svg",
+      "level": 3,
+      "image": "assets/images/photos/p26-airport-checkin.jpg",
       "prompt": "Describe the picture on your screen in as much detail as you can.",
-      "sample": "This picture was taken in a hotel lobby. At the front desk, a receptionist is handing a key card to a guest. It seems that the guest is checking in. Nearby, there is a luggage cart with several suitcases on it, so the guest might have just arrived from the airport. In the lobby, I can also see a sofa and a large plant, which make the space look welcoming. Overall, it looks like a comfortable and well-run hotel.",
-      "sample_vi": "Sảnh khách sạn: lễ tân đưa thẻ phòng → xe đẩy hành lý → ghế sofa, cây lớn → khách sạn tiện nghi."
+      "sample": "This picture was taken at an airport check-in area. In the foreground, a man carrying a shoulder bag is walking through the area, and a woman in a red shirt with two bags is standing on the right. Red ropes have been set up to guide travelers. In the background, several staff members in blue shirts are standing next to a baggage scanning machine. On the left, some people are sitting on the floor with their suitcases. The area is bright and spacious.",
+      "sample_vi": "Sân bay: người đàn ông đeo túi đi về quầy → phụ nữ áo đỏ mang 2 túi → dây chắn đỏ phân luồng → nhân viên áo xanh cạnh máy soi hành lý → vài người ngồi dưới sàn bên trái → rộng, sáng.",
+      "sample_audio": "assets/audio/speaking/s-dp-009/sample.mp3"
     },
     {
       "id": "s-dp-010",
-      "level": 3,
-      "image": "assets/images/scenes/presentation-audience.svg",
+      "level": 2,
+      "image": "assets/images/photos/p28-bus-boarding.jpg",
       "prompt": "Describe the picture on your screen in as much detail as you can.",
-      "sample": "This picture shows a conference hall during a presentation. On the stage, a man is speaking at a podium with a microphone. Above the stage, there is a large banner, which probably shows the name of the event. In front of him, rows of audience members are seated, and some of them are taking notes. This suggests that the speech contains useful information. Overall, the event seems formal and well attended, and the audience looks interested.",
-      "sample_vi": "Hội trường: người đàn ông phát biểu ở bục có micro → băng rôn phía trên → khán giả ngồi hàng, vài người ghi chép."
+      "sample": "This picture shows a bus stop in a city. In the center, a green and white bus has stopped next to a covered bus shelter. A woman carrying some bags is standing at the door of the bus, so she might be getting on. Under the shelter, a few people are sitting on a bench. In front of the shelter, there is a round traffic sign. Behind the bus stop, there are several tall buildings. The sky is a little cloudy.",
+      "sample_vi": "Trạm xe buýt: xe buýt xanh trắng dừng cạnh nhà chờ → người phụ nữ cầm túi ở cửa xe (có thể đang lên) → vài người ngồi ghế dưới mái → biển báo tròn → tòa nhà phía sau.",
+      "sample_audio": "assets/audio/speaking/s-dp-010/sample.mp3"
+    },
+    {
+      "id": "s-dp-011",
+      "level": 2,
+      "image": "assets/images/photos/p32-library-newspaper.jpg",
+      "prompt": "Describe the picture on your screen in as much detail as you can.",
+      "sample": "This picture was taken in a library. In the foreground, a man with glasses is sitting at a long wooden table and reading a newspaper. In front of him, there is a stack of magazines. Behind him, other people are sitting at tables, and some of them are reading or working. There are many bookshelves along the walls, and I can see ceiling fans and a clock. There are also some water bottles on the tables. It looks like a quiet reading room.",
+      "sample_vi": "Thư viện: người đàn ông đeo kính đọc báo → chồng tạp chí trước mặt → người khác ngồi đọc/làm việc → kệ sách, quạt trần, đồng hồ → chai nước → phòng đọc yên tĩnh.",
+      "sample_audio": "assets/audio/speaking/s-dp-011/sample.mp3"
+    },
+    {
+      "id": "s-dp-012",
+      "level": 3,
+      "image": "assets/images/photos/p35-doctor-xray.jpg",
+      "prompt": "Describe the picture on your screen in as much detail as you can.",
+      "sample": "This picture shows a doctor talking with two people. On the left, a doctor in a white uniform with a stethoscope around his neck is holding up an X-ray. He is pointing at it with a pen. A woman in a green sweater and an older man in a blue shirt are sitting at the same round table and looking at the X-ray carefully. There are some papers and a clipboard on the table. The doctor seems to be explaining the results to them.",
+      "sample_vi": "Bác sĩ: bác sĩ áo trắng, ống nghe → giơ phim X-quang, dùng bút chỉ → người phụ nữ áo xanh lá và ông lớn tuổi áo xanh dương chăm chú nhìn → giấy tờ, kẹp hồ sơ → giải thích kết quả.",
+      "sample_audio": "assets/audio/speaking/s-dp-012/sample.mp3"
+    },
+    {
+      "id": "s-dp-013",
+      "level": 3,
+      "image": "assets/images/photos/p38-watering-planter.jpg",
+      "prompt": "Describe the picture on your screen in as much detail as you can.",
+      "sample": "This picture was taken on a sunny day in a town square. In the foreground, a man in an orange shirt and dark overalls is watering plants with a hose. The plants are in a large wooden planter with a tall green bush and pink and white flowers. The hose is lying on the wet ground. Behind him, there is a long hedge, and in the background I can see a beautiful yellow building and some parked cars. The square looks well taken care of.",
+      "sample_vi": "Quảng trường: người đàn ông áo cam, quần yếm tưới cây bằng vòi → chậu gỗ lớn có bụi cây xanh và hoa hồng, trắng → vòi nằm trên nền ướt → hàng rào cây, tòa nhà vàng, ô tô đỗ → được chăm sóc tốt.",
+      "sample_audio": "assets/audio/speaking/s-dp-013/sample.mp3"
+    },
+    {
+      "id": "s-dp-014",
+      "level": 1,
+      "image": "assets/images/photos/p40-mechanic.jpg",
+      "prompt": "Describe the picture on your screen in as much detail as you can.",
+      "sample": "This picture was taken in a car repair shop. The main person is a young mechanic in a dark gray uniform. He is wearing black gloves and pouring oil into the engine of a white car. He is using a funnel so that the oil doesn't spill. The hood of the car is open. In the background, I can see a car lift, some tires and signs on the wall. He seems to be changing the oil.",
+      "sample_vi": "Gara: thợ máy trẻ đồng phục xám → găng tay đen, đổ dầu vào động cơ → dùng phễu → nắp capô mở → cầu nâng, lốp xe, biển trên tường → đang thay dầu.",
+      "sample_audio": "assets/audio/speaking/s-dp-014/sample.mp3"
+    },
+    {
+      "id": "s-dp-015",
+      "level": 3,
+      "image": "assets/images/photos/p12-self-checkout.jpg",
+      "prompt": "Describe the picture on your screen in as much detail as you can.",
+      "sample": "This picture shows the self-checkout area of a supermarket. On the left, a woman in a red vest is standing at one of the machines and seems to be paying for her items. There is a row of self-checkout machines along the wall, and each one has a screen and a small counter with bag holders. On the right, an empty shopping cart has been left in front of a machine. There is also a trash bin on the floor. The area looks clean and quiet.",
+      "sample_vi": "Khu tự thanh toán: phụ nữ áo gile đỏ đứng ở máy (có vẻ đang trả tiền) → dãy máy dọc tường, có màn hình và móc túi → xe đẩy trống bên phải → thùng rác → sạch sẽ, vắng.",
+      "sample_audio": "assets/audio/speaking/s-dp-015/sample.mp3"
     }
   ]
 }

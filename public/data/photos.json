@@ -1,0 +1,325 @@
+{
+  "note": "Real photographs used in Listening Part 1, Speaking describe-picture and Writing picture-sentence. All are openly licensed (CC0, Public Domain, CC BY or CC BY-SA) and were obtained via the Openverse API and Wikimedia Commons API; attribution data is taken from those APIs. Images were resized to 960 px wide and recompressed; p04 was cropped slightly on the left and p12 slightly at the bottom (to remove a credit mark/timestamp). For public-domain images license_url points to the source page that states the public-domain status. CC BY-SA images are redistributed under the same license.",
+  "photos": [
+    {
+      "file": "assets/images/photos/p01-office-typing.jpg",
+      "desc": "A man in a dark red sweater, seen from behind and to the side, is typing on a laptop at a long wooden table. On the table: a glass vase with flowers, a small potted succulent, a metal pen holder, a glass of water and a dark mug. A window is behind the table.",
+      "creator": "Bench Accounting",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://stocksnap.io/photo/working-typing-0E0M5W9O3V"
+    },
+    {
+      "file": "assets/images/photos/p02-man-laptop.jpg",
+      "desc": "A young man in a white shirt sits at a wooden table using a laptop (one hand on the touchpad, the other on the screen). Behind him: a gray sofa with a cushion, a small round side table with a clock, a green beanbag, potted plants, framed pictures on the wall and glass doors.",
+      "creator": "Matt Moloney",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://stocksnap.io/photo/man-working-UOJYY2OHA5"
+    },
+    {
+      "file": "assets/images/photos/p03-conference-room.jpg",
+      "desc": "An empty conference room: a long table with many swivel chairs on wheels lined up along it, floor-to-ceiling windows, a projector mounted on the ceiling, a small screen on the table, carpeted floor. No people.",
+      "creator": "Benjamin Child",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://stocksnap.io/photo/office-work-FSU5SG0X4U"
+    },
+    {
+      "file": "assets/images/photos/p04-cafe-meeting.jpg",
+      "desc": "In a cafe booth, a man in a gray suit, tie and glasses writes in a planner; a woman with curly hair (seen from behind) writes in a notebook across from him. Two coffee cups on saucers and a tablet are on the wooden table.",
+      "creator": "Rawpixel Ltd",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Business_people_discussing_in_the_cafe_(44876336845).jpg"
+    },
+    {
+      "file": "assets/images/photos/p05-meeting-notes.jpg",
+      "desc": "Close-up of a wooden table during a meeting: one person's hand is writing with a pen on a notepad, another person top-left holds a pen; open laptops, a closed laptop, glasses with drinks, a coffee cup and notebooks are on the table. Faces are not visible.",
+      "creator": "Startup Stock Photos",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://stocksnap.io/photo/team-meeting-69TMH4ITIE"
+    },
+    {
+      "file": "assets/images/photos/p06-woman-phone.jpg",
+      "desc": "A smiling blonde woman in a peach blouse and patterned scarf looks down at a smartphone held in both hands. Several people stand and talk in the blurred background of a bright room.",
+      "creator": "Direct Media",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://stocksnap.io/photo/business-woman-H9TNFM5SFG"
+    },
+    {
+      "file": "assets/images/photos/p07-photocopiers.jpg",
+      "desc": "Three photocopiers stand in a small room; the lid of the middle copier is raised. A red trash bin is between the middle and right copiers. Red floor, cream walls. No people.",
+      "creator": "Midnightblueowl at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/w/index.php?curid=27427235"
+    },
+    {
+      "file": "assets/images/photos/p08-forklift-boxes.jpg",
+      "desc": "A man in a safety vest and face mask drives a yellow forklift carrying a tall stack of cardboard boxes on a pallet inside a warehouse with tall storage racks and more stacked boxes in the background.",
+      "creator": "Unknown (via rawpixel.com)",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.rawpixel.com/image/8738666/photo-image-public-domain-covid-19-fruit"
+    },
+    {
+      "file": "assets/images/photos/p09-scaffolding.jpg",
+      "desc": "Two workers in orange shirts stand on bamboo scaffolding set up against the white wall of a decorated building; one wears a cap and face covering and holds a pole, the other has a hand raised to his head. No ladder.",
+      "creator": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/w/index.php?curid=38551244"
+    },
+    {
+      "file": "assets/images/photos/p10-facade-platform.jpg",
+      "desc": "Two workers in red uniforms and orange hard hats stand on a yellow suspended platform (gondola) on the outside wall of a building under construction; block walls and windows with blue frames.",
+      "creator": "Dmitry Ivanov.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/w/index.php?curid=40209928"
+    },
+    {
+      "file": "assets/images/photos/p11-window-cleaning.jpg",
+      "desc": "A woman standing on a ladder cleans a large window with a cloth. The window frames are painted red; one window panel on the left is open. Glass doors on the right, yellow wall.",
+      "creator": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bergisch_Gladbach_Herrenstrunden_-_Burg_Zweiffel_06_ies.jpg"
+    },
+    {
+      "file": "assets/images/photos/p12-self-checkout.jpg",
+      "desc": "A woman in a red vest stands at a self-checkout machine; a row of self-checkout machines with bag holders lines the wall; an empty shopping cart stands on the right; a trash bin; tiled floor.",
+      "creator": "ALB 302 AOE woapsing",
+      "license": "CC0 1.0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E8%8F%AF_Longhua_%E7%B4%85%E5%B1%B16979_Hongshan_zone_mall_shop_%E7%9B%92%E9%A6%AC%E9%AE%AE%E7%94%9F%E8%B6%85%E5%B8%82_Freshippo_Supermarket_check_out_self_service_cashiers_February_2025_R12S_02.jpg"
+    },
+    {
+      "file": "assets/images/photos/p13-empty-checkout.jpg",
+      "desc": "Empty supermarket checkout counters (conveyor belts, card readers, screens) with no cashier or customers; shelves of products and hanging signs in the background; tiled floor.",
+      "creator": "Wolfmann",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:REMA_1000_Supermarket_interior_grocery_store_T%C3%B8nsberg,_Norway_2017-11-03_cashier_checkout_a.jpg"
+    },
+    {
+      "file": "assets/images/photos/p14-supermarket-aisle.jpg",
+      "desc": "A bright supermarket with no shoppers: shelves stocked with cans and jars on the left, freezer cases with boxes on the right, rows of small red-and-white flags hanging from the ceiling, pallets of goods in the aisle, tiled floor.",
+      "creator": "Tomasz Sienicki",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Supermarket_z_flagami_(ubt).JPG"
+    },
+    {
+      "file": "assets/images/photos/p15-parking-lot.jpg",
+      "desc": "A large outdoor parking lot in front of a supermarket building: cars parked in rows on the right, empty lanes with painted lines in the foreground, street lamps, shopping carts near the entrance, cloudy blue sky.",
+      "creator": "Richard Croft",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sainsbury%27s_supermarket_-_geograph.org.uk_-_6780172.jpg"
+    },
+    {
+      "file": "assets/images/photos/p16-fruit-stall.jpg",
+      "desc": "A market stall with a huge colorful display of fruit in piles (mangoes, oranges, apples, pears, pumpkins, dragon fruit, pineapples). A woman in a black top and jeans leans over the display reaching toward the fruit. A weighing scale hangs above; another woman in a red top and black apron is in the background.",
+      "creator": "Daderot",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fruit_Stall_in_Barcelona_Market.jpg"
+    },
+    {
+      "file": "assets/images/photos/p17-outdoor-market.jpg",
+      "desc": "An outdoor market under blue canopy tents: a woman in a red jacket bends over a vegetable stall holding a white plastic bag; vegetables (carrots, beets, greens) in crates with price cards; a person with a large backpack; vendors behind tables; crates on the ground; vans parked behind.",
+      "creator": "Nick-D",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fruit_and_vegetable_stall_at_the_Salamanca_Market_July_2017.jpg"
+    },
+    {
+      "file": "assets/images/photos/p18-courtyard-cafe.jpg",
+      "desc": "An outdoor cafe in a sunny courtyard with a large tree in the center surrounded by a wooden planter; white round tables and black chairs, mostly empty; large white umbrellas are open; one staff member in black bends over a table on the right.",
+      "creator": "Kgbo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Terrace_under_a_tree_at_QAG_Cafe,_Brisbane,_2020.jpg"
+    },
+    {
+      "file": "assets/images/photos/p19-sidewalk-cafe.jpg",
+      "desc": "A busy sidewalk cafe on a narrow street: many people sit at small round tables on wicker chairs, some drinking; a waiter in a white shirt and black vest holds a round tray; a man walks in the street on the left; black posts line the curb; an awning above.",
+      "creator": "zoetnet",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Terrace_cafe,_Rue_de_Buci,_Paris_July_2010.jpg"
+    },
+    {
+      "file": "assets/images/photos/p20-chefs-kitchen.jpg",
+      "desc": "Two chefs in a professional kitchen: a man in a dark blue chef jacket reaches toward metal trays of sliced vegetables; a woman in a white chef jacket and glasses arranges food in a tray. Pots, pans and strainers hang overhead.",
+      "creator": "The White House",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Visiting_Chef_Edward_Lee_prepares_food_in_the_White_House_Kitchen_with_Executive_Chef_Cristeta_Comerford,_Wednesday,_April_26,_2023,_before_the_official_State_Dinner_for_the_Republic_of_Korea.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Visiting_Chef_Edward_Lee_prepares_food_in_the_White_House_Kitchen_with_Executive_Chef_Cristeta_Comerford,_Wednesday,_April_26,_2023,_before_the_official_State_Dinner_for_the_Republic_of_Korea.jpg"
+    },
+    {
+      "file": "assets/images/photos/p21-cooking-class.jpg",
+      "desc": "Two women in aprons (red and green) chop green vegetables with knives on cutting boards at a long wooden counter; metal bowls and trays, a squeeze bottle; pots on burners behind; other people in the background.",
+      "creator": "Todd Van Hoosear",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%22Chef_Rose%22.jpg"
+    },
+    {
+      "file": "assets/images/photos/p22-kitchen-salads.jpg",
+      "desc": "A large commercial kitchen with stainless steel counters; many plates of salad are set out in rows on the counters. Two men stand at the back (one in a white shirt and black trousers, one in a white chef uniform). Sinks, exhaust hoods, a clock on a pillar, a stack of plates.",
+      "creator": "Niupoundswea",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:North_Point_33_Marble_Road_Hong_Kong_Chef_School_%E9%A6%99%E6%B8%AF%E5%BB%9A%E5%B8%AB%E5%AD%B8%E6%A0%A1_Western_kitchen_interior_HK_20120609.JPG"
+    },
+    {
+      "file": "assets/images/photos/p23-platform-waiting.jpg",
+      "desc": "Passengers wait on a covered train platform: a group stands near the edge, two men sit on a bench by the brick wall next to luggage. Posters on the wall; tracks on the right; an empty platform opposite and a footbridge over the tracks. No train.",
+      "creator": "Smiley.toerist",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beckenham_Junction_waiting_passengers_2008.jpg"
+    },
+    {
+      "file": "assets/images/photos/p24-woman-train.jpg",
+      "desc": "A woman in a long black coat and glasses stands on a platform beside a stopped gray train with a red door, holding bags. Another woman is visible through a train window. Station roof arches behind.",
+      "creator": "Jules Grandgagnage",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antwerp_Central_Station_Railway_Platform_Girl_Waiting_(137563687).jpeg"
+    },
+    {
+      "file": "assets/images/photos/p25-platform-benches.jpg",
+      "desc": "An almost empty train platform under a roof: wooden benches lined up along the platform, potted plants along a red wall, a train standing on the right, a screen hanging from the ceiling, a few people far in the distance.",
+      "creator": "Dominic Nelson",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nakhon_Si_Thammarat_-_railway_station_platform_and_benches_-_Sep_2024.jpg"
+    },
+    {
+      "file": "assets/images/photos/p26-airport-checkin.jpg",
+      "desc": "An airport check-in and baggage screening area: red rope barriers on metal posts; a man walks carrying a shoulder bag; a woman in a red shirt with bags on her shoulder touches her head; staff in blue shirts stand by a baggage X-ray machine; suitcases; people sit on the floor at the left.",
+      "creator": "Angaurits",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Check-in_counters_in_Aomori_Airport.jpg"
+    },
+    {
+      "file": "assets/images/photos/p27-bus-shelter.jpg",
+      "desc": "An empty bus shelter with a long metal bench and glass panels; a pole with a sign on the left; a green trash bin on the right; fallen leaves on the sidewalk; yellow road markings; a tree behind. No people.",
+      "creator": "Michal Klajban",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bus_stop_at_Gayhurst_Road,_Dallington,_Christchurch,_Canterbury,_New_Zealand.jpg"
+    },
+    {
+      "file": "assets/images/photos/p28-bus-boarding.jpg",
+      "desc": "A green-and-white bus has stopped at a covered bus stop; a woman with bags stands at the bus door; people sit on a bench under the shelter; a round no-parking sign; buildings behind.",
+      "creator": "Suikotei",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seibu_Bus_A4-719_at_Kiyose_Station_South_Exit.jpg"
+    },
+    {
+      "file": "assets/images/photos/p29-double-decker.jpg",
+      "desc": "A blue double-decker bus is parked at a bus stop on a town street with its front door open; a bus-stop sign on a black pole in front; a woman carrying a child on the sidewalk on the right; street lamps, direction signs, brick buildings, a blue car on the left.",
+      "creator": "Bob Harvey",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bus_at_the_bus_stop_-_geograph.org.uk_-_7421473.jpg"
+    },
+    {
+      "file": "assets/images/photos/p30-bicycles-parked.jpg",
+      "desc": "Many bicycles are parked in two long rows on both sides of a paved path; nobody is around; trees and bushes behind; a few leaves on the path.",
+      "creator": "최광모",
+      "license": "CC0 1.0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20151004_%EC%B5%9C%EA%B4%91%EB%AA%A8_SONY_DSC-RX10_DSC03655_20151024.JPG"
+    },
+    {
+      "file": "assets/images/photos/p31-library-reading-room.jpg",
+      "desc": "A large empty library reading room: rows of long wooden desks with chairs and white-shaded lamps on both sides of a central aisle; tall bookshelves on two levels along the walls with a balcony railing; a skylight. No people.",
+      "creator": "Dr. Marcus Gossler",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Graz_University-Library_reading-room.jpg"
+    },
+    {
+      "file": "assets/images/photos/p32-library-newspaper.jpg",
+      "desc": "A man with glasses in a light shirt sits at a long wooden table reading a newspaper; a stack of magazines lies in front of him; other people sit at tables; bookshelves along the walls, ceiling fans, a clock on a shelf, water bottles on the tables.",
+      "creator": "Sumitsurai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rammohun_Library_and_Free_Reading_Room_-_Main_Reading_Room_(2).jpg"
+    },
+    {
+      "file": "assets/images/photos/p33-library-browsing.jpg",
+      "desc": "A woman in a pink dress carrying a shopping bag stands in front of a bookshelf looking at the books; two young men sit at a table on the left; tall glass-front bookcases on the right.",
+      "creator": "Sumitsurai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rammohun_Library_and_Free_Reading_Room_-_Main_Reading_Room_(3).jpg"
+    },
+    {
+      "file": "assets/images/photos/p34-doctor-blood-pressure.jpg",
+      "desc": "A female doctor in a white coat with a stethoscope around her neck puts a blood-pressure cuff on the arm of a female patient in a blue hospital gown; they look at each other.",
+      "creator": "Bill Branson (Photographer)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Doctor_takes_blood_pressure.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Doctor_takes_blood_pressure.jpg"
+    },
+    {
+      "file": "assets/images/photos/p35-doctor-xray.jpg",
+      "desc": "A male doctor in a white uniform with a stethoscope holds up an X-ray and points at it with a pen; a woman in a green sweater and an older man in a blue shirt sit at the same round table looking at it; papers and a clipboard on the table.",
+      "creator": "Rhoda Baer (photographer)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Doctor_explains_x-ray_to_patient.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Doctor_explains_x-ray_to_patient.jpg"
+    },
+    {
+      "file": "assets/images/photos/p36-hotel-lobby.jpg",
+      "desc": "An empty hotel reception room: two matching wooden desks against the back wall, each with a lit table lamp and a telephone; two cane armchairs in front of each desk; framed pictures above the desks; wall lamps; open arched doorways on both sides; tiled floor.",
+      "creator": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+    },
+    {
+      "file": "assets/images/photos/p37-gardener.jpg",
+      "desc": "A woman in a blue shirt, denim shorts and gloves bends over a flower bed working in red mulch beside a black container; green lawn in the foreground; bushes and trees behind; a building on the left.",
+      "creator": "VisitCentralFL",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Workers_continue_to_perfect_the_gardens_and_grounds._(3369618927).jpg"
+    },
+    {
+      "file": "assets/images/photos/p38-watering-planter.jpg",
+      "desc": "A man in an orange shirt and dark overalls waters a large wooden planter (cone-shaped evergreen shrub with pink and white flowers) with a hose; the hose lies on the wet pavement; a hedge, an ornate yellow building, trees and parked cars behind.",
+      "creator": "Wikimedia Commons contributor (own work; author field not given)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Town_gardener_in_Tomasz%C3%B3w_Mazowiecki,_Poland.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Town_gardener_in_Tomasz%C3%B3w_Mazowiecki,_Poland.jpg"
+    },
+    {
+      "file": "assets/images/photos/p39-watering-lawn.jpg",
+      "desc": "A man in green work clothes and a white cap stands on a lawn holding a hose that lies across the grass; a swimming pool with empty lounge chairs behind him; a palm tree on the right; white buildings in the background.",
+      "creator": "NabilNadifi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hotel_Gardener.jpg"
+    },
+    {
+      "file": "assets/images/photos/p40-mechanic.jpg",
+      "desc": "A young mechanic in a dark gray uniform and black gloves pours oil from a container through a funnel into the engine of a white car with its hood raised, in a garage (car lift, stacked tires, wall signs).",
+      "creator": "JD Gale",
+      "license": "CC0 1.0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mechanic_Performing_an_Oil_Change.jpg"
+    }
+  ]
+}

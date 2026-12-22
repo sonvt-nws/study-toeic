@@ -75,7 +75,17 @@
           "explain_vi": "Người phụ nữ: \"I'll call the technician first, and then we can go upstairs together.\" → lên tầng ba dùng máy in khác."
         }
       ],
-      "translation_vi": "W: Tom ơi, máy in ở tầng mình lại hỏng, cứ báo kẹt giấy. M: Ôi, tôi phải in báo cáo bán hàng cho cuộc họp lúc 2 giờ. W: Tôi cũng vậy. Tôi đã mở khay nhưng không thấy giấy kẹt. M: Vậy gọi kỹ thuật viên đi, số điện thoại ở danh sách cạnh bếp. W: Ý hay, nhưng có thể chiều anh ấy mới đến. M: Thế thì dùng máy in tầng ba, giờ trưa thường trống. W: Được, tôi gọi kỹ thuật viên trước rồi mình cùng lên."
+      "translation_vi": "W: Tom ơi, máy in ở tầng mình lại hỏng, cứ báo kẹt giấy. M: Ôi, tôi phải in báo cáo bán hàng cho cuộc họp lúc 2 giờ. W: Tôi cũng vậy. Tôi đã mở khay nhưng không thấy giấy kẹt. M: Vậy gọi kỹ thuật viên đi, số điện thoại ở danh sách cạnh bếp. W: Ý hay, nhưng có thể chiều anh ấy mới đến. M: Thế thì dùng máy in tầng ba, giờ trưa thường trống. W: Được, tôi gọi kỹ thuật viên trước rồi mình cùng lên.",
+      "audio_marks": [
+        0.3,
+        9.15,
+        15.05,
+        22.08,
+        28.27,
+        33.59,
+        40.98
+      ],
+      "audio": "assets/audio/listening/l3-001.mp3"
     },
     {
       "id": "l3-002",
@@ -152,7 +162,18 @@
           "explain_vi": "\"Could we sit near the window?\" → yêu cầu chỗ ngồi cụ thể (near the window → specific seating area)."
         }
       ],
-      "translation_vi": "M: Chào buổi tối, nhà hàng Riverside Grill xin nghe. W: Tôi muốn đặt bàn tối thứ Bảy này. M: Nhóm mấy người và mấy giờ ạ? W: Sáu người, khoảng 7 giờ 30. M: Xin lỗi, 7:30 đã kín, nhưng còn bàn sáu người lúc 8 giờ. W: 8 giờ được. Cho chúng tôi ngồi gần cửa sổ nhé, hôm đó là sinh nhật mẹ tôi. M: Vâng, tôi sẽ ghi chú. Xin cho biết tên và số điện thoại. W: Laura Bennett, số 555-0192."
+      "translation_vi": "M: Chào buổi tối, nhà hàng Riverside Grill xin nghe. W: Tôi muốn đặt bàn tối thứ Bảy này. M: Nhóm mấy người và mấy giờ ạ? W: Sáu người, khoảng 7 giờ 30. M: Xin lỗi, 7:30 đã kín, nhưng còn bàn sáu người lúc 8 giờ. W: 8 giờ được. Cho chúng tôi ngồi gần cửa sổ nhé, hôm đó là sinh nhật mẹ tôi. M: Vâng, tôi sẽ ghi chú. Xin cho biết tên và số điện thoại. W: Laura Bennett, số 555-0192.",
+      "audio_marks": [
+        0.3,
+        4.93,
+        10.37,
+        16.06,
+        20.56,
+        28.05,
+        35.39,
+        41.31
+      ],
+      "audio": "assets/audio/listening/l3-002.mp3"
     },
     {
       "id": "l3-003",
@@ -225,7 +246,17 @@
           "explain_vi": "\"I'll forward her the candidates' contact details right now.\" → contact details = contact information."
         }
       ],
-      "translation_vi": "W: Kevin, anh xem xong hồ sơ ứng tuyển vị trí thiết kế đồ họa chưa? M: Gần xong. Có hơn 80 hồ sơ nên mất thời gian, tôi đã chọn được 5 người tốt. W: Giám đốc muốn phỏng vấn từ thứ Hai tới. Anh liên hệ họ hôm nay được không? M: Hôm nay à? Tôi còn phải làm xong tờ rơi cho hội chợ trước 5 giờ. W: Vậy để tôi nhờ Maria bên nhân sự gửi thư mời. M: Thế thì tốt quá, tôi chuyển thông tin liên lạc cho cô ấy ngay. W: Nhớ gửi kèm hồ sơ năng lực, giám đốc muốn xem trước thứ Hai."
+      "translation_vi": "W: Kevin, anh xem xong hồ sơ ứng tuyển vị trí thiết kế đồ họa chưa? M: Gần xong. Có hơn 80 hồ sơ nên mất thời gian, tôi đã chọn được 5 người tốt. W: Giám đốc muốn phỏng vấn từ thứ Hai tới. Anh liên hệ họ hôm nay được không? M: Hôm nay à? Tôi còn phải làm xong tờ rơi cho hội chợ trước 5 giờ. W: Vậy để tôi nhờ Maria bên nhân sự gửi thư mời. M: Thế thì tốt quá, tôi chuyển thông tin liên lạc cho cô ấy ngay. W: Nhớ gửi kèm hồ sơ năng lực, giám đốc muốn xem trước thứ Hai.",
+      "audio_marks": [
+        0.3,
+        6.34,
+        15.75,
+        24.12,
+        30.38,
+        40.98,
+        47.89
+      ],
+      "audio": "assets/audio/listening/l3-003.mp3"
     },
     {
       "id": "l3-004",
@@ -337,7 +368,18 @@
           "explain_vi": "Anh hỏi chỗ mua cà phê; cô trả lời \"there's a café right next to the security checkpoint\"."
         }
       ],
-      "translation_vi": "M: Chuyến bay đi Chicago của tôi vừa bị hủy, cô giúp tôi đổi sang chuyến khác hôm nay được không? W: Xin lỗi anh, chiều nay còn ba chuyến. M: Tôi có bữa tối với khách lúc 7 giờ nên cần hạ cánh trước 6 giờ. W: Chuyến đến gần giờ đó nhất đã kín, nhưng chuyến trước đó còn chỗ. M: Được, đến sớm còn hơn lỡ bữa tối. W: Tôi đã đặt cho anh, hành lý ký gửi được chuyển tự động. M: Cảm ơn, có chỗ nào mua cà phê không? W: Có quán cà phê ngay cạnh khu kiểm tra an ninh."
+      "translation_vi": "M: Chuyến bay đi Chicago của tôi vừa bị hủy, cô giúp tôi đổi sang chuyến khác hôm nay được không? W: Xin lỗi anh, chiều nay còn ba chuyến. M: Tôi có bữa tối với khách lúc 7 giờ nên cần hạ cánh trước 6 giờ. W: Chuyến đến gần giờ đó nhất đã kín, nhưng chuyến trước đó còn chỗ. M: Được, đến sớm còn hơn lỡ bữa tối. W: Tôi đã đặt cho anh, hành lý ký gửi được chuyển tự động. M: Cảm ơn, có chỗ nào mua cà phê không? W: Có quán cà phê ngay cạnh khu kiểm tra an ninh.",
+      "audio_marks": [
+        0.3,
+        8.05,
+        17.96,
+        23.52,
+        32.06,
+        37.53,
+        46.48,
+        52.04
+      ],
+      "audio": "assets/audio/listening/l3-004.mp3"
     },
     {
       "id": "l3-005",
@@ -410,7 +452,17 @@
           "explain_vi": "\"I can hold one for you and call you when it arrives\" — hàng về vào thứ Năm → gọi cho cô ấy (call → contact)."
         }
       ],
-      "translation_vi": "W: Tôi mua chiếc áo khoác này tuần trước nhưng bị chật, đổi được không? M: Được, chị có hóa đơn không? W: Đây, tôi muốn đổi cỡ L cùng mẫu. M: Hiện cỡ L màu xanh hết rồi, chỉ còn đen hoặc xám. W: Tôi rất thích màu xanh, sắp có hàng không? M: Thứ Năm có hàng về, tôi giữ cho chị một chiếc và gọi khi hàng đến. W: Tuyệt, đây là số điện thoại của tôi."
+      "translation_vi": "W: Tôi mua chiếc áo khoác này tuần trước nhưng bị chật, đổi được không? M: Được, chị có hóa đơn không? W: Đây, tôi muốn đổi cỡ L cùng mẫu. M: Hiện cỡ L màu xanh hết rồi, chỉ còn đen hoặc xám. W: Tôi rất thích màu xanh, sắp có hàng không? M: Thứ Năm có hàng về, tôi giữ cho chị một chiếc và gọi khi hàng đến. W: Tuyệt, đây là số điện thoại của tôi.",
+      "audio_marks": [
+        0.3,
+        8.38,
+        12.39,
+        18.94,
+        28.17,
+        33.57,
+        40.88
+      ],
+      "audio": "assets/audio/listening/l3-005.mp3"
     },
     {
       "id": "l3-006",
@@ -487,7 +539,18 @@
           "explain_vi": "\"We have some portable cooling units in our van. We could set one up for you\" → thiết bị tạm thời (portable cooling units → temporary equipment)."
         }
       ],
-      "translation_vi": "W: Cảm ơn đã đến nhanh. Điều hòa phòng họp chính hỏng từ sáng nay. M: Tôi và Sam sẽ kiểm tra. Chị thấy từ khi nào? W: Khoảng 9 giờ, nó kêu to rồi tắt hẳn. M2: Có vẻ là mô-tơ quạt, máy trên mái rất cũ. M: Vậy phải đặt linh kiện, thường mất 2-3 ngày. W: 2-3 ngày ư? Mai chúng tôi có buổi thuyết trình quan trọng với khách ở phòng đó. M2: Trong xe có máy làm mát di động, chiều nay chúng tôi lắp cho chị một cái. W: Thế thì giúp ích lắm, cảm ơn."
+      "translation_vi": "W: Cảm ơn đã đến nhanh. Điều hòa phòng họp chính hỏng từ sáng nay. M: Tôi và Sam sẽ kiểm tra. Chị thấy từ khi nào? W: Khoảng 9 giờ, nó kêu to rồi tắt hẳn. M2: Có vẻ là mô-tơ quạt, máy trên mái rất cũ. M: Vậy phải đặt linh kiện, thường mất 2-3 ngày. W: 2-3 ngày ư? Mai chúng tôi có buổi thuyết trình quan trọng với khách ở phòng đó. M2: Trong xe có máy làm mát di động, chiều nay chúng tôi lắp cho chị một cái. W: Thế thì giúp ích lắm, cảm ơn.",
+      "audio_marks": [
+        0.3,
+        8.46,
+        15.03,
+        22.2,
+        29.56,
+        36.45,
+        43.76,
+        50.98
+      ],
+      "audio": "assets/audio/listening/l3-006.mp3"
     },
     {
       "id": "l3-007",
@@ -560,7 +623,17 @@
           "explain_vi": "\"should we run the larger bottles on the old machine?\" – \"Yes, let's do that until the problem's sorted.\" → dùng máy cũ."
         }
       ],
-      "translation_vi": "M: Jenny, số liệu tuần trước của dây chuyền đóng gói giảm gần 15%. W: Tôi cũng thấy. Máy dán nhãn mới cứ dừng mỗi khi chuyển sang chai lớn. M: Nhà cung cấp có hướng dẫn điều chỉnh không? W: Có gửi sách hướng dẫn, nhưng dài hơn 200 trang. M: Vậy nhờ họ cử người đến. Hợp đồng có hỗ trợ tại chỗ 6 tháng đầu phải không? W: Đúng, chiều nay tôi gọi họ. Trong lúc chờ, ta chạy chai lớn bằng máy cũ nhé? M: Ừ, chậm hơn nhưng ổn định."
+      "translation_vi": "M: Jenny, số liệu tuần trước của dây chuyền đóng gói giảm gần 15%. W: Tôi cũng thấy. Máy dán nhãn mới cứ dừng mỗi khi chuyển sang chai lớn. M: Nhà cung cấp có hướng dẫn điều chỉnh không? W: Có gửi sách hướng dẫn, nhưng dài hơn 200 trang. M: Vậy nhờ họ cử người đến. Hợp đồng có hỗ trợ tại chỗ 6 tháng đầu phải không? W: Đúng, chiều nay tôi gọi họ. Trong lúc chờ, ta chạy chai lớn bằng máy cũ nhé? M: Ừ, chậm hơn nhưng ổn định.",
+      "audio_marks": [
+        0.3,
+        8.84,
+        17.43,
+        22.08,
+        27.14,
+        37.62,
+        47.17
+      ],
+      "audio": "assets/audio/listening/l3-007.mp3"
     },
     {
       "id": "l3-008",
@@ -663,7 +736,17 @@
           "explain_vi": "Người đàn ông gợi ý \"a networking breakfast in the lobby\"; cô nói \"I'll head over there now.\""
         }
       ],
-      "translation_vi": "W: Tôi đến dự hội nghị marketing. Phiên về quảng cáo mạng xã hội ở đâu ạ? M: Phiên đó bị dời vì chuyến bay của diễn giả bị trễ. W: Thế bây giờ mấy giờ? M: Đổi chỗ với phiên buổi chiều, bắt đầu lúc 2 giờ, vẫn ở phòng cũ. W: Vậy sáng nay tôi rảnh. M: Đúng, có bữa sáng giao lưu ở sảnh đến 10 giờ, cà phê và bánh miễn phí cho khách đăng ký. W: Hay quá, tôi qua đó ngay."
+      "translation_vi": "W: Tôi đến dự hội nghị marketing. Phiên về quảng cáo mạng xã hội ở đâu ạ? M: Phiên đó bị dời vì chuyến bay của diễn giả bị trễ. W: Thế bây giờ mấy giờ? M: Đổi chỗ với phiên buổi chiều, bắt đầu lúc 2 giờ, vẫn ở phòng cũ. W: Vậy sáng nay tôi rảnh. M: Đúng, có bữa sáng giao lưu ở sảnh đến 10 giờ, cà phê và bánh miễn phí cho khách đăng ký. W: Hay quá, tôi qua đó ngay.",
+      "audio_marks": [
+        0.3,
+        8.7,
+        17.4,
+        21.74,
+        28.58,
+        33.76,
+        44.22
+      ],
+      "audio": "assets/audio/listening/l3-008.mp3"
     },
     {
       "id": "l3-009",
@@ -761,7 +844,17 @@
           "explain_vi": "\"I'll change that now and email the form to the café before noon.\" → gửi phiếu đặt hàng."
         }
       ],
-      "translation_vi": "M: Lisa, tôi đặt bữa trưa cho buổi đào tạo ngày mai, chị xem giúp phiếu đặt hàng trước khi gửi nhé. W: Bánh mì kẹp, salad, trái cây và đồ uống. M: Có 15 người đăng ký. W: Sáng nay có thêm 2 người, vậy là 17. M: Thế tôi cần thêm 2 phần mỗi loại bánh mì. W: Chỉ bánh mì thôi, salad và nước đủ rồi. M: Được, tôi sửa ngay và email cho quán trước trưa."
+      "translation_vi": "M: Lisa, tôi đặt bữa trưa cho buổi đào tạo ngày mai, chị xem giúp phiếu đặt hàng trước khi gửi nhé. W: Bánh mì kẹp, salad, trái cây và đồ uống. M: Có 15 người đăng ký. W: Sáng nay có thêm 2 người, vậy là 17. M: Thế tôi cần thêm 2 phần mỗi loại bánh mì. W: Chỉ bánh mì thôi, salad và nước đủ rồi. M: Được, tôi sửa ngay và email cho quán trước trưa.",
+      "audio_marks": [
+        0.3,
+        9.37,
+        20.02,
+        25.1,
+        30.88,
+        36.93,
+        43.62
+      ],
+      "audio": "assets/audio/listening/l3-009.mp3"
     },
     {
       "id": "l3-010",
@@ -834,7 +927,17 @@
           "explain_vi": "\"I put together a comparison report last month. I can circulate it this afternoon.\" → circulate = chia sẻ/gửi cho mọi người."
         }
       ],
-      "translation_vi": "W: Cảm ơn hai bạn. Ngân sách marketing quý tới bị cắt 20%. M: 20% à? Thế thì chiến dịch truyền hình gần như không thể. W2: Cũng chưa chắc là xấu. Năm ngoái quảng cáo trực tuyến mang về nhiều khách hơn TV và rẻ hơn nhiều. W: Ý hay đấy Rachel, có số liệu không? W2: Có, tôi làm báo cáo so sánh tháng trước, chiều nay tôi gửi mọi người. M: Nhưng khách lớn tuổi chủ yếu xem TV, bỏ hẳn thì có thể mất họ. W: Vậy không bỏ hẳn. Hãy xem báo cáo của Rachel và quyết định tỷ lệ hợp lý trong cuộc họp thứ Sáu."
+      "translation_vi": "W: Cảm ơn hai bạn. Ngân sách marketing quý tới bị cắt 20%. M: 20% à? Thế thì chiến dịch truyền hình gần như không thể. W2: Cũng chưa chắc là xấu. Năm ngoái quảng cáo trực tuyến mang về nhiều khách hơn TV và rẻ hơn nhiều. W: Ý hay đấy Rachel, có số liệu không? W2: Có, tôi làm báo cáo so sánh tháng trước, chiều nay tôi gửi mọi người. M: Nhưng khách lớn tuổi chủ yếu xem TV, bỏ hẳn thì có thể mất họ. W: Vậy không bỏ hẳn. Hãy xem báo cáo của Rachel và quyết định tỷ lệ hợp lý trong cuộc họp thứ Sáu.",
+      "audio_marks": [
+        0.3,
+        9.99,
+        15.68,
+        25.61,
+        31.92,
+        40.62,
+        47.8
+      ],
+      "audio": "assets/audio/listening/l3-010.mp3"
     },
     {
       "id": "l3-011",
@@ -911,7 +1014,18 @@
           "explain_vi": "\"I can give you a map.\" ... \"Here you are.\" → đưa bản đồ."
         }
       ],
-      "translation_vi": "M: Chào chị, tôi đặt phòng tên Daniel Park, ở ba đêm. W: Chào anh Park, phòng tiêu chuẩn kèm bữa sáng. M: Đúng. Tôi đến họp công việc, tối nay cần in tài liệu. W: Trung tâm dịch vụ văn phòng ở tầng 2 mở 24 giờ, chỉ cần thẻ phòng. M: Gần đây có chỗ chạy bộ buổi sáng không? W: Có công viên ven sông, đi bộ 5 phút, tôi đưa anh bản đồ. M: Cảm ơn. W: Đây ạ. Bữa sáng phục vụ từ 6:30 tại nhà hàng tầng trệt."
+      "translation_vi": "M: Chào chị, tôi đặt phòng tên Daniel Park, ở ba đêm. W: Chào anh Park, phòng tiêu chuẩn kèm bữa sáng. M: Đúng. Tôi đến họp công việc, tối nay cần in tài liệu. W: Trung tâm dịch vụ văn phòng ở tầng 2 mở 24 giờ, chỉ cần thẻ phòng. M: Gần đây có chỗ chạy bộ buổi sáng không? W: Có công viên ven sông, đi bộ 5 phút, tôi đưa anh bản đồ. M: Cảm ơn. W: Đây ạ. Bữa sáng phục vụ từ 6:30 tại nhà hàng tầng trệt.",
+      "audio_marks": [
+        0.3,
+        9.08,
+        18.27,
+        25.94,
+        34.7,
+        40.82,
+        48.59,
+        51.85
+      ],
+      "audio": "assets/audio/listening/l3-011.mp3"
     },
     {
       "id": "l3-012",
@@ -984,7 +1098,17 @@
           "explain_vi": "\"I'll contact two or three companies today\" — sau khi anh ấy gợi ý \"get quotes from a couple of other suppliers\"."
         }
       ],
-      "translation_vi": "W: Brian, Delta Packaging gọi báo tăng giá thùng vận chuyển 8% từ tháng sau. M: 8%? Mình mới ký hợp đồng 2 năm hồi mùa xuân. W: Họ nói giá giấy tăng, và hợp đồng cho phép điều chỉnh theo chi phí nguyên liệu. M: Nhưng mỗi năm mình đặt của họ hơn 50.000 thùng đấy. W: Đúng thế, anh nghĩ có thể thuyết phục họ xem lại? M: Đáng thử. Đề xuất mức tăng thấp hơn đổi lấy cam kết đặt nhiều hơn, nhưng cũng nên lấy báo giá vài nhà cung cấp khác. W: Hay đấy, hôm nay tôi liên hệ 2-3 công ty và hẹn gặp Delta tuần sau."
+      "translation_vi": "W: Brian, Delta Packaging gọi báo tăng giá thùng vận chuyển 8% từ tháng sau. M: 8%? Mình mới ký hợp đồng 2 năm hồi mùa xuân. W: Họ nói giá giấy tăng, và hợp đồng cho phép điều chỉnh theo chi phí nguyên liệu. M: Nhưng mỗi năm mình đặt của họ hơn 50.000 thùng đấy. W: Đúng thế, anh nghĩ có thể thuyết phục họ xem lại? M: Đáng thử. Đề xuất mức tăng thấp hơn đổi lấy cam kết đặt nhiều hơn, nhưng cũng nên lấy báo giá vài nhà cung cấp khác. W: Hay đấy, hôm nay tôi liên hệ 2-3 công ty và hẹn gặp Delta tuần sau.",
+      "audio_marks": [
+        0.3,
+        9.8,
+        16.11,
+        24.24,
+        29.42,
+        34.74,
+        47.27
+      ],
+      "audio": "assets/audio/listening/l3-012.mp3"
     },
     {
       "id": "l3-013",
@@ -1061,7 +1185,18 @@
           "explain_vi": "\"You can also borrow e-books on our website.\" → e-books = digital books."
         }
       ],
-      "translation_vi": "W: Tôi muốn làm thẻ thư viện, tôi mới chuyển đến khu này. M: Chào mừng! Chị cần giấy tờ có ảnh và giấy tờ có địa chỉ mới. W: Tôi có bằng lái và thư ngân hàng ghi địa chỉ. M: Được rồi, chị điền phiếu ngắn này trong lúc tôi photo nhé. W: Một lần mượn được bao nhiêu cuốn? M: Tối đa 10 cuốn trong 3 tuần, chị cũng mượn được sách điện tử trên website. W: Tuyệt, cuối tuần tôi sẽ thử. Làm thẻ có mất phí không? M: Không, hoàn toàn miễn phí cho người sống trong thành phố."
+      "translation_vi": "W: Tôi muốn làm thẻ thư viện, tôi mới chuyển đến khu này. M: Chào mừng! Chị cần giấy tờ có ảnh và giấy tờ có địa chỉ mới. W: Tôi có bằng lái và thư ngân hàng ghi địa chỉ. M: Được rồi, chị điền phiếu ngắn này trong lúc tôi photo nhé. W: Một lần mượn được bao nhiêu cuốn? M: Tối đa 10 cuốn trong 3 tuần, chị cũng mượn được sách điện tử trên website. W: Tuyệt, cuối tuần tôi sẽ thử. Làm thẻ có mất phí không? M: Không, hoàn toàn miễn phí cho người sống trong thành phố.",
+      "audio_marks": [
+        0.3,
+        8.36,
+        14.02,
+        20.02,
+        24.98,
+        30.3,
+        36.37,
+        44.0
+      ],
+      "audio": "assets/audio/listening/l3-013.mp3"
     },
     {
       "id": "l3-014",
@@ -1163,7 +1298,18 @@
           "explain_vi": "\"I'll give you a visitor's badge.\""
         }
       ],
-      "translation_vi": "M: Tôi có hẹn 10 giờ ở Harper Consulting nhưng không thấy tên họ trên bảng chỉ dẫn. W: Harper Consulting chuyển tháng trước, họ dùng chỗ trước đây của công ty du lịch. M: Vậy bảng chưa cập nhật? W: Chưa, tuần sau có biển mới. M: Có thang máy không? W: Thang chính đang bảo trì sáng nay, anh đi thang phía sau, qua quán cà phê. M: Tôi có cần đăng ký không? W: Có, anh ghi tên vào đây, tôi đưa thẻ khách."
+      "translation_vi": "M: Tôi có hẹn 10 giờ ở Harper Consulting nhưng không thấy tên họ trên bảng chỉ dẫn. W: Harper Consulting chuyển tháng trước, họ dùng chỗ trước đây của công ty du lịch. M: Vậy bảng chưa cập nhật? W: Chưa, tuần sau có biển mới. M: Có thang máy không? W: Thang chính đang bảo trì sáng nay, anh đi thang phía sau, qua quán cà phê. M: Tôi có cần đăng ký không? W: Có, anh ghi tên vào đây, tôi đưa thẻ khách.",
+      "audio_marks": [
+        0.3,
+        8.46,
+        16.61,
+        21.89,
+        27.86,
+        32.9,
+        40.55,
+        45.82
+      ],
+      "audio": "assets/audio/listening/l3-014.mp3"
     },
     {
       "id": "l3-015",
@@ -1240,7 +1386,18 @@
           "explain_vi": "\"I'll send everyone the registration link this afternoon.\" Bẫy: viết script là việc của M2."
         }
       ],
-      "translation_vi": "W: Cuối tháng mình vẫn kịp chuyển mọi người sang phần mềm kế toán mới chứ? M: Gần như vậy. Chuyển dữ liệu đã được 80%, nhưng có lỗi trong hồ sơ khách hàng cũ. M2: Hồ sơ trước 2015 nhập theo định dạng khác nên hệ thống từ chối. W: Sửa mất bao lâu? M2: Làm tay khoảng 2 tuần, viết script tự động thì vài ngày. W: Chọn script. Còn đào tạo nhân viên? M: Tuần sau nhà cung cấp tổ chức hội thảo trực tuyến, chiều nay tôi gửi link đăng ký. W: Tốt, bắt buộc nhóm tài chính tham dự."
+      "translation_vi": "W: Cuối tháng mình vẫn kịp chuyển mọi người sang phần mềm kế toán mới chứ? M: Gần như vậy. Chuyển dữ liệu đã được 80%, nhưng có lỗi trong hồ sơ khách hàng cũ. M2: Hồ sơ trước 2015 nhập theo định dạng khác nên hệ thống từ chối. W: Sửa mất bao lâu? M2: Làm tay khoảng 2 tuần, viết script tự động thì vài ngày. W: Chọn script. Còn đào tạo nhân viên? M: Tuần sau nhà cung cấp tổ chức hội thảo trực tuyến, chiều nay tôi gửi link đăng ký. W: Tốt, bắt buộc nhóm tài chính tham dự.",
+      "audio_marks": [
+        0.3,
+        7.47,
+        16.4,
+        24.55,
+        27.79,
+        35.87,
+        42.04,
+        50.34
+      ],
+      "audio": "assets/audio/listening/l3-015.mp3"
     },
     {
       "id": "l3-016",
@@ -1342,7 +1499,18 @@
           "explain_vi": "\"we'll need a credit card now to hold the reservation\"."
         }
       ],
-      "translation_vi": "W: Tôi muốn thuê xe cuối tuần, nhận sáng thứ Sáu, trả tối Chủ nhật. M: Đây là bảng giá. Mấy người đi ạ? W: Năm người, nhiều hành lý, lên núi. M: Xe nhỏ hay cỡ trung không đủ, tôi khuyên chọn minivan thay vì SUV, chứa hành lý nhiều hơn. W: Được, chọn loại đó. Giá có gồm bảo hiểm không? M: Có bảo hiểm cơ bản, bảo hiểm toàn diện thêm 15 đô/ngày. W: Tôi lấy cơ bản. Trả tiền khi nhận xe được không? M: Được, nhưng cần thẻ tín dụng bây giờ để giữ chỗ."
+      "translation_vi": "W: Tôi muốn thuê xe cuối tuần, nhận sáng thứ Sáu, trả tối Chủ nhật. M: Đây là bảng giá. Mấy người đi ạ? W: Năm người, nhiều hành lý, lên núi. M: Xe nhỏ hay cỡ trung không đủ, tôi khuyên chọn minivan thay vì SUV, chứa hành lý nhiều hơn. W: Được, chọn loại đó. Giá có gồm bảo hiểm không? M: Có bảo hiểm cơ bản, bảo hiểm toàn diện thêm 15 đô/ngày. W: Tôi lấy cơ bản. Trả tiền khi nhận xe được không? M: Được, nhưng cần thẻ tín dụng bây giờ để giữ chỗ.",
+      "audio_marks": [
+        0.3,
+        8.43,
+        15.29,
+        22.08,
+        32.52,
+        38.37,
+        45.4,
+        50.72
+      ],
+      "audio": "assets/audio/listening/l3-016.mp3"
     },
     {
       "id": "l3-017",
@@ -1423,7 +1591,19 @@
           "explain_vi": "Cô đề nghị \"a free one-day pass ... you can start right now\", anh nói \"I brought my workout clothes\" → tập thử ngay."
         }
       ],
-      "translation_vi": "M: Tôi muốn đăng ký tập ở đây, cho tôi biết về các gói thành viên. W: Gói tháng 40 đô hoặc gói năm 400 đô. M: Có gồm lớp nhóm không? W: Có, tất cả các lớp như yoga, đạp xe; lịch dán ở cửa trước. M: Cuối tuần có mở cửa không? W: Có, từ 7 giờ sáng đến 9 giờ tối mỗi ngày. M: Tôi tập thử trước được không? W: Được, có vé miễn phí một ngày, anh cho xem giấy tờ là bắt đầu được ngay. M: Tuyệt, tôi có mang đồ tập."
+      "translation_vi": "M: Tôi muốn đăng ký tập ở đây, cho tôi biết về các gói thành viên. W: Gói tháng 40 đô hoặc gói năm 400 đô. M: Có gồm lớp nhóm không? W: Có, tất cả các lớp như yoga, đạp xe; lịch dán ở cửa trước. M: Cuối tuần có mở cửa không? W: Có, từ 7 giờ sáng đến 9 giờ tối mỗi ngày. M: Tôi tập thử trước được không? W: Được, có vé miễn phí một ngày, anh cho xem giấy tờ là bắt đầu được ngay. M: Tuyệt, tôi có mang đồ tập.",
+      "audio_marks": [
+        0.3,
+        7.02,
+        14.64,
+        17.74,
+        25.82,
+        28.84,
+        34.12,
+        39.1,
+        47.5
+      ],
+      "audio": "assets/audio/listening/l3-017.mp3"
     },
     {
       "id": "l3-018",
@@ -1500,7 +1680,18 @@
           "explain_vi": "\"Can you find out what the garage would charge us?\" → tìm hiểu chi phí."
         }
       ],
-      "translation_vi": "M: Helen, doanh số quý này của cửa hàng trung tâm giảm gần 1/4 so với năm ngoái. W: Phần lớn do công trình làm đường trên phố Market, khách không đỗ xe được. M: Thành phố nói thi công ít nhất đến tháng 3. W: Đó lại là mùa mua sắm đông nhất năm. M: Đúng vậy, giờ mình làm gì? W: Miễn phí giao hàng cho khách khu trung tâm, và hợp tác với bãi đỗ xe ở đại lộ Fifth để hỗ trợ vé gửi xe. M: Cả hai ý đều hay, chị hỏi xem bãi xe tính phí bao nhiêu nhé. W: Sáng nay tôi gọi quản lý bên đó."
+      "translation_vi": "M: Helen, doanh số quý này của cửa hàng trung tâm giảm gần 1/4 so với năm ngoái. W: Phần lớn do công trình làm đường trên phố Market, khách không đỗ xe được. M: Thành phố nói thi công ít nhất đến tháng 3. W: Đó lại là mùa mua sắm đông nhất năm. M: Đúng vậy, giờ mình làm gì? W: Miễn phí giao hàng cho khách khu trung tâm, và hợp tác với bãi đỗ xe ở đại lộ Fifth để hỗ trợ vé gửi xe. M: Cả hai ý đều hay, chị hỏi xem bãi xe tính phí bao nhiêu nhé. W: Sáng nay tôi gọi quản lý bên đó.",
+      "audio_marks": [
+        0.3,
+        8.41,
+        18.48,
+        22.58,
+        27.31,
+        31.43,
+        42.08,
+        47.36
+      ],
+      "audio": "assets/audio/listening/l3-018.mp3"
     },
     {
       "id": "l3-019",
@@ -1573,7 +1764,17 @@
           "explain_vi": "\"we'll take fifteen percent off this week's invoice\" → giảm giá."
         }
       ],
-      "translation_vi": "W: Tôi là Amanda ở nhà hàng Green Leaf. Lẽ ra 8 giờ sáng nay chúng tôi nhận rau nhưng chưa thấy gì. M: Rất xin lỗi, một xe tải của chúng tôi bị hỏng trên cao tốc, đơn của chị ở trên xe đó. W: Ôi, 11:30 chúng tôi mở cửa bữa trưa và cần rau cho hầu hết các món. M: Chúng tôi đang chuyển đơn sang xe khác, khoảng 10:30 sẽ đến. W: Vậy vẫn còn một tiếng để chuẩn bị. M: Để bù cho sự chậm trễ, chúng tôi giảm 15% hóa đơn tuần này. W: Cảm ơn anh."
+      "translation_vi": "W: Tôi là Amanda ở nhà hàng Green Leaf. Lẽ ra 8 giờ sáng nay chúng tôi nhận rau nhưng chưa thấy gì. M: Rất xin lỗi, một xe tải của chúng tôi bị hỏng trên cao tốc, đơn của chị ở trên xe đó. W: Ôi, 11:30 chúng tôi mở cửa bữa trưa và cần rau cho hầu hết các món. M: Chúng tôi đang chuyển đơn sang xe khác, khoảng 10:30 sẽ đến. W: Vậy vẫn còn một tiếng để chuẩn bị. M: Để bù cho sự chậm trễ, chúng tôi giảm 15% hóa đơn tuần này. W: Cảm ơn anh.",
+      "audio_marks": [
+        0.3,
+        11.26,
+        19.08,
+        27.46,
+        36.45,
+        41.87,
+        47.29
+      ],
+      "audio": "assets/audio/listening/l3-019.mp3"
     },
     {
       "id": "l3-020",
@@ -1650,7 +1851,18 @@
           "explain_vi": "\"can you check with the lab manager about a time on Thursday?\" – \"I'll send her an email right away.\""
         }
       ],
-      "translation_vi": "W: Greg, Nina, hai bạn chuẩn bị xong buổi định hướng nhân viên mới thứ Hai chưa? M: Gần xong, tôi làm bài thuyết trình về chính sách, Nina phụ trách tham quan văn phòng. W2: Nhưng tôi vừa biết phòng nghiên cứu đóng cửa thứ Hai để kiểm tra an toàn. W: Tiếc quá, đó thường là phần hấp dẫn nhất. W2: Tôi có thể chiếu video ngắn về phòng lab thay thế. M: Hay đấy, và hẹn tham quan thật vào cuối tuần khi kiểm tra xong. W: Làm cả hai. Nina hỏi quản lý phòng lab xem thứ Năm lúc nào được nhé. W2: Tôi gửi email ngay."
+      "translation_vi": "W: Greg, Nina, hai bạn chuẩn bị xong buổi định hướng nhân viên mới thứ Hai chưa? M: Gần xong, tôi làm bài thuyết trình về chính sách, Nina phụ trách tham quan văn phòng. W2: Nhưng tôi vừa biết phòng nghiên cứu đóng cửa thứ Hai để kiểm tra an toàn. W: Tiếc quá, đó thường là phần hấp dẫn nhất. W2: Tôi có thể chiếu video ngắn về phòng lab thay thế. M: Hay đấy, và hẹn tham quan thật vào cuối tuần khi kiểm tra xong. W: Làm cả hai. Nina hỏi quản lý phòng lab xem thứ Năm lúc nào được nhé. W2: Tôi gửi email ngay.",
+      "audio_marks": [
+        0.3,
+        8.94,
+        17.45,
+        25.2,
+        31.03,
+        37.89,
+        45.25,
+        52.3
+      ],
+      "audio": "assets/audio/listening/l3-020.mp3"
     },
     {
       "id": "l3-021",
@@ -1723,7 +1935,17 @@
           "explain_vi": "\"I'll ask him to add that to the agreement.\" → thêm điều khoản (quyền ưu tiên thuê) vào hợp đồng."
         }
       ],
-      "translation_vi": "M: Cảm ơn chị Ortiz đã dẫn xem văn phòng. Sáng sủa, gần tàu điện ngầm, rất tiện cho nhân viên. W: Chủ nhà muốn thuê 5 năm, xem xét giá thuê 2 năm một lần. M: 5 năm dài hơn dự kiến, công ty đang lớn nhanh, 2-3 năm nữa có thể cần thêm chỗ. W: Tôi hiểu. Thực ra căn bên cạnh sẽ trống vào mùa xuân tới. M: Thú vị đấy, chủ nhà có cho chúng tôi quyền ưu tiên thuê không? W: Tôi không hứa được nhưng sẽ đề nghị thêm vào hợp đồng. M: Nếu ông ấy đồng ý, chúng tôi sẵn sàng ký."
+      "translation_vi": "M: Cảm ơn chị Ortiz đã dẫn xem văn phòng. Sáng sủa, gần tàu điện ngầm, rất tiện cho nhân viên. W: Chủ nhà muốn thuê 5 năm, xem xét giá thuê 2 năm một lần. M: 5 năm dài hơn dự kiến, công ty đang lớn nhanh, 2-3 năm nữa có thể cần thêm chỗ. W: Tôi hiểu. Thực ra căn bên cạnh sẽ trống vào mùa xuân tới. M: Thú vị đấy, chủ nhà có cho chúng tôi quyền ưu tiên thuê không? W: Tôi không hứa được nhưng sẽ đề nghị thêm vào hợp đồng. M: Nếu ông ấy đồng ý, chúng tôi sẵn sàng ký.",
+      "audio_marks": [
+        0.3,
+        9.58,
+        17.91,
+        27.34,
+        34.41,
+        40.82,
+        46.04
+      ],
+      "audio": "assets/audio/listening/l3-021.mp3"
     },
     {
       "id": "l3-022",
@@ -1800,7 +2022,18 @@
           "explain_vi": "\"I'll send you a text message reminder the day before.\""
         }
       ],
-      "translation_vi": "W: Nha khoa Westside xin nghe. M: Tôi là Peter Collins, có hẹn 9 giờ mai nhưng cần đổi. W: Anh muốn đến lúc nào? M: Chiều thứ Sáu còn chỗ không? Tôi đi công tác đến thứ Năm. W: Bác sĩ Lewis rảnh lúc 3:15 thứ Sáu. M: Được. Tôi có cần mang gì không? W: Chỉ cần thẻ bảo hiểm mới. Tôi sẽ nhắn tin nhắc anh trước một ngày. M: Cảm ơn, hẹn gặp thứ Sáu."
+      "translation_vi": "W: Nha khoa Westside xin nghe. M: Tôi là Peter Collins, có hẹn 9 giờ mai nhưng cần đổi. W: Anh muốn đến lúc nào? M: Chiều thứ Sáu còn chỗ không? Tôi đi công tác đến thứ Năm. W: Bác sĩ Lewis rảnh lúc 3:15 thứ Sáu. M: Được. Tôi có cần mang gì không? W: Chỉ cần thẻ bảo hiểm mới. Tôi sẽ nhắn tin nhắc anh trước một ngày. M: Cảm ơn, hẹn gặp thứ Sáu.",
+      "audio_marks": [
+        0.3,
+        5.86,
+        12.84,
+        18.7,
+        24.72,
+        31.89,
+        36.04,
+        44.02
+      ],
+      "audio": "assets/audio/listening/l3-022.mp3"
     },
     {
       "id": "l3-023",
@@ -1873,7 +2106,17 @@
           "explain_vi": "\"I'll send out a quick survey this afternoon\" → send out = distribute."
         }
       ],
-      "translation_vi": "M: Sophie, tôi đang chốt thực đơn bữa tối kỷ niệm thành lập công ty, bên phục vụ cần số lượng trước thứ Tư. W: Đã có bao nhiêu người xác nhận? M: Khoảng 120. Tôi định chọn đĩa hải sản làm món chính. W: Hmm, khá nhiều người phòng kinh doanh không ăn cá. M: À đúng, vậy có hai lựa chọn: hải sản và gà. W: Hay hơn, thêm món chay nữa cho chắc. M: Ý hay, chiều nay tôi gửi khảo sát nhanh để mọi người chọn món."
+      "translation_vi": "M: Sophie, tôi đang chốt thực đơn bữa tối kỷ niệm thành lập công ty, bên phục vụ cần số lượng trước thứ Tư. W: Đã có bao nhiêu người xác nhận? M: Khoảng 120. Tôi định chọn đĩa hải sản làm món chính. W: Hmm, khá nhiều người phòng kinh doanh không ăn cá. M: À đúng, vậy có hai lựa chọn: hải sản và gà. W: Hay hơn, thêm món chay nữa cho chắc. M: Ý hay, chiều nay tôi gửi khảo sát nhanh để mọi người chọn món.",
+      "audio_marks": [
+        0.3,
+        10.54,
+        14.57,
+        22.01,
+        27.5,
+        34.67,
+        41.58
+      ],
+      "audio": "assets/audio/listening/l3-023.mp3"
     },
     {
       "id": "l3-024",
@@ -1946,7 +2189,17 @@
           "explain_vi": "\"let people pre-order online\" → pre-order = advance orders (paraphrase)."
         }
       ],
-      "translation_vi": "W: Mark, nhà máy báo lô tai nghe không dây đầu tiên phải đến 15/6 mới xong. M: Trễ hai tuần so với kế hoạch, mà chiến dịch quảng cáo bắt đầu 1/6. W: Nếu khách thấy quảng cáo mà không mua được thì ảnh hưởng uy tín. M: Lùi chiến dịch được không? W: Có thể, nhưng đã trả tiền quảng cáo truyền hình rồi, đổi có thể tốn thêm. M: Hay giữ quảng cáo nhưng cho đặt trước trực tuyến, người mua sớm được giảm giá chút, vẫn tạo được sự hào hứng. W: Hay đấy, tôi sẽ hỏi nhóm web xem làm trang đặt trước nhanh đến đâu."
+      "translation_vi": "W: Mark, nhà máy báo lô tai nghe không dây đầu tiên phải đến 15/6 mới xong. M: Trễ hai tuần so với kế hoạch, mà chiến dịch quảng cáo bắt đầu 1/6. W: Nếu khách thấy quảng cáo mà không mua được thì ảnh hưởng uy tín. M: Lùi chiến dịch được không? W: Có thể, nhưng đã trả tiền quảng cáo truyền hình rồi, đổi có thể tốn thêm. M: Hay giữ quảng cáo nhưng cho đặt trước trực tuyến, người mua sớm được giảm giá chút, vẫn tạo được sự hào hứng. W: Hay đấy, tôi sẽ hỏi nhóm web xem làm trang đặt trước nhanh đến đâu.",
+      "audio_marks": [
+        0.3,
+        9.42,
+        17.24,
+        24.65,
+        27.84,
+        35.51,
+        44.89
+      ],
+      "audio": "assets/audio/listening/l3-024.mp3"
     }
   ]
 }

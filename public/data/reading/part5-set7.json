@@ -1,0 +1,307 @@
+{
+  "part": 5,
+  "set": 7,
+  "title": "Set 7 – Vocabulary & collocations",
+  "items": [
+    {
+      "id": "r5-181",
+      "level": 2,
+      "q": "Ms. Rao will ------- the quarterly meeting in place of the director, who is traveling.",
+      "options": ["chair", "seat", "sit", "place"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'chair a meeting' = chủ trì cuộc họp (chair dùng như động từ). 'seat' = xếp chỗ ngồi cho ai, 'sit' là nội động từ (sit in on a meeting = dự thính), 'place' không đi với meeting.",
+      "translation_vi": "Cô Rao sẽ chủ trì cuộc họp quý thay cho giám đốc, người đang đi công tác."
+    },
+    {
+      "id": "r5-182",
+      "level": 2,
+      "q": "The company offers a competitive salary and a generous benefits -------.",
+      "options": ["parcel", "package", "bundle", "box"],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "Collocation 'benefits package' / 'compensation package' = gói phúc lợi/đãi ngộ. 'parcel' và 'box' chỉ kiện hàng vật lý; 'bundle' dùng cho gói sản phẩm/dịch vụ bán kèm, không đi với benefits.",
+      "translation_vi": "Công ty đưa ra mức lương cạnh tranh và gói phúc lợi hào phóng."
+    },
+    {
+      "id": "r5-183",
+      "level": 2,
+      "q": "Our technicians will ------- a thorough inspection of the heating system next Tuesday.",
+      "options": ["conduct", "proceed", "behave", "attend"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'conduct an inspection/a survey/research' = tiến hành. 'proceed' là nội động từ (proceed with sth), 'behave' = cư xử, 'attend' = tham dự (attend a meeting), không hợp với inspection.",
+      "translation_vi": "Các kỹ thuật viên của chúng tôi sẽ tiến hành kiểm tra kỹ hệ thống sưởi vào thứ Ba tới."
+    },
+    {
+      "id": "r5-184",
+      "level": 2,
+      "q": "Sales of the new tablet have ------- expectations, prompting the manufacturer to increase production.",
+      "options": ["succeeded", "excelled", "exceeded", "proceeded"],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'exceed expectations' = vượt kỳ vọng (ngoại động từ, có tân ngữ). 'succeed' và 'excel' là nội động từ (succeed in, excel at), không nhận tân ngữ trực tiếp; 'proceed' = tiếp tục tiến hành.",
+      "translation_vi": "Doanh số của máy tính bảng mới đã vượt kỳ vọng, khiến nhà sản xuất phải tăng sản lượng."
+    },
+    {
+      "id": "r5-185",
+      "level": 3,
+      "q": "The contract stipulates that the supplier is ------- for any damage that occurs during shipping.",
+      "options": ["likely", "eligible", "capable", "liable"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'be liable for sth' = chịu trách nhiệm pháp lý về. Bẫy: 'likely' (có khả năng) đi với 'to V'; 'eligible for' = đủ điều kiện nhận (quyền lợi), không hợp với 'damage'; 'capable of' = có năng lực.",
+      "translation_vi": "Hợp đồng quy định nhà cung cấp chịu trách nhiệm pháp lý đối với mọi hư hỏng xảy ra trong quá trình vận chuyển."
+    },
+    {
+      "id": "r5-186",
+      "level": 2,
+      "q": "Due to unforeseen circumstances, the product launch has been put on ------- until further notice.",
+      "options": ["hold", "wait", "stop", "pause"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "Thành ngữ 'put sth on hold' = tạm hoãn. Các từ còn lại không tạo cụm với 'put on'. Tín hiệu 'until further notice' (cho đến khi có thông báo mới) hay đi với việc hoãn/tạm dừng.",
+      "translation_vi": "Do những tình huống không lường trước, việc ra mắt sản phẩm đã bị tạm hoãn cho đến khi có thông báo mới."
+    },
+    {
+      "id": "r5-187",
+      "level": 3,
+      "q": "Employees who wish to take leave in December are asked to submit their requests well in -------.",
+      "options": ["ahead", "forward", "advance", "front"],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "Cụm cố định 'in advance' (trước, sớm), 'well in advance' = từ rất sớm. Bẫy: 'ahead' đúng nghĩa nhưng dùng 'ahead of time', không có 'in ahead'; 'in front' chỉ vị trí không gian.",
+      "translation_vi": "Nhân viên muốn nghỉ phép vào tháng Mười Hai được yêu cầu nộp đơn từ sớm."
+    },
+    {
+      "id": "r5-188",
+      "level": 3,
+      "q": "The CEO's speech ------- the importance of innovation in a competitive market.",
+      "options": ["underscored", "undertook", "underwent", "undermined"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'underscore/emphasize/highlight the importance of' = nhấn mạnh tầm quan trọng. 'undertake' = đảm nhận (dự án), 'undergo' = trải qua (thay đổi, phẫu thuật), 'undermine' = làm suy yếu → trái nghĩa với ngữ cảnh.",
+      "translation_vi": "Bài phát biểu của CEO nhấn mạnh tầm quan trọng của đổi mới trong một thị trường cạnh tranh."
+    },
+    {
+      "id": "r5-189",
+      "level": 2,
+      "q": "Interested candidates should send a résumé and two letters of ------- to the HR department.",
+      "options": ["suggestion", "recommendation", "advice", "opinion"],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "Collocation 'letter of recommendation/reference' = thư giới thiệu. 'suggestion' (gợi ý), 'advice' (lời khuyên), 'opinion' (ý kiến) gần nghĩa nhưng không tạo cụm với 'letter of'.",
+      "translation_vi": "Ứng viên quan tâm nên gửi sơ yếu lý lịch và hai thư giới thiệu cho phòng nhân sự."
+    },
+    {
+      "id": "r5-190",
+      "level": 2,
+      "q": "The new advertising campaign is designed to ------- younger consumers.",
+      "options": ["aim", "point", "target", "direct"],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'target + đối tượng' = nhắm vào (ngoại động từ, không cần giới từ). Bẫy: 'aim' cần 'at' (aim at younger consumers); 'point' cũng cần 'at/to'; 'direct' cần 'at/toward' và tân ngữ là vật (direct a campaign at sb).",
+      "translation_vi": "Chiến dịch quảng cáo mới được thiết kế để nhắm vào người tiêu dùng trẻ."
+    },
+    {
+      "id": "r5-191",
+      "level": 3,
+      "q": "Mr. Feld has been with the firm for twenty years and is well ------- in all aspects of corporate tax law.",
+      "options": ["versed", "told", "spoken", "taught"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'be well versed in sth' = am hiểu sâu, thông thạo lĩnh vực. 'well spoken' = ăn nói lưu loát (không đi với 'in + lĩnh vực'); 'told/taught' không tạo cụm 'well ___ in'.",
+      "translation_vi": "Ông Feld đã gắn bó với công ty hai mươi năm và rất am hiểu mọi khía cạnh của luật thuế doanh nghiệp."
+    },
+    {
+      "id": "r5-192",
+      "level": 2,
+      "q": "Please ------- to the safety manual if you have questions about operating the equipment.",
+      "options": ["consult", "refer", "check", "review"],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "Tín hiệu là giới từ 'to' ngay sau chỗ trống: 'refer to' = tham khảo. 'consult, check, review' đều đúng nghĩa nhưng là ngoại động từ, đi thẳng với tân ngữ (consult the manual), không có 'to'.",
+      "translation_vi": "Vui lòng tham khảo sổ tay an toàn nếu bạn có thắc mắc về việc vận hành thiết bị."
+    },
+    {
+      "id": "r5-193",
+      "level": 3,
+      "q": "The merger is expected to ------- significant savings in operating costs.",
+      "options": ["grant", "owe", "award", "yield"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'yield savings/results/profits' = mang lại, sinh ra. 'grant' và 'award' = trao tặng (cho người: grant a loan, award a contract), 'owe' = nợ — không hợp với chủ ngữ 'the merger'.",
+      "translation_vi": "Vụ sáp nhập dự kiến sẽ mang lại khoản tiết kiệm đáng kể về chi phí vận hành."
+    },
+    {
+      "id": "r5-194",
+      "level": 2,
+      "q": "Ms. Han will ------- charge of the sales department while Mr. Ortiz is on medical leave.",
+      "options": ["make", "take", "do", "get"],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "Cụm cố định 'take charge of' = đảm nhận, phụ trách (so sánh 'be in charge of'). 'make/do/get charge' không tồn tại.",
+      "translation_vi": "Cô Han sẽ phụ trách phòng kinh doanh trong khi ông Ortiz nghỉ ốm."
+    },
+    {
+      "id": "r5-195",
+      "level": 3,
+      "q": "Our firm takes ------- in delivering projects on time and within budget.",
+      "options": ["pride", "proud", "honor", "credit"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'take pride in + V-ing' = tự hào về. Bẫy: 'take credit for' (nhận công) dùng giới từ 'for', không phải 'in'; 'proud' là tính từ (be proud of); 'take honor' không phải collocation.",
+      "translation_vi": "Công ty chúng tôi tự hào luôn hoàn thành dự án đúng hạn và trong phạm vi ngân sách."
+    },
+    {
+      "id": "r5-196",
+      "level": 2,
+      "q": "The promotional offer is ------- for 30 days from the date of purchase.",
+      "options": ["legal", "current", "due", "valid"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'valid for + khoảng thời gian' = có hiệu lực trong. 'legal' = hợp pháp, 'current' = hiện hành (không đi với 'for 30 days'), 'due' = đến hạn.",
+      "translation_vi": "Ưu đãi khuyến mãi có hiệu lực trong 30 ngày kể từ ngày mua."
+    },
+    {
+      "id": "r5-197",
+      "level": 2,
+      "q": "The board has ------- Mr. Chua as the company's new chief financial officer.",
+      "options": ["called", "named", "told", "said"],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'name sb (as) + chức vụ' = bổ nhiệm ai làm gì (đồng nghĩa appoint). 'call sb sth' = gọi ai là gì (không có 'as' và không mang nghĩa bổ nhiệm); 'told/said' không hợp cấu trúc.",
+      "translation_vi": "Hội đồng quản trị đã bổ nhiệm ông Chua làm giám đốc tài chính mới của công ty."
+    },
+    {
+      "id": "r5-198",
+      "level": 3,
+      "q": "Because of the strike, the factory is operating at only half its usual -------.",
+      "options": ["ability", "amount", "capacity", "talent"],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'operate at (full/half) capacity' = hoạt động với (toàn bộ/một nửa) công suất. 'ability/talent' chỉ năng lực của người; 'amount' (lượng) không đi với 'operate at'.",
+      "translation_vi": "Do cuộc đình công, nhà máy chỉ đang hoạt động với một nửa công suất thông thường."
+    },
+    {
+      "id": "r5-199",
+      "level": 3,
+      "q": "The vendor agreed to ------- the delivery fee because our order was delayed.",
+      "options": ["waive", "discharge", "excuse", "dismiss"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'waive a fee/charge' = miễn phí, bỏ qua khoản phí — collocation rất hay gặp trong TOEIC. 'discharge' = giải phóng/cho xuất viện, 'excuse' = tha thứ (excuse sb from), 'dismiss' = sa thải/bác bỏ.",
+      "translation_vi": "Nhà cung cấp đã đồng ý miễn phí giao hàng vì đơn hàng của chúng tôi bị chậm."
+    },
+    {
+      "id": "r5-200",
+      "level": 2,
+      "q": "Ms. Bello will give a brief ------- of the project before the client meeting begins.",
+      "options": ["outlook", "oversight", "overview", "overtime"],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'give a brief overview of' = trình bày tổng quan ngắn gọn. 'outlook' = triển vọng, 'oversight' = sự giám sát/sơ suất, 'overtime' = làm thêm giờ — các từ cùng tiền tố 'over-/out-' dễ gây nhầm.",
+      "translation_vi": "Cô Bello sẽ trình bày tổng quan ngắn gọn về dự án trước khi cuộc họp với khách hàng bắt đầu."
+    },
+    {
+      "id": "r5-201",
+      "level": 3,
+      "q": "The new regulations will have a significant ------- on small manufacturers.",
+      "options": ["effort", "account", "outcome", "impact"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'have an impact/effect on' = có tác động lên. Tín hiệu là giới từ 'on'. 'outcome' (kết quả) không đi với 'have ... on'; 'effort' = nỗ lực; 'account' sai nghĩa.",
+      "translation_vi": "Các quy định mới sẽ có tác động đáng kể đến các nhà sản xuất nhỏ."
+    },
+    {
+      "id": "r5-202",
+      "level": 2,
+      "q": "Customers can ------- their reward points for gift cards or travel vouchers.",
+      "options": ["refund", "redeem", "reclaim", "recover"],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'redeem points/vouchers/coupons for sth' = đổi điểm/phiếu lấy quà. 'refund' = hoàn tiền, 'reclaim' = đòi lại, 'recover' = phục hồi — đều không đi với 'points for'.",
+      "translation_vi": "Khách hàng có thể đổi điểm thưởng lấy thẻ quà tặng hoặc phiếu du lịch."
+    },
+    {
+      "id": "r5-203",
+      "level": 3,
+      "q": "The proposal has been ------- by several department heads, but the CEO has yet to give final approval.",
+      "options": ["endorsed", "enforced", "enrolled", "entitled"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'endorse a proposal' = tán thành, ủng hộ (nhưng chưa phải quyết định cuối) — khớp với vế 'but the CEO has yet to give final approval'. 'enforce' = thi hành (luật), 'enroll' = ghi danh, 'entitle' = cho quyền.",
+      "translation_vi": "Đề xuất đã được một số trưởng phòng tán thành, nhưng CEO vẫn chưa phê duyệt cuối cùng."
+    },
+    {
+      "id": "r5-204",
+      "level": 3,
+      "q": "Brandt Motors will ------- 200 workers when its new assembly plant opens in Ohio.",
+      "options": ["occupy", "apply", "imply", "employ"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'employ + số người' = tuyển dụng, sử dụng lao động. 'occupy' = chiếm giữ (không gian), 'apply' = nộp đơn/áp dụng, 'imply' = ngụ ý. Các từ có đuôi -ply/-ploy dễ nhầm.",
+      "translation_vi": "Brandt Motors sẽ tuyển dụng 200 công nhân khi nhà máy lắp ráp mới khai trương ở Ohio."
+    },
+    {
+      "id": "r5-205",
+      "level": 2,
+      "q": "The finance team works ------- with the legal department on all acquisitions.",
+      "options": ["nearly", "closely", "tightly", "narrowly"],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "Collocation 'work closely with' = phối hợp chặt chẽ với. Bẫy: 'nearly' = gần như (almost), không phải 'một cách gần gũi'; 'tightly' dùng cho vật lý (hold tightly); 'narrowly' = suýt soát.",
+      "translation_vi": "Nhóm tài chính phối hợp chặt chẽ với bộ phận pháp lý trong mọi thương vụ mua lại."
+    },
+    {
+      "id": "r5-206",
+      "level": 3,
+      "q": "The two firms have agreed to ------- their resources to develop a new electric vehicle.",
+      "options": ["pour", "pile", "load", "pool"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'pool resources' = gộp/góp chung nguồn lực. 'pour' = đổ, rót (pour money into = rót tiền vào), 'pile' = chất đống, 'load' = chất hàng — không hợp nghĩa hợp tác.",
+      "translation_vi": "Hai công ty đã đồng ý góp chung nguồn lực để phát triển một mẫu xe điện mới."
+    },
+    {
+      "id": "r5-207",
+      "level": 3,
+      "q": "Ms. Sato's request for additional staff was turned ------- because of budget constraints.",
+      "options": ["off", "over", "down", "out"],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "Cụm động từ 'turn down' = từ chối (= reject); tín hiệu 'because of budget constraints'. 'turn off' = tắt, 'turn over' = bàn giao/lật, 'turn out' = hóa ra/có mặt.",
+      "translation_vi": "Yêu cầu bổ sung nhân sự của cô Sato đã bị từ chối do hạn chế ngân sách."
+    },
+    {
+      "id": "r5-208",
+      "level": 3,
+      "q": "Shareholders will ------- on the proposed merger at the annual meeting in May.",
+      "options": ["elect", "select", "nominate", "vote"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'vote on + vấn đề' = bỏ phiếu về. Tín hiệu là giới từ 'on'. 'elect/select/nominate' là ngoại động từ, tân ngữ là người (elect a chairman), không đi với 'on'.",
+      "translation_vi": "Các cổ đông sẽ bỏ phiếu về đề xuất sáp nhập tại cuộc họp thường niên vào tháng Năm."
+    },
+    {
+      "id": "r5-209",
+      "level": 2,
+      "q": "The airline apologized for the ------- caused by the flight cancellations.",
+      "options": ["incident", "inconvenience", "interference", "insistence"],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'apologize for the inconvenience' = xin lỗi vì sự bất tiện — cụm cực kỳ phổ biến trong thông báo. 'incident' = sự cố (không 'caused by cancellations'), 'interference' = sự can thiệp, 'insistence' = sự khăng khăng.",
+      "translation_vi": "Hãng hàng không đã xin lỗi vì sự bất tiện do việc hủy chuyến bay gây ra."
+    },
+    {
+      "id": "r5-210",
+      "level": 2,
+      "q": "The training manual has been updated to ------- recent changes in safety procedures.",
+      "options": ["reveal", "respond", "reflect", "refer"],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'reflect changes' = phản ánh, thể hiện những thay đổi (tài liệu được cập nhật cho đúng). 'reveal' = tiết lộ (điều bí mật); 'respond' và 'refer' là nội động từ cần 'to'.",
+      "translation_vi": "Sổ tay đào tạo đã được cập nhật để phản ánh những thay đổi gần đây trong quy trình an toàn."
+    }
+  ]
+}

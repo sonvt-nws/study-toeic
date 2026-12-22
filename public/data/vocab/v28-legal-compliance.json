@@ -16,7 +16,9 @@
         "in compliance with",
         "compliance officer"
       ],
-      "note_vi": "comply WITH (động từ) — không dùng 'comply to'."
+      "note_vi": "comply WITH (động từ) — không dùng 'comply to'.",
+      "audio": "assets/audio/vocab/v28/compliance.mp3",
+      "example_audio": "assets/audio/vocab/v28/compliance-ex.mp3"
     },
     {
       "word": "regulation",
@@ -29,7 +31,9 @@
       "collocations": [
         "safety regulations",
         "regulatory approval"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v28/regulation.mp3",
+      "example_audio": "assets/audio/vocab/v28/regulation-ex.mp3"
     },
     {
       "word": "litigation",
@@ -38,7 +42,9 @@
       "meaning_vi": "sự kiện tụng, tranh chấp tại tòa",
       "example": "The two companies settled the dispute to avoid costly litigation.",
       "example_vi": "Hai công ty đã giải quyết tranh chấp để tránh kiện tụng tốn kém.",
-      "family": "litigate (v)"
+      "family": "litigate (v)",
+      "audio": "assets/audio/vocab/v28/litigation.mp3",
+      "example_audio": "assets/audio/vocab/v28/litigation-ex.mp3"
     },
     {
       "word": "lawsuit",
@@ -50,7 +56,9 @@
       "collocations": [
         "file a lawsuit",
         "lawsuit against"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v28/lawsuit.mp3",
+      "example_audio": "assets/audio/vocab/v28/lawsuit-ex.mp3"
     },
     {
       "word": "attorney",
@@ -59,7 +67,9 @@
       "meaning_vi": "luật sư",
       "example": "Please have your attorney review the agreement before signing.",
       "example_vi": "Vui lòng nhờ luật sư xem lại thỏa thuận trước khi ký.",
-      "note_vi": "Đồng nghĩa: lawyer, legal counsel."
+      "note_vi": "Đồng nghĩa: lawyer, legal counsel.",
+      "audio": "assets/audio/vocab/v28/attorney.mp3",
+      "example_audio": "assets/audio/vocab/v28/attorney-ex.mp3"
     },
     {
       "word": "legislation",
@@ -69,7 +79,9 @@
       "example": "New legislation will require companies to report emissions.",
       "example_vi": "Luật mới sẽ yêu cầu các công ty báo cáo lượng khí thải.",
       "family": "legislate (v), legislative (adj), legislator (n)",
-      "note_vi": "Danh từ không đếm được: 'a piece of legislation'."
+      "note_vi": "Danh từ không đếm được: 'a piece of legislation'.",
+      "audio": "assets/audio/vocab/v28/legislation.mp3",
+      "example_audio": "assets/audio/vocab/v28/legislation-ex.mp3"
     },
     {
       "word": "provision",
@@ -79,7 +91,9 @@
       "example": "Under the provisions of the agreement, payment is due monthly.",
       "example_vi": "Theo các điều khoản của thỏa thuận, khoản thanh toán đến hạn hằng tháng.",
       "family": "provide (v), provided that (conj)",
-      "note_vi": "'provided that' = với điều kiện là (liên từ, hay gặp Part 5)."
+      "note_vi": "'provided that' = với điều kiện là (liên từ, hay gặp Part 5).",
+      "audio": "assets/audio/vocab/v28/provision.mp3",
+      "example_audio": "assets/audio/vocab/v28/provision-ex.mp3"
     },
     {
       "word": "violation",
@@ -92,7 +106,9 @@
       "collocations": [
         "in violation of",
         "safety violation"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v28/violation.mp3",
+      "example_audio": "assets/audio/vocab/v28/violation-ex.mp3"
     },
     {
       "word": "statute",
@@ -105,7 +121,9 @@
       "collocations": [
         "statutory holiday",
         "statute of limitations"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v28/statute.mp3",
+      "example_audio": "assets/audio/vocab/v28/statute-ex.mp3"
     },
     {
       "word": "jurisdiction",
@@ -113,7 +131,9 @@
       "pos": "n",
       "meaning_vi": "quyền tài phán, thẩm quyền",
       "example": "This matter falls under the jurisdiction of the local court.",
-      "example_vi": "Vấn đề này thuộc thẩm quyền của tòa án địa phương."
+      "example_vi": "Vấn đề này thuộc thẩm quyền của tòa án địa phương.",
+      "audio": "assets/audio/vocab/v28/jurisdiction.mp3",
+      "example_audio": "assets/audio/vocab/v28/jurisdiction-ex.mp3"
     },
     {
       "word": "enforce",
@@ -126,7 +146,9 @@
       "collocations": [
         "law enforcement",
         "strictly enforced"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v28/enforce.mp3",
+      "example_audio": "assets/audio/vocab/v28/enforce-ex.mp3"
     },
     {
       "word": "infringe",
@@ -139,7 +161,9 @@
       "collocations": [
         "infringe on/upon",
         "copyright infringement"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v28/infringe.mp3",
+      "example_audio": "assets/audio/vocab/v28/infringe-ex.mp3"
     },
     {
       "word": "intellectual property",
@@ -147,7 +171,9 @@
       "pos": "n",
       "meaning_vi": "sở hữu trí tuệ",
       "example": "Employees must not share the company's intellectual property.",
-      "example_vi": "Nhân viên không được chia sẻ tài sản trí tuệ của công ty."
+      "example_vi": "Nhân viên không được chia sẻ tài sản trí tuệ của công ty.",
+      "audio": "assets/audio/vocab/v28/intellectual-property.mp3",
+      "example_audio": "assets/audio/vocab/v28/intellectual-property-ex.mp3"
     },
     {
       "word": "patent",
@@ -159,7 +185,9 @@
       "collocations": [
         "apply for a patent",
         "patent pending"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v28/patent.mp3",
+      "example_audio": "assets/audio/vocab/v28/patent-ex.mp3"
     },
     {
       "word": "trademark",
@@ -167,7 +195,9 @@
       "pos": "n",
       "meaning_vi": "nhãn hiệu (đã đăng ký)",
       "example": "The logo is a registered trademark of our company.",
-      "example_vi": "Logo là nhãn hiệu đã đăng ký của công ty chúng tôi."
+      "example_vi": "Logo là nhãn hiệu đã đăng ký của công ty chúng tôi.",
+      "audio": "assets/audio/vocab/v28/trademark.mp3",
+      "example_audio": "assets/audio/vocab/v28/trademark-ex.mp3"
     },
     {
       "word": "copyright",
@@ -176,7 +206,9 @@
       "meaning_vi": "bản quyền",
       "example": "All photos on this website are protected by copyright.",
       "example_vi": "Mọi hình ảnh trên trang web này đều được bảo vệ bản quyền.",
-      "family": "copyrighted (adj)"
+      "family": "copyrighted (adj)",
+      "audio": "assets/audio/vocab/v28/copyright.mp3",
+      "example_audio": "assets/audio/vocab/v28/copyright-ex.mp3"
     },
     {
       "word": "waive",
@@ -190,7 +222,9 @@
         "waive a fee",
         "sign a waiver"
       ],
-      "note_vi": "waive /weɪv/ đồng âm với wave (vẫy tay) — dễ nghe nhầm."
+      "note_vi": "waive /weɪv/ đồng âm với wave (vẫy tay) — dễ nghe nhầm.",
+      "audio": "assets/audio/vocab/v28/waive.mp3",
+      "example_audio": "assets/audio/vocab/v28/waive-ex.mp3"
     },
     {
       "word": "indemnify",
@@ -199,7 +233,9 @@
       "meaning_vi": "bồi thường, bảo đảm bồi hoàn",
       "example": "The supplier agrees to indemnify the buyer against any losses.",
       "example_vi": "Nhà cung cấp đồng ý bồi hoàn cho bên mua mọi tổn thất.",
-      "family": "indemnity (n)"
+      "family": "indemnity (n)",
+      "audio": "assets/audio/vocab/v28/indemnify.mp3",
+      "example_audio": "assets/audio/vocab/v28/indemnify-ex.mp3"
     },
     {
       "word": "notarize",
@@ -208,7 +244,9 @@
       "meaning_vi": "công chứng",
       "example": "The documents must be notarized before submission.",
       "example_vi": "Các giấy tờ phải được công chứng trước khi nộp.",
-      "family": "notary (n)"
+      "family": "notary (n)",
+      "audio": "assets/audio/vocab/v28/notarize.mp3",
+      "example_audio": "assets/audio/vocab/v28/notarize-ex.mp3"
     },
     {
       "word": "null and void",
@@ -216,7 +254,9 @@
       "pos": "phr",
       "meaning_vi": "vô hiệu, không có giá trị pháp lý",
       "example": "Any changes made without written consent are null and void.",
-      "example_vi": "Mọi thay đổi không có sự đồng ý bằng văn bản đều vô hiệu."
+      "example_vi": "Mọi thay đổi không có sự đồng ý bằng văn bản đều vô hiệu.",
+      "audio": "assets/audio/vocab/v28/null-and-void.mp3",
+      "example_audio": "assets/audio/vocab/v28/null-and-void-ex.mp3"
     },
     {
       "word": "counsel",
@@ -230,7 +270,9 @@
         "legal counsel",
         "in-house counsel"
       ],
-      "note_vi": "counsel (tư vấn) đồng âm với council (hội đồng) — dễ nhầm khi nghe."
+      "note_vi": "counsel (tư vấn) đồng âm với council (hội đồng) — dễ nhầm khi nghe.",
+      "audio": "assets/audio/vocab/v28/counsel.mp3",
+      "example_audio": "assets/audio/vocab/v28/counsel-ex.mp3"
     },
     {
       "word": "ordinance",
@@ -238,7 +280,9 @@
       "pos": "n",
       "meaning_vi": "quy định của địa phương, sắc lệnh",
       "example": "A city ordinance prohibits construction noise after 9 P.M.",
-      "example_vi": "Quy định của thành phố cấm tiếng ồn xây dựng sau 9 giờ tối."
+      "example_vi": "Quy định của thành phố cấm tiếng ồn xây dựng sau 9 giờ tối.",
+      "audio": "assets/audio/vocab/v28/ordinance.mp3",
+      "example_audio": "assets/audio/vocab/v28/ordinance-ex.mp3"
     },
     {
       "word": "prohibit",
@@ -251,7 +295,9 @@
       "collocations": [
         "prohibit sb from doing sth"
       ],
-      "note_vi": "prohibit sb FROM V-ing; 'prohibitive cost' = chi phí quá cao (không phải 'bị cấm')."
+      "note_vi": "prohibit sb FROM V-ing; 'prohibitive cost' = chi phí quá cao (không phải 'bị cấm').",
+      "audio": "assets/audio/vocab/v28/prohibit.mp3",
+      "example_audio": "assets/audio/vocab/v28/prohibit-ex.mp3"
     },
     {
       "word": "ruling",
@@ -264,7 +310,9 @@
       "collocations": [
         "appeal a ruling",
         "court ruling"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v28/ruling.mp3",
+      "example_audio": "assets/audio/vocab/v28/ruling-ex.mp3"
     },
     {
       "word": "disclose",
@@ -273,7 +321,9 @@
       "meaning_vi": "tiết lộ, công bố",
       "example": "The terms of the agreement were not disclosed.",
       "example_vi": "Các điều khoản của thỏa thuận không được công bố.",
-      "family": "disclosure (n)"
+      "family": "disclosure (n)",
+      "audio": "assets/audio/vocab/v28/disclose.mp3",
+      "example_audio": "assets/audio/vocab/v28/disclose-ex.mp3"
     },
     {
       "word": "non-disclosure agreement",
@@ -281,7 +331,9 @@
       "pos": "n",
       "meaning_vi": "thỏa thuận không tiết lộ thông tin (NDA)",
       "example": "Consultants must sign a non-disclosure agreement before the project starts.",
-      "example_vi": "Các chuyên gia tư vấn phải ký NDA trước khi dự án bắt đầu."
+      "example_vi": "Các chuyên gia tư vấn phải ký NDA trước khi dự án bắt đầu.",
+      "audio": "assets/audio/vocab/v28/non-disclosure-agreement.mp3",
+      "example_audio": "assets/audio/vocab/v28/non-disclosure-agreement-ex.mp3"
     },
     {
       "word": "arbitration",
@@ -290,7 +342,9 @@
       "meaning_vi": "sự phân xử, trọng tài",
       "example": "Disputes will be resolved through arbitration rather than in court.",
       "example_vi": "Các tranh chấp sẽ được giải quyết bằng trọng tài thay vì ra tòa.",
-      "family": "arbitrate (v), arbitrator (n)"
+      "family": "arbitrate (v), arbitrator (n)",
+      "audio": "assets/audio/vocab/v28/arbitration.mp3",
+      "example_audio": "assets/audio/vocab/v28/arbitration-ex.mp3"
     },
     {
       "word": "settlement",
@@ -303,7 +357,9 @@
       "collocations": [
         "reach a settlement",
         "out-of-court settlement"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v28/settlement.mp3",
+      "example_audio": "assets/audio/vocab/v28/settlement-ex.mp3"
     },
     {
       "word": "verdict",
@@ -311,7 +367,9 @@
       "pos": "n",
       "meaning_vi": "phán quyết; nhận định",
       "example": "The court's verdict is expected next week.",
-      "example_vi": "Phán quyết của tòa dự kiến sẽ có vào tuần tới."
+      "example_vi": "Phán quyết của tòa dự kiến sẽ có vào tuần tới.",
+      "audio": "assets/audio/vocab/v28/verdict.mp3",
+      "example_audio": "assets/audio/vocab/v28/verdict-ex.mp3"
     },
     {
       "word": "legitimate",
@@ -320,7 +378,9 @@
       "meaning_vi": "hợp pháp, chính đáng",
       "example": "Expenses must be for legitimate business purposes.",
       "example_vi": "Các khoản chi phải phục vụ mục đích kinh doanh chính đáng.",
-      "family": "legitimately (adv), legitimacy (n)"
+      "family": "legitimately (adv), legitimacy (n)",
+      "audio": "assets/audio/vocab/v28/legitimate.mp3",
+      "example_audio": "assets/audio/vocab/v28/legitimate-ex.mp3"
     }
   ]
 }

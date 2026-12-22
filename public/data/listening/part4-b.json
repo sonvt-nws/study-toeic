@@ -1,0 +1,1454 @@
+{
+  "part": 4,
+  "title": "Talks (Set B)",
+  "title_vi": "Bài nói ngắn (Bộ B)",
+  "directions_vi": "Bạn sẽ nghe các bài nói ngắn của một người (thông báo, tin nhắn thoại, quảng cáo, bản tin, hướng dẫn tham quan, trích đoạn cuộc họp, bài phát biểu, chương trình phát thanh). Mỗi bài có 3 câu hỏi, mỗi câu có 4 lựa chọn. Đọc trước câu hỏi để biết cần nghe gì; đáp án đúng thường diễn đạt lại (paraphrase) lời trong bài. Một số câu yêu cầu nhìn vào bảng (Look at the graphic) hoặc suy ra ý ngầm của người nói (Why does the speaker say ...?).",
+  "items": [
+    {
+      "id": "l4-101",
+      "level": 1,
+      "accent": "UK",
+      "topic": "library",
+      "talk_type": "announcement",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Good morning, and welcome to the Riverside Public Library. Please note that the second floor will be closed all this week while new carpet is installed. During this time, the children's books have been moved to the community room next to the main entrance. Our Saturday story time will also take place there. If you need to use a computer, laptops can be borrowed from the information desk with your library card. We're sorry for any inconvenience, and we think you'll love the new look when the work is finished. The second floor will reopen next Monday. Thank you for your patience."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "Why is the second floor closed?",
+          "options": [
+            "New flooring is being put in.",
+            "A private event is being held.",
+            "Staff are being trained.",
+            "Books are being counted."
+          ],
+          "answer": 0,
+          "explain_vi": "\"the second floor will be closed all this week while new carpet is installed\" → lắp thảm mới = new flooring is being put in."
+        },
+        {
+          "q": "Where have the children's books been moved?",
+          "options": [
+            "To a room near the entrance",
+            "To the third floor",
+            "To a nearby school",
+            "To the information desk"
+          ],
+          "answer": 0,
+          "explain_vi": "\"the children's books have been moved to the community room next to the main entrance\" → phòng cạnh lối vào. (D) là nơi mượn laptop – bẫy."
+        },
+        {
+          "q": "What can visitors borrow at the information desk?",
+          "options": [
+            "Reading glasses",
+            "Umbrellas",
+            "Headphones",
+            "Portable computers"
+          ],
+          "answer": 3,
+          "explain_vi": "\"laptops can be borrowed from the information desk\" → laptops = portable computers."
+        }
+      ],
+      "translation_vi": "Chào mừng quý vị đến Thư viện Công cộng Riverside. Tầng hai sẽ đóng cửa cả tuần này để lắp thảm mới. Trong thời gian này, sách thiếu nhi được chuyển xuống phòng sinh hoạt cộng đồng cạnh lối vào chính; giờ kể chuyện thứ Bảy cũng tổ chức ở đó. Nếu cần dùng máy tính, quý vị có thể mượn laptop tại quầy thông tin bằng thẻ thư viện. Xin lỗi vì sự bất tiện; tầng hai sẽ mở lại vào thứ Hai tới.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-101.mp3"
+    },
+    {
+      "id": "l4-102",
+      "level": 2,
+      "accent": "AU",
+      "topic": "conference",
+      "talk_type": "announcement",
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Attention, attendees of the Pacific Retail Summit. We have a couple of updates to this afternoon's program. Unfortunately, the speaker for the session in Room B has come down with the flu and won't be able to join us, so that session is canceled. We apologize to those who were looking forward to it. If you registered for it, you're welcome to join any of the other sessions instead. Also, a reminder that lunch is being served in the main hall until one thirty. Please wear your name badge at all times, as you'll need it to enter the session rooms. Finally, if you parked in the north lot, please have your parking ticket stamped at the registration desk before you leave."
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Afternoon Sessions",
+        "rows": [
+          [
+            "Session",
+            "Room"
+          ],
+          [
+            "Digital Marketing Trends",
+            "Room A"
+          ],
+          [
+            "Leadership Skills",
+            "Room B"
+          ],
+          [
+            "Data Privacy",
+            "Room C"
+          ],
+          [
+            "Customer Retention",
+            "Room D"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "q": "Look at the graphic. Which session has been canceled?",
+          "options": [
+            "Digital Marketing Trends",
+            "Leadership Skills",
+            "Data Privacy",
+            "Customer Retention"
+          ],
+          "answer": 1,
+          "explain_vi": "\"the speaker for the session in Room B has come down with the flu ... so that session is canceled\" → bảng: Room B = Leadership Skills."
+        },
+        {
+          "q": "Where is lunch being served?",
+          "options": [
+            "In Room A",
+            "In the main hall",
+            "At the registration desk",
+            "In a nearby restaurant"
+          ],
+          "answer": 1,
+          "explain_vi": "\"lunch is being served in the main hall until one thirty\". (C) là nơi đóng dấu vé gửi xe – bẫy."
+        },
+        {
+          "q": "What are drivers who parked in the north lot asked to do?",
+          "options": [
+            "Move their cars by one thirty",
+            "Have a ticket validated",
+            "Pay at a machine",
+            "Show their name badges"
+          ],
+          "answer": 1,
+          "explain_vi": "\"please have your parking ticket stamped at the registration desk\" → stamped = validated (xác nhận vé)."
+        }
+      ],
+      "translation_vi": "Thông báo tới người tham dự Hội nghị Bán lẻ Thái Bình Dương: diễn giả của phiên tại phòng B bị cúm nên phiên này bị hủy; ai đã đăng ký có thể tham gia các phiên khác. Bữa trưa được phục vụ ở sảnh chính đến 1 giờ 30. Vui lòng luôn đeo thẻ tên vì cần thẻ để vào phòng. Ai đỗ xe ở bãi phía bắc vui lòng đóng dấu vé gửi xe tại quầy đăng ký trước khi về.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-102.mp3"
+    },
+    {
+      "id": "l4-103",
+      "level": 3,
+      "accent": "CA",
+      "topic": "travel",
+      "talk_type": "announcement",
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Good evening, passengers, and welcome aboard the Island Star ferry to Port Kendall. This is your captain speaking. Because of strong winds this evening, the sea is a bit rougher than usual, and our crossing will take about seventy minutes instead of the normal fifty. For your safety, the outdoor viewing deck will remain closed for the entire trip. Our café on the main deck is open, but I'll be honest—the next half hour is going to be bumpy. If you're planning to buy a hot drink, you might want to wait a while. Passengers driving off at Port Kendall should return to their vehicles only when they hear the final announcement. We appreciate your patience and expect to arrive at eight forty."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "Why will the trip take longer than usual?",
+          "options": [
+            "The ferry has a mechanical problem.",
+            "An extra stop has been added.",
+            "Weather conditions are poor.",
+            "The port is crowded."
+          ],
+          "answer": 2,
+          "explain_vi": "\"Because of strong winds this evening, the sea is a bit rougher than usual, and our crossing will take about seventy minutes\" → gió mạnh = thời tiết xấu."
+        },
+        {
+          "q": "Why does the speaker say, \"the next half hour is going to be bumpy\"?",
+          "options": [
+            "To suggest that listeners delay buying hot drinks",
+            "To explain why the café is closed",
+            "To encourage passengers to go outdoors",
+            "To apologize for a late departure"
+          ],
+          "answer": 0,
+          "explain_vi": "Ngay sau đó: \"If you're planning to buy a hot drink, you might want to wait a while.\" → tàu sẽ rung lắc, khuyên chưa nên mua đồ uống nóng. (B) sai vì quán cà phê vẫn mở."
+        },
+        {
+          "q": "What are drivers asked to do?",
+          "options": [
+            "Keep their headlights on",
+            "Show their tickets at the café",
+            "Park on the lower deck",
+            "Wait for an announcement before going to their vehicles"
+          ],
+          "answer": 3,
+          "explain_vi": "\"should return to their vehicles only when they hear the final announcement\" → chờ thông báo cuối mới xuống xe."
+        }
+      ],
+      "translation_vi": "Chào mừng quý khách lên phà Island Star đi Port Kendall. Do gió mạnh, biển động hơn bình thường, chuyến đi sẽ mất khoảng 70 phút thay vì 50. Boong ngắm cảnh ngoài trời đóng suốt chuyến. Quán cà phê vẫn mở, nhưng nói thật nửa tiếng tới sẽ khá xóc – nếu định mua đồ uống nóng thì nên đợi một lúc. Hành khách lái xe chỉ quay lại xe khi nghe thông báo cuối. Dự kiến đến nơi lúc 8 giờ 40.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-103.mp3"
+    },
+    {
+      "id": "l4-104",
+      "level": 1,
+      "accent": "US",
+      "topic": "hotel",
+      "talk_type": "voicemail",
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Hello, this message is for Ms. Laura Bennett. This is Tom from the front desk at the Harborview Hotel. I'm calling about your reservation for next weekend. You booked a room with a sea view for two nights, Friday and Saturday. Unfortunately, our sea-view rooms are fully booked on Saturday because of a large wedding. We can offer you a garden-view room for the second night at a lower rate, or we can move your whole stay to the following weekend. Please call us back at 555-0148 to let us know which option you prefer. And just a reminder that breakfast is included with your stay. Thank you, and we look forward to seeing you."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "Where does the speaker work?",
+          "options": [
+            "At a hotel",
+            "At a travel agency",
+            "At a restaurant",
+            "At a wedding planning company"
+          ],
+          "answer": 0,
+          "explain_vi": "\"This is Tom from the front desk at the Harborview Hotel\" → làm ở khách sạn. (D) là bẫy vì có nhắc 'wedding'."
+        },
+        {
+          "q": "What problem does the speaker mention?",
+          "options": [
+            "A payment was declined.",
+            "A type of room is unavailable.",
+            "A reservation was lost.",
+            "The hotel is closing early."
+          ],
+          "answer": 1,
+          "explain_vi": "\"our sea-view rooms are fully booked on Saturday\" → loại phòng hướng biển hết chỗ."
+        },
+        {
+          "q": "What is included with the stay?",
+          "options": [
+            "Airport transportation",
+            "A morning meal",
+            "Free parking",
+            "Late checkout"
+          ],
+          "answer": 1,
+          "explain_vi": "\"breakfast is included with your stay\" → breakfast = a morning meal."
+        }
+      ],
+      "translation_vi": "Tin nhắn cho bà Laura Bennett từ Tom, lễ tân khách sạn Harborview, về đặt phòng cuối tuần tới: bà đặt phòng hướng biển hai đêm thứ Sáu và thứ Bảy, nhưng phòng hướng biển đêm thứ Bảy đã kín vì một đám cưới lớn. Khách sạn đề nghị phòng hướng vườn cho đêm thứ hai với giá thấp hơn, hoặc dời cả kỳ nghỉ sang cuối tuần sau. Vui lòng gọi lại số 555-0148. Bữa sáng đã bao gồm.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-104.mp3"
+    },
+    {
+      "id": "l4-105",
+      "level": 2,
+      "accent": "UK",
+      "topic": "printing",
+      "talk_type": "voicemail",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Hi, Mr. Alvarez, this is Nina from QuickPrint Studio returning your call about the banner for your company's booth at the career fair. I looked at the floor plan you e-mailed me, and the wall behind your booth is quite wide. I think the medium size you originally ordered would look a bit small there, so I'd suggest going up one size. It's not much more expensive, and it'll be much easier for people to see from across the hall. If you agree, I'll need your final logo file by Wednesday so we can print it in time for the fair on Saturday. Also, we can deliver the banner directly to the venue at no extra cost. Give me a call back when you can."
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "QuickPrint Studio – Banner Prices",
+        "rows": [
+          [
+            "Size",
+            "Price"
+          ],
+          [
+            "Small (2 × 4 ft)",
+            "$45"
+          ],
+          [
+            "Medium (3 × 6 ft)",
+            "$70"
+          ],
+          [
+            "Large (4 × 8 ft)",
+            "$95"
+          ],
+          [
+            "Extra Large (5 × 10 ft)",
+            "$130"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "q": "What event is the listener preparing for?",
+          "options": [
+            "A product launch",
+            "A grand opening",
+            "A career fair",
+            "A sports competition"
+          ],
+          "answer": 2,
+          "explain_vi": "\"the banner for your company's booth at the career fair\" → hội chợ việc làm."
+        },
+        {
+          "q": "Look at the graphic. How much will the banner most likely cost?",
+          "options": [
+            "$45",
+            "$70",
+            "$95",
+            "$130"
+          ],
+          "answer": 2,
+          "explain_vi": "\"the medium size you originally ordered ... I'd suggest going up one size\" → lên một cỡ so với Medium = Large = $95. (B) $70 là giá cỡ ban đầu – bẫy."
+        },
+        {
+          "q": "What does the speaker need by Wednesday?",
+          "options": [
+            "A design file",
+            "A deposit",
+            "A floor plan",
+            "A signed contract"
+          ],
+          "answer": 0,
+          "explain_vi": "\"I'll need your final logo file by Wednesday\" → logo file = design file. (C) sai: sơ đồ mặt bằng đã được gửi rồi."
+        }
+      ],
+      "translation_vi": "Chào ông Alvarez, tôi là Nina ở QuickPrint Studio gọi lại về băng rôn cho gian hàng của công ty ông tại hội chợ việc làm. Xem sơ đồ ông gửi, bức tường sau gian hàng khá rộng nên cỡ trung ông đặt sẽ trông hơi nhỏ; tôi đề nghị tăng lên một cỡ – không đắt hơn bao nhiêu mà dễ nhìn từ xa. Nếu đồng ý, tôi cần file logo cuối cùng trước thứ Tư để kịp in cho hội chợ thứ Bảy. Chúng tôi giao băng rôn tận nơi miễn phí.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-105.mp3"
+    },
+    {
+      "id": "l4-106",
+      "level": 3,
+      "accent": "AU",
+      "topic": "office",
+      "talk_type": "voicemail",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Hi, Ken, it's Megan. I just got out of the meeting with the Westbrook account team. They loved the campaign concept, but they want to see revised figures on the projected costs before Friday. I know you were planning to finish the regional report this week. Well, Westbrook is our biggest client. So I'd like you to put the regional report aside for now and focus on the cost projections. I've already asked Sam to help you with the spreadsheets, and he'll stop by your desk this afternoon. If you have any questions, I'll be in the office until four, and after that you can reach me on my mobile. Thanks, Ken."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What did the client request?",
+          "options": [
+            "A new campaign concept",
+            "Updated cost estimates",
+            "A meeting with Ken",
+            "A price discount"
+          ],
+          "answer": 1,
+          "explain_vi": "\"they want to see revised figures on the projected costs before Friday\" → revised figures on projected costs = updated cost estimates. (B) sai: khách đã thích ý tưởng chiến dịch."
+        },
+        {
+          "q": "Why does the speaker say, \"Westbrook is our biggest client\"?",
+          "options": [
+            "To congratulate Ken on a sale",
+            "To suggest hiring more staff",
+            "To explain why one task should take priority",
+            "To complain about the client's demands"
+          ],
+          "answer": 2,
+          "explain_vi": "Ngay sau đó: \"So I'd like you to put the regional report aside for now and focus on the cost projections.\" → khách hàng lớn nhất nên việc của họ được ưu tiên."
+        },
+        {
+          "q": "What will Sam do this afternoon?",
+          "options": [
+            "Meet with the client",
+            "Finish the regional report",
+            "Call the speaker",
+            "Assist with some spreadsheets"
+          ],
+          "answer": 3,
+          "explain_vi": "\"I've already asked Sam to help you with the spreadsheets, and he'll stop by your desk this afternoon.\""
+        }
+      ],
+      "translation_vi": "Chào Ken, Megan đây. Tôi vừa họp xong với nhóm phụ trách khách hàng Westbrook. Họ rất thích ý tưởng chiến dịch nhưng muốn xem số liệu chi phí dự kiến đã điều chỉnh trước thứ Sáu. Tôi biết anh định hoàn thành báo cáo khu vực tuần này, nhưng Westbrook là khách hàng lớn nhất của chúng ta, nên anh tạm gác báo cáo đó để tập trung vào dự toán chi phí. Tôi đã nhờ Sam giúp anh làm bảng tính, chiều nay cậu ấy sẽ qua bàn anh. Tôi ở văn phòng đến 4 giờ, sau đó gọi di động.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-106.mp3"
+    },
+    {
+      "id": "l4-107",
+      "level": 1,
+      "accent": "CA",
+      "topic": "fitness",
+      "talk_type": "advertisement",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Want to get in shape this spring? Come to PowerFit Gym, now open on Maple Avenue! We offer modern equipment, a heated indoor pool, and more than forty group classes a week, from yoga to boxing. Our trainers are certified and friendly, and they'll create a workout plan just for you. To celebrate our opening, we're offering a special deal: sign up before the end of March and pay no registration fee. Plus, your first month is half price. We're open from five in the morning until midnight, seven days a week, so it's easy to fit a workout into your busy schedule. Visit powerfitgym.com to book a free tour today!"
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What is being advertised?",
+          "options": [
+            "A sporting goods store",
+            "A swimming school",
+            "A health clinic",
+            "A fitness center"
+          ],
+          "answer": 3,
+          "explain_vi": "\"Come to PowerFit Gym, now open on Maple Avenue!\" → gym = fitness center. (C) là bẫy vì có nhắc 'indoor pool'."
+        },
+        {
+          "q": "What is offered to people who sign up before the end of March?",
+          "options": [
+            "A free T-shirt",
+            "No registration fee",
+            "Free personal training",
+            "A free water bottle"
+          ],
+          "answer": 1,
+          "explain_vi": "\"sign up before the end of March and pay no registration fee\"."
+        },
+        {
+          "q": "How can listeners arrange a tour?",
+          "options": [
+            "By visiting a website",
+            "By calling a trainer",
+            "By stopping by on a weekend",
+            "By sending an e-mail"
+          ],
+          "answer": 0,
+          "explain_vi": "\"Visit powerfitgym.com to book a free tour today!\" → đặt lịch qua website."
+        }
+      ],
+      "translation_vi": "Muốn lấy lại vóc dáng mùa xuân này? Hãy đến PowerFit Gym vừa khai trương trên đại lộ Maple! Chúng tôi có thiết bị hiện đại, hồ bơi trong nhà có sưởi và hơn 40 lớp nhóm mỗi tuần, từ yoga đến đấm bốc. Huấn luyện viên có chứng chỉ sẽ lập kế hoạch tập riêng cho bạn. Mừng khai trương: đăng ký trước cuối tháng Ba được miễn phí đăng ký, tháng đầu giảm nửa giá. Mở cửa 5 giờ sáng đến nửa đêm, cả tuần. Vào powerfitgym.com đặt lịch tham quan miễn phí!",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-107.mp3"
+    },
+    {
+      "id": "l4-108",
+      "level": 2,
+      "accent": "US",
+      "topic": "cooking",
+      "talk_type": "advertisement",
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Have you always wanted to cook like a professional chef? At Taste Academy, our evening classes make it easy and fun. Each class has no more than ten students, so you'll get plenty of personal attention from our award-winning instructors. This season, we're offering four classes, each focusing on a different cuisine. And here's something special: everyone who registers for our pastry class will receive a free set of baking tools to take home. All ingredients are provided, and at the end of each class, you'll enjoy the meal you've prepared. Classes fill up quickly, so register soon at tasteacademy.com. Use the code SPRING when you sign up to get ten percent off."
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Taste Academy – Spring Classes",
+        "rows": [
+          [
+            "Class",
+            "Day"
+          ],
+          [
+            "Italian Pasta",
+            "Monday"
+          ],
+          [
+            "Thai Curries",
+            "Tuesday"
+          ],
+          [
+            "French Pastries",
+            "Thursday"
+          ],
+          [
+            "Korean Barbecue",
+            "Saturday"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "q": "What does the speaker emphasize about the classes?",
+          "options": [
+            "They are offered online.",
+            "They have a small number of students.",
+            "They are held in the morning.",
+            "They are free of charge."
+          ],
+          "answer": 1,
+          "explain_vi": "\"Each class has no more than ten students\" → lớp ít học viên. (C) sai: đây là lớp buổi tối (evening classes)."
+        },
+        {
+          "q": "Look at the graphic. On which day is the class that includes a free gift?",
+          "options": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Saturday"
+          ],
+          "answer": 2,
+          "explain_vi": "\"everyone who registers for our pastry class will receive a free set of baking tools\" → bảng: French Pastries học thứ Năm (Thursday)."
+        },
+        {
+          "q": "How can listeners receive a discount?",
+          "options": [
+            "By entering a code",
+            "By bringing a friend",
+            "By paying in cash",
+            "By registering for two classes"
+          ],
+          "answer": 0,
+          "explain_vi": "\"Use the code SPRING when you sign up to get ten percent off.\""
+        }
+      ],
+      "translation_vi": "Bạn luôn muốn nấu ăn như đầu bếp chuyên nghiệp? Các lớp buổi tối của Taste Academy giúp việc đó dễ dàng và thú vị. Mỗi lớp tối đa 10 học viên nên được giảng viên từng đoạt giải hướng dẫn tận tình. Mùa này có bốn lớp, mỗi lớp một nền ẩm thực. Đặc biệt, ai đăng ký lớp bánh ngọt sẽ được tặng bộ dụng cụ làm bánh. Nguyên liệu được cung cấp đầy đủ, cuối buổi bạn thưởng thức món mình nấu. Đăng ký tại tasteacademy.com, nhập mã SPRING để giảm 10%.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-108.mp3"
+    },
+    {
+      "id": "l4-109",
+      "level": 3,
+      "accent": "UK",
+      "topic": "office space",
+      "talk_type": "advertisement",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Working from home sounds great, until the neighbor's dog starts barking in the middle of your video call. Sound familiar? Then it's time to check out Hive Workspace, the newest shared office in downtown Fairview. We offer quiet private booths, high-speed internet, and meeting rooms you can reserve by the hour. Memberships are flexible: choose a daily pass, or save with a monthly plan. And all members get unlimited coffee and tea. Hive is just a two-minute walk from Central Station, and our building has secure bicycle parking. This month only, new members can try us out for a full week at no charge. Just bring a photo ID to our front desk to get started."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "Why does the speaker say, \"Sound familiar?\"",
+          "options": [
+            "To introduce a new audio product",
+            "To ask listeners to call the radio station",
+            "To describe a pet-friendly policy",
+            "To suggest that listeners may have had the same problem"
+          ],
+          "answer": 3,
+          "explain_vi": "Câu trước mô tả tình huống chó hàng xóm sủa giữa cuộc gọi video; \"Sound familiar?\" = 'Nghe quen không?' → ngụ ý người nghe chắc cũng từng gặp vấn đề này."
+        },
+        {
+          "q": "What is mentioned about the location of Hive Workspace?",
+          "options": [
+            "It has free car parking.",
+            "It is next to a park.",
+            "It is close to a train station.",
+            "It is inside a shopping mall."
+          ],
+          "answer": 2,
+          "explain_vi": "\"Hive is just a two-minute walk from Central Station\" → gần ga tàu. (B) sai: chỉ có chỗ để xe đạp."
+        },
+        {
+          "q": "What is being offered this month?",
+          "options": [
+            "A discount on monthly plans",
+            "A free meeting room booking",
+            "Free bicycle rental",
+            "A free one-week trial"
+          ],
+          "answer": 3,
+          "explain_vi": "\"This month only, new members can try us out for a full week at no charge.\" → dùng thử miễn phí một tuần."
+        }
+      ],
+      "translation_vi": "Làm việc ở nhà nghe thật tuyệt, cho đến khi chó nhà hàng xóm sủa giữa cuộc gọi video. Nghe quen không? Vậy hãy thử Hive Workspace, văn phòng chia sẻ mới nhất ở trung tâm Fairview: buồng riêng yên tĩnh, internet tốc độ cao, phòng họp đặt theo giờ. Gói thành viên linh hoạt theo ngày hoặc theo tháng, cà phê và trà không giới hạn. Cách ga Trung tâm hai phút đi bộ, có chỗ để xe đạp an toàn. Riêng tháng này, thành viên mới được dùng thử miễn phí một tuần – chỉ cần mang giấy tờ có ảnh đến quầy lễ tân.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-109.mp3"
+    },
+    {
+      "id": "l4-110",
+      "level": 1,
+      "accent": "AU",
+      "topic": "transportation",
+      "talk_type": "news",
+      "script": [
+        {
+          "speaker": "M",
+          "text": "This is Channel 6 local news. Starting next Monday, the Oak Street Bridge will be closed to all traffic for repairs. City officials say the work is needed to replace parts of the bridge that are more than fifty years old. The project is expected to take about three months. During that time, drivers are being asked to use the Grant Avenue Bridge instead. Bus routes four and nine will also be changed. To help residents, the city has added extra trains on the Blue Line during the morning and evening rush hours. For a map of the detours, visit the city's website. Now, let's check in with Lisa for the weekend weather."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What is the news report mainly about?",
+          "options": [
+            "A new bus service",
+            "A train accident",
+            "A bridge closure",
+            "A city election"
+          ],
+          "answer": 2,
+          "explain_vi": "\"the Oak Street Bridge will be closed to all traffic for repairs\" → đóng cầu."
+        },
+        {
+          "q": "How long is the project expected to last?",
+          "options": [
+            "About fifty days",
+            "About one week",
+            "About three months",
+            "About six months"
+          ],
+          "answer": 2,
+          "explain_vi": "\"The project is expected to take about three months.\" (B) bẫy từ 'fifty' (tuổi cây cầu)."
+        },
+        {
+          "q": "What has the city done to help residents?",
+          "options": [
+            "Increased train service",
+            "Lowered bus fares",
+            "Opened a new parking lot",
+            "Hired more traffic officers"
+          ],
+          "answer": 0,
+          "explain_vi": "\"the city has added extra trains on the Blue Line\" → tăng chuyến tàu."
+        }
+      ],
+      "translation_vi": "Bản tin địa phương Kênh 6. Từ thứ Hai tới, cầu Oak Street sẽ cấm mọi phương tiện để sửa chữa, thay các bộ phận đã hơn 50 năm tuổi. Dự án kéo dài khoảng ba tháng; tài xế được đề nghị đi cầu Grant Avenue. Tuyến xe buýt 4 và 9 sẽ thay đổi. Thành phố bổ sung chuyến tàu tuyến Xanh Dương vào giờ cao điểm sáng và chiều. Bản đồ đường vòng có trên website thành phố.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-110.mp3"
+    },
+    {
+      "id": "l4-111",
+      "level": 2,
+      "accent": "CA",
+      "topic": "airline",
+      "talk_type": "news",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "In travel news, Coastal Airways announced this morning that it will launch direct flights between Halifax and Dublin starting in June. Until now, passengers traveling between the two cities have had to change planes in Toronto or London. The new route will operate three times a week at first, with daily service planned for the busy summer months. The airline's chief executive, Maria Costa, said the decision was based on strong demand from both business travelers and tourists. To celebrate the launch, Coastal is offering discounted fares to anyone who books before the end of this month. Tickets go on sale tomorrow at nine a.m. on the airline's website and mobile app."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What did Coastal Airways announce?",
+          "options": [
+            "A merger with another airline",
+            "The hiring of a new chief executive",
+            "A change in baggage fees",
+            "A new flight route"
+          ],
+          "answer": 3,
+          "explain_vi": "\"it will launch direct flights between Halifax and Dublin\" → đường bay mới."
+        },
+        {
+          "q": "According to the speaker, why was the decision made?",
+          "options": [
+            "Many people want to travel between the cities.",
+            "Fuel costs have fallen.",
+            "A competitor stopped flying the route.",
+            "The government provided funding."
+          ],
+          "answer": 0,
+          "explain_vi": "\"the decision was based on strong demand from both business travelers and tourists\" → nhu cầu cao."
+        },
+        {
+          "q": "What will happen tomorrow?",
+          "options": [
+            "The first flight will depart.",
+            "A press conference will be held.",
+            "Tickets will become available.",
+            "A mobile app will be launched."
+          ],
+          "answer": 2,
+          "explain_vi": "\"Tickets go on sale tomorrow at nine a.m.\" → go on sale = become available. (B) sai: chuyến đầu vào tháng Sáu."
+        }
+      ],
+      "translation_vi": "Tin du lịch: sáng nay Coastal Airways thông báo sẽ mở đường bay thẳng Halifax – Dublin từ tháng Sáu. Trước đây hành khách phải nối chuyến ở Toronto hoặc London. Ban đầu bay ba chuyến/tuần, dự kiến hằng ngày vào mùa hè. CEO Maria Costa cho biết quyết định dựa trên nhu cầu lớn từ khách công tác lẫn du khách. Mừng khai trương, hãng giảm giá vé cho ai đặt trước cuối tháng này. Vé mở bán 9 giờ sáng mai trên website và ứng dụng.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-111.mp3"
+    },
+    {
+      "id": "l4-112",
+      "level": 3,
+      "accent": "US",
+      "topic": "city",
+      "talk_type": "news",
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Good evening. It's been one month since Brentwood launched its bike-sharing program, and the results are in. When the program was announced, city officials said they hoped about two thousand people a day would use the bikes. Well, that turned out to be an understatement. According to figures released today, the bikes have been used more than five thousand times a day on average. In fact, the program has been so popular that some stations are often empty by eight in the morning. In response, the city plans to add three hundred bikes and twenty new stations by the end of the summer. Officials are also considering a discounted annual pass for students. Residents can share their opinions about where new stations should go through an online survey, which is open until July fifteenth."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What is the report mainly about?",
+          "options": [
+            "A cycling race",
+            "A road safety campaign",
+            "A new subway line",
+            "A public transportation program"
+          ],
+          "answer": 3,
+          "explain_vi": "Toàn bài nói về \"bike-sharing program\" của thành phố → chương trình giao thông công cộng."
+        },
+        {
+          "q": "Why does the speaker say, \"that turned out to be an understatement\"?",
+          "options": [
+            "The original prediction was too optimistic.",
+            "Officials did not publish any figures.",
+            "The program started later than planned.",
+            "Far more people used the service than predicted."
+          ],
+          "answer": 3,
+          "explain_vi": "Dự kiến 2.000 lượt/ngày, nhưng \"the bikes have been used more than five thousand times a day\" → 'nói giảm' tức thực tế vượt xa dự đoán. (B) nghĩa ngược lại – bẫy."
+        },
+        {
+          "q": "How can residents give their opinions?",
+          "options": [
+            "By attending a council meeting",
+            "By completing an online survey",
+            "By calling a hotline",
+            "By writing to a newspaper"
+          ],
+          "answer": 1,
+          "explain_vi": "\"Residents can share their opinions ... through an online survey\"."
+        }
+      ],
+      "translation_vi": "Đã một tháng kể từ khi Brentwood triển khai chương trình xe đạp công cộng. Lúc công bố, thành phố hy vọng khoảng 2.000 người/ngày sử dụng – hóa ra con số đó còn quá khiêm tốn: trung bình hơn 5.000 lượt mỗi ngày, nhiều trạm hết xe từ 8 giờ sáng. Thành phố dự định thêm 300 xe và 20 trạm trước cuối hè, đồng thời cân nhắc vé năm giảm giá cho sinh viên. Người dân góp ý vị trí trạm mới qua khảo sát trực tuyến đến ngày 15/7.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-112.mp3"
+    },
+    {
+      "id": "l4-113",
+      "level": 1,
+      "accent": "UK",
+      "topic": "garden",
+      "talk_type": "tour",
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Welcome to the Linwood Botanical Gardens, everyone. My name is Paul, and I'll be your guide this afternoon. Our walk will take about an hour. We'll begin in the rose garden, where more than two hundred kinds of roses are in bloom right now. After that, we'll visit the tropical greenhouse. It's quite warm and humid inside, so you may want to take off your jackets before we go in. Please stay on the paths and don't pick any flowers. At the end of the tour, we'll stop by our gift shop, where you can buy seeds and small plants to take home. Tour members get fifteen percent off anything in the shop. OK, let's get started."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "Where most likely are the listeners?",
+          "options": [
+            "At a public garden",
+            "At a farm",
+            "At a flower shop",
+            "At a science museum"
+          ],
+          "answer": 0,
+          "explain_vi": "\"Welcome to the Linwood Botanical Gardens\" → vườn bách thảo."
+        },
+        {
+          "q": "What does the speaker suggest listeners do before entering the greenhouse?",
+          "options": [
+            "Drink some water",
+            "Remove their coats",
+            "Put on gloves",
+            "Turn off their phones"
+          ],
+          "answer": 1,
+          "explain_vi": "\"It's quite warm and humid inside, so you may want to take off your jackets\" → take off jackets = remove coats."
+        },
+        {
+          "q": "What will tour members receive at the gift shop?",
+          "options": [
+            "A discount",
+            "A free plant",
+            "A map of the gardens",
+            "A packet of seeds"
+          ],
+          "answer": 0,
+          "explain_vi": "\"Tour members get fifteen percent off anything in the shop.\" (D) bẫy: hạt giống là thứ có thể mua, không phải quà tặng."
+        }
+      ],
+      "translation_vi": "Chào mừng quý vị đến Vườn bách thảo Linwood. Tôi là Paul, hướng dẫn viên chiều nay; chuyến đi khoảng một tiếng. Ta bắt đầu ở vườn hồng với hơn 200 loại hồng đang nở, sau đó đến nhà kính nhiệt đới – bên trong khá nóng ẩm nên quý vị nên cởi áo khoác trước khi vào. Vui lòng đi trên lối đi và không hái hoa. Cuối chuyến ghé cửa hàng quà tặng bán hạt giống và cây nhỏ; khách tham quan được giảm 15%.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-113.mp3"
+    },
+    {
+      "id": "l4-114",
+      "level": 2,
+      "accent": "AU",
+      "topic": "theater",
+      "talk_type": "tour",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Good morning, and welcome to the Royal Crescent Theatre. I'm Emma, and I'll be showing you around this beautiful building, which first opened its doors in 1892. We'll start on the main stage, where you'll get to see the view that performers have of the audience. Then we'll head backstage to the costume workshop, where our team is busy making outfits for next month's production. Please keep your voices down there, as staff are working. After that, we'll visit the dressing rooms. Normally, we'd finish up on the rooftop terrace, which has a lovely view of the river, but with all this rain, I'm afraid we'll have to skip it today. Instead, we'll end with tea and biscuits in the café downstairs, courtesy of the theatre."
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Theatre Tour Stops",
+        "rows": [
+          [
+            "Time",
+            "Stop"
+          ],
+          [
+            "10:00",
+            "Main Stage"
+          ],
+          [
+            "10:20",
+            "Costume Workshop"
+          ],
+          [
+            "10:40",
+            "Dressing Rooms"
+          ],
+          [
+            "11:00",
+            "Rooftop Terrace"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "q": "What does the speaker say about the building?",
+          "options": [
+            "It was recently renovated.",
+            "It is the largest theater in the city.",
+            "It is more than a century old.",
+            "It will close next month."
+          ],
+          "answer": 2,
+          "explain_vi": "\"this beautiful building, which first opened its doors in 1892\" → hơn 100 năm tuổi."
+        },
+        {
+          "q": "Look at the graphic. Which stop will NOT be included today?",
+          "options": [
+            "Main Stage",
+            "Costume Workshop",
+            "Dressing Rooms",
+            "Rooftop Terrace"
+          ],
+          "answer": 3,
+          "explain_vi": "\"Normally, we'd finish up on the rooftop terrace ... with all this rain ... we'll have to skip it today\" → bảng: điểm bị bỏ là Rooftop Terrace (11:00)."
+        },
+        {
+          "q": "What will listeners receive at the end of the tour?",
+          "options": [
+            "Complimentary refreshments",
+            "Discount tickets",
+            "A souvenir program",
+            "A photo with a performer"
+          ],
+          "answer": 0,
+          "explain_vi": "\"we'll end with tea and biscuits in the café downstairs, courtesy of the theatre\" → courtesy of = miễn phí → complimentary refreshments."
+        }
+      ],
+      "translation_vi": "Chào mừng quý vị đến nhà hát Royal Crescent, mở cửa từ năm 1892. Tôi là Emma. Ta bắt đầu ở sân khấu chính để thấy góc nhìn của diễn viên ra khán phòng, rồi vào hậu trường – xưởng may trang phục đang chuẩn bị cho vở diễn tháng sau (vui lòng nói nhỏ). Tiếp đó là phòng hóa trang. Thường thì chuyến tham quan kết thúc ở sân thượng nhìn ra sông, nhưng trời mưa nên hôm nay phải bỏ qua; thay vào đó, nhà hát mời quý vị trà và bánh quy ở quán cà phê tầng dưới.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-114.mp3"
+    },
+    {
+      "id": "l4-115",
+      "level": 3,
+      "accent": "CA",
+      "topic": "city tour",
+      "talk_type": "tour",
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Hi, everyone, and welcome to the Old Town walking tour. I'm Rafael. Over the next two hours, we'll be exploring narrow streets that date back to the fifteenth century. Our first stop is just across the square: Saint Lucia's Church, home to the tallest bell tower in the region. Anyone who'd like to can climb to the top for an amazing view of the harbor. Now, there are a hundred and twelve steps, and there's no elevator. So if you'd prefer, you're welcome to relax at the café next door, and we'll meet you there afterward. After the church, we'll walk to the old market hall, where you'll have thirty minutes to try some local cheeses and pastries. Oh, and please keep an eye on your belongings. The square gets very crowded on weekends."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "Why does the speaker say, \"there are a hundred and twelve steps, and there's no elevator\"?",
+          "options": [
+            "To correct an error in a brochure",
+            "To point out that the climb may be difficult for some people",
+            "To explain why the tour is delayed",
+            "To describe a recent renovation"
+          ],
+          "answer": 1,
+          "explain_vi": "Ngay sau đó: \"So if you'd prefer, you're welcome to relax at the café next door\" → ngụ ý leo tháp vất vả, ai không muốn có thể nghỉ."
+        },
+        {
+          "q": "What will listeners be able to do at the market hall?",
+          "options": [
+            "Buy handmade souvenirs",
+            "Sample some local food",
+            "Watch a street performance",
+            "Meet local artists"
+          ],
+          "answer": 1,
+          "explain_vi": "\"you'll have thirty minutes to try some local cheeses and pastries\" → try = sample."
+        },
+        {
+          "q": "What does the speaker warn listeners about?",
+          "options": [
+            "Walking on uneven streets",
+            "Shops closing early",
+            "Keeping their personal items safe",
+            "Sudden changes in the weather"
+          ],
+          "answer": 2,
+          "explain_vi": "\"please keep an eye on your belongings. The square gets very crowded\" → trông giữ đồ đạc."
+        }
+      ],
+      "translation_vi": "Chào mừng đến tour đi bộ Phố Cổ, tôi là Rafael. Trong hai giờ tới, ta khám phá những con phố có từ thế kỷ 15. Điểm đầu tiên là nhà thờ Saint Lucia bên kia quảng trường, có tháp chuông cao nhất vùng; ai muốn có thể leo lên ngắm cảng. Có 112 bậc và không có thang máy, nên ai muốn có thể nghỉ ở quán cà phê bên cạnh và gặp lại sau. Tiếp theo là chợ cũ, có 30 phút thử pho mát và bánh địa phương. Hãy để ý đồ đạc vì quảng trường rất đông vào cuối tuần.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-115.mp3"
+    },
+    {
+      "id": "l4-116",
+      "level": 1,
+      "accent": "US",
+      "topic": "office",
+      "talk_type": "meeting-excerpt",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Good morning, everyone. Before we start today's meeting, I have a quick announcement. As many of you know, the office kitchen has been getting pretty messy lately. So starting next week, we're going to try a new system. Each team will take turns cleaning the kitchen on Friday afternoons. The schedule will be posted on the refrigerator door. Also, please remember to label any food you put in the fridge with your name and the date. Anything that isn't labeled will be thrown out on Friday. I know nobody likes extra chores, but if we all help, it should only take about fifteen minutes. All right, let's move on to the sales numbers."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What is the speaker mainly discussing?",
+          "options": [
+            "Ordering lunch for a meeting",
+            "Moving to a new office",
+            "Keeping a shared area clean",
+            "Hiring a cleaning company"
+          ],
+          "answer": 2,
+          "explain_vi": "\"the office kitchen has been getting pretty messy ... Each team will take turns cleaning the kitchen\" → giữ khu bếp chung sạch sẽ."
+        },
+        {
+          "q": "Where will the schedule be posted?",
+          "options": [
+            "On the company website",
+            "In an e-mail",
+            "On the refrigerator",
+            "Next to the elevator"
+          ],
+          "answer": 2,
+          "explain_vi": "\"The schedule will be posted on the refrigerator door.\""
+        },
+        {
+          "q": "What are listeners asked to do?",
+          "options": [
+            "Write their names on their food",
+            "Bring their own cups",
+            "Take out the trash every day",
+            "Sign a form"
+          ],
+          "answer": 0,
+          "explain_vi": "\"label any food you put in the fridge with your name and the date\" → ghi tên lên đồ ăn."
+        }
+      ],
+      "translation_vi": "Trước khi họp, tôi có thông báo nhanh: bếp văn phòng dạo này khá bừa bộn, nên từ tuần sau sẽ áp dụng hệ thống mới – các nhóm thay phiên dọn bếp vào chiều thứ Sáu, lịch dán trên cửa tủ lạnh. Nhớ ghi tên và ngày lên đồ ăn để trong tủ lạnh; đồ không ghi tên sẽ bị bỏ đi vào thứ Sáu. Không ai thích việc thêm, nhưng nếu mọi người cùng giúp thì chỉ mất 15 phút. Giờ chuyển sang số liệu bán hàng.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-116.mp3"
+    },
+    {
+      "id": "l4-117",
+      "level": 2,
+      "accent": "UK",
+      "topic": "human resources",
+      "talk_type": "meeting-excerpt",
+      "script": [
+        {
+          "speaker": "M",
+          "text": "OK, let's look at the results of last month's employee survey. We asked you which new benefit you'd most like the company to offer, and as you can see on this table, almost two hundred of you responded. The top choice was very clear. Unfortunately, because so many of our staff work directly with customers in our stores, management decided that option just isn't practical for us right now. So we're going with the second most popular choice, which will begin in January. We'll keep the other suggestions in mind for future years. Now, I'd like to thank Hannah from Human Resources, who designed the survey and collected all the responses. Hannah, would you come up and explain how the new benefit will work?"
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Employee Survey: Preferred New Benefit",
+        "rows": [
+          [
+            "Benefit",
+            "Votes"
+          ],
+          [
+            "Flexible hours",
+            "72"
+          ],
+          [
+            "Gym membership",
+            "31"
+          ],
+          [
+            "Extra vacation day",
+            "54"
+          ],
+          [
+            "Free lunches",
+            "40"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "q": "Look at the graphic. Which benefit will the company introduce?",
+          "options": [
+            "Flexible hours",
+            "Gym membership",
+            "Extra vacation day",
+            "Free lunches"
+          ],
+          "answer": 2,
+          "explain_vi": "\"we're going with the second most popular choice\" → bảng: nhiều phiếu thứ hai là Extra vacation day (54). (A) là lựa chọn số một nhưng bị loại – bẫy."
+        },
+        {
+          "q": "Why was the most popular choice rejected?",
+          "options": [
+            "It would be too expensive.",
+            "Too few employees voted for it.",
+            "It does not suit employees who serve customers in person.",
+            "A law does not allow it."
+          ],
+          "answer": 2,
+          "explain_vi": "\"because so many of our staff work directly with customers in our stores, management decided that option just isn't practical\" → không phù hợp nhân viên trực tiếp phục vụ khách."
+        },
+        {
+          "q": "What will Hannah most likely do next?",
+          "options": [
+            "Hand out a new survey",
+            "Introduce a new employee",
+            "Explain the details of a benefit",
+            "Present the sales results"
+          ],
+          "answer": 2,
+          "explain_vi": "\"Hannah, would you come up and explain how the new benefit will work?\""
+        }
+      ],
+      "translation_vi": "Hãy xem kết quả khảo sát nhân viên tháng trước về phúc lợi mới mong muốn nhất – gần 200 người đã trả lời. Lựa chọn hàng đầu rất rõ ràng, nhưng vì rất nhiều nhân viên làm việc trực tiếp với khách hàng tại cửa hàng nên ban lãnh đạo thấy phương án đó chưa khả thi. Vì vậy công ty chọn phương án được ưa chuộng thứ hai, bắt đầu từ tháng Một; các đề xuất khác sẽ được cân nhắc sau. Cảm ơn Hannah bên Nhân sự đã thiết kế khảo sát – mời Hannah lên giải thích cách áp dụng phúc lợi mới.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-117.mp3"
+    },
+    {
+      "id": "l4-118",
+      "level": 3,
+      "accent": "AU",
+      "topic": "IT security",
+      "talk_type": "meeting-excerpt",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "The next item is IT security. Last week, our technology team sent a test e-mail to every employee. It looked like a message from a delivery company asking you to click a link and confirm your address. It was fake, of course. We wanted to see how many people would fall for it. Thirty-eight percent of you clicked the link. I'm not going to name names, but some of you are sitting in this room right now. Seriously, though, this is a real risk. A single click on a genuine scam could give criminals access to our customer data. So, starting next month, everyone will be required to complete a forty-minute online security course. You'll get an e-mail with a link—a real one this time—by Friday. Please finish the course before the end of the month."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What did the technology team do last week?",
+          "options": [
+            "Installed new software",
+            "Reset everyone's passwords",
+            "Upgraded the company servers",
+            "Sent a practice scam e-mail"
+          ],
+          "answer": 3,
+          "explain_vi": "\"our technology team sent a test e-mail ... It was fake, of course\" → e-mail lừa đảo giả để thử nghiệm."
+        },
+        {
+          "q": "Why does the speaker say, \"I'm not going to name names\"?",
+          "options": [
+            "She has forgotten who was involved.",
+            "She will announce the names later.",
+            "She does not want to embarrass particular employees.",
+            "She is not sure the data is accurate."
+          ],
+          "answer": 2,
+          "explain_vi": "Nói 'tôi sẽ không nêu tên' kèm \"some of you are sitting in this room right now\" → biết có người trong phòng đã bấm link nhưng tránh làm họ xấu hổ."
+        },
+        {
+          "q": "What will listeners be required to do?",
+          "options": [
+            "Complete a training course",
+            "Report suspicious e-mails",
+            "Update their home addresses",
+            "Attend a workshop on Friday"
+          ],
+          "answer": 0,
+          "explain_vi": "\"everyone will be required to complete a forty-minute online security course\". (D) bẫy: thứ Sáu là hạn nhận e-mail, không phải hội thảo."
+        }
+      ],
+      "translation_vi": "Mục tiếp theo là an ninh CNTT. Tuần trước, đội công nghệ gửi một e-mail thử nghiệm giả làm công ty giao hàng, yêu cầu bấm link xác nhận địa chỉ – để xem bao nhiêu người mắc bẫy. 38% đã bấm. Tôi sẽ không nêu tên, nhưng vài người đang ngồi trong phòng này. Đây là rủi ro thật: một cú bấm vào link lừa đảo thật có thể giúp tội phạm truy cập dữ liệu khách hàng. Từ tháng sau, mọi người bắt buộc hoàn thành khóa học bảo mật trực tuyến 40 phút; link (thật) sẽ gửi trước thứ Sáu, hoàn thành trước cuối tháng.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-118.mp3"
+    },
+    {
+      "id": "l4-119",
+      "level": 2,
+      "accent": "CA",
+      "topic": "retirement",
+      "talk_type": "speech",
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Good evening, everyone, and thank you all for coming to celebrate Gloria Marsh's retirement. Gloria joined our company thirty-two years ago as an assistant in the shipping department. Since then, she's worked in almost every part of the business, and for the past twelve years, she's led our customer service team. Gloria always says the best part of her job was solving problems for our customers, and I know many of them will miss her as much as we will. Now that she's retiring, Gloria is planning to travel around South America with her husband. So, Gloria, on behalf of everyone here, we'd like to give you this camera, so you can take lots of photos on your trip. Everyone, please raise your glasses to Gloria!"
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What is the purpose of the speech?",
+          "options": [
+            "To honor a retiring employee",
+            "To welcome a new manager",
+            "To announce a promotion",
+            "To introduce a guest speaker"
+          ],
+          "answer": 0,
+          "explain_vi": "\"thank you all for coming to celebrate Gloria Marsh's retirement\" → vinh danh nhân viên nghỉ hưu."
+        },
+        {
+          "q": "Which department has Gloria managed for the past twelve years?",
+          "options": [
+            "Shipping",
+            "Customer service",
+            "Sales",
+            "Marketing"
+          ],
+          "answer": 1,
+          "explain_vi": "\"for the past twelve years, she's led our customer service team\". (B) bẫy: bộ phận vận chuyển là nơi bà bắt đầu cách đây 32 năm."
+        },
+        {
+          "q": "What gift is Gloria given?",
+          "options": [
+            "Plane tickets",
+            "A camera",
+            "A travel guide",
+            "A watch"
+          ],
+          "answer": 1,
+          "explain_vi": "\"we'd like to give you this camera, so you can take lots of photos on your trip\"."
+        }
+      ],
+      "translation_vi": "Cảm ơn mọi người đến chúc mừng Gloria Marsh nghỉ hưu. Gloria vào công ty 32 năm trước với vị trí trợ lý ở bộ phận vận chuyển, đã làm ở gần như mọi mảng, và 12 năm qua dẫn dắt đội chăm sóc khách hàng. Bà luôn nói điều tuyệt nhất là giải quyết vấn đề cho khách hàng. Nghỉ hưu rồi, Gloria định cùng chồng du lịch Nam Mỹ, nên thay mặt mọi người, chúng tôi tặng bà chiếc máy ảnh này để chụp thật nhiều ảnh. Xin mọi người nâng ly chúc mừng Gloria!",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-119.mp3"
+    },
+    {
+      "id": "l4-120",
+      "level": 2,
+      "accent": "US",
+      "topic": "orientation",
+      "talk_type": "speech",
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Welcome, everyone, to your first day at Brightline Pharmaceuticals. My name is Dr. Kenji Mori, and I'm the director of research here. I'm delighted to see so many new faces. Over the next three days, you'll be going through our orientation program. This morning, you'll receive your ID badges and take a tour of the laboratories. After lunch, our safety officer will lead a training session, which everyone must complete before working in the labs. Tomorrow, you'll meet with your department managers and set your goals for the first three months. On Wednesday, we'll finish with a question-and-answer session with our senior leadership team, so start thinking about what you'd like to ask them. Once again, welcome to the team."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "Who most likely are the listeners?",
+          "options": [
+            "Potential investors",
+            "Pharmacy customers",
+            "Laboratory inspectors",
+            "Newly hired employees"
+          ],
+          "answer": 3,
+          "explain_vi": "\"Welcome, everyone, to your first day at Brightline Pharmaceuticals\" + \"orientation program\" → nhân viên mới."
+        },
+        {
+          "q": "What must listeners do before working in the laboratories?",
+          "options": [
+            "Complete safety training",
+            "Pass a written exam",
+            "Get a medical checkup",
+            "Meet with their managers"
+          ],
+          "answer": 0,
+          "explain_vi": "\"a training session, which everyone must complete before working in the labs\"."
+        },
+        {
+          "q": "What does the speaker encourage listeners to do?",
+          "options": [
+            "Read the employee handbook",
+            "Prepare questions for company leaders",
+            "Arrive early tomorrow",
+            "Set their goals this morning"
+          ],
+          "answer": 1,
+          "explain_vi": "\"start thinking about what you'd like to ask them\" (ban lãnh đạo cấp cao) → chuẩn bị câu hỏi."
+        }
+      ],
+      "translation_vi": "Chào mừng các bạn đến ngày làm việc đầu tiên tại Brightline Pharmaceuticals. Tôi là TS. Kenji Mori, giám đốc nghiên cứu. Ba ngày tới là chương trình định hướng: sáng nay nhận thẻ nhân viên và tham quan phòng thí nghiệm; chiều nay cán bộ an toàn tổ chức buổi huấn luyện bắt buộc trước khi làm việc trong phòng lab. Ngày mai gặp trưởng phòng và đặt mục tiêu ba tháng đầu. Thứ Tư kết thúc bằng buổi hỏi đáp với ban lãnh đạo – hãy bắt đầu nghĩ câu hỏi.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-120.mp3"
+    },
+    {
+      "id": "l4-121",
+      "level": 3,
+      "accent": "UK",
+      "topic": "business",
+      "talk_type": "speech",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Thank you for that kind introduction, and good morning. Ten years ago, I stood in my garage with a pile of mushroom roots and an idea: to make packaging that could replace plastic foam and break down in a garden within weeks. Most of the investors I spoke to told me it would never work on a commercial scale. Well, today our materials protect products for more than three hundred companies in fourteen countries. I'm not telling you this to boast. I'm telling you because many of you in this room are working on ideas that others have dismissed. My advice is simple: start small, test constantly, and listen to your customers more than your critics. Later this morning, our head of engineering will lead a workshop on scaling up production, and I'd strongly recommend attending."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What does the speaker's company produce?",
+          "options": [
+            "Gardening tools",
+            "Environmentally friendly packaging",
+            "Food products made from mushrooms",
+            "Plastic containers"
+          ],
+          "answer": 1,
+          "explain_vi": "\"to make packaging that could replace plastic foam and break down in a garden within weeks\" → bao bì thân thiện môi trường. (C) bẫy từ 'mushroom'."
+        },
+        {
+          "q": "Why does the speaker say, \"I'm not telling you this to boast\"?",
+          "options": [
+            "To apologize for an earlier mistake",
+            "To introduce the next speaker",
+            "To admit that her company had financial problems",
+            "To make clear that she wants to encourage the audience"
+          ],
+          "answer": 3,
+          "explain_vi": "Ngay sau đó: \"I'm telling you because many of you in this room are working on ideas that others have dismissed\" → mục đích là khích lệ khán giả, không phải khoe khoang."
+        },
+        {
+          "q": "What does the speaker recommend?",
+          "options": [
+            "Contacting investors directly",
+            "Visiting her company's factory",
+            "Reading her new book",
+            "Attending a session later in the day"
+          ],
+          "answer": 3,
+          "explain_vi": "\"our head of engineering will lead a workshop ... I'd strongly recommend attending\"."
+        }
+      ],
+      "translation_vi": "Cảm ơn lời giới thiệu. Mười năm trước, tôi đứng trong gara với một đống rễ nấm và một ý tưởng: làm bao bì thay thế xốp nhựa, phân hủy trong vườn chỉ vài tuần. Hầu hết nhà đầu tư nói nó sẽ không thể sản xuất thương mại. Hôm nay, vật liệu của chúng tôi bảo vệ sản phẩm cho hơn 300 công ty ở 14 nước. Tôi không kể để khoe, mà vì nhiều bạn ở đây đang theo đuổi những ý tưởng bị người khác gạt đi. Lời khuyên: bắt đầu nhỏ, thử nghiệm liên tục, lắng nghe khách hàng hơn người chỉ trích. Sáng nay trưởng bộ phận kỹ thuật sẽ dẫn hội thảo về mở rộng sản xuất – tôi rất khuyến khích tham dự.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-121.mp3"
+    },
+    {
+      "id": "l4-122",
+      "level": 2,
+      "accent": "AU",
+      "topic": "local events",
+      "talk_type": "broadcast",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "You're listening to Weekend Guide on KRBX. I'm Dana Price, with a look at what's happening around town. First, some news about this weekend's big events. With heavy rain in the forecast for Saturday, organizers of the event at Riverside Park have decided to move it indoors to the Fairview Convention Center. Tickets that have already been purchased will still be valid. Everything else is going ahead as planned. If you're heading to any of the events downtown, remember that parking will be limited because of the city marathon on Sunday morning, so you might want to take the subway. And after the break, I'll be talking with a local chef about her new cookbook. Stay with us."
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "This Weekend's Events",
+        "rows": [
+          [
+            "Event",
+            "Location"
+          ],
+          [
+            "Jazz Festival",
+            "Riverside Park"
+          ],
+          [
+            "Food Market",
+            "City Hall Plaza"
+          ],
+          [
+            "Book Fair",
+            "Central Library"
+          ],
+          [
+            "Film Screening",
+            "Town Square"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "q": "Look at the graphic. Which event has changed location?",
+          "options": [
+            "Jazz Festival",
+            "Food Market",
+            "Book Fair",
+            "Film Screening"
+          ],
+          "answer": 0,
+          "explain_vi": "\"organizers of the event at Riverside Park have decided to move it indoors\" → bảng: Riverside Park = Jazz Festival."
+        },
+        {
+          "q": "Why might parking be difficult this weekend?",
+          "options": [
+            "A sporting event is being held.",
+            "Some roads are under repair.",
+            "A parking garage has closed.",
+            "A parade is planned."
+          ],
+          "answer": 0,
+          "explain_vi": "\"parking will be limited because of the city marathon on Sunday morning\" → marathon = sporting event."
+        },
+        {
+          "q": "What will happen after the break?",
+          "options": [
+            "A weather update will be given.",
+            "Listeners will call in.",
+            "A chef will be interviewed.",
+            "Some music will be played."
+          ],
+          "answer": 2,
+          "explain_vi": "\"after the break, I'll be talking with a local chef about her new cookbook\"."
+        }
+      ],
+      "translation_vi": "Đây là Weekend Guide trên KRBX, tôi là Dana Price. Do dự báo mưa lớn thứ Bảy, ban tổ chức sự kiện ở công viên Riverside đã chuyển vào Trung tâm Hội nghị Fairview; vé đã mua vẫn có hiệu lực. Các sự kiện khác vẫn diễn ra như kế hoạch. Nếu đến các sự kiện ở trung tâm, chỗ đỗ xe sẽ hạn chế vì giải marathon sáng Chủ nhật, nên đi tàu điện ngầm. Sau giờ nghỉ, tôi sẽ trò chuyện với một đầu bếp địa phương về cuốn sách nấu ăn mới.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-122.mp3"
+    },
+    {
+      "id": "l4-123",
+      "level": 2,
+      "accent": "CA",
+      "topic": "traffic",
+      "talk_type": "broadcast",
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Good morning, this is Mark Ellis with the eight o'clock traffic report on Radio Coast FM. If you're driving into the city this morning, expect delays on Highway 12. A truck has broken down in the right lane near the Lakeview exit, and traffic is moving very slowly. Police say the truck should be removed within the hour. Until then, drivers may want to take Route 7 instead. There's also good news for train riders: the Green Line is running on time again after yesterday's signal problems. And remember, the Harbor Tunnel will be closed tonight from ten p.m. to five a.m. for cleaning. I'll be back with another update in twenty minutes."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What is causing delays on Highway 12?",
+          "options": [
+            "There has been a collision.",
+            "Road construction is underway.",
+            "Heavy snow has fallen.",
+            "A vehicle has broken down."
+          ],
+          "answer": 3,
+          "explain_vi": "\"A truck has broken down in the right lane near the Lakeview exit\" → xe tải chết máy."
+        },
+        {
+          "q": "What does the speaker suggest drivers do?",
+          "options": [
+            "Take the train",
+            "Use a different road",
+            "Leave home later",
+            "Drive in the right lane"
+          ],
+          "answer": 1,
+          "explain_vi": "\"drivers may want to take Route 7 instead\" → đi đường khác."
+        },
+        {
+          "q": "According to the speaker, what will happen tonight?",
+          "options": [
+            "Train signals will be repaired.",
+            "A highway will reopen.",
+            "Train service will be extended.",
+            "A tunnel will be closed."
+          ],
+          "answer": 3,
+          "explain_vi": "\"the Harbor Tunnel will be closed tonight from ten p.m. to five a.m. for cleaning\"."
+        }
+      ],
+      "translation_vi": "Bản tin giao thông 8 giờ trên Radio Coast FM, tôi là Mark Ellis. Lái xe vào thành phố sáng nay sẽ bị chậm trên Quốc lộ 12 do một xe tải chết máy ở làn phải gần lối ra Lakeview; cảnh sát dự kiến kéo đi trong vòng một giờ, trong lúc đó nên đi Đường 7. Tin vui cho người đi tàu: tuyến Xanh Lá đã chạy đúng giờ trở lại sau sự cố tín hiệu hôm qua. Đường hầm Harbor đóng tối nay từ 10 giờ tối đến 5 giờ sáng để vệ sinh.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-123.mp3"
+    },
+    {
+      "id": "l4-124",
+      "level": 3,
+      "accent": "US",
+      "topic": "small business",
+      "talk_type": "broadcast",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Welcome back to Small Business Hour. I'm Olivia Grant. Before the break, we were talking about why so many new restaurants close in their first year. Well, my next guest has done quite the opposite. Marcus Bell opened his first food truck just four years ago. Today, he runs eleven trucks and two restaurants, and he's never borrowed money from a bank. Yes, you heard that correctly. Not a single loan. Marcus is here to tell us how he managed that growth by reinvesting his profits and by testing new menu items at weekend markets before adding them to his restaurants. Later in the hour, we'll be taking your calls, so if you have a question for Marcus, the number is 555-0190. But first, a quick word from our sponsor."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What is the main topic of the program?",
+          "options": [
+            "Cooking techniques",
+            "Running a small business",
+            "Banking services",
+            "Restaurant reviews"
+          ],
+          "answer": 1,
+          "explain_vi": "Tên chương trình \"Small Business Hour\" và nội dung về cách Marcus phát triển doanh nghiệp → điều hành doanh nghiệp nhỏ."
+        },
+        {
+          "q": "Why does the speaker say, \"Yes, you heard that correctly\"?",
+          "options": [
+            "To repeat a phone number",
+            "To correct an earlier mistake",
+            "To respond to a caller's question",
+            "To emphasize that a fact is surprising"
+          ],
+          "answer": 3,
+          "explain_vi": "Câu trước: \"he's never borrowed money from a bank\" → nhấn mạnh sự thật đáng ngạc nhiên: không vay một khoản nào."
+        },
+        {
+          "q": "According to the speaker, how did Marcus try out new menu items?",
+          "options": [
+            "By holding tasting events at his restaurants",
+            "By surveying customers online",
+            "By asking other chefs for feedback",
+            "By selling them at weekend markets"
+          ],
+          "answer": 3,
+          "explain_vi": "\"testing new menu items at weekend markets before adding them to his restaurants\"."
+        }
+      ],
+      "translation_vi": "Chào mừng trở lại Small Business Hour, tôi là Olivia Grant. Trước giờ nghỉ, chúng ta bàn vì sao nhiều nhà hàng mới đóng cửa ngay năm đầu. Khách mời tiếp theo thì ngược lại: Marcus Bell mở xe bán đồ ăn đầu tiên bốn năm trước, nay có 11 xe và 2 nhà hàng mà chưa từng vay ngân hàng – đúng vậy, không một khoản vay nào. Anh sẽ chia sẻ cách tái đầu tư lợi nhuận và thử món mới ở các phiên chợ cuối tuần trước khi đưa vào nhà hàng. Lát nữa chúng tôi nhận cuộc gọi qua số 555-0190. Trước hết là đôi lời từ nhà tài trợ.",
+      "audio_marks": [
+        0.3
+      ],
+      "audio": "assets/audio/listening/l4-124.mp3"
+    }
+  ]
+}

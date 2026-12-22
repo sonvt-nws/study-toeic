@@ -12,8 +12,13 @@
       "example": "The conference fee includes meals and accommodation.",
       "example_vi": "Phí hội nghị bao gồm bữa ăn và chỗ ở.",
       "family": "accommodate (v)",
-      "collocations": ["hotel accommodation", "accommodations"],
-      "note_vi": "Chính tả 2 'c', 2 'm'. Anh-Mỹ thường dùng số nhiều: accommodations."
+      "collocations": [
+        "hotel accommodation",
+        "accommodations"
+      ],
+      "note_vi": "Chính tả 2 'c', 2 'm'. Anh-Mỹ thường dùng số nhiều: accommodations.",
+      "audio": "assets/audio/vocab/v09/accommodation.mp3",
+      "example_audio": "assets/audio/vocab/v09/accommodation-ex.mp3"
     },
     {
       "word": "reservation",
@@ -23,8 +28,13 @@
       "example": "I'd like to make a reservation for two nights.",
       "example_vi": "Tôi muốn đặt phòng hai đêm.",
       "family": "reserve (v), reserved (adj)",
-      "collocations": ["make a reservation", "confirm a reservation"],
-      "note_vi": "'make a reservation' (không nói 'do a reservation'). reservation còn nghĩa là sự e ngại (have reservations about)."
+      "collocations": [
+        "make a reservation",
+        "confirm a reservation"
+      ],
+      "note_vi": "'make a reservation' (không nói 'do a reservation'). reservation còn nghĩa là sự e ngại (have reservations about).",
+      "audio": "assets/audio/vocab/v09/reservation.mp3",
+      "example_audio": "assets/audio/vocab/v09/reservation-ex.mp3"
     },
     {
       "word": "check out",
@@ -34,8 +44,13 @@
       "example": "Guests must check out by 11 a.m.",
       "example_vi": "Khách phải trả phòng trước 11 giờ sáng.",
       "family": "checkout (n)",
-      "collocations": ["late checkout", "checkout time"],
-      "note_vi": "Văn nói: 'check out the new restaurant' = đi thử/xem thử."
+      "collocations": [
+        "late checkout",
+        "checkout time"
+      ],
+      "note_vi": "Văn nói: 'check out the new restaurant' = đi thử/xem thử.",
+      "audio": "assets/audio/vocab/v09/check-out.mp3",
+      "example_audio": "assets/audio/vocab/v09/check-out-ex.mp3"
     },
     {
       "word": "front desk",
@@ -44,8 +59,12 @@
       "meaning_vi": "quầy lễ tân",
       "example": "Please leave your key at the front desk.",
       "example_vi": "Vui lòng để lại chìa khóa ở quầy lễ tân.",
-      "collocations": ["front desk clerk"],
-      "note_vi": "Đồng nghĩa: reception desk."
+      "collocations": [
+        "front desk clerk"
+      ],
+      "note_vi": "Đồng nghĩa: reception desk.",
+      "audio": "assets/audio/vocab/v09/front-desk.mp3",
+      "example_audio": "assets/audio/vocab/v09/front-desk-ex.mp3"
     },
     {
       "word": "concierge",
@@ -54,7 +73,12 @@
       "meaning_vi": "nhân viên hỗ trợ khách (đặt tour, nhà hàng...)",
       "example": "The concierge can recommend restaurants nearby.",
       "example_vi": "Nhân viên hỗ trợ khách có thể giới thiệu nhà hàng gần đây.",
-      "collocations": ["concierge desk", "concierge service"]
+      "collocations": [
+        "concierge desk",
+        "concierge service"
+      ],
+      "audio": "assets/audio/vocab/v09/concierge.mp3",
+      "example_audio": "assets/audio/vocab/v09/concierge-ex.mp3"
     },
     {
       "word": "amenity",
@@ -63,8 +87,13 @@
       "meaning_vi": "tiện nghi",
       "example": "Hotel amenities include a pool, a gym, and free Wi-Fi.",
       "example_vi": "Tiện nghi khách sạn gồm hồ bơi, phòng gym và Wi-Fi miễn phí.",
-      "collocations": ["hotel amenities", "modern amenities"],
-      "note_vi": "Thường dùng số nhiều. Part 7 hay hỏi 'What amenity is NOT mentioned?'."
+      "collocations": [
+        "hotel amenities",
+        "modern amenities"
+      ],
+      "note_vi": "Thường dùng số nhiều. Part 7 hay hỏi 'What amenity is NOT mentioned?'.",
+      "audio": "assets/audio/vocab/v09/amenity.mp3",
+      "example_audio": "assets/audio/vocab/v09/amenity-ex.mp3"
     },
     {
       "word": "complimentary",
@@ -74,8 +103,13 @@
       "example": "All guests receive a complimentary breakfast.",
       "example_vi": "Tất cả khách được tặng bữa sáng miễn phí.",
       "family": "compliment (n, v)",
-      "collocations": ["complimentary breakfast", "complimentary shuttle"],
-      "note_vi": "Paraphrase = free, at no charge. Đừng nhầm complementary (bổ sung cho nhau) và compliment (lời khen)."
+      "collocations": [
+        "complimentary breakfast",
+        "complimentary shuttle"
+      ],
+      "note_vi": "Paraphrase = free, at no charge. Đừng nhầm complementary (bổ sung cho nhau) và compliment (lời khen).",
+      "audio": "assets/audio/vocab/v09/complimentary.mp3",
+      "example_audio": "assets/audio/vocab/v09/complimentary-ex.mp3"
     },
     {
       "word": "suite",
@@ -84,8 +118,13 @@
       "meaning_vi": "phòng hạng sang (nhiều gian)",
       "example": "The CEO stayed in the executive suite on the top floor.",
       "example_vi": "Tổng giám đốc ở trong phòng hạng sang trên tầng cao nhất.",
-      "collocations": ["executive suite", "honeymoon suite"],
-      "note_vi": "Đọc /swiːt/ giống sweet, không đọc như suit /suːt/."
+      "collocations": [
+        "executive suite",
+        "honeymoon suite"
+      ],
+      "note_vi": "Đọc /swiːt/ giống sweet, không đọc như suit /suːt/.",
+      "audio": "assets/audio/vocab/v09/suite.mp3",
+      "example_audio": "assets/audio/vocab/v09/suite-ex.mp3"
     },
     {
       "word": "housekeeping",
@@ -95,7 +134,11 @@
       "example": "Please call housekeeping if you need extra towels.",
       "example_vi": "Vui lòng gọi bộ phận buồng phòng nếu bạn cần thêm khăn.",
       "family": "housekeeper (n)",
-      "collocations": ["housekeeping staff"]
+      "collocations": [
+        "housekeeping staff"
+      ],
+      "audio": "assets/audio/vocab/v09/housekeeping.mp3",
+      "example_audio": "assets/audio/vocab/v09/housekeeping-ex.mp3"
     },
     {
       "word": "room service",
@@ -104,7 +147,11 @@
       "meaning_vi": "dịch vụ phục vụ tại phòng",
       "example": "Room service is available 24 hours a day.",
       "example_vi": "Dịch vụ phục vụ tại phòng có sẵn 24 giờ mỗi ngày.",
-      "collocations": ["order room service"]
+      "collocations": [
+        "order room service"
+      ],
+      "audio": "assets/audio/vocab/v09/room-service.mp3",
+      "example_audio": "assets/audio/vocab/v09/room-service-ex.mp3"
     },
     {
       "word": "occupancy",
@@ -114,8 +161,13 @@
       "example": "Hotel occupancy rates are highest in summer.",
       "example_vi": "Tỷ lệ lấp đầy khách sạn cao nhất vào mùa hè.",
       "family": "occupy (v), occupant (n), occupied (adj)",
-      "collocations": ["occupancy rate", "single occupancy"],
-      "note_vi": "occupied = có người (phòng, ghế). Part 1: 'All the seats are occupied.'"
+      "collocations": [
+        "occupancy rate",
+        "single occupancy"
+      ],
+      "note_vi": "occupied = có người (phòng, ghế). Part 1: 'All the seats are occupied.'",
+      "audio": "assets/audio/vocab/v09/occupancy.mp3",
+      "example_audio": "assets/audio/vocab/v09/occupancy-ex.mp3"
     },
     {
       "word": "lobby",
@@ -124,7 +176,12 @@
       "meaning_vi": "sảnh",
       "example": "Let's meet in the hotel lobby at 7 p.m.",
       "example_vi": "Hãy gặp nhau ở sảnh khách sạn lúc 7 giờ tối.",
-      "collocations": ["hotel lobby", "in the lobby"]
+      "collocations": [
+        "hotel lobby",
+        "in the lobby"
+      ],
+      "audio": "assets/audio/vocab/v09/lobby.mp3",
+      "example_audio": "assets/audio/vocab/v09/lobby-ex.mp3"
     },
     {
       "word": "accommodate",
@@ -134,8 +191,13 @@
       "example": "The banquet hall can accommodate up to 300 guests.",
       "example_vi": "Sảnh tiệc có thể chứa tới 300 khách.",
       "family": "accommodation (n), accommodating (adj)",
-      "collocations": ["accommodate a request", "accommodate up to"],
-      "note_vi": "Hai nghĩa: sức chứa (accommodate 300 people) và đáp ứng nhu cầu (accommodate special requests)."
+      "collocations": [
+        "accommodate a request",
+        "accommodate up to"
+      ],
+      "note_vi": "Hai nghĩa: sức chứa (accommodate 300 people) và đáp ứng nhu cầu (accommodate special requests).",
+      "audio": "assets/audio/vocab/v09/accommodate.mp3",
+      "example_audio": "assets/audio/vocab/v09/accommodate-ex.mp3"
     },
     {
       "word": "guest",
@@ -144,8 +206,13 @@
       "meaning_vi": "khách",
       "example": "Hotel guests can use the fitness center for free.",
       "example_vi": "Khách lưu trú có thể dùng phòng gym miễn phí.",
-      "collocations": ["hotel guest", "guest speaker"],
-      "note_vi": "guest speaker = diễn giả khách mời."
+      "collocations": [
+        "hotel guest",
+        "guest speaker"
+      ],
+      "note_vi": "guest speaker = diễn giả khách mời.",
+      "audio": "assets/audio/vocab/v09/guest.mp3",
+      "example_audio": "assets/audio/vocab/v09/guest-ex.mp3"
     },
     {
       "word": "rate",
@@ -155,8 +222,14 @@
       "example": "We offer special rates for groups of ten or more.",
       "example_vi": "Chúng tôi có giá ưu đãi cho nhóm từ mười người trở lên.",
       "family": "rate (v), rating (n)",
-      "collocations": ["room rate", "at a rate of", "discounted rate"],
-      "note_vi": "rate (v) = đánh giá (highly rated). 'first-rate' = hạng nhất."
+      "collocations": [
+        "room rate",
+        "at a rate of",
+        "discounted rate"
+      ],
+      "note_vi": "rate (v) = đánh giá (highly rated). 'first-rate' = hạng nhất.",
+      "audio": "assets/audio/vocab/v09/rate.mp3",
+      "example_audio": "assets/audio/vocab/v09/rate-ex.mp3"
     },
     {
       "word": "spacious",
@@ -166,7 +239,11 @@
       "example": "All rooms are spacious and have a view of the sea.",
       "example_vi": "Tất cả phòng đều rộng rãi và nhìn ra biển.",
       "family": "space (n)",
-      "collocations": ["spacious room"]
+      "collocations": [
+        "spacious room"
+      ],
+      "audio": "assets/audio/vocab/v09/spacious.mp3",
+      "example_audio": "assets/audio/vocab/v09/spacious-ex.mp3"
     },
     {
       "word": "luxurious",
@@ -176,7 +253,12 @@
       "example": "The resort offers luxurious rooms at affordable prices.",
       "example_vi": "Khu nghỉ dưỡng có phòng sang trọng với giá phải chăng.",
       "family": "luxury (n)",
-      "collocations": ["luxury hotel", "luxurious suite"]
+      "collocations": [
+        "luxury hotel",
+        "luxurious suite"
+      ],
+      "audio": "assets/audio/vocab/v09/luxurious.mp3",
+      "example_audio": "assets/audio/vocab/v09/luxurious-ex.mp3"
     },
     {
       "word": "fully booked",
@@ -185,8 +267,12 @@
       "meaning_vi": "hết chỗ, kín phòng",
       "example": "Unfortunately, the hotel is fully booked that weekend.",
       "example_vi": "Rất tiếc, khách sạn đã kín phòng vào cuối tuần đó.",
-      "collocations": ["be fully booked"],
-      "note_vi": "Paraphrase: no rooms available, sold out, no vacancy."
+      "collocations": [
+        "be fully booked"
+      ],
+      "note_vi": "Paraphrase: no rooms available, sold out, no vacancy.",
+      "audio": "assets/audio/vocab/v09/fully-booked.mp3",
+      "example_audio": "assets/audio/vocab/v09/fully-booked-ex.mp3"
     },
     {
       "word": "wake-up call",
@@ -195,7 +281,11 @@
       "meaning_vi": "cuộc gọi báo thức",
       "example": "Could I have a wake-up call at 6 a.m., please?",
       "example_vi": "Cho tôi một cuộc gọi báo thức lúc 6 giờ sáng được không?",
-      "collocations": ["request a wake-up call"]
+      "collocations": [
+        "request a wake-up call"
+      ],
+      "audio": "assets/audio/vocab/v09/wake-up-call.mp3",
+      "example_audio": "assets/audio/vocab/v09/wake-up-call-ex.mp3"
     },
     {
       "word": "key card",
@@ -204,7 +294,11 @@
       "meaning_vi": "thẻ khóa phòng",
       "example": "My key card isn't working, so I can't open the door.",
       "example_vi": "Thẻ khóa phòng của tôi không hoạt động nên tôi không mở được cửa.",
-      "collocations": ["replace a key card"]
+      "collocations": [
+        "replace a key card"
+      ],
+      "audio": "assets/audio/vocab/v09/key-card.mp3",
+      "example_audio": "assets/audio/vocab/v09/key-card-ex.mp3"
     },
     {
       "word": "banquet",
@@ -213,7 +307,12 @@
       "meaning_vi": "tiệc lớn, yến tiệc",
       "example": "The awards banquet will be held in the Grand Ballroom.",
       "example_vi": "Tiệc trao giải sẽ được tổ chức tại Phòng khiêu vũ lớn.",
-      "collocations": ["banquet hall", "awards banquet"]
+      "collocations": [
+        "banquet hall",
+        "awards banquet"
+      ],
+      "audio": "assets/audio/vocab/v09/banquet.mp3",
+      "example_audio": "assets/audio/vocab/v09/banquet-ex.mp3"
     },
     {
       "word": "valet",
@@ -222,7 +321,11 @@
       "meaning_vi": "nhân viên đỗ xe hộ",
       "example": "Valet parking is available at the main entrance.",
       "example_vi": "Dịch vụ đỗ xe hộ có sẵn tại lối vào chính.",
-      "collocations": ["valet parking"]
+      "collocations": [
+        "valet parking"
+      ],
+      "audio": "assets/audio/vocab/v09/valet.mp3",
+      "example_audio": "assets/audio/vocab/v09/valet-ex.mp3"
     },
     {
       "word": "linen",
@@ -231,7 +334,12 @@
       "meaning_vi": "khăn trải giường, đồ vải (ga, gối, khăn)",
       "example": "Bed linens are changed daily.",
       "example_vi": "Ga trải giường được thay hằng ngày.",
-      "collocations": ["bed linens", "table linens"]
+      "collocations": [
+        "bed linens",
+        "table linens"
+      ],
+      "audio": "assets/audio/vocab/v09/linen.mp3",
+      "example_audio": "assets/audio/vocab/v09/linen-ex.mp3"
     },
     {
       "word": "fitness center",
@@ -241,7 +349,11 @@
       "example": "The fitness center is on the second floor.",
       "example_vi": "Phòng tập thể dục nằm ở tầng hai.",
       "family": "fit (adj)",
-      "collocations": ["hotel fitness center"]
+      "collocations": [
+        "hotel fitness center"
+      ],
+      "audio": "assets/audio/vocab/v09/fitness-center.mp3",
+      "example_audio": "assets/audio/vocab/v09/fitness-center-ex.mp3"
     },
     {
       "word": "hospitality",
@@ -251,7 +363,11 @@
       "example": "Thank you for your warm hospitality during our visit.",
       "example_vi": "Cảm ơn sự hiếu khách nồng hậu của bạn trong chuyến thăm của chúng tôi.",
       "family": "hospitable (adj)",
-      "collocations": ["hospitality industry"]
+      "collocations": [
+        "hospitality industry"
+      ],
+      "audio": "assets/audio/vocab/v09/hospitality.mp3",
+      "example_audio": "assets/audio/vocab/v09/hospitality-ex.mp3"
     },
     {
       "word": "overlook",
@@ -260,8 +376,13 @@
       "meaning_vi": "nhìn ra (quang cảnh); bỏ sót",
       "example": "Our rooms overlook the harbor.",
       "example_vi": "Các phòng của chúng tôi nhìn ra bến cảng.",
-      "collocations": ["overlook the ocean", "overlook a mistake"],
-      "note_vi": "Hai nghĩa: nhìn xuống/ra (overlook the park) và bỏ sót (overlook an error)."
+      "collocations": [
+        "overlook the ocean",
+        "overlook a mistake"
+      ],
+      "note_vi": "Hai nghĩa: nhìn xuống/ra (overlook the park) và bỏ sót (overlook an error).",
+      "audio": "assets/audio/vocab/v09/overlook.mp3",
+      "example_audio": "assets/audio/vocab/v09/overlook-ex.mp3"
     },
     {
       "word": "stay",
@@ -271,7 +392,12 @@
       "example": "We hope you enjoy your stay with us.",
       "example_vi": "Chúng tôi hy vọng bạn có kỳ lưu trú vui vẻ.",
       "family": "stay (v)",
-      "collocations": ["enjoy your stay", "extended stay"]
+      "collocations": [
+        "enjoy your stay",
+        "extended stay"
+      ],
+      "audio": "assets/audio/vocab/v09/stay.mp3",
+      "example_audio": "assets/audio/vocab/v09/stay-ex.mp3"
     },
     {
       "word": "inclusive",
@@ -281,8 +407,13 @@
       "example": "The package is all-inclusive, so meals are covered.",
       "example_vi": "Gói này là trọn gói nên đã bao gồm bữa ăn.",
       "family": "include (v), inclusion (n)",
-      "collocations": ["all-inclusive", "inclusive of tax"],
-      "note_vi": "'inclusive of' = bao gồm (inclusive of tax)."
+      "collocations": [
+        "all-inclusive",
+        "inclusive of tax"
+      ],
+      "note_vi": "'inclusive of' = bao gồm (inclusive of tax).",
+      "audio": "assets/audio/vocab/v09/inclusive.mp3",
+      "example_audio": "assets/audio/vocab/v09/inclusive-ex.mp3"
     },
     {
       "word": "upscale",
@@ -291,8 +422,13 @@
       "meaning_vi": "cao cấp",
       "example": "The hotel is located in an upscale neighborhood.",
       "example_vi": "Khách sạn nằm trong một khu dân cư cao cấp.",
-      "collocations": ["upscale restaurant", "upscale hotel"],
-      "note_vi": "Đồng nghĩa: high-end, luxury."
+      "collocations": [
+        "upscale restaurant",
+        "upscale hotel"
+      ],
+      "note_vi": "Đồng nghĩa: high-end, luxury.",
+      "audio": "assets/audio/vocab/v09/upscale.mp3",
+      "example_audio": "assets/audio/vocab/v09/upscale-ex.mp3"
     },
     {
       "word": "porter",
@@ -301,8 +437,12 @@
       "meaning_vi": "nhân viên khuân vác hành lý",
       "example": "A porter will take your bags to your room.",
       "example_vi": "Một nhân viên khuân vác sẽ mang túi lên phòng cho bạn.",
-      "collocations": ["hotel porter"],
-      "note_vi": "Anh-Mỹ ở khách sạn còn gọi là bellhop."
+      "collocations": [
+        "hotel porter"
+      ],
+      "note_vi": "Anh-Mỹ ở khách sạn còn gọi là bellhop.",
+      "audio": "assets/audio/vocab/v09/porter.mp3",
+      "example_audio": "assets/audio/vocab/v09/porter-ex.mp3"
     }
   ]
 }

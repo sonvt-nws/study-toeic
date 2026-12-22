@@ -1,0 +1,1639 @@
+{
+  "title": "Real voices – VOA Learning English",
+  "title_vi": "Nghe giọng người thật (VOA Learning English)",
+  "license_vi": "Nội dung VOA Learning English thuộc public domain — được phép dùng lại, ghi nguồn learningenglish.voanews.com.",
+  "items": [
+    {
+      "id": "voa-001",
+      "title": "Lesson 1: Budget Cuts",
+      "series": "Let's Learn English – Level 2",
+      "level": 1,
+      "accent": "US",
+      "duration_sec": 248,
+      "audio": "assets/audio/voa/lle2-lesson01-budget-cuts.mp3",
+      "source_url": "https://learningenglish.voanews.com/a/lets-learn-english-level-2-lesson1/3960391.html",
+      "credit": "VOA Learning English (learningenglish.voanews.com)",
+      "transcript": "Anna: Hum. Oh! “Important meeting. Everyone must come.” Well, back to work! And my boss has called a meeting. I wonder what it's about. Maybe we're all getting raises! Ooo, there's Jonathan! Maybe he knows.\n\nProfessor Bot: Hi! I'm Professor Bot! This video is all about work. People talk about jobs and things that happen at work. Your assignment is to find as many work words as you can. Don't worry, I'll help.\n\nAnna: So, Jonathan, what do you think today's meeting is about? The email sounded important.\n\nJonathan: Well, I have heard people in the building talking about budget cuts.\n\nAnna: Oh! Budget cuts? Wait, who has been talking about budget cuts?\n\nJonathan: Mark in Accounting.\n\nAnna: Mark in Accounting? That's one person. That's not “people.”\n\nJonathan: I know, but Mark knows everything that goes on at The Studio.\n\nAnna: That is true. But wait, look at us. We shouldn't gossip. That's how rumors start. We'll just go to the meeting and see what happens.\n\nJonathan: You're right. No more talk about budget cuts.\n\nAmelia: Budget cuts? Oh no!\n\nAmelia: I just heard Anna and Jonathan talking about budget cuts.\n\nKaveh: That must be what the meeting is about. When there are budget cuts, people lose their jobs.\n\nAmelia: Not you. You're a good reporter.\n\nKaveh: And it's not you. You've done a great job as a videographer.\n\nAmelia: I can't go back to being a detective. Criminals scare me!\n\nKaveh: And I can't go back to being a teacher! High school kids scare me!\n\nProfessor Bot: Did you hear any work words? They talked about a lot of jobs. You can make the name of a job by adding an ending to a verb! Kaveh reports, so, he's a reporter. Amelia used to detect, so she was a detective. If you teach, you're a teacher. And a videographer….uh, I think you understand. Back to the story.\n\nKaveh: Penelope, have you heard the news? Today's meeting is about budget cuts.\n\nPenelope: That's awful! What should I do?\n\nKaveh: Update your résumé. I’ve already updated mine. I’ll see you at the meeting.\n\nMs. Weaver: Hello everyone! Quiet, please. Quiet, please!\n\nMs. Weaver: This meeting won’t take long. Then you can all leave.\n\nMs. Weaver: What is wrong with everyone? You look like I'm going to fire you. Ha-ha-ha-ha-ha! Seriously, what is wrong with everyone?\n\nAnna: Excuse me, Ms. Weaver?\n\nMs. Weaver: Yes, Anna.\n\nAnna: Well, everyone has been worrying about, you know … We’ve been worrying that you are going to fire us!\n\nMs. Weaver: I’m not going to fire any of you! No! The reason for this meeting is to tell you what a good job you’ve been doing and give out new assignments. Budget cuts have been happening. But only one person has lost their job -- Mark in Accounting? Now, let’s talk about those new assignments.\n\nProfessor Bot: Ms. Weaver's team is doing a good job! How did you do? Did you find all of the work words? Here's a list you can check.",
+      "summary_vi": "Nhân viên tại The Studio nghe tin đồn về việc cắt giảm ngân sách và lo sợ bị sa thải trước cuộc họp do sếp triệu tập. Hóa ra cuộc họp chỉ để khen ngợi nhóm và giao nhiệm vụ mới; người duy nhất mất việc là Mark ở phòng Kế toán.",
+      "vocab": [
+        {
+          "word": "budget cuts",
+          "meaning_vi": "cắt giảm ngân sách"
+        },
+        {
+          "word": "accounting",
+          "meaning_vi": "phòng/bộ phận kế toán"
+        },
+        {
+          "word": "gossip",
+          "meaning_vi": "buôn chuyện, nói chuyện phiếm về người khác"
+        },
+        {
+          "word": "rumor",
+          "meaning_vi": "tin đồn"
+        },
+        {
+          "word": "update your résumé",
+          "meaning_vi": "cập nhật sơ yếu lý lịch (CV)"
+        },
+        {
+          "word": "fire (someone)",
+          "meaning_vi": "sa thải ai đó"
+        },
+        {
+          "word": "assignment",
+          "meaning_vi": "nhiệm vụ được giao"
+        },
+        {
+          "word": "raise",
+          "meaning_vi": "sự tăng lương"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Why does Anna think there is going to be a meeting?",
+          "options": [
+            "She received an email from her boss.",
+            "Jonathan invited her to lunch.",
+            "Mark in Accounting called her.",
+            "She saw a notice about budget cuts."
+          ],
+          "answer": 0,
+          "explain_vi": "Anna đọc email: “Important meeting. Everyone must come.” và nói “my boss has called a meeting.”"
+        },
+        {
+          "question": "Where did Jonathan hear about the budget cuts?",
+          "options": [
+            "From Ms. Weaver",
+            "From Mark in Accounting",
+            "From a news report",
+            "From Penelope"
+          ],
+          "answer": 1,
+          "explain_vi": "Jonathan trả lời: “Mark in Accounting.”"
+        },
+        {
+          "question": "What does Kaveh advise Penelope to do?",
+          "options": [
+            "Ask for a raise",
+            "Talk to Ms. Weaver",
+            "Update her résumé",
+            "Skip the meeting"
+          ],
+          "answer": 2,
+          "explain_vi": "Kaveh nói: “Update your résumé. I’ve already updated mine.”"
+        },
+        {
+          "question": "What is the real purpose of the meeting?",
+          "options": [
+            "To announce that the office is closing",
+            "To fire several employees",
+            "To introduce a new manager",
+            "To praise the team and give new assignments"
+          ],
+          "answer": 3,
+          "explain_vi": "Ms. Weaver: “The reason for this meeting is to tell you what a good job you’ve been doing and give out new assignments.”"
+        },
+        {
+          "question": "Who lost their job?",
+          "options": [
+            "Amelia",
+            "Mark in Accounting",
+            "Kaveh",
+            "Nobody"
+          ],
+          "answer": 1,
+          "explain_vi": "Ms. Weaver: “But only one person has lost their job -- Mark in Accounting?”"
+        }
+      ]
+    },
+    {
+      "id": "voa-002",
+      "title": "A 'Working' Vocabulary on Words to the Wise",
+      "series": "Words to the Wise",
+      "level": 2,
+      "accent": "US",
+      "duration_sec": 267,
+      "audio": "assets/audio/voa/words-to-the-wise-working-vocabulary.mp3",
+      "source_url": "https://learningenglish.voanews.com/a/working-vocabulary-on-words-to-the-wise/3791190.html",
+      "credit": "VOA Learning English (learningenglish.voanews.com)",
+      "transcript": "Hello again from the Learning English studio at the Voice of America. I’m Dorothy Gundy. Learning English reporter Pete Musto has joined me today. Hi Pete.\n\nHi Dorothy.\n\nWe want to talk about the English words and phrases that our audience wants to learn about on “Words to the Wise.” So, we asked for suggestions from you. And we got ideas!\n\nWe did. Our fan Gustavo, for one, proposed a show about words found in the work world. Today, that is what we will talk about.\n\nI think first we should think of words that are similar in meaning to “job.”\n\nThere are lots. Like “occupation.” It is kind of a more formal term than job but it means the same thing. Someone might ask you “what’s your job?” or they could ask “what’s your occupation?” and it would mean the same thing.\n\nRight -- both are perfectly acceptable usages. And, another word you use is “profession,” as in “what is your profession?” And even more commonly used “what do you do for a living?” That means “what’s your job?” as well.\n\nBut job, occupation and profession cannot always be used in the exact same way. For example, let’s say you apply for a position at a college and you are hired. You might excitedly tell a friend, “I got the job!” You would not say “I got the occupation!” –- “I got the profession!”\n\nNo, of course not. That would sound very strange.\n\nStrange, indeed.\n\nYou would always use job in that structure. Or you could use the word “position.”\n\nTrue, that’s a fine substitute. Now, let’s say you remained in that job, or continued that kind of work, for a long time. That becomes what we call a “career.”\n\nMerriam Webster’s Learner’s Dictionary defines a career as a profession for which one trains and which is undertaken as a permanent calling.\n\nYou could have a career in academia, which means university teaching. Or you could have a career in engineering, acting or journalism!\n\nThere are a lot of fields or trades to go into.\n\nFields? Trades?\n\nYes. Not field like an open land covered in grass and other plants. Field can also be defined as an area or division of an activity, subject, or profession -- like medicine. Trade is similar: the business or work in which one engages regularly.\n\nSo, let’s try to put this all together. You’re at a party and you meet someone new. You might say, “So what do you do for a living?”\n\nAnd they answer: “I’m retired…”\n\nOh, lucky you!\n\nRight… “but I was in the pharmaceutical trade.”\n\nOh, what was your job, sales?\n\nNo. I was in the drug development field. I created a cure for the common cold and made a gazillion dollars.\n\nWow, sounds like you had a wonderful career!\n\nWell, Pete, I think our “job” here is done. But we will revisit the subject of “work-talk” at another time on Words to the Wise.\n\nThanks for joining us today. And please keep your comments coming. Tell us what you’d like to hear about on Words to the Wise.\n\nI’m Pete Musto.\n\nAnd I’m Dorothy Gundy.",
+      "summary_vi": "Hai người dẫn Dorothy Gundy và Pete Musto trò chuyện về các từ chỉ công việc: job, occupation, profession, position, career, field và trade. Họ giải thích khác biệt cách dùng và kết thúc bằng một đoạn hội thoại mẫu tại bữa tiệc.",
+      "vocab": [
+        {
+          "word": "occupation",
+          "meaning_vi": "nghề nghiệp (trang trọng hơn job)"
+        },
+        {
+          "word": "profession",
+          "meaning_vi": "nghề chuyên môn"
+        },
+        {
+          "word": "position",
+          "meaning_vi": "vị trí công việc"
+        },
+        {
+          "word": "career",
+          "meaning_vi": "sự nghiệp"
+        },
+        {
+          "word": "field",
+          "meaning_vi": "lĩnh vực"
+        },
+        {
+          "word": "trade",
+          "meaning_vi": "ngành nghề, nghề buôn bán"
+        },
+        {
+          "word": "retired",
+          "meaning_vi": "đã nghỉ hưu"
+        },
+        {
+          "word": "pharmaceutical",
+          "meaning_vi": "thuộc ngành dược"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What is the topic of today's program?",
+          "options": [
+            "How to write a résumé",
+            "Words used in the world of work",
+            "Business email phrases",
+            "Famous American companies"
+          ],
+          "answer": 1,
+          "explain_vi": "“Our fan Gustavo, for one, proposed a show about words found in the work world. Today, that is what we will talk about.”"
+        },
+        {
+          "question": "According to the speakers, which word is more formal than \"job\"?",
+          "options": [
+            "Occupation",
+            "Trade",
+            "Living",
+            "Field"
+          ],
+          "answer": 0,
+          "explain_vi": "“Like ‘occupation.’ It is kind of a more formal term than job but it means the same thing.”"
+        },
+        {
+          "question": "Which sentence would sound strange, according to the speakers?",
+          "options": [
+            "I got the job!",
+            "I got the position!",
+            "I got the occupation!",
+            "What do you do for a living?"
+          ],
+          "answer": 2,
+          "explain_vi": "“You would not say ‘I got the occupation!’ –- ‘I got the profession!’ No, of course not. That would sound very strange.”"
+        },
+        {
+          "question": "What is a \"career\"?",
+          "options": [
+            "A job you do for one summer",
+            "A job you remain in for a long time",
+            "A part-time job",
+            "A job in a factory"
+          ],
+          "answer": 1,
+          "explain_vi": "“Now, let’s say you remained in that job, or continued that kind of work, for a long time. That becomes what we call a ‘career.’”"
+        },
+        {
+          "question": "In the party example, what field did the retired person work in?",
+          "options": [
+            "Sales",
+            "Journalism",
+            "Drug development",
+            "Engineering"
+          ],
+          "answer": 2,
+          "explain_vi": "“No. I was in the drug development field.”"
+        }
+      ]
+    },
+    {
+      "id": "voa-003",
+      "title": "Tips for Better Conversations in English at Work",
+      "series": "Education Tips",
+      "level": 2,
+      "accent": "US",
+      "duration_sec": 259,
+      "audio": "assets/audio/voa/tips-conversations-at-work.mp3",
+      "source_url": "https://learningenglish.voanews.com/a/tips-for-better-conversations-at-work/5726549.html",
+      "credit": "VOA Learning English (learningenglish.voanews.com)",
+      "transcript": "When we are learning a new language, carrying on a conversation can be difficult. It is even harder when there is the added pressure of doing a job well using the new language. One of our readers, Emre, works at a job that requires him to talk with customers in English. He recently asked for advice on how he can improve his listening skills.\n\nThere are probably many other readers who use English in their daily work, too. So today, we will suggest some simple learning strategies to improve your ability to listen and carry on conversations.\n\nA learning strategy can be a thought or an action you take to make learning easier.\n\nHere are four strategies for you to consider.\n\nPredict\n\nThe first strategy is to predict what you will hear. Maybe your customers sometimes say they have problems with placing an order on your website. You can think about the ways they usually ask about that problem. What words do they often use in that kind of conversation? For example, customers may often use the word “order.”\n\nFocus\n\nThe next strategy is to prepare a list of those words and listen for them when a customer begins talking with you. I call this “focusing when you listen.” The next time you are listening to a customer, pay attention to the key words that help you understand their question.\n\nAsk\n\nNext, think about what you can say to the customer to let them know you need a little help understanding them. You can let the customer know you are an English learner.\n\nThere are two questions you can ask. At the beginning of the conversation, you can ask, “Would you please speak more slowly?”\n\nThe other kind of question is one I call, “asking to clarify.” Remember, you predicted some of the words your customers may use. You should listen closely for those words. When you hear one, you can ask the customer a short question to be sure. “Did you say you want to order?”\n\nRehearse\n\nYou can prepare your answers to customers’ questions and rehearse them in your free time. You may want to keep a notebook with your usual answers. You can practice saying them out loud to yourself.\n\nPutting them together\n\nFinally, you can put all these actions and thoughts together. Let’s say a customer calls and says:\n\nI want to order some face cream but I cannot find the button for ordering.\n\nYou are not sure of the product the customer wants. But you did note the words “order” and “button,” so you can ask a question to clarify the customer’s request. You rehearsed this question:\n\nAre you looking for the button to order?\n\nThe customer says, “Yes.” Then, you can ask another question that you practiced.\n\nMay I ask the name of the product you want to order?\n\nWe hope that these four strategies will help you to better deal with your customers in English. Learning English takes time and effort, but sometimes a few good strategies make things easier.\n\nAnother way you can prepare is to listen to English movies and podcasts as often as you can. The more you listen to conversations in English, the more you will understand over time.\n\nI’m Jill Robbins.\n\nJill Robbins wrote this story for VOA Learning English. Ashley Thompson was the editor.",
+      "summary_vi": "Bài trả lời câu hỏi của Emre, người phải nói tiếng Anh với khách hàng trong công việc. Bốn chiến lược được gợi ý: dự đoán (predict), tập trung vào từ khóa (focus), hỏi để làm rõ (ask) và luyện tập trước câu trả lời (rehearse).",
+      "vocab": [
+        {
+          "word": "strategy",
+          "meaning_vi": "chiến lược, cách làm"
+        },
+        {
+          "word": "predict",
+          "meaning_vi": "dự đoán"
+        },
+        {
+          "word": "place an order",
+          "meaning_vi": "đặt hàng"
+        },
+        {
+          "word": "clarify",
+          "meaning_vi": "làm rõ"
+        },
+        {
+          "word": "rehearse",
+          "meaning_vi": "diễn tập, luyện trước"
+        },
+        {
+          "word": "key words",
+          "meaning_vi": "từ khóa"
+        },
+        {
+          "word": "customer",
+          "meaning_vi": "khách hàng"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Why did Emre ask for advice?",
+          "options": [
+            "He wants to pass an English exam.",
+            "He needs to talk with customers in English at work.",
+            "He is preparing a presentation.",
+            "He wants to work abroad."
+          ],
+          "answer": 1,
+          "explain_vi": "“Emre, works at a job that requires him to talk with customers in English. He recently asked for advice on how he can improve his listening skills.”"
+        },
+        {
+          "question": "What is the first strategy the speaker suggests?",
+          "options": [
+            "Rehearse your answers",
+            "Ask the customer to repeat",
+            "Predict what you will hear",
+            "Take notes during the call"
+          ],
+          "answer": 2,
+          "explain_vi": "“The first strategy is to predict what you will hear.”"
+        },
+        {
+          "question": "What question does the speaker suggest asking at the beginning of a conversation?",
+          "options": [
+            "May I have your name?",
+            "Would you please speak more slowly?",
+            "Did you say you want to order?",
+            "Can I call you back?"
+          ],
+          "answer": 1,
+          "explain_vi": "“At the beginning of the conversation, you can ask, ‘Would you please speak more slowly?’”"
+        },
+        {
+          "question": "In the example, what does the customer want to buy?",
+          "options": [
+            "Face cream",
+            "A button",
+            "A notebook",
+            "A movie ticket"
+          ],
+          "answer": 0,
+          "explain_vi": "Khách hàng nói: “I want to order some face cream but I cannot find the button for ordering.”"
+        },
+        {
+          "question": "What does the speaker recommend doing in your free time?",
+          "options": [
+            "Reading business news",
+            "Rehearsing your usual answers out loud",
+            "Writing emails to customers",
+            "Learning new grammar rules"
+          ],
+          "answer": 1,
+          "explain_vi": "“You can prepare your answers to customers’ questions and rehearse them in your free time... You can practice saying them out loud to yourself.”"
+        }
+      ]
+    },
+    {
+      "id": "voa-004",
+      "title": "Making Polite Requests in Email",
+      "series": "Everyday Grammar",
+      "level": 2,
+      "accent": "US",
+      "duration_sec": 332,
+      "audio": "assets/audio/voa/polite-requests-in-email.mp3",
+      "source_url": "https://learningenglish.voanews.com/a/making-polite-requests-in-email/6667153.html",
+      "credit": "VOA Learning English (learningenglish.voanews.com)",
+      "transcript": "Hello. In this week’s Everyday Grammar report, we will talk about how to communicate politely in emails, especially when making requests.\n\nSamuel from China recently wrote to us asking about how to communicate more effectively in email.\n\nThank you, Samuel for suggesting the idea.\n\nKnowing how to express politeness is important, especially if you are emailing in English for a job or school.\n\nLet’s consider a few ways to make our communication by email more polite when making requests.\n\nPoliteness\n\nWhen writing a request by email, there are several ways to express your politeness.\n\nTurning a command into a question\n\nInstead of making your request as a command, turn the request into a question. Commands or imperatives use the “you” form of a verb to create the command.\n\nInstead of:\n\nPlease meet me at 5 PM.\n\nYou could say:\n\nDo you want to meet me at 5 PM?\n\nHere we use a yes or no question to make the request.\n\nYou can make a yes or no question this way:\n\nAuxiliary Verb + Subject + Main Verb\n\nThe question permits the receiver a choice which is more polite. The receiver could say “yes” or “no” and provide a reason or suggest a different time to meet.\n\nUse of please\n\nDid you notice anything about the use of “please” in the above examples?\n\nThe word “please” was used in the command. And it was not used in the more polite question.\n\nWe do not always have to use please to make a polite request. Sometimes the use of “please” can come across as too strong or demanding. In email, we do not always pick up on the tone of what is written.\n\nCould you please meet me at 5 PM?\n\nThis question may come across as too strong.\n\nWould you like to meet me at 5 PM?\n\nUsing “would like” is a polite way to offer and make requests. The use of “please” is not necessary here.\n\nRequests with modals\n\nModals are verbs that are used to express possibility, ability, or necessity. These include verbs like would, could, will, and can, among others.\n\nYou can use modals with your question to make a request. “Could” and “Would” are the more polite forms. “Can” and “will” are still polite, but they are used for requests that are more casual or informal.\n\nHere are some common expressions with modals to make your request:\n\nCould\n\nCould you help me with this?\n\nDo you think you could meet me later next week?\n\nWould\n\nWould you have time to help me?\n\nWould you be able to take me to the store later?\n\nWill\n\nWill you still pick me up from the airport?\n\nCan\n\nCan you get me a coffee if you’re going to the café?\n\nWhen we use these modals to make requests, the level of politeness is understood because the polite meaning is attached to the modal itself.\n\nClosing thoughts\n\nToday, we talked about three ways to make our requests more polite. We can turn a command statement into a question. We can choose to use or not use “please” when making the request. And we can use modals to help express the request.\n\nNext time we will continue our report about politeness in emails, covering three more ways to make polite requests.\n\nNow it is your turn! Practice politely requesting something using the three ways discussed above. For example, you could request a favorite language or grammar subject for us to explore. Let us know in the comments below or write to us at learningenglish@voanews.com. We might use your message in a future episode of Everyday Grammar!\n\nI’m Faith Pirlo.\n\nAnd I’m Jill Robbins.\n\nFaith Pirlo wrote this report for VOA Learning English.",
+      "summary_vi": "Faith Pirlo và Jill Robbins hướng dẫn cách viết yêu cầu lịch sự trong email: chuyển câu mệnh lệnh thành câu hỏi, cân nhắc dùng hoặc không dùng “please”, và dùng động từ khuyết thiếu (could, would, will, can). “Could” và “would” lịch sự hơn “can” và “will”.",
+      "vocab": [
+        {
+          "word": "request",
+          "meaning_vi": "lời yêu cầu, đề nghị"
+        },
+        {
+          "word": "politeness",
+          "meaning_vi": "sự lịch sự"
+        },
+        {
+          "word": "command / imperative",
+          "meaning_vi": "câu mệnh lệnh"
+        },
+        {
+          "word": "auxiliary verb",
+          "meaning_vi": "trợ động từ"
+        },
+        {
+          "word": "modal",
+          "meaning_vi": "động từ khuyết thiếu"
+        },
+        {
+          "word": "tone",
+          "meaning_vi": "giọng điệu, sắc thái"
+        },
+        {
+          "word": "casual / informal",
+          "meaning_vi": "thân mật, không trang trọng"
+        },
+        {
+          "word": "come across as",
+          "meaning_vi": "tạo ấn tượng là"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What is the main topic of the report?",
+          "options": [
+            "How to write a cover letter",
+            "How to make polite requests in email",
+            "How to end a business meeting",
+            "How to use the past tense"
+          ],
+          "answer": 1,
+          "explain_vi": "“we will talk about how to communicate politely in emails, especially when making requests.”"
+        },
+        {
+          "question": "Why is turning a command into a question more polite?",
+          "options": [
+            "It is shorter.",
+            "It gives the receiver a choice.",
+            "It uses the word \"please.\"",
+            "It sounds more formal."
+          ],
+          "answer": 1,
+          "explain_vi": "“The question permits the receiver a choice which is more polite.”"
+        },
+        {
+          "question": "What do the speakers say about the word \"please\"?",
+          "options": [
+            "It must be used in every request.",
+            "It is only used in spoken English.",
+            "It can sometimes sound too strong or demanding.",
+            "It should come at the end of the email."
+          ],
+          "answer": 2,
+          "explain_vi": "“Sometimes the use of ‘please’ can come across as too strong or demanding.”"
+        },
+        {
+          "question": "Which modals are described as the more polite forms?",
+          "options": [
+            "Can and will",
+            "Could and would",
+            "Must and should",
+            "May and might"
+          ],
+          "answer": 1,
+          "explain_vi": "“‘Could’ and ‘Would’ are the more polite forms. ‘Can’ and ‘will’ are still polite, but they are used for requests that are more casual or informal.”"
+        },
+        {
+          "question": "What will the next report cover?",
+          "options": [
+            "Three more ways to make polite requests",
+            "How to apologize in email",
+            "Writing subject lines",
+            "Formal greetings"
+          ],
+          "answer": 0,
+          "explain_vi": "“Next time we will continue our report about politeness in emails, covering three more ways to make polite requests.”"
+        }
+      ]
+    },
+    {
+      "id": "voa-005",
+      "title": "Saying ‘No’ Politely",
+      "series": "Ask a Teacher",
+      "level": 1,
+      "accent": "US",
+      "duration_sec": 197,
+      "audio": "assets/audio/voa/saying-no-politely.mp3",
+      "source_url": "https://learningenglish.voanews.com/a/saying-no-politely/5701876.html",
+      "credit": "VOA Learning English (learningenglish.voanews.com)",
+      "transcript": "Today, we answer a question from Ryan in China. He writes:\n\nQuestion:\n\nWhen I want to say \"no\" with more politeness, what are other expressions I can use? Here are some examples about the situation: When the teacher asks me, “Do you have any questions?” Or when the flight attendant asks me. “Do you need coffee?” Thanks! – Ryan.\n\nAnswer:\n\nDear Ryan,\n\nThank you for your question. Most Americans speak directly and are not afraid to say “No” in many situations. But we do have ways to be polite -- or show respect for another’s feelings. The simplest way to be polite is to say, “No, thank you.” Let us look at some other polite ways to say “no.”\n\nAny questions?\n\nIn the case of a teacher asking, “Do you have any questions?” you may want to answer this way:\n\nNo, I do not have any, because your lesson was very clear.\n\nAnother answer you may give is:\n\nNot now, but I might have some later when I try to do the assignment.\n\nThis leaves open the possibility of asking questions on the subject later.\n\nMore coffee?\n\nOn a plane when a flight attendant asks, “Do you need coffee?” you may hear this answer:\n\nThanks, I'm fine.\n\nNote that the speaker does not use the word “no” but still sends the message that coffee is not wanted. Another answer would suggest something else the attendant can bring.\n\nNo thanks, but I would like some water.\n\nMore difficult situations\n\nI think that saying “no” may be more difficult in other situations, such as when a friend asks you for a favor. In this case, Americans would usually explain why they cannot help.\n\nHere is an example:\n\nRyan, can I borrow your bicycle tomorrow?\n\nNo, I’m sorry, but I need it to go to my job.\n\nIt is also difficult to say “no” to an invitation. We might say we would like to accept it to be polite. Listen to this example:\n\nRyan, can you join us for dinner Saturday?\n\nI wish I could, but I have other plans.\n\nHere, you express the idea that you want to accept the invitation but you do not need to give details of your plan.\n\nI hope this helps the next time you want to give a polite answer to a question, Ryan.\n\nAnd that’s Ask a Teacher.\n\nWhat question do you have about American English? Send us an email at learningenglish@voanews.com\n\nI’m Jill Robbins.\n\nDr. Jill Robbins wrote this story for VOA Learning English. Hai Do was the editor.",
+      "summary_vi": "Trả lời câu hỏi của Ryan về cách nói “không” lịch sự. Có thể nói “No, thank you”, “Thanks, I'm fine”, đề nghị thứ khác, hoặc giải thích lý do khi từ chối giúp đỡ hay lời mời (“I wish I could, but I have other plans”).",
+      "vocab": [
+        {
+          "word": "politeness",
+          "meaning_vi": "sự lịch sự"
+        },
+        {
+          "word": "flight attendant",
+          "meaning_vi": "tiếp viên hàng không"
+        },
+        {
+          "word": "assignment",
+          "meaning_vi": "bài tập, nhiệm vụ"
+        },
+        {
+          "word": "favor",
+          "meaning_vi": "sự giúp đỡ, ân huệ"
+        },
+        {
+          "word": "invitation",
+          "meaning_vi": "lời mời"
+        },
+        {
+          "word": "borrow",
+          "meaning_vi": "mượn"
+        },
+        {
+          "word": "accept",
+          "meaning_vi": "chấp nhận"
+        }
+      ],
+      "questions": [
+        {
+          "question": "According to the speaker, what is the simplest way to say \"no\" politely?",
+          "options": [
+            "Not now.",
+            "No, thank you.",
+            "I wish I could.",
+            "Thanks, I'm fine."
+          ],
+          "answer": 1,
+          "explain_vi": "“The simplest way to be polite is to say, ‘No, thank you.’”"
+        },
+        {
+          "question": "What does the answer \"Thanks, I'm fine\" show?",
+          "options": [
+            "The speaker wants more coffee.",
+            "The speaker does not want coffee without saying \"no.\"",
+            "The speaker is feeling sick.",
+            "The speaker wants to ask a question."
+          ],
+          "answer": 1,
+          "explain_vi": "“Note that the speaker does not use the word ‘no’ but still sends the message that coffee is not wanted.”"
+        },
+        {
+          "question": "When a friend asks for a favor, what do Americans usually do when they cannot help?",
+          "options": [
+            "Say nothing",
+            "Suggest another friend",
+            "Explain why they cannot help",
+            "Promise to help later"
+          ],
+          "answer": 2,
+          "explain_vi": "“In this case, Americans would usually explain why they cannot help.”"
+        },
+        {
+          "question": "Why can't the speaker lend Ryan the bicycle?",
+          "options": [
+            "It is broken.",
+            "She needs it to go to her job.",
+            "She sold it.",
+            "She is using it for a trip."
+          ],
+          "answer": 1,
+          "explain_vi": "“No, I’m sorry, but I need it to go to my job.”"
+        },
+        {
+          "question": "What is a polite way to refuse a dinner invitation?",
+          "options": [
+            "I wish I could, but I have other plans.",
+            "No, I don't want to.",
+            "Maybe next year.",
+            "Thanks, I'm fine."
+          ],
+          "answer": 0,
+          "explain_vi": "“Ryan, can you join us for dinner Saturday? — I wish I could, but I have other plans.”"
+        }
+      ]
+    },
+    {
+      "id": "voa-006",
+      "title": "Ask a Teacher: Sorry and Excuse Me",
+      "series": "Ask a Teacher",
+      "level": 1,
+      "accent": "US",
+      "duration_sec": 191,
+      "audio": "assets/audio/voa/sorry-and-excuse-me.mp3",
+      "source_url": "https://learningenglish.voanews.com/a/ask-a-teacher-sorry-and-excuse-me/4707465.html",
+      "credit": "VOA Learning English (learningenglish.voanews.com)",
+      "transcript": "Imagine that you are in a crowded place in an English-speaking country. You want to politely ask someone to move but are not sure how. Here is today’s question from our reader Slava:\n\nQuestion:\n\nHi! Would you like to explain the difference between “sorry” and “excuse me”? Thank you. - Slava\n\nAnswer:\n\nHello, Slava, and thanks for asking.\n\nIn many situations, both “Excuse me” and “Sorry” are suitable.\n\nTo get someone’s attention\n\nFor example, you can use either “Excuse me” or “Sorry” to politely get someone’s attention. Let’s listen: Excuse me, do you know where the Metro is? Sorry, do you happen to have the time?\n\nBut when speaking to strangers, “Excuse me” is much more common.\n\nTo interrupt someone\n\nWe also use “Excuse me” and “Sorry” to politely interrupt a person or people to ask or tell them something. Listen: Excuse me, everyone, the meeting is starting in five minutes. Sorry, Shelly, can I get your thoughts on a gift idea?\n\nTo ask someone to move\n\n“Excuse me” and “Sorry” are also used to politely ask someone to move so that we can walk past them or to apologize for bumping into someone. Let’s listen:\n\nExcuse me, may I please get past? Thanks! Sorry about that. It’s really crowded in here! You heard the second speaker say, “Sorry about that.” This is a common way to say, “I’m sorry,\" when we make a small mistake.\n\nTo ask someone to repeat\n\nAnd, we use “Excuse me” and “Sorry” when we need someone to repeat what they said. Have a listen:\n\nSorry, I didn’t hear that. Can you say it again? Excuse me, can you speak a little louder? We can’t hear you in the back of the room.\n\nOther times, only one of the phrases is suitable.\n\nI’m sorry\n\nWe use “I’m sorry” to:\n\n- To tell someone that we regret something we did that affected the person in a bad way. I’m so sorry for damaging your camera.\n\n- To share unpleasant news. I’m sorry but all the rooms this weekend are taken.\n\n- Or to refuse an offer or request. Sorry but I won't make it to dinner. I have to work late!\n\nExcuse me\n\nAnd we use “Excuse me” to:\n\n- Politely tell someone that we are leaving a place. Excuse me for a minute. I need to make a phone call.\n\nAnd that’s Ask a Teacher.\n\nI'm Ashley Thompson.\n\nTo ask another question, simply go to our website: learningenglish.voanews.com.",
+      "summary_vi": "Bài giải thích khi nào dùng “Excuse me” và “Sorry”: để gây chú ý, ngắt lời, xin đường đi qua hoặc nhờ nhắc lại. “I'm sorry” dùng để xin lỗi, báo tin không vui hay từ chối; “Excuse me” dùng khi lịch sự rời khỏi chỗ.",
+      "vocab": [
+        {
+          "word": "crowded",
+          "meaning_vi": "đông đúc"
+        },
+        {
+          "word": "get someone's attention",
+          "meaning_vi": "thu hút sự chú ý của ai"
+        },
+        {
+          "word": "interrupt",
+          "meaning_vi": "ngắt lời"
+        },
+        {
+          "word": "stranger",
+          "meaning_vi": "người lạ"
+        },
+        {
+          "word": "bump into",
+          "meaning_vi": "va phải"
+        },
+        {
+          "word": "regret",
+          "meaning_vi": "hối tiếc"
+        },
+        {
+          "word": "unpleasant news",
+          "meaning_vi": "tin không vui"
+        },
+        {
+          "word": "refuse",
+          "meaning_vi": "từ chối"
+        }
+      ],
+      "questions": [
+        {
+          "question": "When speaking to strangers, which phrase is much more common?",
+          "options": [
+            "Sorry",
+            "Excuse me",
+            "I'm sorry",
+            "Pardon"
+          ],
+          "answer": 1,
+          "explain_vi": "“But when speaking to strangers, ‘Excuse me’ is much more common.”"
+        },
+        {
+          "question": "In the example, when is the meeting starting?",
+          "options": [
+            "In five minutes",
+            "In one hour",
+            "At noon",
+            "Tomorrow"
+          ],
+          "answer": 0,
+          "explain_vi": "“Excuse me, everyone, the meeting is starting in five minutes.”"
+        },
+        {
+          "question": "What does \"Sorry about that\" usually mean?",
+          "options": [
+            "I am leaving now.",
+            "I'm sorry for a small mistake.",
+            "Please repeat that.",
+            "I don't agree."
+          ],
+          "answer": 1,
+          "explain_vi": "“This is a common way to say, ‘I’m sorry,’ when we make a small mistake.”"
+        },
+        {
+          "question": "Which sentence is an example of using \"I'm sorry\" to share unpleasant news?",
+          "options": [
+            "Excuse me for a minute.",
+            "I'm sorry but all the rooms this weekend are taken.",
+            "Excuse me, may I please get past?",
+            "Sorry, do you happen to have the time?"
+          ],
+          "answer": 1,
+          "explain_vi": "Ví dụ cho mục “To share unpleasant news”: “I’m sorry but all the rooms this weekend are taken.”"
+        },
+        {
+          "question": "Why does the speaker say \"Excuse me for a minute\"?",
+          "options": [
+            "To ask for directions",
+            "To refuse an invitation",
+            "To leave and make a phone call",
+            "To ask someone to speak louder"
+          ],
+          "answer": 2,
+          "explain_vi": "“Excuse me for a minute. I need to make a phone call.”"
+        }
+      ]
+    },
+    {
+      "id": "voa-007",
+      "title": "Apply and Application",
+      "series": "Ask a Teacher",
+      "level": 2,
+      "accent": "US",
+      "duration_sec": 250,
+      "audio": "assets/audio/voa/apply-and-application.mp3",
+      "source_url": "https://learningenglish.voanews.com/a/apply-and-application/7932638.html",
+      "credit": "VOA Learning English (learningenglish.voanews.com)",
+      "transcript": "This week on Ask a Teacher, we answer a question from Krystyna in Poland. Here is Krystyna’s question:\n\nDear Teacher, I would like to know of different ways to use words such as “apply” and “application” for getting jobs or other purposes.\n\nThank you, Krystyna.\n\nI’m happy to answer this question, Krystyna.\n\nThe word “apply” is a verb, and the word “application” is a noun. We can use both words when discussing the process of looking for a job.\n\nWe say we “apply for a job” when we go through the official process of asking an employer for work. To do this, we usually have to complete a job application. The application is a form, either online or on paper, that gives the employer information about the person applying for the job.\n\nWe commonly use the phrasal verb “fill out” to express the act of completing an application. Consider the following examples:\n\nYou must fill out this application first.\n\nDid you fill out the application?\n\nWhile we say “apply for” when trying to get a job, we say “apply to” when we are trying to get accepted into a school or other program, as in the following example:\n\nShe applied to three medical schools in California.\n\nHowever, we say “apply for” when we are trying to get financial aid or special awards.\n\nThe expression “apply to” also has another meaning. It can mean that something relates to something else, or that something is true for all people or things. Listen to the following examples:\n\nThe new rule only applies to people who work more than 40 hours each week.\n\nThe right of freedom of speech should apply to all citizens.\n\nThe word “application” has other meanings besides a form people fill out. Among these is a computer program that does a specific task, or kind of work. From this meaning, we get the term “Apps,” which we use in our smartphones and computers.\n\nThere also is another expression with the verb “apply.” If you “apply yourself,” that means that you are working hard over a period of time to complete a project or develop a skill.\n\nFor our readers and listeners, what are your questions about American English? Are you applying yourself to your study of English? We want to hear from you! Send us an email at learningenglish@voanews.com. And please let us know where you are from, too.\n\nAnd that’s Ask a Teacher.\n\nI’m Andrew Smith.\n\nAndrew Smith wrote this lesson for VOA Learning English.",
+      "summary_vi": "Andrew Smith giải thích cách dùng “apply” và “application” khi xin việc: apply for a job, fill out an application, apply to a school. Bài cũng nêu nghĩa khác như “applies to” (áp dụng cho), “application” là ứng dụng (app) và “apply yourself” (chăm chỉ nỗ lực).",
+      "vocab": [
+        {
+          "word": "apply for (a job)",
+          "meaning_vi": "nộp đơn xin (việc)"
+        },
+        {
+          "word": "application",
+          "meaning_vi": "đơn xin; ứng dụng phần mềm"
+        },
+        {
+          "word": "employer",
+          "meaning_vi": "nhà tuyển dụng"
+        },
+        {
+          "word": "fill out",
+          "meaning_vi": "điền (mẫu đơn)"
+        },
+        {
+          "word": "financial aid",
+          "meaning_vi": "hỗ trợ tài chính"
+        },
+        {
+          "word": "apply to",
+          "meaning_vi": "áp dụng cho; nộp đơn vào (trường)"
+        },
+        {
+          "word": "apply yourself",
+          "meaning_vi": "chăm chỉ, dồn sức"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What phrasal verb is commonly used for completing an application?",
+          "options": [
+            "Fill out",
+            "Fill up",
+            "Take over",
+            "Hand down"
+          ],
+          "answer": 0,
+          "explain_vi": "“We commonly use the phrasal verb ‘fill out’ to express the act of completing an application.”"
+        },
+        {
+          "question": "Which preposition is used when trying to get accepted into a school?",
+          "options": [
+            "apply for",
+            "apply to",
+            "apply in",
+            "apply with"
+          ],
+          "answer": 1,
+          "explain_vi": "“we say ‘apply to’ when we are trying to get accepted into a school or other program.”"
+        },
+        {
+          "question": "According to the example, who does the new rule apply to?",
+          "options": [
+            "All new employees",
+            "Part-time workers",
+            "People who work more than 40 hours each week",
+            "Managers only"
+          ],
+          "answer": 2,
+          "explain_vi": "“The new rule only applies to people who work more than 40 hours each week.”"
+        },
+        {
+          "question": "What other meaning of \"application\" is mentioned?",
+          "options": [
+            "A computer program that does a specific task",
+            "A letter of thanks",
+            "A type of meeting",
+            "A bank loan"
+          ],
+          "answer": 0,
+          "explain_vi": "“Among these is a computer program that does a specific task, or kind of work.”"
+        },
+        {
+          "question": "What does it mean to \"apply yourself\"?",
+          "options": [
+            "To ask for a promotion",
+            "To work hard over a period of time",
+            "To introduce yourself",
+            "To leave a job"
+          ],
+          "answer": 1,
+          "explain_vi": "“If you ‘apply yourself,’ that means that you are working hard over a period of time to complete a project or develop a skill.”"
+        }
+      ]
+    },
+    {
+      "id": "voa-008",
+      "title": "Methodology, Strategy, Plan",
+      "series": "Ask a Teacher",
+      "level": 3,
+      "accent": "US",
+      "duration_sec": 253,
+      "audio": "assets/audio/voa/methodology-strategy-plan.mp3",
+      "source_url": "https://learningenglish.voanews.com/a/methodology-strategy-plan/7710978.html",
+      "credit": "VOA Learning English (learningenglish.voanews.com)",
+      "transcript": "Hello! This week on Ask a Teacher, we answer a question from Bassam in Yemen about the usage of three words connected with project management.\n\nQuestion\n\nDear Teacher,\n\nIn project management, we face three confused terms: “methodology”, “strategy”, and “plan”. Could [you] please help me to know how [to] differentiate among them and use each one in a correct way?\n\nAnswer\n\nThank you for writing to us, Bassam. I’m happy to answer this question.\n\nThe main difference between these words is how general or specific they are. “Plan” usually has the most general meaning, “strategy” tends to be more specific, and “methodology” is the most specific.\n\nIn its most general sense, “plan” means the same thing as “goal.” For example, a company may have a “plan,” or “goal,” to expand its business into more countries. And the company’s “strategy” is the specific steps it takes to reach that goal.\n\nHowever, we sometimes use “strategy” in a general way. We could say the company’s “strategy” is to expand its business into more countries. But when we use “strategy” in this general sense, we tend to express the reasons for the “strategy.” So, we might say:\n\nThe company hopes its strategy to expand into more countries will lower production costs.\n\nNote that “plan” can sometimes be specific. For example, if police need to catch a criminal, they can list the things they need to do to catch that person. The police can call this list their “plan.”\n\nNow let’s look at the most specific term, “methodology.” This word often refers to the details of how people do research. For example, when scientists write research papers, they include a section called “methods,” or “methodology.” This section explains exactly how the scientists did their experiments or other research.\n\nProject management methodology can differ depending on the goals or kind of research needed. For example, marketing researchers study what kind of products people want to buy, while companies study manufacturing costs to help them set prices.\n\nSo, it is important to remember that the words “plan” and “strategy” can be general or specific. And “methodology” is the specific method we use to help our “strategy” or “plan” be successful.\n\nWe hope today’s lesson is helpful, Bassam.\n\nFor our readers and listeners, do you have a question about American English? Send us an email at learningenglish@voanews.com.\n\nAnd that’s Ask a Teacher.\n\nI’m Andrew Smith.\n\nAndrew Smith wrote this lesson for VOA Learning English.",
+      "summary_vi": "Trả lời câu hỏi về ba thuật ngữ quản lý dự án. “Plan” có nghĩa chung nhất (gần như “goal”), “strategy” cụ thể hơn (các bước để đạt mục tiêu), còn “methodology” cụ thể nhất — cách thức thực hiện chi tiết, thường dùng trong nghiên cứu.",
+      "vocab": [
+        {
+          "word": "project management",
+          "meaning_vi": "quản lý dự án"
+        },
+        {
+          "word": "methodology",
+          "meaning_vi": "phương pháp luận"
+        },
+        {
+          "word": "strategy",
+          "meaning_vi": "chiến lược"
+        },
+        {
+          "word": "expand",
+          "meaning_vi": "mở rộng"
+        },
+        {
+          "word": "production costs",
+          "meaning_vi": "chi phí sản xuất"
+        },
+        {
+          "word": "manufacturing",
+          "meaning_vi": "sản xuất, chế tạo"
+        },
+        {
+          "word": "specific",
+          "meaning_vi": "cụ thể"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What is the main difference between the three words?",
+          "options": [
+            "How formal they are",
+            "How general or specific they are",
+            "How old they are",
+            "How often they are used"
+          ],
+          "answer": 1,
+          "explain_vi": "“The main difference between these words is how general or specific they are.”"
+        },
+        {
+          "question": "Which word usually has the most general meaning?",
+          "options": [
+            "Plan",
+            "Strategy",
+            "Methodology",
+            "Method"
+          ],
+          "answer": 0,
+          "explain_vi": "“‘Plan’ usually has the most general meaning, ‘strategy’ tends to be more specific, and ‘methodology’ is the most specific.”"
+        },
+        {
+          "question": "In the example, what does the company hope its strategy will do?",
+          "options": [
+            "Increase prices",
+            "Lower production costs",
+            "Hire more workers",
+            "Improve marketing"
+          ],
+          "answer": 1,
+          "explain_vi": "“The company hopes its strategy to expand into more countries will lower production costs.”"
+        },
+        {
+          "question": "Where would you usually find a section called \"methodology\"?",
+          "options": [
+            "In a job advertisement",
+            "In a research paper",
+            "In a company newsletter",
+            "In a sales contract"
+          ],
+          "answer": 1,
+          "explain_vi": "“when scientists write research papers, they include a section called ‘methods,’ or ‘methodology.’”"
+        },
+        {
+          "question": "What do companies study to help them set prices?",
+          "options": [
+            "Customer complaints",
+            "Manufacturing costs",
+            "Competitors' websites",
+            "Employee surveys"
+          ],
+          "answer": 1,
+          "explain_vi": "“companies study manufacturing costs to help them set prices.”"
+        }
+      ]
+    },
+    {
+      "id": "voa-009",
+      "title": "Price vs. Rate",
+      "series": "Ask a Teacher",
+      "level": 2,
+      "accent": "US",
+      "duration_sec": 228,
+      "audio": "assets/audio/voa/price-vs-rate.mp3",
+      "source_url": "https://learningenglish.voanews.com/a/price-vs-rate/7377589.html",
+      "credit": "VOA Learning English (learningenglish.voanews.com)",
+      "transcript": "Hi there! This week on Ask a Teacher, we will answer a question about the difference between the words \"price” and “rate.”\n\nQuestion:\n\nHello VOA Learning English,\n\nI am confused by the words “price” and “rate.” Could you please explain these words for me?\n\nIrfan from Pakistan\n\nAnswer\n\nThis is a great question, Irfan. Both words can describe an amount of money in exchange for either goods, services or a certain amount of time spent. We use them in different situations. “Rate” has more meanings and uses as well.\n\nLet’s start with “price.”\n\nPrice\n\n“Price” is a noun that can be countable or singular. As a countable noun, it means the amount of money that is exchanged for something. It can also be the amount asked for or paid.\n\nThe price for twelve eggs was almost $5.00.\n\nThe asking price of the house was $300,000, but it was sold for under $289,000 after negotiations.\n\nAs a singular noun, “price” is the cost, result or loss that is paid to get something else.\n\nAmanda’s loss of a flexible schedule is the price of going back to school.\n\nWe can also use “price” as a verb that takes a direct object.\n\nMarc priced his used TV at $200.\n\nLet’s look more closely at “rate” now.\n\nRate\n\nA “rate” is a cost or value per unit for services or time. This is different from the “price” of something.\n\nFor example, you hire a gardener, and their rate is $50 an hour. If the gardener worked three hours at a rate of $50 per hour, then the total price is $150.\n\n“Rate” can also be used to talk about amounts, degrees, or speed of something in comparison to something else.\n\nYour heart rate is the number of beats per minute.\n\nThe United States obesity rate is almost double that of Italy.\n\n“Rate” can also be a verb that means to apply a value, worth, strength or estimation. It can take a direct object or not.\n\nFinland, Demark and Iceland rate their happiness level as very high.\n\nSaratoga Springs is rated as one of the best small cities in the U.S.\n\nPlease let us know if these explanations and examples have helped you, Irfan.\n\nDo you have a question about American English? Send us an email at learningenglish@voanews.com.\n\nAnd that’s Ask a Teacher.\n\nI’m Faith Pirlo.\n\nFaith Pirlo wrote this lesson for VOA Learning English.",
+      "summary_vi": "Faith Pirlo phân biệt “price” (số tiền trả cho một món hàng) và “rate” (mức giá trên mỗi đơn vị dịch vụ hoặc thời gian). Ví dụ: thợ làm vườn tính 50 đô/giờ (rate), làm 3 giờ thì tổng giá (price) là 150 đô. “Rate” còn chỉ tỷ lệ/tốc độ và động từ “đánh giá”.",
+      "vocab": [
+        {
+          "word": "asking price",
+          "meaning_vi": "giá chào bán"
+        },
+        {
+          "word": "negotiation",
+          "meaning_vi": "sự thương lượng"
+        },
+        {
+          "word": "rate",
+          "meaning_vi": "mức phí theo đơn vị; tỷ lệ"
+        },
+        {
+          "word": "per hour",
+          "meaning_vi": "mỗi giờ"
+        },
+        {
+          "word": "flexible schedule",
+          "meaning_vi": "lịch làm việc linh hoạt"
+        },
+        {
+          "word": "hire",
+          "meaning_vi": "thuê"
+        },
+        {
+          "word": "estimation",
+          "meaning_vi": "sự ước tính, đánh giá"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What was the asking price of the house?",
+          "options": [
+            "$289,000",
+            "$300,000",
+            "$200,000",
+            "$150,000"
+          ],
+          "answer": 1,
+          "explain_vi": "“The asking price of the house was $300,000, but it was sold for under $289,000 after negotiations.”"
+        },
+        {
+          "question": "How is a \"rate\" defined in the talk?",
+          "options": [
+            "A total amount paid for goods",
+            "A cost or value per unit for services or time",
+            "A discount on a product",
+            "A tax added to a price"
+          ],
+          "answer": 1,
+          "explain_vi": "“A ‘rate’ is a cost or value per unit for services or time.”"
+        },
+        {
+          "question": "If the gardener works three hours, what is the total price?",
+          "options": [
+            "$50",
+            "$100",
+            "$150",
+            "$200"
+          ],
+          "answer": 2,
+          "explain_vi": "“If the gardener worked three hours at a rate of $50 per hour, then the total price is $150.”"
+        },
+        {
+          "question": "What was Amanda's \"price\" for going back to school?",
+          "options": [
+            "Paying high fees",
+            "Losing a flexible schedule",
+            "Moving to a new city",
+            "Working weekends"
+          ],
+          "answer": 1,
+          "explain_vi": "“Amanda’s loss of a flexible schedule is the price of going back to school.”"
+        },
+        {
+          "question": "How much did Marc price his used TV at?",
+          "options": [
+            "$100",
+            "$150",
+            "$200",
+            "$250"
+          ],
+          "answer": 2,
+          "explain_vi": "“Marc priced his used TV at $200.”"
+        }
+      ]
+    },
+    {
+      "id": "voa-010",
+      "title": "On Time or In Time?",
+      "series": "Ask a Teacher",
+      "level": 1,
+      "accent": "US",
+      "duration_sec": 224,
+      "audio": "assets/audio/voa/on-time-or-in-time.mp3",
+      "source_url": "https://learningenglish.voanews.com/a/on-time-or-in-time-/7276995.html",
+      "credit": "VOA Learning English (learningenglish.voanews.com)",
+      "transcript": "Hi there! This week on Ask a Teacher, we will answer a question about the difference between \"in time\" and \"on time?”\n\nQuestion:\n\nDear VOA,\n\nWhat is the difference between \"in time\" and \"on time?” I appreciate that you can help me understand them. I'm looking forward to seeing your answer.\n\nHave a great day,\n\nNguyen\n\nAnswer\n\nThanks for this great question, Nguyen! Both “on time” and “in time” have to do with being punctual and deadlines. Sometimes people use these expressions interchangeably, but they are different. And “in time” has a few more uses.\n\nLet’s look at each one.\n\nOn time\n\n“On time” is an expression that includes a preposition (on) and a noun (time). If something is “on time” it arrives at or by an exact time or deadline. It is not late. You can think of “on time” as when something happens. And if it happens at that exact time, then it is “on time.”\n\nJordan did not submit her homework on time, so she received 5 points off.\n\nThe train is always on time so I am never late to work.\n\nLet’s move onto “in time.”\n\nIn time\n\n“In time” is also an expression that includes a preposition (in) and the noun “time.” Like “on time,” it is used to talk about deadlines and times.\n\nIt means early enough or not too late for something to happen. Often, we use it to talk about something in relation to another event or thing using another preposition “for” after the expression.\n\nEven though my train was late, I got to work in time for the meeting.\n\nWe made it home in time to watch our favorite show.\n\n“In time” is also used two other ways.\n\nIn music, “in time” means to keep a rhythm or speed.\n\nThe tap dancer was able to keep time with the musicians.\n\nAnd “in time” also means “eventually.” We use it to describe the passage of time and something happening in the future.\n\nIn time, the leaves will turn bright colors as autumn settles in.\n\nThe medicine will start to work, and you will feel better in time.\n\nPlease let us know if these explanations and examples have helped you, Nguyen.\n\nDo you have a question about American English? Send us an email at learningenglish@voanews.com.\n\nAnd that’s Ask a Teacher.\n\nI’m Faith Pirlo.\n\nFaith Pirlo wrote this lesson for VOA Learning English.",
+      "summary_vi": "Phân biệt “on time” (đúng giờ, không trễ so với thời hạn) và “in time” (đủ sớm để kịp làm việc gì). “In time” còn có nghĩa giữ đúng nhịp trong âm nhạc và “cuối cùng/dần dần theo thời gian”.",
+      "vocab": [
+        {
+          "word": "punctual",
+          "meaning_vi": "đúng giờ"
+        },
+        {
+          "word": "deadline",
+          "meaning_vi": "hạn chót"
+        },
+        {
+          "word": "submit",
+          "meaning_vi": "nộp"
+        },
+        {
+          "word": "interchangeably",
+          "meaning_vi": "thay thế cho nhau"
+        },
+        {
+          "word": "eventually",
+          "meaning_vi": "cuối cùng, rốt cuộc"
+        },
+        {
+          "word": "rhythm",
+          "meaning_vi": "nhịp điệu"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What do both expressions have to do with?",
+          "options": [
+            "Being punctual and deadlines",
+            "Music and dance",
+            "Travel and transportation",
+            "Weather and seasons"
+          ],
+          "answer": 0,
+          "explain_vi": "“Both ‘on time’ and ‘in time’ have to do with being punctual and deadlines.”"
+        },
+        {
+          "question": "Why did Jordan receive 5 points off?",
+          "options": [
+            "She was absent.",
+            "She did not submit her homework on time.",
+            "She made spelling mistakes.",
+            "She arrived late to the meeting."
+          ],
+          "answer": 1,
+          "explain_vi": "“Jordan did not submit her homework on time, so she received 5 points off.”"
+        },
+        {
+          "question": "What does \"in time\" mean?",
+          "options": [
+            "At the exact scheduled time",
+            "Early enough or not too late for something to happen",
+            "Too late",
+            "Very slowly"
+          ],
+          "answer": 1,
+          "explain_vi": "“It means early enough or not too late for something to happen.”"
+        },
+        {
+          "question": "In the example, what did the speaker arrive in time for, even though the train was late?",
+          "options": [
+            "A movie",
+            "The meeting",
+            "Dinner",
+            "A flight"
+          ],
+          "answer": 1,
+          "explain_vi": "“Even though my train was late, I got to work in time for the meeting.”"
+        },
+        {
+          "question": "Which sentence uses \"in time\" to mean \"eventually\"?",
+          "options": [
+            "The train is always on time.",
+            "You will feel better in time.",
+            "We made it home in time to watch our show.",
+            "Jordan did not submit her homework on time."
+          ],
+          "answer": 1,
+          "explain_vi": "“The medicine will start to work, and you will feel better in time.”"
+        }
+      ]
+    },
+    {
+      "id": "voa-011",
+      "title": "What Will Office of the Future Be Like?",
+      "series": "As It Is",
+      "level": 3,
+      "accent": "US",
+      "duration_sec": 275,
+      "audio": "assets/audio/voa/office-of-the-future.mp3",
+      "source_url": "https://learningenglish.voanews.com/a/what-will-office-of-the-future-be-like-/7274676.html",
+      "credit": "VOA Learning English (learningenglish.voanews.com)",
+      "transcript": "The COVID-19 pandemic has changed how people in the U.S. work.\n\nBefore the pandemic, only 5.7 percent of people worked from their homes. But a recent report from the business advisor McKinsey & Company found that 58 percent of people worked from home at least one day a week in 2022.\n\nRyan Luby helped write the report. He said the office needs to change because the role of the workplace has changed.\n\nAditya Sanghvi is with the property business of McKinsey & Company. He said: “The office has suddenly become a choice. It's an option. And the office has to be better for someone than working from home and enduring the commute to come into the office.”\n\nOne change office spaces need is more focus on community in the workplace. \"When you get to the office, if you're not engaging with anyone else, you might as well not be there,” Luby said.\n\nHe added, “The office should be a place where you're doing group work.”\n\nSanghvi added that, in the new workspace, people should feel like “there’s no difference between whether or not someone's sitting with you in the office or somebody's [on] video.”\n\nThe office of the future might even help workers with their personal responsibilities.\n\n“One of the reasons that a lot of people work from home is that they have to pick up the kids or take care of the dog,” Sanghvi said. “And so, what if there were [animal] care in the building? What if there was child care in the building?”\n\nSanghvi believes companies that own the office space should be more active in changing workspaces for the new way of life.\n\nThe U.S. General Services Administration (GSA) is the government agency that supervises federal buildings. The GSA has been a leading force in establishing what the office of the future will look like.\n\nChuck Hardy is GSA’s chief architect. He supervises GSA’s Workplace Innovation Lab, a 25,000-square-foot space inside the organization’s headquarters in Washington, D.C.\n\n“What we're trying to do is create a workplace and an environment that allows you to be as productive as you can be without getting in the way. And that means a variety of spaces for a variety of the people that work for us,” Hardy said.\n\nThe Workplace Innovation Lab will be open for one year. Federal workers can try out the latest in workplace furnishings and technology and then provide comments on their experience.\n\nSome spaces in the lab look like traditional workspaces. Some spaces feel pleasant. Almost everything can be moved around. The air quality is controlled, and technology that is believed to be good for the environment is being tested.\n\nHardy said the office of the future needs three qualities. It should be well-designed, serve a purpose and feel pleasant.\n\nAll of this might mean that the office of the future could feel a little bit more like home.\n\nI'm Andrew Smith.\n\nDora Mekouar reported this story for the Voice of America. Gena Bennett adapted it for VOA Learning English.",
+      "summary_vi": "Sau đại dịch, nhiều người làm việc tại nhà, nên văn phòng phải trở nên hấp dẫn hơn — tập trung vào làm việc nhóm và cộng đồng, có thể kèm dịch vụ giữ trẻ hay trông thú cưng. Cơ quan GSA của Mỹ mở Phòng thí nghiệm Đổi mới Nơi làm việc để nhân viên liên bang thử nội thất và công nghệ mới.",
+      "vocab": [
+        {
+          "word": "commute",
+          "meaning_vi": "quãng đường đi làm hằng ngày"
+        },
+        {
+          "word": "option",
+          "meaning_vi": "lựa chọn"
+        },
+        {
+          "word": "engage",
+          "meaning_vi": "tương tác, tham gia"
+        },
+        {
+          "word": "headquarters",
+          "meaning_vi": "trụ sở chính"
+        },
+        {
+          "word": "productive",
+          "meaning_vi": "năng suất"
+        },
+        {
+          "word": "furnishings",
+          "meaning_vi": "đồ nội thất"
+        },
+        {
+          "word": "architect",
+          "meaning_vi": "kiến trúc sư"
+        },
+        {
+          "word": "supervise",
+          "meaning_vi": "giám sát"
+        }
+      ],
+      "questions": [
+        {
+          "question": "According to the McKinsey report, what percentage of people worked from home at least one day a week in 2022?",
+          "options": [
+            "5.7 percent",
+            "25 percent",
+            "58 percent",
+            "77 percent"
+          ],
+          "answer": 2,
+          "explain_vi": "“58 percent of people worked from home at least one day a week in 2022.”"
+        },
+        {
+          "question": "According to Ryan Luby, what should the office be a place for?",
+          "options": [
+            "Quiet individual work",
+            "Group work",
+            "Video calls only",
+            "Client meetings"
+          ],
+          "answer": 1,
+          "explain_vi": "“The office should be a place where you're doing group work.”"
+        },
+        {
+          "question": "What services does Aditya Sanghvi suggest offices might provide?",
+          "options": [
+            "Free meals",
+            "Animal care and child care",
+            "Car parking",
+            "Fitness classes"
+          ],
+          "answer": 1,
+          "explain_vi": "“What if there were [animal] care in the building? What if there was child care in the building?”"
+        },
+        {
+          "question": "How long will the Workplace Innovation Lab be open?",
+          "options": [
+            "One month",
+            "Six months",
+            "One year",
+            "Five years"
+          ],
+          "answer": 2,
+          "explain_vi": "“The Workplace Innovation Lab will be open for one year.”"
+        },
+        {
+          "question": "What three qualities does Chuck Hardy say the office of the future needs?",
+          "options": [
+            "Cheap, large and quiet",
+            "Well-designed, purposeful and pleasant",
+            "Modern, bright and central",
+            "Private, secure and flexible"
+          ],
+          "answer": 1,
+          "explain_vi": "“It should be well-designed, serve a purpose and feel pleasant.”"
+        }
+      ]
+    },
+    {
+      "id": "voa-012",
+      "title": "Study: US Workers Would Take Pay Cuts for Improved Quality of Life",
+      "series": "As It Is",
+      "level": 3,
+      "accent": "US",
+      "duration_sec": 215,
+      "audio": "assets/audio/voa/workers-pay-cuts-work-life-balance.mp3",
+      "source_url": "https://learningenglish.voanews.com/a/study-us-workers-would-take-pay-cuts-for-improved-quality-of-life/7466813.html",
+      "credit": "VOA Learning English (learningenglish.voanews.com)",
+      "transcript": "Just over half of U.S. workers would be willing to take a 20 percent pay cut in exchange for a better quality of life, a recent survey found.\n\nLynn Bufka is a clinical psychologist with ties to the American Psychological Association in Washington, D.C. “I do think people are really struggling figuring out what work-life balance is,” she said. “And recognizing, certainly in parts of the U.S., that we have a drive to work and perform and succeed. And increasingly, we're realizing this isn't good for us.”\n\nYounger adults are even more in favor of giving up money for what they consider a better life, the survey found. Sixty percent of millennials, people aged 27 to 42, said they would accept less money for a better work-life balance. Fifty-six percent of Generation Z adults, people aged 18 up to 26, said the same thing.\n\n“These results don't surprise me,” Julia Toothacre told VOA in an email. She is a job advisor at ResumeBuilder.com. “The younger generations have been very vocal about the need for balance in their life. It's important to note that it doesn't mean they are less ambitious. It just means they are looking for flexibility, and they aren't willing to sacrifice their health the way other generations have.”\n\nWhen it comes to older adults, 45 percent of Generation X, people aged 43 to 59, would take the 20 percent pay cut to get a better work-life balance. But only 33 percent of Baby Boomers, those aged 60 to 78, would do the same.\n\nIt is something that Toothacre has experienced in her work. She said many of her clients want some flexibility for life events and things like doctor’s visits.\n\n“Work-life balance is very important to my clients. Most of my clients come to me because they aren't happy in their current career, or they are looking for a more balanced and flexible career path,” she said.\n\nThe survey was carried out by Ford Motor Company in August and September 2023 and included 16,086 online interviews with adults in 16 countries, including the United States. Seventy-seven percent of those surveyed say they believed a balanced life was more important than a higher-paying position at work.\n\n“If our only definition of ourselves is what we do and our work, we are neglecting…our social sense of self, our spiritual sense of self,” Bufka said.\n\nThere is also a practical side of work-life balance and the willingness to limit time worked in exchange for less money.\n\nBufka said people need time away from work to keep their households operating. If people feel like they do not have enough time, “there's always going to be a tension between the immediate demands of household and family, and work.”\n\nI’m Dan Novak.\n\nDora Mekouar wrote this story for Voice of America. Dan Novak adapted it for VOA Learning English.",
+      "summary_vi": "Một khảo sát cho thấy hơn một nửa người lao động Mỹ sẵn sàng giảm 20% lương để có cuộc sống cân bằng hơn, đặc biệt là thế hệ trẻ (millennials, Gen Z). Các chuyên gia cho rằng điều đó không có nghĩa họ kém tham vọng mà là họ cần sự linh hoạt.",
+      "vocab": [
+        {
+          "word": "pay cut",
+          "meaning_vi": "sự cắt giảm lương"
+        },
+        {
+          "word": "work-life balance",
+          "meaning_vi": "cân bằng công việc – cuộc sống"
+        },
+        {
+          "word": "survey",
+          "meaning_vi": "cuộc khảo sát"
+        },
+        {
+          "word": "ambitious",
+          "meaning_vi": "có tham vọng"
+        },
+        {
+          "word": "flexibility",
+          "meaning_vi": "sự linh hoạt"
+        },
+        {
+          "word": "client",
+          "meaning_vi": "khách hàng (dịch vụ)"
+        },
+        {
+          "word": "neglect",
+          "meaning_vi": "bỏ bê, xao nhãng"
+        },
+        {
+          "word": "career path",
+          "meaning_vi": "con đường sự nghiệp"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What pay cut would just over half of U.S. workers accept for a better quality of life?",
+          "options": [
+            "10 percent",
+            "15 percent",
+            "20 percent",
+            "33 percent"
+          ],
+          "answer": 2,
+          "explain_vi": "“Just over half of U.S. workers would be willing to take a 20 percent pay cut in exchange for a better quality of life.”"
+        },
+        {
+          "question": "What percentage of millennials said they would accept less money for better work-life balance?",
+          "options": [
+            "33 percent",
+            "45 percent",
+            "56 percent",
+            "60 percent"
+          ],
+          "answer": 3,
+          "explain_vi": "“Sixty percent of millennials, people aged 27 to 42, said they would accept less money for a better work-life balance.”"
+        },
+        {
+          "question": "According to Julia Toothacre, what are younger generations looking for?",
+          "options": [
+            "Higher salaries",
+            "Flexibility",
+            "Longer vacations",
+            "Faster promotions"
+          ],
+          "answer": 1,
+          "explain_vi": "“It just means they are looking for flexibility, and they aren't willing to sacrifice their health.”"
+        },
+        {
+          "question": "Who carried out the survey?",
+          "options": [
+            "The American Psychological Association",
+            "ResumeBuilder.com",
+            "Ford Motor Company",
+            "The U.S. government"
+          ],
+          "answer": 2,
+          "explain_vi": "“The survey was carried out by Ford Motor Company in August and September 2023.”"
+        },
+        {
+          "question": "Why do most of Toothacre's clients come to her?",
+          "options": [
+            "They want to start a business.",
+            "They are unhappy in their current career.",
+            "They need help with taxes.",
+            "They want to move abroad."
+          ],
+          "answer": 1,
+          "explain_vi": "“Most of my clients come to me because they aren't happy in their current career.”"
+        }
+      ]
+    },
+    {
+      "id": "voa-013",
+      "title": "Good Time to Enter Job Market for New College Graduates",
+      "series": "As It Is",
+      "level": 2,
+      "accent": "US",
+      "duration_sec": 139,
+      "audio": "assets/audio/voa/job-market-new-graduates.mp3",
+      "source_url": "https://learningenglish.voanews.com/a/good-job-market-for-new-graduates/3482135.html",
+      "credit": "VOA Learning English (learningenglish.voanews.com)",
+      "transcript": "A new study suggests that recent college graduates have a good chance of finding employment.\n\nThe website Career Builder published the survey. The website reports on the U.S. job market.\n\nIt found that 67 percent of employers plan to hire new college graduates this year. They also found that 27 percent of employers will be hiring recent graduates for jobs that pay up to $57,000 a year.\n\nCareer Builder said the improving economy and the rise in retirements of older workers is raising the need for young professionals.\n\nThere is, however, a concern that young graduates are not ready for life after college.\n\nAnother Career Builder survey of 2,186 hiring professionals found that they worry new college graduates lack professional experience.\n\nThey blame universities for placing too much attention on teaching academic subjects that do not relate to real jobs. The hiring professionals suggest that schools should give more support to experience gained through internships.\n\nThey also said universities are not preparing their graduates well enough for jobs that involve new technologies.\n\nThe survey found that business, computer science and engineering fields were seeking new workers the most. The biological sciences, architecture and education fields needed fewer new workers.\n\nCareer Builder’s advice to young graduates looking for jobs was to follow companies they like on social media. The website also suggested students write blogs about their career interests.\n\nI’m Patrick Merentie.\n\nGeorge Putic reported on this story for VOA. Patrick Merentie adapted it for Learning English. Mario Ritter was the editor.",
+      "summary_vi": "Khảo sát của Career Builder cho thấy 67% nhà tuyển dụng dự định tuyển sinh viên mới tốt nghiệp. Tuy nhiên, các chuyên viên tuyển dụng lo ngại sinh viên thiếu kinh nghiệm thực tế và khuyên trường đại học hỗ trợ thực tập nhiều hơn.",
+      "vocab": [
+        {
+          "word": "graduate",
+          "meaning_vi": "người tốt nghiệp"
+        },
+        {
+          "word": "employer",
+          "meaning_vi": "nhà tuyển dụng"
+        },
+        {
+          "word": "hire",
+          "meaning_vi": "tuyển dụng"
+        },
+        {
+          "word": "retirement",
+          "meaning_vi": "sự nghỉ hưu"
+        },
+        {
+          "word": "internship",
+          "meaning_vi": "kỳ thực tập"
+        },
+        {
+          "word": "professional experience",
+          "meaning_vi": "kinh nghiệm làm việc chuyên môn"
+        },
+        {
+          "word": "job market",
+          "meaning_vi": "thị trường việc làm"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What percentage of employers plan to hire new college graduates this year?",
+          "options": [
+            "27 percent",
+            "57 percent",
+            "67 percent",
+            "86 percent"
+          ],
+          "answer": 2,
+          "explain_vi": "“It found that 67 percent of employers plan to hire new college graduates this year.”"
+        },
+        {
+          "question": "What is one reason given for the rising need for young professionals?",
+          "options": [
+            "Lower salaries",
+            "Retirements of older workers",
+            "New government rules",
+            "More online universities"
+          ],
+          "answer": 1,
+          "explain_vi": "“the improving economy and the rise in retirements of older workers is raising the need for young professionals.”"
+        },
+        {
+          "question": "What concern do hiring professionals have about new graduates?",
+          "options": [
+            "They ask for too much money.",
+            "They lack professional experience.",
+            "They change jobs too often.",
+            "They do not use social media."
+          ],
+          "answer": 1,
+          "explain_vi": "“they worry new college graduates lack professional experience.”"
+        },
+        {
+          "question": "Which fields were seeking new workers the most?",
+          "options": [
+            "Education and architecture",
+            "Business, computer science and engineering",
+            "Biological sciences and medicine",
+            "Art and design"
+          ],
+          "answer": 1,
+          "explain_vi": "“business, computer science and engineering fields were seeking new workers the most.”"
+        },
+        {
+          "question": "What does Career Builder advise young job seekers to do?",
+          "options": [
+            "Follow companies they like on social media",
+            "Move to a large city",
+            "Take a year off",
+            "Apply only to large companies"
+          ],
+          "answer": 0,
+          "explain_vi": "“Career Builder’s advice to young graduates looking for jobs was to follow companies they like on social media.”"
+        }
+      ]
+    },
+    {
+      "id": "voa-014",
+      "title": "American Millennials are Cautious About Spending",
+      "series": "As It Is",
+      "level": 3,
+      "accent": "US",
+      "duration_sec": 180,
+      "audio": "assets/audio/voa/millennials-cautious-spending.mp3",
+      "source_url": "https://learningenglish.voanews.com/a/young-americans-cautious-about-spending/3486404.html",
+      "credit": "VOA Learning English (learningenglish.voanews.com)",
+      "transcript": "Many young Americans have a large amount of debt even before they begin working. Millennials -- people between 18 and 35 -- are worried about paying their student loans, so many of them are not using credit cards. Some experts believe this trend may have a long-term effect on the economy.\n\nStefanie O’Connell graduated from New York University with a degree in drama and a large amount of debt. There were not many jobs for someone with her education. So she became cautious about how she spent her money.\n\nThat behavior caused her to begin a new career as a financial expert. She writes a blog about wealth management. It has helped her to learn that many millennials share her situation.\n\n“They’re very wary of spending beyond their means. They’re wary of tools like credit cards. They’re wary of taking any kind of risk -- even if it is a smart risk, like investing.”\n\nO’Connell’s experience with her blog readers is supported by information gathered by the U.S. central bank. It found that the percentage of Americans under 35 who hold credit card debt has fallen to its lowest level since 1989.\n\nCredit cards are an important part of the American financial system. Without one, it is difficult to buy many goods and services. These can include buying a cell phone or renting an apartment.\n\nCredit expert Adam Levin says young people need these financial instruments.\n\n“It’s critically important for a young person to build credit, to build strong credit. That doesn’t mean you over-credit yourself. It just means that you are wise about your credit; you are a responsible payer, that you don’t get yourself in over your head.”\n\nSmartphone apps like Level Money can help young people build credit. The apps give advice and help people make better spending decisions without going deeper into debt.\n\nI’m Ashley Thompson.\n\nVOA Correspondent Faiza Elmasry reported this story from Washington. It was adapted for Learning English by Christopher Jones-Cruise. Mario Ritter was the editor.",
+      "summary_vi": "Nhiều người Mỹ trẻ (millennials) mang nợ vay học phí nên rất thận trọng khi chi tiêu và tránh dùng thẻ tín dụng. Tỷ lệ người dưới 35 tuổi có nợ thẻ tín dụng thấp nhất kể từ 1989, nhưng chuyên gia cho rằng người trẻ vẫn cần xây dựng lịch sử tín dụng tốt.",
+      "vocab": [
+        {
+          "word": "debt",
+          "meaning_vi": "khoản nợ"
+        },
+        {
+          "word": "student loan",
+          "meaning_vi": "khoản vay học phí"
+        },
+        {
+          "word": "credit card",
+          "meaning_vi": "thẻ tín dụng"
+        },
+        {
+          "word": "cautious / wary",
+          "meaning_vi": "thận trọng, dè dặt"
+        },
+        {
+          "word": "beyond one's means",
+          "meaning_vi": "vượt quá khả năng tài chính"
+        },
+        {
+          "word": "invest",
+          "meaning_vi": "đầu tư"
+        },
+        {
+          "word": "build credit",
+          "meaning_vi": "xây dựng lịch sử tín dụng"
+        },
+        {
+          "word": "wealth management",
+          "meaning_vi": "quản lý tài sản"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Why are many millennials not using credit cards?",
+          "options": [
+            "They prefer cash apps.",
+            "They are worried about paying their student loans.",
+            "Banks will not give them cards.",
+            "Credit cards are too expensive."
+          ],
+          "answer": 1,
+          "explain_vi": "“are worried about paying their student loans, so many of them are not using credit cards.”"
+        },
+        {
+          "question": "What does Stefanie O'Connell do now?",
+          "options": [
+            "She teaches drama.",
+            "She writes a blog about wealth management.",
+            "She works at a bank.",
+            "She develops smartphone apps."
+          ],
+          "answer": 1,
+          "explain_vi": "“She writes a blog about wealth management.”"
+        },
+        {
+          "question": "What did the U.S. central bank find?",
+          "options": [
+            "Young people are spending more than ever.",
+            "Credit card debt among Americans under 35 is at its lowest level since 1989.",
+            "Most millennials own a house.",
+            "Student loans have decreased."
+          ],
+          "answer": 1,
+          "explain_vi": "“the percentage of Americans under 35 who hold credit card debt has fallen to its lowest level since 1989.”"
+        },
+        {
+          "question": "According to the report, what can be difficult without a credit card?",
+          "options": [
+            "Getting a driver's license",
+            "Renting an apartment",
+            "Opening a savings account",
+            "Finding a job"
+          ],
+          "answer": 1,
+          "explain_vi": "“Without one, it is difficult to buy many goods and services. These can include buying a cell phone or renting an apartment.”"
+        },
+        {
+          "question": "What does Adam Levin say is critically important for young people?",
+          "options": [
+            "To avoid all debt",
+            "To build strong credit",
+            "To invest in the stock market",
+            "To save cash at home"
+          ],
+          "answer": 1,
+          "explain_vi": "“It’s critically important for a young person to build credit, to build strong credit.”"
+        }
+      ]
+    },
+    {
+      "id": "voa-015",
+      "title": "Learn New Skills with Microcredentials",
+      "series": "Education Tips",
+      "level": 3,
+      "accent": "US",
+      "duration_sec": 286,
+      "audio": "assets/audio/voa/microcredentials.mp3",
+      "source_url": "https://learningenglish.voanews.com/a/learn-new-skills-with-microcredentials-/7908673.html",
+      "credit": "VOA Learning English (learningenglish.voanews.com)",
+      "transcript": "In today’s workplace, what you learned in the usual college courses may not be very useful later in life.\n\nFor example, in the field of information technology, workers might never use BASIC, the computer language that was taught in the 1990s. But they might need to know Python or SQL.\n\nThe answer for students or workers is a professional certificate program, or what is called microcredential.\n\nWhat is microcredential?\n\nUNESCO, the world’s education agency, defines microcredential as professional certification that centers on a set of learning outcomes in a narrow field. It is completed over a shorter time than a traditional university program, from a week to a month.\n\nThe most popular fields in which microcredentials appear are data analytics, information technology support and cybersecurity. The courses are often developed by technology businesses like Google, Salesforce, Meta, Intuit and IBM. The businesses provide a certificate when a student finishes the course.\n\nCoursera, an online educational service, recently released a report on how microcredentials are preparing students for jobs and affecting higher education schools. It says that 51 percent of colleges in the United States that offer microcredentials also provide school credit and more plan to do so in the next few years.\n\nSome colleges include one or more courses leading to microcredentials as part of their usual programs. At Hawaii Pacific University, school leaders say including professional certifications in its business program has sharply increased the number of interested students.\n\nHow to find the right microcredential?\n\nFor students, Credential Finder offers a way to search for the right microcredential offerings by field of study or industry.\n\nFor example, if you are studying information science, you may take Google Data Analytics or an IBM Data Analyst course. If you are working toward a degree in business administration, you may take a Google Project Management course. Your university program’s advisors should be helpful in identifying the best certificate programs for your area of study.\n\nBe sure to check with your country’s government for more information on special training programs. One example is Ukraine, which is aiming to meet its shortage of skilled workers with its ReSkill UA initiative. It provides help with finding training and employment.\n\nHow much do microcredentials cost?\n\nMany of the course providers permit learners to use the materials for free, but to earn a certification, payment is required.\n\nCoursera has a monthly fee of $59 or a yearly fee of $399 for its Coursera Plus membership. For courses that universities offer for credit, the payment will depend on the price set by the school.\n\nThe languages available in Coursera are English, German, Spanish, French, Russian and Portuguese (Brazilian). Other available languages include Japanese, Korean, Chinese (traditional and simplified) and Arabic.\n\nThe online education service also provides automatic translation of course materials in Swedish, Greek, Polish, Bahasa Indonesian, Italian, Turkish, Thai and Kazakh.\n\nI’m John Russell.\n\nJill Robbins wrote this story for Learning English using materials from Coursera, UNESCO and university sources.",
+      "summary_vi": "Microcredential là chứng chỉ chuyên môn ngắn hạn (từ một tuần đến một tháng) trong lĩnh vực hẹp như phân tích dữ liệu, hỗ trợ CNTT hay an ninh mạng, thường do các công ty công nghệ xây dựng. Bài nêu cách tìm khóa phù hợp và chi phí, ví dụ Coursera Plus 59 đô/tháng hoặc 399 đô/năm.",
+      "vocab": [
+        {
+          "word": "certificate / certification",
+          "meaning_vi": "chứng chỉ"
+        },
+        {
+          "word": "learning outcomes",
+          "meaning_vi": "kết quả học tập"
+        },
+        {
+          "word": "data analytics",
+          "meaning_vi": "phân tích dữ liệu"
+        },
+        {
+          "word": "cybersecurity",
+          "meaning_vi": "an ninh mạng"
+        },
+        {
+          "word": "school credit",
+          "meaning_vi": "tín chỉ"
+        },
+        {
+          "word": "shortage of skilled workers",
+          "meaning_vi": "thiếu lao động có tay nghề"
+        },
+        {
+          "word": "membership fee",
+          "meaning_vi": "phí thành viên"
+        },
+        {
+          "word": "advisor",
+          "meaning_vi": "cố vấn"
+        }
+      ],
+      "questions": [
+        {
+          "question": "How long does a microcredential program usually take to complete?",
+          "options": [
+            "From a week to a month",
+            "From one to two years",
+            "About six months",
+            "Four years"
+          ],
+          "answer": 0,
+          "explain_vi": "“It is completed over a shorter time than a traditional university program, from a week to a month.”"
+        },
+        {
+          "question": "Which is NOT mentioned as a popular field for microcredentials?",
+          "options": [
+            "Data analytics",
+            "Cybersecurity",
+            "Information technology support",
+            "Hotel management"
+          ],
+          "answer": 3,
+          "explain_vi": "“The most popular fields in which microcredentials appear are data analytics, information technology support and cybersecurity.”"
+        },
+        {
+          "question": "According to the Coursera report, what percentage of U.S. colleges offering microcredentials also provide school credit?",
+          "options": [
+            "15 percent",
+            "39 percent",
+            "51 percent",
+            "59 percent"
+          ],
+          "answer": 2,
+          "explain_vi": "“51 percent of colleges in the United States that offer microcredentials also provide school credit.”"
+        },
+        {
+          "question": "Which course might a business administration student take?",
+          "options": [
+            "Google Project Management",
+            "IBM Data Analyst",
+            "Google Data Analytics",
+            "A Python course"
+          ],
+          "answer": 0,
+          "explain_vi": "“If you are working toward a degree in business administration, you may take a Google Project Management course.”"
+        },
+        {
+          "question": "How much is the yearly fee for Coursera Plus?",
+          "options": [
+            "$59",
+            "$199",
+            "$399",
+            "$599"
+          ],
+          "answer": 2,
+          "explain_vi": "“Coursera has a monthly fee of $59 or a yearly fee of $399 for its Coursera Plus membership.”"
+        }
+      ]
+    },
+    {
+      "id": "voa-016",
+      "title": "Thomas Edison: Inventor and Busy Team Leader",
+      "series": "Lessons of the Day (People in America)",
+      "level": 2,
+      "accent": "US",
+      "duration_sec": 184,
+      "audio": "assets/audio/voa/thomas-edison-team-leader.mp3",
+      "source_url": "https://learningenglish.voanews.com/a/thomas-edison-inventor-and-busy-team-leader/7974949.html",
+      "credit": "VOA Learning English (learningenglish.voanews.com)",
+      "transcript": "The inventor Thomas Alva Edison had a major effect on the lives of people around the world. Thomas Edison is remembered most for the electric light, his phonograph, and his work with motion pictures.\n\nEdison was born on February 11, 1847, in Milan, Ohio. He was mostly self-taught. His mother taught him reading, writing, and mathematics. He learned from books, and he experimented.\n\nAt the age of 10, he experimented with chemicals and electricity. He built a telegraph machine and, at the age of 16, he went to work as a telegraph operator.\n\nHe continued his work with electricity, making improved telegraph machines, and he invented an electrical voting machine.\n\nEdison earned enough money from his early inventions to start his own company in 1871. Instead of working alone, he worked with a group of employees on many different projects at one time. They asked the United States government for patents to protect more than one hundred devices or inventions each year. He was an extremely busy man.\n\nIn 1913, a popular magazine at the time called Thomas Edison the most useful man in America.\n\nHe almost never slept more than four or five hours a night. He usually worked 18 hours each day because he enjoyed what he was doing.\n\nA reporter asked Edison in 1917 which of his many inventions he enjoyed the most. He answered, the phonograph was really the most interesting. The hardest invention to develop, he said, was the electric light. He said that it was the most difficult and the most important. He also invented the modern motion picture film.\n\nIn 1928, he received a special medal of honor from the Congress of the United States. Thomas Edison died on January 6, 1931. People worldwide have had easier and more enjoyable lives because of his inventions.\n\nI’m John Russell.\n\nPaul Thompson reported this story for VOA’s People in America program. Jill Robbins adapted it for Learning English.",
+      "summary_vi": "Tiểu sử ngắn về nhà phát minh Thomas Edison: tự học là chính, làm điện báo viên năm 16 tuổi và mở công ty riêng năm 1871. Ông làm việc theo nhóm với nhân viên, xin hơn một trăm bằng sáng chế mỗi năm và thường làm việc 18 giờ mỗi ngày.",
+      "vocab": [
+        {
+          "word": "inventor",
+          "meaning_vi": "nhà phát minh"
+        },
+        {
+          "word": "self-taught",
+          "meaning_vi": "tự học"
+        },
+        {
+          "word": "telegraph operator",
+          "meaning_vi": "nhân viên điện báo"
+        },
+        {
+          "word": "patent",
+          "meaning_vi": "bằng sáng chế"
+        },
+        {
+          "word": "employee",
+          "meaning_vi": "nhân viên"
+        },
+        {
+          "word": "device",
+          "meaning_vi": "thiết bị"
+        },
+        {
+          "word": "phonograph",
+          "meaning_vi": "máy hát đĩa"
+        },
+        {
+          "word": "medal of honor",
+          "meaning_vi": "huân chương danh dự"
+        }
+      ],
+      "questions": [
+        {
+          "question": "At what age did Edison go to work as a telegraph operator?",
+          "options": [
+            "10",
+            "16",
+            "18",
+            "24"
+          ],
+          "answer": 1,
+          "explain_vi": "“at the age of 16, he went to work as a telegraph operator.”"
+        },
+        {
+          "question": "When did Edison start his own company?",
+          "options": [
+            "1847",
+            "1871",
+            "1913",
+            "1928"
+          ],
+          "answer": 1,
+          "explain_vi": "“Edison earned enough money from his early inventions to start his own company in 1871.”"
+        },
+        {
+          "question": "How did Edison work at his company?",
+          "options": [
+            "Alone at night",
+            "With a group of employees on many projects at one time",
+            "Only with his family",
+            "With government scientists"
+          ],
+          "answer": 1,
+          "explain_vi": "“Instead of working alone, he worked with a group of employees on many different projects at one time.”"
+        },
+        {
+          "question": "How many hours did Edison usually work each day?",
+          "options": [
+            "8",
+            "12",
+            "15",
+            "18"
+          ],
+          "answer": 3,
+          "explain_vi": "“He usually worked 18 hours each day because he enjoyed what he was doing.”"
+        },
+        {
+          "question": "Which invention did Edison say was the hardest to develop?",
+          "options": [
+            "The phonograph",
+            "The electric light",
+            "The motion picture film",
+            "The voting machine"
+          ],
+          "answer": 1,
+          "explain_vi": "“The hardest invention to develop, he said, was the electric light.”"
+        }
+      ]
+    }
+  ]
+}

@@ -12,7 +12,9 @@
       "example": "The invoice was inadvertently sent to the wrong client.",
       "example_vi": "Hóa đơn đã vô tình bị gửi nhầm cho khách hàng khác.",
       "family": "inadvertent (adj)",
-      "note_vi": "Đồng nghĩa: accidentally, unintentionally; trái nghĩa: deliberately, intentionally."
+      "note_vi": "Đồng nghĩa: accidentally, unintentionally; trái nghĩa: deliberately, intentionally.",
+      "audio": "assets/audio/vocab/v29/inadvertently.mp3",
+      "example_audio": "assets/audio/vocab/v29/inadvertently-ex.mp3"
     },
     {
       "word": "meticulous",
@@ -25,7 +27,9 @@
       "collocations": [
         "meticulous records",
         "meticulously planned"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v29/meticulous.mp3",
+      "example_audio": "assets/audio/vocab/v29/meticulous-ex.mp3"
     },
     {
       "word": "substantial",
@@ -38,7 +42,9 @@
       "collocations": [
         "substantial increase",
         "substantially lower"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v29/substantial.mp3",
+      "example_audio": "assets/audio/vocab/v29/substantial-ex.mp3"
     },
     {
       "word": "tentative",
@@ -52,7 +58,9 @@
         "tentative agreement",
         "tentatively scheduled"
       ],
-      "note_vi": "'tentatively scheduled for May 3' = dự kiến vào ngày 3/5 (có thể thay đổi)."
+      "note_vi": "'tentatively scheduled for May 3' = dự kiến vào ngày 3/5 (có thể thay đổi).",
+      "audio": "assets/audio/vocab/v29/tentative.mp3",
+      "example_audio": "assets/audio/vocab/v29/tentative-ex.mp3"
     },
     {
       "word": "provisional",
@@ -61,7 +69,9 @@
       "meaning_vi": "tạm thời (chờ xác nhận chính thức)",
       "example": "You will receive a provisional license until the official one arrives.",
       "example_vi": "Bạn sẽ nhận giấy phép tạm thời cho đến khi giấy phép chính thức được cấp.",
-      "family": "provisionally (adv)"
+      "family": "provisionally (adv)",
+      "audio": "assets/audio/vocab/v29/provisional.mp3",
+      "example_audio": "assets/audio/vocab/v29/provisional-ex.mp3"
     },
     {
       "word": "preliminary",
@@ -73,7 +83,9 @@
       "collocations": [
         "preliminary findings",
         "preliminary interview"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v29/preliminary.mp3",
+      "example_audio": "assets/audio/vocab/v29/preliminary-ex.mp3"
     },
     {
       "word": "comprehensive",
@@ -83,7 +95,9 @@
       "example": "New employees receive a comprehensive training manual.",
       "example_vi": "Nhân viên mới nhận được một sổ tay đào tạo toàn diện.",
       "family": "comprehensively (adv), comprehend (v), comprehension (n)",
-      "note_vi": "comprehensive (toàn diện) ≠ comprehensible (dễ hiểu)."
+      "note_vi": "comprehensive (toàn diện) ≠ comprehensible (dễ hiểu).",
+      "audio": "assets/audio/vocab/v29/comprehensive.mp3",
+      "example_audio": "assets/audio/vocab/v29/comprehensive-ex.mp3"
     },
     {
       "word": "exceptionally",
@@ -93,7 +107,9 @@
       "example": "The team performed exceptionally well this quarter.",
       "example_vi": "Đội đã làm việc đặc biệt tốt trong quý này.",
       "family": "exceptional (adj), exception (n)",
-      "note_vi": "'with the exception of' = ngoại trừ."
+      "note_vi": "'with the exception of' = ngoại trừ.",
+      "audio": "assets/audio/vocab/v29/exceptionally.mp3",
+      "example_audio": "assets/audio/vocab/v29/exceptionally-ex.mp3"
     },
     {
       "word": "considerably",
@@ -103,7 +119,9 @@
       "example": "Costs have risen considerably since last year.",
       "example_vi": "Chi phí đã tăng đáng kể kể từ năm ngoái.",
       "family": "considerable (adj), consider (v), considerate (adj)",
-      "note_vi": "considerable (đáng kể) ≠ considerate (chu đáo, ân cần)."
+      "note_vi": "considerable (đáng kể) ≠ considerate (chu đáo, ân cần).",
+      "audio": "assets/audio/vocab/v29/considerably.mp3",
+      "example_audio": "assets/audio/vocab/v29/considerably-ex.mp3"
     },
     {
       "word": "consistently",
@@ -115,7 +133,9 @@
       "family": "consistent (adj), consistency (n)",
       "collocations": [
         "consistent with"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v29/consistently.mp3",
+      "example_audio": "assets/audio/vocab/v29/consistently-ex.mp3"
     },
     {
       "word": "accordingly",
@@ -125,7 +145,9 @@
       "example": "The schedule has changed, so please plan accordingly.",
       "example_vi": "Lịch trình đã thay đổi, vì vậy hãy lên kế hoạch cho phù hợp.",
       "family": "accordance (n), according to (prep)",
-      "note_vi": "Thường đứng cuối câu sau động từ: 'adjust accordingly', 'plan accordingly'."
+      "note_vi": "Thường đứng cuối câu sau động từ: 'adjust accordingly', 'plan accordingly'.",
+      "audio": "assets/audio/vocab/v29/accordingly.mp3",
+      "example_audio": "assets/audio/vocab/v29/accordingly-ex.mp3"
     },
     {
       "word": "respectively",
@@ -135,7 +157,9 @@
       "example": "Mr. Lee and Ms. Kim were promoted to director and manager, respectively.",
       "example_vi": "Ông Lee và cô Kim lần lượt được thăng chức giám đốc và quản lý.",
       "family": "respective (adj)",
-      "note_vi": "respectively (lần lượt) ≠ respectfully (một cách tôn trọng)."
+      "note_vi": "respectively (lần lượt) ≠ respectfully (một cách tôn trọng).",
+      "audio": "assets/audio/vocab/v29/respectively.mp3",
+      "example_audio": "assets/audio/vocab/v29/respectively-ex.mp3"
     },
     {
       "word": "subsequently",
@@ -148,7 +172,9 @@
       "collocations": [
         "subsequent to"
       ],
-      "note_vi": "'subsequent to' = sau khi (trang trọng, = after)."
+      "note_vi": "'subsequent to' = sau khi (trang trọng, = after).",
+      "audio": "assets/audio/vocab/v29/subsequently.mp3",
+      "example_audio": "assets/audio/vocab/v29/subsequently-ex.mp3"
     },
     {
       "word": "invariably",
@@ -158,7 +184,9 @@
       "example": "Ms. Cho's reports are invariably accurate and on time.",
       "example_vi": "Báo cáo của cô Cho luôn chính xác và đúng hạn.",
       "family": "invariable (adj), vary (v), variable (adj)",
-      "note_vi": "Đồng nghĩa: always, consistently."
+      "note_vi": "Đồng nghĩa: always, consistently.",
+      "audio": "assets/audio/vocab/v29/invariably.mp3",
+      "example_audio": "assets/audio/vocab/v29/invariably-ex.mp3"
     },
     {
       "word": "adequately",
@@ -167,7 +195,9 @@
       "meaning_vi": "đầy đủ, thỏa đáng",
       "example": "Make sure the samples are adequately packed before shipping.",
       "example_vi": "Hãy đảm bảo mẫu được đóng gói đầy đủ trước khi gửi.",
-      "family": "adequate (adj), inadequate (adj)"
+      "family": "adequate (adj), inadequate (adj)",
+      "audio": "assets/audio/vocab/v29/adequately.mp3",
+      "example_audio": "assets/audio/vocab/v29/adequately-ex.mp3"
     },
     {
       "word": "rigorous",
@@ -176,7 +206,9 @@
       "meaning_vi": "nghiêm ngặt, khắt khe",
       "example": "All products go through rigorous quality testing.",
       "example_vi": "Mọi sản phẩm đều trải qua kiểm tra chất lượng nghiêm ngặt.",
-      "family": "rigorously (adv), rigor (n)"
+      "family": "rigorously (adv), rigor (n)",
+      "audio": "assets/audio/vocab/v29/rigorous.mp3",
+      "example_audio": "assets/audio/vocab/v29/rigorous-ex.mp3"
     },
     {
       "word": "indispensable",
@@ -188,7 +220,9 @@
       "collocations": [
         "indispensable to/for"
       ],
-      "note_vi": "Đồng nghĩa: essential, vital."
+      "note_vi": "Đồng nghĩa: essential, vital.",
+      "audio": "assets/audio/vocab/v29/indispensable.mp3",
+      "example_audio": "assets/audio/vocab/v29/indispensable-ex.mp3"
     },
     {
       "word": "pertinent",
@@ -200,7 +234,9 @@
       "collocations": [
         "pertinent to"
       ],
-      "note_vi": "Đồng nghĩa: relevant."
+      "note_vi": "Đồng nghĩa: relevant.",
+      "audio": "assets/audio/vocab/v29/pertinent.mp3",
+      "example_audio": "assets/audio/vocab/v29/pertinent-ex.mp3"
     },
     {
       "word": "imminent",
@@ -210,7 +246,9 @@
       "example": "Staff were told that a decision on the merger was imminent.",
       "example_vi": "Nhân viên được thông báo rằng quyết định về vụ sáp nhập sắp được đưa ra.",
       "family": "imminently (adv)",
-      "note_vi": "imminent (sắp xảy ra) ≠ eminent (lỗi lạc, xuất chúng)."
+      "note_vi": "imminent (sắp xảy ra) ≠ eminent (lỗi lạc, xuất chúng).",
+      "audio": "assets/audio/vocab/v29/imminent.mp3",
+      "example_audio": "assets/audio/vocab/v29/imminent-ex.mp3"
     },
     {
       "word": "reputable",
@@ -219,7 +257,9 @@
       "meaning_vi": "có uy tín",
       "example": "Always buy equipment from a reputable dealer.",
       "example_vi": "Luôn mua thiết bị từ nhà phân phối có uy tín.",
-      "family": "reputation (n), reputed (adj)"
+      "family": "reputation (n), reputed (adj)",
+      "audio": "assets/audio/vocab/v29/reputable.mp3",
+      "example_audio": "assets/audio/vocab/v29/reputable-ex.mp3"
     },
     {
       "word": "versatile",
@@ -228,7 +268,9 @@
       "meaning_vi": "đa năng, linh hoạt",
       "example": "This versatile printer can also scan and fax.",
       "example_vi": "Máy in đa năng này còn có thể quét và fax.",
-      "family": "versatility (n)"
+      "family": "versatility (n)",
+      "audio": "assets/audio/vocab/v29/versatile.mp3",
+      "example_audio": "assets/audio/vocab/v29/versatile-ex.mp3"
     },
     {
       "word": "conducive",
@@ -240,7 +282,9 @@
       "collocations": [
         "conducive to"
       ],
-      "note_vi": "Luôn đi với 'to': conducive TO + N/V-ing."
+      "note_vi": "Luôn đi với 'to': conducive TO + N/V-ing.",
+      "audio": "assets/audio/vocab/v29/conducive.mp3",
+      "example_audio": "assets/audio/vocab/v29/conducive-ex.mp3"
     },
     {
       "word": "unprecedented",
@@ -249,7 +293,9 @@
       "meaning_vi": "chưa từng có",
       "example": "The company achieved unprecedented growth last year.",
       "example_vi": "Công ty đã đạt mức tăng trưởng chưa từng có năm ngoái.",
-      "family": "precedent (n)"
+      "family": "precedent (n)",
+      "audio": "assets/audio/vocab/v29/unprecedented.mp3",
+      "example_audio": "assets/audio/vocab/v29/unprecedented-ex.mp3"
     },
     {
       "word": "notably",
@@ -258,7 +304,9 @@
       "meaning_vi": "đáng chú ý, đặc biệt là",
       "example": "Several regions, most notably the north, saw sales increase.",
       "example_vi": "Nhiều khu vực, đáng chú ý nhất là miền Bắc, có doanh số tăng.",
-      "family": "notable (adj), note (v, n)"
+      "family": "notable (adj), note (v, n)",
+      "audio": "assets/audio/vocab/v29/notably.mp3",
+      "example_audio": "assets/audio/vocab/v29/notably-ex.mp3"
     },
     {
       "word": "exclusively",
@@ -267,7 +315,9 @@
       "meaning_vi": "dành riêng, độc quyền",
       "example": "This offer is available exclusively to online customers.",
       "example_vi": "Ưu đãi này chỉ dành riêng cho khách hàng trực tuyến.",
-      "family": "exclusive (adj), exclude (v), exclusion (n)"
+      "family": "exclusive (adj), exclude (v), exclusion (n)",
+      "audio": "assets/audio/vocab/v29/exclusively.mp3",
+      "example_audio": "assets/audio/vocab/v29/exclusively-ex.mp3"
     },
     {
       "word": "temporarily",
@@ -277,7 +327,9 @@
       "example": "The east entrance is temporarily closed for repairs.",
       "example_vi": "Lối vào phía đông tạm thời đóng cửa để sửa chữa.",
       "family": "temporary (adj)",
-      "note_vi": "Trái nghĩa: permanently."
+      "note_vi": "Trái nghĩa: permanently.",
+      "audio": "assets/audio/vocab/v29/temporarily.mp3",
+      "example_audio": "assets/audio/vocab/v29/temporarily-ex.mp3"
     },
     {
       "word": "inevitably",
@@ -286,7 +338,9 @@
       "meaning_vi": "chắc chắn, không thể tránh khỏi",
       "example": "Rising fuel costs will inevitably lead to higher fares.",
       "example_vi": "Chi phí nhiên liệu tăng chắc chắn sẽ dẫn đến giá vé cao hơn.",
-      "family": "inevitable (adj)"
+      "family": "inevitable (adj)",
+      "audio": "assets/audio/vocab/v29/inevitably.mp3",
+      "example_audio": "assets/audio/vocab/v29/inevitably-ex.mp3"
     },
     {
       "word": "thoroughly",
@@ -296,7 +350,9 @@
       "example": "Please read the contract thoroughly before signing.",
       "example_vi": "Vui lòng đọc kỹ hợp đồng trước khi ký.",
       "family": "thorough (adj)",
-      "note_vi": "thorough /ˈθɜːroʊ/ (kỹ lưỡng) ≠ through (xuyên qua) ≠ though (mặc dù)."
+      "note_vi": "thorough /ˈθɜːroʊ/ (kỹ lưỡng) ≠ through (xuyên qua) ≠ though (mặc dù).",
+      "audio": "assets/audio/vocab/v29/thoroughly.mp3",
+      "example_audio": "assets/audio/vocab/v29/thoroughly-ex.mp3"
     },
     {
       "word": "readily",
@@ -309,7 +365,9 @@
       "collocations": [
         "readily available",
         "readily accessible"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v29/readily.mp3",
+      "example_audio": "assets/audio/vocab/v29/readily-ex.mp3"
     },
     {
       "word": "periodically",
@@ -318,7 +376,9 @@
       "meaning_vi": "định kỳ",
       "example": "The fire alarms are tested periodically.",
       "example_vi": "Chuông báo cháy được kiểm tra định kỳ.",
-      "family": "periodic (adj), period (n), periodical (n)"
+      "family": "periodic (adj), period (n), periodical (n)",
+      "audio": "assets/audio/vocab/v29/periodically.mp3",
+      "example_audio": "assets/audio/vocab/v29/periodically-ex.mp3"
     }
   ]
 }

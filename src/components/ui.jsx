@@ -1,60 +1,63 @@
 import React, { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { Alert, Button, Card, Collapse as AntCollapse, Empty as AntEmpty, Flex, Progress as AntProgress, Result, Segmented, Skeleton, Space, Tag, Typography } from 'antd'
+import { ArrowLeftOutlined, CheckCircleFilled, ClockCircleOutlined, CloseCircleFilled, SoundOutlined } from '@ant-design/icons'
 import { LETTERS } from '../lib/data'
-import { speak, stop } from '../lib/tts'
+import { speak, stop, playFile } from '../lib/tts'
+
+const { Title, Text, Paragraph } = Typography
+
+export const ORANGE = '#fa8c16'
 
 export function Loading({ error }) {
-  if (error) return <div className="card error">⚠️ {String(error.message || error)}</div>
-  return <div className="loading"><span className="spinner" /> Đang tải…</div>
+  if (error) return <Alert type="error" showIcon message="Không tải được dữ liệu" description={String(error.message || error)} />
+  return <Card><Skeleton active paragraph={{ rows: 6 }} /></Card>
 }
 
 export function PageHeader({ title, subtitle, back, children }) {
   return (
-    <header className="page-header">
-      {back && <Link className="back" to={back}>← Quay lại</Link>}
-      <div className="page-header-row">
+    <div className="page-header">
+      {back && <Link to={back}><Button type="link" icon={<ArrowLeftOutlined />} style={{ paddingLeft: 0 }}>Quay lại</Button></Link>}
+      <Flex justify="space-between" align="flex-end" wrap gap={12}>
         <div>
-          <h1>{title}</h1>
-          {subtitle && <p className="muted">{subtitle}</p>}
+          <Title level={2} style={{ margin: 0 }}>{title}</Title>
+          {subtitle && <Text type="secondary">{subtitle}</Text>}
         </div>
-        {children && <div className="page-header-actions">{children}</div>}
-      </div>
-    </header>
-  )
-}
-
-export function Progress({ value, max = 100, label }) {
-  const pct = max ? Math.min(100, Math.round((value / max) * 100)) : 0
-  return (
-    <div className="progress" title={label || `${pct}%`}>
-      <div className="progress-bar" style={{ width: pct + '%' }} />
+        {children && <Space wrap>{children}</Space>}
+      </Flex>
     </div>
   )
 }
 
-export function LevelBadge({ level }) {
-  if (!level) return null
-  const t = { 1: 'Cơ bản', 2: 'Trung cấp', 3: 'Nâng cao' }[level]
-  return <span className={'badge lv' + level}>{t}</span>
+export function Progress({ value, max = 100, label, size = 'default' }) {
+  const pct = max ? Math.min(100, Math.round((value / max) * 100)) : 0
+  return <AntProgress percent={pct} size={size} strokeColor={{ from: '#ffc069', to: ORANGE }} format={label ? () => label : undefined} />
 }
 
-export function SpeakButton({ text, accent = 'US', gender = 'W', small, label }) {
+export function LevelBadge({ level }) {
+  if (!level) return null
+  const [t, c] = { 1: ['Cơ bản', 'green'], 2: ['Trung cấp', 'orange'], 3: ['Nâng cao', 'red'] }[level] || []
+  return <Tag color={c} bordered={false}>{t}</Tag>
+}
+
+/** Nút nghe: ưu tiên file mp3 (giọng neural) nếu có, không thì dùng TTS trình duyệt. */
+export function SpeakButton({ text, audio, accent = 'US', gender = 'W', small, label }) {
   return (
-    <button
-      type="button"
-      className={'btn-icon' + (small ? ' small' : '')}
-      title="Nghe phát âm"
-      onClick={(e) => { e.stopPropagation(); stop(); speak(text, { accent, gender }) }}
-    >🔊{label && <span> {label}</span>}</button>
+    <Button
+      size={small ? 'small' : 'middle'}
+      type="text"
+      className="speak-btn"
+      icon={<SoundOutlined />}
+      onClick={(e) => { e.stopPropagation(); stop(); audio ? playFile(audio) : speak(text, { accent, gender }) }}
+    >{label}</Button>
   )
 }
 
 /**
- * Một câu hỏi trắc nghiệm. Gọi onAnswer(index, correct) khi chọn.
- * hideText: Part 1/2 — chỉ hiện (A)(B)(C) cho tới khi đã trả lời.
+ * Câu hỏi trắc nghiệm.
+ * reveal: undefined = luyện tập (chọn là hiện đáp án); false = chế độ thi (đổi được); true = hiện đáp án.
  */
 export function MCQ({ q, options, answer, explain, chosen, onChoose, hideText, numberLabel, showLetters = true, reveal }) {
-  // reveal: undefined = luyện tập (chọn là hiện đáp án); false = chế độ thi (được đổi đáp án); true = hiện đáp án
   const picked = chosen !== undefined && chosen !== null
   const done = reveal === undefined ? picked : reveal
   return (
@@ -64,24 +67,25 @@ export function MCQ({ q, options, answer, explain, chosen, onChoose, hideText, n
         {options.map((o, i) => {
           let cls = 'opt'
           if (!done && i === chosen) cls += ' selected'
-          if (done) {
-            if (i === answer) cls += ' correct'
-            else if (i === chosen) cls += ' wrong'
-            else cls += ' dim'
-          }
+          if (done) cls += i === answer ? ' correct' : i === chosen ? ' wrong' : ' dim'
           return (
-            <button key={i} className={cls} disabled={done} onClick={() => onChoose?.(i, i === answer)}>
+            <button key={i} type="button" className={cls} disabled={done} onClick={() => onChoose?.(i, i === answer)}>
               {showLetters && <span className="letter">{LETTERS[i]}</span>}
-              <span className="opt-text">{hideText && !done ? <i className="muted">({LETTERS[i]}) — nghe và chọn</i> : o}</span>
+              <span className="opt-text">{hideText && !done ? <Text type="secondary" italic>({LETTERS[i]}) — nghe và chọn</Text> : o}</span>
+              {done && i === answer && <CheckCircleFilled className="opt-icon ok" />}
+              {done && i === chosen && i !== answer && <CloseCircleFilled className="opt-icon bad" />}
             </button>
           )
         })}
       </div>
-      {done && picked !== undefined && explain && (
-        <div className={'explain ' + (chosen === answer ? 'ok' : 'bad')}>
-          <b>{chosen === answer ? '✅ Chính xác!' : !picked ? `⚪ Chưa trả lời — đáp án đúng: ${LETTERS[answer]}` : `❌ Đáp án đúng: ${LETTERS[answer]}`}</b>
-          <div>{explain}</div>
-        </div>
+      {done && explain && (
+        <Alert
+          className="explain"
+          type={chosen === answer ? 'success' : picked ? 'error' : 'warning'}
+          showIcon
+          message={chosen === answer ? 'Chính xác!' : !picked ? `Chưa trả lời — đáp án đúng: ${LETTERS[answer]}` : `Đáp án đúng: ${LETTERS[answer]}`}
+          description={explain}
+        />
       )}
     </div>
   )
@@ -106,45 +110,57 @@ export function Timer({ seconds, running = true, onEnd, label, countUp }) {
   const mm = String(Math.floor(t / 60)).padStart(2, '0')
   const ss = String(t % 60).padStart(2, '0')
   const warn = !countUp && seconds && t <= Math.min(10, seconds * 0.2)
-  return <span className={'timer' + (warn ? ' warn' : '')}>{label && <small>{label} </small>}⏱ {mm}:{ss}</span>
+  return (
+    <Tag className="timer" color={warn ? 'red' : 'orange'} icon={<ClockCircleOutlined />}>
+      {label && <span>{label} </span>}<b>{mm}:{ss}</b>
+    </Tag>
+  )
 }
 
 export function Tabs({ tabs, value, onChange }) {
-  return (
-    <div className="tabs">
-      {tabs.map((t) => (
-        <button key={t.value} className={'tab' + (t.value === value ? ' active' : '')} onClick={() => onChange(t.value)}>{t.label}</button>
-      ))}
-    </div>
-  )
+  return <Segmented className="seg-tabs" value={value} onChange={onChange} options={tabs.map((t) => ({ value: t.value, label: t.label }))} />
 }
 
-export function Collapse({ title, children, open: initial = false }) {
-  const [open, setOpen] = useState(initial)
-  return (
-    <div className={'collapse' + (open ? ' open' : '')}>
-      <button className="collapse-head" onClick={() => setOpen(!open)}>
-        <span>{open ? '▾' : '▸'} {title}</span>
-      </button>
-      {open && <div className="collapse-body">{children}</div>}
-    </div>
-  )
+export function Collapse({ title, children, open = false }) {
+  return <AntCollapse className="collapse" size="small" defaultActiveKey={open ? ['1'] : []} items={[{ key: '1', label: title, children }]} />
 }
 
 export function Empty({ children }) {
-  return <div className="card empty">{children}</div>
+  return <Card><AntEmpty description={children} /></Card>
 }
 
 export function ScoreSummary({ correct, total, onRetry, extra }) {
   const pct = total ? Math.round((correct / total) * 100) : 0
   const msg = pct >= 90 ? 'Xuất sắc! Mức 900+ 🎉' : pct >= 75 ? 'Tốt lắm, tiếp tục giữ phong độ 💪' : pct >= 50 ? 'Khá — xem lại giải thích các câu sai nhé.' : 'Cần ôn thêm — đọc lại lý thuyết rồi làm lại.'
   return (
-    <div className="card score-summary">
-      <div className="big-score">{correct}/{total}</div>
-      <Progress value={correct} max={total} />
-      <p><b>{pct}%</b> — {msg}</p>
-      {extra}
-      {onRetry && <button className="btn" onClick={onRetry}>Làm lượt mới</button>}
-    </div>
+    <Card>
+      <Result
+        status={pct >= 75 ? 'success' : pct >= 50 ? 'info' : 'warning'}
+        title={`${correct}/${total} câu đúng (${pct}%)`}
+        subTitle={msg}
+        extra={[extra, onRetry && <Button key="retry" type="primary" onClick={onRetry}>Làm lượt mới</Button>]}
+      />
+    </Card>
+  )
+}
+
+export { Title, Text, Paragraph }
+
+/** Ghi công tác giả ảnh (ảnh có giấy phép CC) — đọc từ data/photos.json. */
+export function SceneImage({ src, alt }) {
+  const [credit, setCredit] = useState(null)
+  useEffect(() => {
+    if (!src || !src.includes('/photos/')) return
+    import('../lib/data').then(({ loadJSON }) => loadJSON('photos.json').then((j) => {
+      const p = j.photos?.find((x) => x.file === src)
+      if (p) setCredit(p)
+    }).catch(() => {}))
+  }, [src])
+  if (!src) return null
+  return (
+    <>
+      <img className="scene" src={import.meta.env.BASE_URL + src} alt={alt || ''} />
+      {credit && <div className="photo-credit">Ảnh: <a href={credit.source_url} target="_blank" rel="noreferrer">{credit.creator || 'không rõ tác giả'}</a> · <a href={credit.license_url} target="_blank" rel="noreferrer">{credit.license}</a></div>}
+    </>
   )
 }

@@ -1,0 +1,307 @@
+{
+  "part": 5,
+  "set": 9,
+  "title": "Set 9 – Mixed real-test A",
+  "items": [
+    {
+      "id": "r5-241",
+      "level": 1,
+      "q": "Ms. Patel will ------- the visitors from Tokyo at the airport on Tuesday.",
+      "options": ["meet", "meets", "meeting", "met"],
+      "answer": 0,
+      "category": "verb-tense",
+      "explain_vi": "Sau động từ khuyết thiếu 'will' (cũng như can, must, should...) luôn dùng động từ nguyên mẫu không 'to' → 'meet'. Các dạng chia -s, -ing, quá khứ đều sai sau modal.",
+      "translation_vi": "Cô Patel sẽ đón các vị khách đến từ Tokyo tại sân bay vào thứ Ba."
+    },
+    {
+      "id": "r5-242",
+      "level": 1,
+      "q": "The cafeteria on the third floor is closed ------- renovations.",
+      "options": ["by", "at", "for", "with"],
+      "answer": 2,
+      "category": "preposition",
+      "explain_vi": "'closed for renovations/repairs' = đóng cửa để sửa chữa — 'for' chỉ mục đích/lý do. 'by' chỉ tác nhân hoặc hạn chót, 'at' chỉ địa điểm/thời điểm, 'with' chỉ công cụ.",
+      "translation_vi": "Căng-tin ở tầng ba đang đóng cửa để cải tạo."
+    },
+    {
+      "id": "r5-243",
+      "level": 2,
+      "q": "Mr. Douglas asked his assistant to book a table at a restaurant ------- to the convention center.",
+      "options": ["closely", "close", "closed", "closing"],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "'close to' = gần (tính từ), cụm 'a restaurant (which is) close to...' là tính từ rút gọn bổ nghĩa cho danh từ. Bẫy: 'closely' (chặt chẽ, sát sao) là trạng từ, nghĩa khác hẳn; 'closed' = đóng cửa.",
+      "translation_vi": "Ông Douglas nhờ trợ lý đặt bàn tại một nhà hàng gần trung tâm hội nghị."
+    },
+    {
+      "id": "r5-244",
+      "level": 2,
+      "q": "The new photocopier is easy to use, and ------- maintenance is required.",
+      "options": ["little", "few", "many", "a few"],
+      "answer": 0,
+      "category": "quantifier",
+      "explain_vi": "'maintenance' là danh từ không đếm được (động từ số ít 'is') → dùng 'little' (rất ít). 'few/a few/many' chỉ đi với danh từ đếm được số nhiều. Nghĩa 'dễ dùng, ít cần bảo trì' cũng khớp với 'little' mang nghĩa phủ định.",
+      "translation_vi": "Máy photocopy mới dễ sử dụng và cần rất ít bảo trì."
+    },
+    {
+      "id": "r5-245",
+      "level": 2,
+      "q": "The keynote speaker at this year's conference is an expert ------- renewable energy.",
+      "options": ["at", "to", "for", "on"],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "'an expert on/in + lĩnh vực' = chuyên gia về. 'expert at' dùng với V-ing chỉ kỹ năng (expert at negotiating), không đi với danh từ lĩnh vực; 'to/for' không kết hợp với 'expert'.",
+      "translation_vi": "Diễn giả chính của hội nghị năm nay là một chuyên gia về năng lượng tái tạo."
+    },
+    {
+      "id": "r5-246",
+      "level": 2,
+      "q": "Customers ------- orders exceed $50 will receive free shipping.",
+      "options": ["who", "whose", "which", "whom"],
+      "answer": 1,
+      "category": "relative",
+      "explain_vi": "Sau chỗ trống là danh từ 'orders' + động từ 'exceed' → cần đại từ quan hệ sở hữu 'whose' (đơn hàng CỦA khách hàng). 'who' phải theo sau bởi động từ; 'which' dùng cho vật; 'whom' làm tân ngữ.",
+      "translation_vi": "Khách hàng có đơn hàng trên 50 đô la sẽ được miễn phí vận chuyển."
+    },
+    {
+      "id": "r5-247",
+      "level": 2,
+      "q": "The library's extended hours have been very popular ------- students preparing for exams.",
+      "options": ["between", "along", "across", "among"],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "'popular among/with + nhóm người' = được ưa chuộng trong số. 'among' dùng cho nhóm từ ba trở lên; 'between' cho hai đối tượng; 'along' (dọc theo) và 'across' (băng qua) chỉ không gian.",
+      "translation_vi": "Việc kéo dài giờ mở cửa thư viện rất được các sinh viên đang ôn thi ưa chuộng."
+    },
+    {
+      "id": "r5-248",
+      "level": 1,
+      "q": "Please call the front desk if you need ------- towels.",
+      "options": ["addition", "additionally", "additional", "add"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Trước danh từ 'towels' cần tính từ → 'additional' (thêm). 'addition' là danh từ (in addition), 'additionally' là trạng từ, 'add' là động từ.",
+      "translation_vi": "Vui lòng gọi lễ tân nếu bạn cần thêm khăn tắm."
+    },
+    {
+      "id": "r5-249",
+      "level": 2,
+      "q": "The board will meet tomorrow to ------- the proposed budget cuts.",
+      "options": ["talk", "speak", "argue", "discuss"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'discuss + tân ngữ' (không có 'about') = thảo luận về. 'talk/speak/argue' là nội động từ trong nghĩa này, cần giới từ (talk about, speak about, argue about) → sai vì sau chỗ trống là tân ngữ trực tiếp.",
+      "translation_vi": "Hội đồng quản trị sẽ họp vào ngày mai để thảo luận về đề xuất cắt giảm ngân sách."
+    },
+    {
+      "id": "r5-250",
+      "level": 2,
+      "q": "Our sales representatives travel ------- throughout the region to meet clients.",
+      "options": ["frequent", "frequency", "frequents", "frequently"],
+      "answer": 3,
+      "category": "adverb",
+      "explain_vi": "Bổ nghĩa cho nội động từ 'travel' → trạng từ 'frequently' (thường xuyên). 'frequent' là tính từ (hoặc động từ 'lui tới'), 'frequency' là danh từ.",
+      "translation_vi": "Các đại diện bán hàng của chúng tôi thường xuyên đi khắp khu vực để gặp khách hàng."
+    },
+    {
+      "id": "r5-251",
+      "level": 2,
+      "q": "Hartwell Pharmaceuticals is expected to announce the ------- of its new research facility later this week.",
+      "options": ["location", "locate", "locally", "local"],
+      "answer": 0,
+      "category": "word-form",
+      "explain_vi": "'the ___ of' làm tân ngữ cho 'announce' → danh từ 'location' (địa điểm, đuôi -tion). 'local' là tính từ, 'locally' là trạng từ, 'locate' là động từ.",
+      "translation_vi": "Hartwell Pharmaceuticals dự kiến sẽ công bố địa điểm của cơ sở nghiên cứu mới vào cuối tuần này."
+    },
+    {
+      "id": "r5-252",
+      "level": 1,
+      "q": "Ms. Kowalski has ------- completed the certification course in project management.",
+      "options": ["recent", "recentness", "recently", "more recent"],
+      "answer": 2,
+      "category": "adverb",
+      "explain_vi": "Vị trí giữa trợ động từ 'has' và V3 'completed' → trạng từ 'recently' (gần đây; cũng là tín hiệu của hiện tại hoàn thành). 'recent' là tính từ, không chen vào giữa has + V3.",
+      "translation_vi": "Cô Kowalski vừa hoàn thành khóa học chứng chỉ quản lý dự án."
+    },
+    {
+      "id": "r5-253",
+      "level": 2,
+      "q": "------- the weather improves, the company picnic will be moved indoors.",
+      "options": ["If", "Because", "Unless", "Since"],
+      "answer": 2,
+      "category": "conjunction",
+      "explain_vi": "'Unless' = nếu không (= if ... not): nếu thời tiết KHÔNG cải thiện thì buổi dã ngoại sẽ chuyển vào trong nhà. Bẫy: 'If' đúng ngữ pháp nhưng sai logic (thời tiết tốt lên mà lại chuyển vào trong nhà).",
+      "translation_vi": "Trừ khi thời tiết khá hơn, buổi dã ngoại của công ty sẽ được chuyển vào trong nhà."
+    },
+    {
+      "id": "r5-254",
+      "level": 3,
+      "q": "The lease agreement allows the tenant to terminate the contract early, ------- three months' notice is given.",
+      "options": ["provided", "despite", "in addition to", "regarding"],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Sau chỗ trống là mệnh đề 'three months' notice is given' → cần liên từ: 'provided (that)' = với điều kiện là. 'despite, in addition to, regarding' đều là giới từ, chỉ đi với danh từ/V-ing.",
+      "translation_vi": "Hợp đồng thuê cho phép người thuê chấm dứt hợp đồng sớm, với điều kiện phải báo trước ba tháng."
+    },
+    {
+      "id": "r5-255",
+      "level": 2,
+      "q": "Mr. Yamamoto prefers to handle client complaints -------, without involving his supervisor.",
+      "options": ["him", "his", "he", "himself"],
+      "answer": 3,
+      "category": "pronoun",
+      "explain_vi": "Đại từ phản thân 'himself' đứng cuối mệnh đề để nhấn mạnh 'tự mình làm' (= by himself); tín hiệu 'without involving his supervisor'. 'him' là tân ngữ nhưng 'handle' đã có tân ngữ 'complaints'; 'his/he' không đứng ở vị trí này.",
+      "translation_vi": "Ông Yamamoto thích tự mình xử lý khiếu nại của khách hàng mà không cần đến cấp trên."
+    },
+    {
+      "id": "r5-256",
+      "level": 3,
+      "q": "Ms. Ito was promoted ------- her outstanding performance in the Asian market.",
+      "options": ["in recognition of", "in spite of", "instead of", "in case of"],
+      "answer": 0,
+      "category": "preposition",
+      "explain_vi": "'in recognition of' = để ghi nhận — khớp logic thăng chức vì thành tích xuất sắc. 'in spite of' (mặc dù) trái logic, 'instead of' (thay vì), 'in case of' (trong trường hợp) không hợp nghĩa.",
+      "translation_vi": "Cô Ito được thăng chức để ghi nhận thành tích xuất sắc của cô tại thị trường châu Á."
+    },
+    {
+      "id": "r5-257",
+      "level": 1,
+      "q": "This year's trade fair attracted ------- exhibitors than last year's.",
+      "options": ["most", "much", "more", "many"],
+      "answer": 2,
+      "category": "comparison",
+      "explain_vi": "Tín hiệu 'than' → so sánh hơn: 'more exhibitors than'. 'most' là so sánh nhất; 'much' dùng cho danh từ không đếm được; 'many' không đi với 'than'.",
+      "translation_vi": "Hội chợ thương mại năm nay thu hút nhiều đơn vị triển lãm hơn năm ngoái."
+    },
+    {
+      "id": "r5-258",
+      "level": 2,
+      "q": "The board members, ------- had reviewed the proposal in advance, voted unanimously to approve it.",
+      "options": ["who", "whom", "which", "whose"],
+      "answer": 0,
+      "category": "relative",
+      "explain_vi": "Tiền ngữ chỉ người ('board members') và chỗ trống làm chủ ngữ cho 'had reviewed' → 'who'. 'whom' làm tân ngữ; 'which' cho vật; 'whose' phải theo sau bởi danh từ.",
+      "translation_vi": "Các thành viên hội đồng quản trị, những người đã xem trước đề xuất, đã nhất trí bỏ phiếu thông qua."
+    },
+    {
+      "id": "r5-259",
+      "level": 2,
+      "q": "Ms. Greene is responsible for ------- the company's social media accounts.",
+      "options": ["manage", "managing", "managed", "to manage"],
+      "answer": 1,
+      "category": "gerund-infinitive",
+      "explain_vi": "Sau giới từ ('for') động từ phải ở dạng V-ing → 'responsible for managing'. Bẫy: 'to manage' — 'to' ở đây không có, và không dùng to V sau giới từ.",
+      "translation_vi": "Cô Greene chịu trách nhiệm quản lý các tài khoản mạng xã hội của công ty."
+    },
+    {
+      "id": "r5-260",
+      "level": 3,
+      "q": "The research findings will be ------- to all employees at the staff meeting.",
+      "options": ["informed", "notified", "told", "communicated"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "Chủ ngữ là thông tin ('findings') + 'to all employees' → 'communicate sth to sb' (truyền đạt điều gì cho ai). 'inform/notify/tell' có tân ngữ là NGƯỜI (inform sb of sth), nên bị động phải là 'employees will be informed', không phải 'findings'.",
+      "translation_vi": "Kết quả nghiên cứu sẽ được truyền đạt đến toàn bộ nhân viên tại cuộc họp nhân sự."
+    },
+    {
+      "id": "r5-261",
+      "level": 1,
+      "q": "The new shopping mall will open ------- the end of this month.",
+      "options": ["on", "at", "in", "from"],
+      "answer": 1,
+      "category": "preposition",
+      "explain_vi": "Cụm cố định 'at the end of + thời gian' = vào cuối. Phân biệt 'in the end' (cuối cùng, rốt cuộc). 'on' dùng cho ngày cụ thể, 'from' cần điểm kết thúc.",
+      "translation_vi": "Trung tâm mua sắm mới sẽ khai trương vào cuối tháng này."
+    },
+    {
+      "id": "r5-262",
+      "level": 2,
+      "q": "Several employees have suggested ------- the staff lounge with new furniture.",
+      "options": ["equip", "to equip", "equipping", "equipped"],
+      "answer": 2,
+      "category": "gerund-infinitive",
+      "explain_vi": "'suggest + V-ing' (giống recommend, consider, avoid, enjoy). Bẫy: 'to equip' — 'suggest' không đi với to V (không nói 'suggest to do').",
+      "translation_vi": "Một số nhân viên đã đề xuất trang bị nội thất mới cho phòng nghỉ nhân viên."
+    },
+    {
+      "id": "r5-263",
+      "level": 3,
+      "q": "------- the most experienced technician on the team, Mr. Abara is often asked to train new staff.",
+      "options": ["As", "Since", "Because", "Though"],
+      "answer": 0,
+      "category": "preposition",
+      "explain_vi": "Sau chỗ trống là cụm danh từ (không có động từ) chỉ vai trò/tư cách → giới từ 'As' (với tư cách là). 'Since/Because' là liên từ cần mệnh đề; 'Though' cũng là liên từ và sai logic tương phản.",
+      "translation_vi": "Là kỹ thuật viên giàu kinh nghiệm nhất trong nhóm, ông Abara thường được yêu cầu đào tạo nhân viên mới."
+    },
+    {
+      "id": "r5-264",
+      "level": 2,
+      "q": "The annual report ------- by an external firm every year.",
+      "options": ["audits", "is audited", "auditing", "has audited"],
+      "answer": 1,
+      "category": "passive",
+      "explain_vi": "Báo cáo được kiểm toán, có 'by an external firm' → bị động; 'every year' → hiện tại đơn: 'is audited'. 'audits/has audited' là chủ động; 'auditing' không làm động từ chính.",
+      "translation_vi": "Báo cáo thường niên được một công ty bên ngoài kiểm toán hằng năm."
+    },
+    {
+      "id": "r5-265",
+      "level": 3,
+      "q": "Delmont Airlines has ------- its fleet of aircraft with fuel-efficient jets.",
+      "options": ["upheld", "upgraded", "uplifted", "upset"],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'upgrade sth (with sth)' = nâng cấp. 'uphold' = duy trì, giữ vững (uphold a decision), 'uplift' = nâng cao tinh thần, 'upset' = làm buồn/xáo trộn — cùng tiền tố 'up-' nhưng sai nghĩa.",
+      "translation_vi": "Hãng hàng không Delmont đã nâng cấp đội bay bằng các máy bay phản lực tiết kiệm nhiên liệu."
+    },
+    {
+      "id": "r5-266",
+      "level": 2,
+      "q": "All of the conference rooms ------- projectors and video conferencing equipment.",
+      "options": ["has", "having", "have", "to have"],
+      "answer": 2,
+      "category": "subject-verb",
+      "explain_vi": "'All of + N số nhiều' (rooms) → động từ số nhiều 'have'. Câu cần động từ chính nên loại 'having' và 'to have'; 'has' dùng cho chủ ngữ số ít.",
+      "translation_vi": "Tất cả các phòng hội nghị đều có máy chiếu và thiết bị hội nghị truyền hình."
+    },
+    {
+      "id": "r5-267",
+      "level": 3,
+      "q": "------- of the two candidates has the experience required for the position, so the search will continue.",
+      "options": ["Neither", "None", "Either", "Both"],
+      "answer": 0,
+      "category": "quantifier",
+      "explain_vi": "'of the two' → chỉ dùng both/either/neither; động từ số ít 'has' loại 'Both'. Logic 'so the search will continue' (tiếp tục tìm) → không ai đủ kinh nghiệm → 'Neither'. 'None' dùng cho ba người trở lên.",
+      "translation_vi": "Không ai trong hai ứng viên có kinh nghiệm cần thiết cho vị trí này, vì vậy việc tìm kiếm sẽ tiếp tục."
+    },
+    {
+      "id": "r5-268",
+      "level": 2,
+      "q": "The clients were ------- with the speed of the delivery.",
+      "options": ["impressive", "impression", "impressing", "impressed"],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Tính từ đuôi -ed mô tả cảm xúc của người (khách hàng cảm thấy ấn tượng): 'be impressed with/by'. Bẫy: 'impressive' (-ive) mô tả sự vật gây ấn tượng (The speed was impressive).",
+      "translation_vi": "Khách hàng rất ấn tượng với tốc độ giao hàng."
+    },
+    {
+      "id": "r5-269",
+      "level": 3,
+      "q": "The CEO's decision to relocate headquarters was ------- welcomed by staff, many of whom live near the new site.",
+      "options": ["general", "generally", "generality", "generalize"],
+      "answer": 1,
+      "category": "adverb",
+      "explain_vi": "Vị trí giữa 'was' và V3 'welcomed' (bị động) → trạng từ 'generally' (nhìn chung, nói chung). 'general' là tính từ; 'generality' là danh từ; 'generalize' là động từ.",
+      "translation_vi": "Quyết định chuyển trụ sở của CEO nhìn chung được nhân viên hoan nghênh, vì nhiều người sống gần địa điểm mới."
+    },
+    {
+      "id": "r5-270",
+      "level": 1,
+      "q": "Mr. Silva usually ------- his e-mail first thing in the morning.",
+      "options": ["check", "checking", "checks", "to check"],
+      "answer": 2,
+      "category": "subject-verb",
+      "explain_vi": "Chủ ngữ số ít 'Mr. Silva' + trạng từ tần suất 'usually' → hiện tại đơn, động từ thêm -s: 'checks'. 'check' dùng cho chủ ngữ số nhiều; 'checking/to check' không làm động từ chính.",
+      "translation_vi": "Ông Silva thường kiểm tra e-mail ngay khi bắt đầu buổi sáng."
+    }
+  ]
+}

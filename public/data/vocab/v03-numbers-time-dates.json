@@ -12,8 +12,13 @@
       "example": "Profits rose by 8 percent in the third quarter.",
       "example_vi": "Lợi nhuận tăng 8 phần trăm trong quý ba.",
       "family": "quarterly (adj, adv)",
-      "collocations": ["first quarter", "a quarter of an hour"],
-      "note_vi": "'in the second quarter' dùng giới từ IN. quarters (số nhiều) còn nghĩa là chỗ ở (living quarters)."
+      "collocations": [
+        "first quarter",
+        "a quarter of an hour"
+      ],
+      "note_vi": "'in the second quarter' dùng giới từ IN. quarters (số nhiều) còn nghĩa là chỗ ở (living quarters).",
+      "audio": "assets/audio/vocab/v03/quarter.mp3",
+      "example_audio": "assets/audio/vocab/v03/quarter-ex.mp3"
     },
     {
       "word": "fiscal year",
@@ -23,8 +28,13 @@
       "example": "The company's fiscal year begins on April 1.",
       "example_vi": "Năm tài chính của công ty bắt đầu vào ngày 1 tháng 4.",
       "family": "fiscal (adj)",
-      "collocations": ["end of the fiscal year", "fiscal policy"],
-      "note_vi": "fiscal year không nhất thiết trùng năm dương lịch — chi tiết hay bị hỏi trong Part 7."
+      "collocations": [
+        "end of the fiscal year",
+        "fiscal policy"
+      ],
+      "note_vi": "fiscal year không nhất thiết trùng năm dương lịch — chi tiết hay bị hỏi trong Part 7.",
+      "audio": "assets/audio/vocab/v03/fiscal-year.mp3",
+      "example_audio": "assets/audio/vocab/v03/fiscal-year-ex.mp3"
     },
     {
       "word": "deadline",
@@ -33,8 +43,14 @@
       "meaning_vi": "hạn chót",
       "example": "The deadline for submitting proposals is May 15.",
       "example_vi": "Hạn chót nộp đề xuất là ngày 15 tháng 5.",
-      "collocations": ["meet a deadline", "extend the deadline", "miss a deadline"],
-      "note_vi": "Động từ đi kèm: meet (kịp), miss (lỡ), extend (gia hạn). 'deadline FOR sth'."
+      "collocations": [
+        "meet a deadline",
+        "extend the deadline",
+        "miss a deadline"
+      ],
+      "note_vi": "Động từ đi kèm: meet (kịp), miss (lỡ), extend (gia hạn). 'deadline FOR sth'.",
+      "audio": "assets/audio/vocab/v03/deadline.mp3",
+      "example_audio": "assets/audio/vocab/v03/deadline-ex.mp3"
     },
     {
       "word": "annual",
@@ -44,8 +60,13 @@
       "example": "The annual shareholders' meeting will be held in Chicago.",
       "example_vi": "Cuộc họp cổ đông thường niên sẽ được tổ chức tại Chicago.",
       "family": "annually (adv)",
-      "collocations": ["annual report", "annual conference"],
-      "note_vi": "annually = once a year. Đừng nhầm với anniversary (lễ kỷ niệm)."
+      "collocations": [
+        "annual report",
+        "annual conference"
+      ],
+      "note_vi": "annually = once a year. Đừng nhầm với anniversary (lễ kỷ niệm).",
+      "audio": "assets/audio/vocab/v03/annual.mp3",
+      "example_audio": "assets/audio/vocab/v03/annual-ex.mp3"
     },
     {
       "word": "biweekly",
@@ -54,8 +75,13 @@
       "meaning_vi": "hai tuần một lần",
       "example": "Employees receive their paychecks on a biweekly basis.",
       "example_vi": "Nhân viên nhận lương hai tuần một lần.",
-      "collocations": ["biweekly meeting", "on a biweekly basis"],
-      "note_vi": "Trong TOEIC hiểu là 'every two weeks'. Cấu trúc 'on a + daily/weekly/monthly + basis'."
+      "collocations": [
+        "biweekly meeting",
+        "on a biweekly basis"
+      ],
+      "note_vi": "Trong TOEIC hiểu là 'every two weeks'. Cấu trúc 'on a + daily/weekly/monthly + basis'.",
+      "audio": "assets/audio/vocab/v03/biweekly.mp3",
+      "example_audio": "assets/audio/vocab/v03/biweekly-ex.mp3"
     },
     {
       "word": "semiannual",
@@ -65,8 +91,13 @@
       "example": "The semiannual sale starts this Saturday.",
       "example_vi": "Đợt giảm giá nửa năm một lần bắt đầu vào thứ Bảy này.",
       "family": "semiannually (adv)",
-      "collocations": ["semiannual review", "semiannual sale"],
-      "note_vi": "semi- = một nửa: twice a year. Phân biệt với biannual (2 lần/năm) và biennial (2 năm/lần)."
+      "collocations": [
+        "semiannual review",
+        "semiannual sale"
+      ],
+      "note_vi": "semi- = một nửa: twice a year. Phân biệt với biannual (2 lần/năm) và biennial (2 năm/lần).",
+      "audio": "assets/audio/vocab/v03/semiannual.mp3",
+      "example_audio": "assets/audio/vocab/v03/semiannual-ex.mp3"
     },
     {
       "word": "quarterly",
@@ -76,8 +107,13 @@
       "example": "The finance team is preparing the quarterly report.",
       "example_vi": "Nhóm tài chính đang chuẩn bị báo cáo hằng quý.",
       "family": "quarter (n)",
-      "collocations": ["quarterly earnings", "quarterly newsletter"],
-      "note_vi": "Đuôi -ly nhưng là tính từ (quarterly report) và cũng là trạng từ (published quarterly). Tương tự: weekly, monthly, yearly."
+      "collocations": [
+        "quarterly earnings",
+        "quarterly newsletter"
+      ],
+      "note_vi": "Đuôi -ly nhưng là tính từ (quarterly report) và cũng là trạng từ (published quarterly). Tương tự: weekly, monthly, yearly.",
+      "audio": "assets/audio/vocab/v03/quarterly.mp3",
+      "example_audio": "assets/audio/vocab/v03/quarterly-ex.mp3"
     },
     {
       "word": "decade",
@@ -86,8 +122,13 @@
       "meaning_vi": "thập kỷ (10 năm)",
       "example": "The firm has been in business for more than three decades.",
       "example_vi": "Công ty đã hoạt động hơn ba thập kỷ.",
-      "collocations": ["over the past decade", "for decades"],
-      "note_vi": "'over the past decade' thường đi với thì hiện tại hoàn thành."
+      "collocations": [
+        "over the past decade",
+        "for decades"
+      ],
+      "note_vi": "'over the past decade' thường đi với thì hiện tại hoàn thành.",
+      "audio": "assets/audio/vocab/v03/decade.mp3",
+      "example_audio": "assets/audio/vocab/v03/decade-ex.mp3"
     },
     {
       "word": "duration",
@@ -96,8 +137,13 @@
       "meaning_vi": "khoảng thời gian kéo dài",
       "example": "Please turn off your phones for the duration of the performance.",
       "example_vi": "Vui lòng tắt điện thoại trong suốt buổi biểu diễn.",
-      "collocations": ["for the duration of", "duration of the contract"],
-      "note_vi": "'for the duration of' = during. Dễ chọn nhầm 'during the duration' (thừa)."
+      "collocations": [
+        "for the duration of",
+        "duration of the contract"
+      ],
+      "note_vi": "'for the duration of' = during. Dễ chọn nhầm 'during the duration' (thừa).",
+      "audio": "assets/audio/vocab/v03/duration.mp3",
+      "example_audio": "assets/audio/vocab/v03/duration-ex.mp3"
     },
     {
       "word": "period",
@@ -107,8 +153,13 @@
       "example": "New employees have a three-month trial period.",
       "example_vi": "Nhân viên mới có giai đoạn thử việc ba tháng.",
       "family": "periodic (adj), periodically (adv)",
-      "collocations": ["trial period", "over a period of"],
-      "note_vi": "periodically = định kỳ (check the equipment periodically)."
+      "collocations": [
+        "trial period",
+        "over a period of"
+      ],
+      "note_vi": "periodically = định kỳ (check the equipment periodically).",
+      "audio": "assets/audio/vocab/v03/period.mp3",
+      "example_audio": "assets/audio/vocab/v03/period-ex.mp3"
     },
     {
       "word": "approximately",
@@ -118,8 +169,13 @@
       "example": "The flight takes approximately three hours.",
       "example_vi": "Chuyến bay mất khoảng ba giờ.",
       "family": "approximate (adj, v), approximation (n)",
-      "collocations": ["approximately 200 people", "approximately 30 minutes"],
-      "note_vi": "Trạng từ đứng trước con số (approximately 50). Đồng nghĩa: about, around, roughly — hay gặp trong câu paraphrase Part 7."
+      "collocations": [
+        "approximately 200 people",
+        "approximately 30 minutes"
+      ],
+      "note_vi": "Trạng từ đứng trước con số (approximately 50). Đồng nghĩa: about, around, roughly — hay gặp trong câu paraphrase Part 7.",
+      "audio": "assets/audio/vocab/v03/approximately.mp3",
+      "example_audio": "assets/audio/vocab/v03/approximately-ex.mp3"
     },
     {
       "word": "estimate",
@@ -129,8 +185,14 @@
       "example": "We estimate that the project will cost $2 million.",
       "example_vi": "Chúng tôi ước tính dự án sẽ tốn 2 triệu đô la.",
       "family": "estimate (n) /ˈestɪmət/, estimated (adj), estimation (n)",
-      "collocations": ["estimated cost", "a rough estimate", "free estimate"],
-      "note_vi": "Danh từ estimate (/ˈestɪmət/) = bảng báo giá ước tính: 'get a free estimate'. 'estimated time of arrival' = giờ đến dự kiến."
+      "collocations": [
+        "estimated cost",
+        "a rough estimate",
+        "free estimate"
+      ],
+      "note_vi": "Danh từ estimate (/ˈestɪmət/) = bảng báo giá ước tính: 'get a free estimate'. 'estimated time of arrival' = giờ đến dự kiến.",
+      "audio": "assets/audio/vocab/v03/estimate.mp3",
+      "example_audio": "assets/audio/vocab/v03/estimate-ex.mp3"
     },
     {
       "word": "dozen",
@@ -139,8 +201,13 @@
       "meaning_vi": "một tá (12)",
       "example": "We ordered two dozen boxes of envelopes.",
       "example_vi": "Chúng tôi đã đặt hai tá hộp phong bì.",
-      "collocations": ["a dozen", "dozens of"],
-      "note_vi": "Sau số đếm KHÔNG thêm -s: two dozen eggs. 'dozens of' = hàng chục (không xác định)."
+      "collocations": [
+        "a dozen",
+        "dozens of"
+      ],
+      "note_vi": "Sau số đếm KHÔNG thêm -s: two dozen eggs. 'dozens of' = hàng chục (không xác định).",
+      "audio": "assets/audio/vocab/v03/dozen.mp3",
+      "example_audio": "assets/audio/vocab/v03/dozen-ex.mp3"
     },
     {
       "word": "percentage",
@@ -150,8 +217,13 @@
       "example": "A large percentage of our customers shop online.",
       "example_vi": "Một tỷ lệ lớn khách hàng của chúng tôi mua sắm trực tuyến.",
       "family": "percent (n)",
-      "collocations": ["a high percentage of", "percentage point"],
-      "note_vi": "percent đi sau con số (20 percent); percentage đi với tính từ (a large percentage), không đi trực tiếp với số."
+      "collocations": [
+        "a high percentage of",
+        "percentage point"
+      ],
+      "note_vi": "percent đi sau con số (20 percent); percentage đi với tính từ (a large percentage), không đi trực tiếp với số.",
+      "audio": "assets/audio/vocab/v03/percentage.mp3",
+      "example_audio": "assets/audio/vocab/v03/percentage-ex.mp3"
     },
     {
       "word": "figure",
@@ -161,8 +233,13 @@
       "example": "The sales figures for June were better than expected.",
       "example_vi": "Số liệu bán hàng tháng Sáu tốt hơn dự kiến.",
       "family": "figure out (phrv)",
-      "collocations": ["sales figures", "figure out"],
-      "note_vi": "figure còn nghĩa là nhân vật, hình minh họa. 'figure out' = tìm ra, hiểu ra."
+      "collocations": [
+        "sales figures",
+        "figure out"
+      ],
+      "note_vi": "figure còn nghĩa là nhân vật, hình minh họa. 'figure out' = tìm ra, hiểu ra.",
+      "audio": "assets/audio/vocab/v03/figure.mp3",
+      "example_audio": "assets/audio/vocab/v03/figure-ex.mp3"
     },
     {
       "word": "amount",
@@ -171,8 +248,14 @@
       "meaning_vi": "lượng, số tiền",
       "example": "Please pay the full amount within 30 days.",
       "example_vi": "Vui lòng thanh toán toàn bộ số tiền trong vòng 30 ngày.",
-      "collocations": ["a large amount of", "the total amount", "amount to"],
-      "note_vi": "amount of + danh từ KHÔNG đếm được; number of + danh từ đếm được số nhiều. Bẫy kinh điển Part 5."
+      "collocations": [
+        "a large amount of",
+        "the total amount",
+        "amount to"
+      ],
+      "note_vi": "amount of + danh từ KHÔNG đếm được; number of + danh từ đếm được số nhiều. Bẫy kinh điển Part 5.",
+      "audio": "assets/audio/vocab/v03/amount.mp3",
+      "example_audio": "assets/audio/vocab/v03/amount-ex.mp3"
     },
     {
       "word": "total",
@@ -182,8 +265,13 @@
       "example": "A total of 350 people attended the trade fair.",
       "example_vi": "Tổng cộng 350 người đã tham dự hội chợ thương mại.",
       "family": "total (adj, v), totally (adv)",
-      "collocations": ["a total of", "in total"],
-      "note_vi": "'A total of + N số nhiều' đi với động từ số nhiều; 'The total' đi với động từ số ít."
+      "collocations": [
+        "a total of",
+        "in total"
+      ],
+      "note_vi": "'A total of + N số nhiều' đi với động từ số nhiều; 'The total' đi với động từ số ít.",
+      "audio": "assets/audio/vocab/v03/total.mp3",
+      "example_audio": "assets/audio/vocab/v03/total-ex.mp3"
     },
     {
       "word": "average",
@@ -193,8 +281,13 @@
       "example": "On average, our employees work 40 hours per week.",
       "example_vi": "Trung bình, nhân viên của chúng tôi làm việc 40 giờ mỗi tuần.",
       "family": "average (adj, v)",
-      "collocations": ["on average", "above average"],
-      "note_vi": "'on average' dùng giới từ ON. average còn là động từ: Sales average $5,000 a day."
+      "collocations": [
+        "on average",
+        "above average"
+      ],
+      "note_vi": "'on average' dùng giới từ ON. average còn là động từ: Sales average $5,000 a day.",
+      "audio": "assets/audio/vocab/v03/average.mp3",
+      "example_audio": "assets/audio/vocab/v03/average-ex.mp3"
     },
     {
       "word": "majority",
@@ -204,8 +297,13 @@
       "example": "The majority of employees prefer flexible working hours.",
       "example_vi": "Đa số nhân viên thích giờ làm việc linh hoạt.",
       "family": "major (adj), minority (n)",
-      "collocations": ["the majority of", "vast majority"],
-      "note_vi": "'The majority of + N số nhiều' → động từ số nhiều."
+      "collocations": [
+        "the majority of",
+        "vast majority"
+      ],
+      "note_vi": "'The majority of + N số nhiều' → động từ số nhiều.",
+      "audio": "assets/audio/vocab/v03/majority.mp3",
+      "example_audio": "assets/audio/vocab/v03/majority-ex.mp3"
     },
     {
       "word": "minimum",
@@ -215,8 +313,13 @@
       "example": "Applicants need a minimum of two years' experience.",
       "example_vi": "Ứng viên cần tối thiểu hai năm kinh nghiệm.",
       "family": "minimum (adj), minimal (adj), minimize (v)",
-      "collocations": ["a minimum of", "minimum order"],
-      "note_vi": "'at a minimum' = ít nhất. minimize = giảm thiểu (minimize costs)."
+      "collocations": [
+        "a minimum of",
+        "minimum order"
+      ],
+      "note_vi": "'at a minimum' = ít nhất. minimize = giảm thiểu (minimize costs).",
+      "audio": "assets/audio/vocab/v03/minimum.mp3",
+      "example_audio": "assets/audio/vocab/v03/minimum-ex.mp3"
     },
     {
       "word": "maximum",
@@ -226,8 +329,13 @@
       "example": "The conference room holds a maximum of 40 people.",
       "example_vi": "Phòng hội nghị chứa tối đa 40 người.",
       "family": "maximum (adj), maximize (v)",
-      "collocations": ["a maximum of", "maximum capacity"],
-      "note_vi": "maximize = tối đa hóa (maximize profits)."
+      "collocations": [
+        "a maximum of",
+        "maximum capacity"
+      ],
+      "note_vi": "maximize = tối đa hóa (maximize profits).",
+      "audio": "assets/audio/vocab/v03/maximum.mp3",
+      "example_audio": "assets/audio/vocab/v03/maximum-ex.mp3"
     },
     {
       "word": "temporary",
@@ -237,8 +345,13 @@
       "example": "The museum will be closed temporarily for renovations.",
       "example_vi": "Bảo tàng sẽ tạm đóng cửa để cải tạo.",
       "family": "temporarily (adv)",
-      "collocations": ["temporary position", "temporarily closed"],
-      "note_vi": "Trái nghĩa permanent. 'temporarily unavailable' rất hay gặp."
+      "collocations": [
+        "temporary position",
+        "temporarily closed"
+      ],
+      "note_vi": "Trái nghĩa permanent. 'temporarily unavailable' rất hay gặp.",
+      "audio": "assets/audio/vocab/v03/temporary.mp3",
+      "example_audio": "assets/audio/vocab/v03/temporary-ex.mp3"
     },
     {
       "word": "permanent",
@@ -248,8 +361,13 @@
       "example": "After six months, she was offered a permanent position.",
       "example_vi": "Sau sáu tháng, cô ấy được đề nghị một vị trí chính thức.",
       "family": "permanently (adv)",
-      "collocations": ["permanent position", "permanent exhibit"],
-      "note_vi": "'permanent exhibit' (triển lãm cố định) vs 'temporary exhibit' — hay gặp trong bài về bảo tàng."
+      "collocations": [
+        "permanent position",
+        "permanent exhibit"
+      ],
+      "note_vi": "'permanent exhibit' (triển lãm cố định) vs 'temporary exhibit' — hay gặp trong bài về bảo tàng.",
+      "audio": "assets/audio/vocab/v03/permanent.mp3",
+      "example_audio": "assets/audio/vocab/v03/permanent-ex.mp3"
     },
     {
       "word": "overdue",
@@ -259,8 +377,13 @@
       "example": "A late fee will be charged on overdue payments.",
       "example_vi": "Phí trễ hạn sẽ được tính cho các khoản thanh toán quá hạn.",
       "family": "due (adj)",
-      "collocations": ["overdue invoice", "overdue books"],
-      "note_vi": "due = đến hạn (due on Friday; due to + N = do bởi). overdue = đã quá hạn."
+      "collocations": [
+        "overdue invoice",
+        "overdue books"
+      ],
+      "note_vi": "due = đến hạn (due on Friday; due to + N = do bởi). overdue = đã quá hạn.",
+      "audio": "assets/audio/vocab/v03/overdue.mp3",
+      "example_audio": "assets/audio/vocab/v03/overdue-ex.mp3"
     },
     {
       "word": "in advance",
@@ -270,8 +393,13 @@
       "example": "Tickets should be booked at least two weeks in advance.",
       "example_vi": "Vé nên được đặt trước ít nhất hai tuần.",
       "family": "advance (n, v, adj)",
-      "collocations": ["book in advance", "thank you in advance"],
-      "note_vi": "'in advance OF + N' = trước cái gì. 'advance notice' = thông báo trước."
+      "collocations": [
+        "book in advance",
+        "thank you in advance"
+      ],
+      "note_vi": "'in advance OF + N' = trước cái gì. 'advance notice' = thông báo trước.",
+      "audio": "assets/audio/vocab/v03/in-advance.mp3",
+      "example_audio": "assets/audio/vocab/v03/in-advance-ex.mp3"
     },
     {
       "word": "consecutive",
@@ -281,8 +409,13 @@
       "example": "Sales have risen for five consecutive months.",
       "example_vi": "Doanh số đã tăng trong năm tháng liên tiếp.",
       "family": "consecutively (adv)",
-      "collocations": ["third consecutive year", "consecutive days"],
-      "note_vi": "Đồng nghĩa: in a row, successive. 'for the third consecutive year' rất hay gặp."
+      "collocations": [
+        "third consecutive year",
+        "consecutive days"
+      ],
+      "note_vi": "Đồng nghĩa: in a row, successive. 'for the third consecutive year' rất hay gặp.",
+      "audio": "assets/audio/vocab/v03/consecutive.mp3",
+      "example_audio": "assets/audio/vocab/v03/consecutive-ex.mp3"
     },
     {
       "word": "prior to",
@@ -292,8 +425,13 @@
       "example": "Please arrive 15 minutes prior to your appointment.",
       "example_vi": "Vui lòng đến trước giờ hẹn 15 phút.",
       "family": "prior (adj), priority (n)",
-      "collocations": ["prior to departure", "prior experience"],
-      "note_vi": "prior to là giới từ: theo sau là N hoặc V-ing (prior to signing), không phải V nguyên mẫu."
+      "collocations": [
+        "prior to departure",
+        "prior experience"
+      ],
+      "note_vi": "prior to là giới từ: theo sau là N hoặc V-ing (prior to signing), không phải V nguyên mẫu.",
+      "audio": "assets/audio/vocab/v03/prior-to.mp3",
+      "example_audio": "assets/audio/vocab/v03/prior-to-ex.mp3"
     },
     {
       "word": "upcoming",
@@ -302,8 +440,13 @@
       "meaning_vi": "sắp tới",
       "example": "Please register for the upcoming workshop by Friday.",
       "example_vi": "Vui lòng đăng ký hội thảo sắp tới trước thứ Sáu.",
-      "collocations": ["upcoming event", "upcoming meeting"],
-      "note_vi": "Chỉ đứng trước danh từ (attributive). Đồng nghĩa: forthcoming."
+      "collocations": [
+        "upcoming event",
+        "upcoming meeting"
+      ],
+      "note_vi": "Chỉ đứng trước danh từ (attributive). Đồng nghĩa: forthcoming.",
+      "audio": "assets/audio/vocab/v03/upcoming.mp3",
+      "example_audio": "assets/audio/vocab/v03/upcoming-ex.mp3"
     },
     {
       "word": "expire",
@@ -313,8 +456,13 @@
       "example": "Your membership will expire at the end of this month.",
       "example_vi": "Tư cách thành viên của bạn sẽ hết hạn vào cuối tháng này.",
       "family": "expiration (n), expired (adj)",
-      "collocations": ["expiration date", "expire on"],
-      "note_vi": "Nội động từ: không có dạng bị động ('is expired' chỉ dùng như tính từ). expiration date = ngày hết hạn."
+      "collocations": [
+        "expiration date",
+        "expire on"
+      ],
+      "note_vi": "Nội động từ: không có dạng bị động ('is expired' chỉ dùng như tính từ). expiration date = ngày hết hạn.",
+      "audio": "assets/audio/vocab/v03/expire.mp3",
+      "example_audio": "assets/audio/vocab/v03/expire-ex.mp3"
     },
     {
       "word": "anniversary",
@@ -323,8 +471,13 @@
       "meaning_vi": "lễ kỷ niệm (ngày tròn năm)",
       "example": "The company is celebrating its 50th anniversary this year.",
       "example_vi": "Công ty đang kỷ niệm 50 năm thành lập trong năm nay.",
-      "collocations": ["50th anniversary", "anniversary celebration"],
-      "note_vi": "Đi với số thứ tự: 10th, 25th... anniversary. Đừng nhầm với annual."
+      "collocations": [
+        "50th anniversary",
+        "anniversary celebration"
+      ],
+      "note_vi": "Đi với số thứ tự: 10th, 25th... anniversary. Đừng nhầm với annual.",
+      "audio": "assets/audio/vocab/v03/anniversary.mp3",
+      "example_audio": "assets/audio/vocab/v03/anniversary-ex.mp3"
     }
   ]
 }

@@ -12,8 +12,13 @@
       "example": "Ms. Park will arrange a meeting with the new client next week.",
       "example_vi": "Cô Park sẽ sắp xếp một cuộc họp với khách hàng mới vào tuần tới.",
       "family": "arrangement (n)",
-      "collocations": ["arrange a meeting", "arrange for transportation"],
-      "note_vi": "arrange for + N / arrange for sb to do sth. Danh từ 'make arrangements' (số nhiều) rất hay gặp."
+      "collocations": [
+        "arrange a meeting",
+        "arrange for transportation"
+      ],
+      "note_vi": "arrange for + N / arrange for sb to do sth. Danh từ 'make arrangements' (số nhiều) rất hay gặp.",
+      "audio": "assets/audio/vocab/v01/arrange.mp3",
+      "example_audio": "assets/audio/vocab/v01/arrange-ex.mp3"
     },
     {
       "word": "attend",
@@ -23,8 +28,13 @@
       "example": "All managers are required to attend the training session.",
       "example_vi": "Tất cả quản lý được yêu cầu tham dự buổi đào tạo.",
       "family": "attendance (n), attendee (n), attendant (n)",
-      "collocations": ["attend a conference", "attend a meeting"],
-      "note_vi": "attend + tân ngữ trực tiếp, KHÔNG dùng 'attend to the meeting' (attend to = giải quyết, chăm sóc). attendance = sự tham dự; attendee = người tham dự."
+      "collocations": [
+        "attend a conference",
+        "attend a meeting"
+      ],
+      "note_vi": "attend + tân ngữ trực tiếp, KHÔNG dùng 'attend to the meeting' (attend to = giải quyết, chăm sóc). attendance = sự tham dự; attendee = người tham dự.",
+      "audio": "assets/audio/vocab/v01/attend.mp3",
+      "example_audio": "assets/audio/vocab/v01/attend-ex.mp3"
     },
     {
       "word": "provide",
@@ -34,8 +44,13 @@
       "example": "The hotel provides free breakfast for all guests.",
       "example_vi": "Khách sạn cung cấp bữa sáng miễn phí cho tất cả khách.",
       "family": "provider (n), provision (n), provided (that) (conj)",
-      "collocations": ["provide sb with sth", "provide sth for/to sb"],
-      "note_vi": "Hai cấu trúc: provide sb WITH sth = provide sth TO/FOR sb. 'provided that' = miễn là."
+      "collocations": [
+        "provide sb with sth",
+        "provide sth for/to sb"
+      ],
+      "note_vi": "Hai cấu trúc: provide sb WITH sth = provide sth TO/FOR sb. 'provided that' = miễn là.",
+      "audio": "assets/audio/vocab/v01/provide.mp3",
+      "example_audio": "assets/audio/vocab/v01/provide-ex.mp3"
     },
     {
       "word": "require",
@@ -45,8 +60,13 @@
       "example": "This position requires at least three years of experience.",
       "example_vi": "Vị trí này đòi hỏi ít nhất ba năm kinh nghiệm.",
       "family": "requirement (n), required (adj)",
-      "collocations": ["be required to do", "meet the requirements"],
-      "note_vi": "be required to + V nguyên mẫu. Sau 'require that' động từ ở dạng nguyên mẫu (giả định): require that he submit..."
+      "collocations": [
+        "be required to do",
+        "meet the requirements"
+      ],
+      "note_vi": "be required to + V nguyên mẫu. Sau 'require that' động từ ở dạng nguyên mẫu (giả định): require that he submit...",
+      "audio": "assets/audio/vocab/v01/require.mp3",
+      "example_audio": "assets/audio/vocab/v01/require-ex.mp3"
     },
     {
       "word": "confirm",
@@ -56,8 +76,13 @@
       "example": "Please call us to confirm your reservation.",
       "example_vi": "Vui lòng gọi cho chúng tôi để xác nhận đặt chỗ của bạn.",
       "family": "confirmation (n), confirmed (adj)",
-      "collocations": ["confirm a reservation", "confirmation number"],
-      "note_vi": "Dễ nhầm với conform (tuân theo). 'confirmation email/number' là cụm danh từ hay gặp."
+      "collocations": [
+        "confirm a reservation",
+        "confirmation number"
+      ],
+      "note_vi": "Dễ nhầm với conform (tuân theo). 'confirmation email/number' là cụm danh từ hay gặp.",
+      "audio": "assets/audio/vocab/v01/confirm.mp3",
+      "example_audio": "assets/audio/vocab/v01/confirm-ex.mp3"
     },
     {
       "word": "offer",
@@ -67,8 +92,13 @@
       "example": "The store offers a 10 percent discount to new members.",
       "example_vi": "Cửa hàng giảm giá 10 phần trăm cho thành viên mới.",
       "family": "offer (n), offering (n)",
-      "collocations": ["offer a discount", "job offer"],
-      "note_vi": "offer + to V (offer to help), không dùng offer + V-ing. offer sb sth."
+      "collocations": [
+        "offer a discount",
+        "job offer"
+      ],
+      "note_vi": "offer + to V (offer to help), không dùng offer + V-ing. offer sb sth.",
+      "audio": "assets/audio/vocab/v01/offer.mp3",
+      "example_audio": "assets/audio/vocab/v01/offer-ex.mp3"
     },
     {
       "word": "include",
@@ -78,8 +108,13 @@
       "example": "The price includes tax and delivery.",
       "example_vi": "Giá đã bao gồm thuế và phí giao hàng.",
       "family": "inclusion (n), inclusive (adj), including (prep)",
-      "collocations": ["be included in", "including tax"],
-      "note_vi": "'including' là giới từ (= bao gồm), theo sau là danh từ: ...several cities, including Seoul."
+      "collocations": [
+        "be included in",
+        "including tax"
+      ],
+      "note_vi": "'including' là giới từ (= bao gồm), theo sau là danh từ: ...several cities, including Seoul.",
+      "audio": "assets/audio/vocab/v01/include.mp3",
+      "example_audio": "assets/audio/vocab/v01/include-ex.mp3"
     },
     {
       "word": "receive",
@@ -89,8 +124,13 @@
       "example": "We received your application on Monday.",
       "example_vi": "Chúng tôi đã nhận được đơn ứng tuyển của bạn vào thứ Hai.",
       "family": "receipt (n), recipient (n), reception (n), receptionist (n)",
-      "collocations": ["receive an award", "upon receipt of"],
-      "note_vi": "receipt = biên lai / sự nhận; recipient = người nhận. 'upon receipt' = ngay khi nhận."
+      "collocations": [
+        "receive an award",
+        "upon receipt of"
+      ],
+      "note_vi": "receipt = biên lai / sự nhận; recipient = người nhận. 'upon receipt' = ngay khi nhận.",
+      "audio": "assets/audio/vocab/v01/receive.mp3",
+      "example_audio": "assets/audio/vocab/v01/receive-ex.mp3"
     },
     {
       "word": "submit",
@@ -100,8 +140,13 @@
       "example": "Employees must submit their expense reports by Friday.",
       "example_vi": "Nhân viên phải nộp báo cáo chi phí trước thứ Sáu.",
       "family": "submission (n)",
-      "collocations": ["submit a report", "submit an application"],
-      "note_vi": "submit sth TO sb. Danh từ submission (bài nộp, sự nộp)."
+      "collocations": [
+        "submit a report",
+        "submit an application"
+      ],
+      "note_vi": "submit sth TO sb. Danh từ submission (bài nộp, sự nộp).",
+      "audio": "assets/audio/vocab/v01/submit.mp3",
+      "example_audio": "assets/audio/vocab/v01/submit-ex.mp3"
     },
     {
       "word": "approve",
@@ -111,8 +156,14 @@
       "example": "The director approved the budget for the new project.",
       "example_vi": "Giám đốc đã phê duyệt ngân sách cho dự án mới.",
       "family": "approval (n), approved (adj)",
-      "collocations": ["approve a request", "approve of", "seek approval"],
-      "note_vi": "approve sth (phê duyệt) vs approve OF sth (tán thành). Danh từ là approval (đuôi -al), không phải 'approvement'."
+      "collocations": [
+        "approve a request",
+        "approve of",
+        "seek approval"
+      ],
+      "note_vi": "approve sth (phê duyệt) vs approve OF sth (tán thành). Danh từ là approval (đuôi -al), không phải 'approvement'.",
+      "audio": "assets/audio/vocab/v01/approve.mp3",
+      "example_audio": "assets/audio/vocab/v01/approve-ex.mp3"
     },
     {
       "word": "complete",
@@ -122,8 +173,13 @@
       "example": "Please complete the form and return it to the front desk.",
       "example_vi": "Vui lòng điền đầy đủ mẫu đơn và gửi lại quầy lễ tân.",
       "family": "completion (n), complete (adj), completely (adv)",
-      "collocations": ["complete a form", "upon completion"],
-      "note_vi": "complete cũng là tính từ (đầy đủ). Part 5: 'the ------- of the project' → completion."
+      "collocations": [
+        "complete a form",
+        "upon completion"
+      ],
+      "note_vi": "complete cũng là tính từ (đầy đủ). Part 5: 'the ------- of the project' → completion.",
+      "audio": "assets/audio/vocab/v01/complete.mp3",
+      "example_audio": "assets/audio/vocab/v01/complete-ex.mp3"
     },
     {
       "word": "contact",
@@ -133,8 +189,13 @@
       "example": "For more information, contact our customer service department.",
       "example_vi": "Để biết thêm thông tin, hãy liên hệ bộ phận chăm sóc khách hàng.",
       "family": "contact (n)",
-      "collocations": ["contact sb directly", "contact information"],
-      "note_vi": "Động từ contact KHÔNG đi với giới từ: contact Mr. Lee (không phải contact to/with Mr. Lee). Danh từ: in contact with."
+      "collocations": [
+        "contact sb directly",
+        "contact information"
+      ],
+      "note_vi": "Động từ contact KHÔNG đi với giới từ: contact Mr. Lee (không phải contact to/with Mr. Lee). Danh từ: in contact with.",
+      "audio": "assets/audio/vocab/v01/contact.mp3",
+      "example_audio": "assets/audio/vocab/v01/contact-ex.mp3"
     },
     {
       "word": "deliver",
@@ -144,8 +205,13 @@
       "example": "The furniture will be delivered on Thursday morning.",
       "example_vi": "Đồ nội thất sẽ được giao vào sáng thứ Năm.",
       "family": "delivery (n)",
-      "collocations": ["deliver a speech", "free delivery"],
-      "note_vi": "deliver a speech/presentation = trình bày bài nói. Danh từ delivery (không đếm được khi nói chung)."
+      "collocations": [
+        "deliver a speech",
+        "free delivery"
+      ],
+      "note_vi": "deliver a speech/presentation = trình bày bài nói. Danh từ delivery (không đếm được khi nói chung).",
+      "audio": "assets/audio/vocab/v01/deliver.mp3",
+      "example_audio": "assets/audio/vocab/v01/deliver-ex.mp3"
     },
     {
       "word": "inform",
@@ -155,8 +221,13 @@
       "example": "Please inform your supervisor if you will be absent.",
       "example_vi": "Vui lòng thông báo cho quản lý nếu bạn sẽ vắng mặt.",
       "family": "information (n), informative (adj), informed (adj)",
-      "collocations": ["inform sb of/about sth", "keep sb informed"],
-      "note_vi": "inform + NGƯỜI + of/about + việc / that-clause. Không nói 'inform to sb'."
+      "collocations": [
+        "inform sb of/about sth",
+        "keep sb informed"
+      ],
+      "note_vi": "inform + NGƯỜI + of/about + việc / that-clause. Không nói 'inform to sb'.",
+      "audio": "assets/audio/vocab/v01/inform.mp3",
+      "example_audio": "assets/audio/vocab/v01/inform-ex.mp3"
     },
     {
       "word": "manage",
@@ -166,8 +237,13 @@
       "example": "She manages a team of twelve sales representatives.",
       "example_vi": "Cô ấy quản lý một nhóm gồm mười hai nhân viên bán hàng.",
       "family": "management (n), manager (n), managerial (adj), manageable (adj)",
-      "collocations": ["manage a project", "manage to do"],
-      "note_vi": "manage to + V = cố gắng làm được. management = ban quản lý/sự quản lý; managerial = thuộc quản lý."
+      "collocations": [
+        "manage a project",
+        "manage to do"
+      ],
+      "note_vi": "manage to + V = cố gắng làm được. management = ban quản lý/sự quản lý; managerial = thuộc quản lý.",
+      "audio": "assets/audio/vocab/v01/manage.mp3",
+      "example_audio": "assets/audio/vocab/v01/manage-ex.mp3"
     },
     {
       "word": "prepare",
@@ -177,8 +253,13 @@
       "example": "The assistant is preparing the documents for tomorrow's meeting.",
       "example_vi": "Trợ lý đang chuẩn bị tài liệu cho cuộc họp ngày mai.",
       "family": "preparation (n), prepared (adj)",
-      "collocations": ["prepare for", "be prepared to do"],
-      "note_vi": "prepare sth (chuẩn bị cái gì) vs prepare FOR sth (chuẩn bị cho sự kiện)."
+      "collocations": [
+        "prepare for",
+        "be prepared to do"
+      ],
+      "note_vi": "prepare sth (chuẩn bị cái gì) vs prepare FOR sth (chuẩn bị cho sự kiện).",
+      "audio": "assets/audio/vocab/v01/prepare.mp3",
+      "example_audio": "assets/audio/vocab/v01/prepare-ex.mp3"
     },
     {
       "word": "purchase",
@@ -188,8 +269,13 @@
       "example": "The company plans to purchase new computers this year.",
       "example_vi": "Công ty dự định mua máy tính mới trong năm nay.",
       "family": "purchase (n), purchaser (n)",
-      "collocations": ["make a purchase", "proof of purchase"],
-      "note_vi": "Phát âm /ˈpɜːrtʃəs/ (không đọc 'chây'). Danh từ cũng là purchase: make a purchase."
+      "collocations": [
+        "make a purchase",
+        "proof of purchase"
+      ],
+      "note_vi": "Phát âm /ˈpɜːrtʃəs/ (không đọc 'chây'). Danh từ cũng là purchase: make a purchase.",
+      "audio": "assets/audio/vocab/v01/purchase.mp3",
+      "example_audio": "assets/audio/vocab/v01/purchase-ex.mp3"
     },
     {
       "word": "reduce",
@@ -199,8 +285,13 @@
       "example": "The new system will reduce costs by 15 percent.",
       "example_vi": "Hệ thống mới sẽ giảm chi phí 15 phần trăm.",
       "family": "reduction (n), reduced (adj)",
-      "collocations": ["reduce costs", "at a reduced price"],
-      "note_vi": "reduce BY (giảm bao nhiêu) / reduce TO (giảm xuống còn). 'a reduction in costs'."
+      "collocations": [
+        "reduce costs",
+        "at a reduced price"
+      ],
+      "note_vi": "reduce BY (giảm bao nhiêu) / reduce TO (giảm xuống còn). 'a reduction in costs'.",
+      "audio": "assets/audio/vocab/v01/reduce.mp3",
+      "example_audio": "assets/audio/vocab/v01/reduce-ex.mp3"
     },
     {
       "word": "increase",
@@ -210,8 +301,13 @@
       "example": "Sales increased significantly in the second quarter.",
       "example_vi": "Doanh số tăng đáng kể trong quý hai.",
       "family": "increase (n) /ˈɪnkriːs/, increasingly (adv)",
-      "collocations": ["an increase in sales", "increase by 10%"],
-      "note_vi": "Danh từ: an increase IN + thứ tăng. Trạng từ increasingly = ngày càng (increasingly popular)."
+      "collocations": [
+        "an increase in sales",
+        "increase by 10%"
+      ],
+      "note_vi": "Danh từ: an increase IN + thứ tăng. Trạng từ increasingly = ngày càng (increasingly popular).",
+      "audio": "assets/audio/vocab/v01/increase.mp3",
+      "example_audio": "assets/audio/vocab/v01/increase-ex.mp3"
     },
     {
       "word": "replace",
@@ -221,8 +317,13 @@
       "example": "We need to replace the old printer with a faster model.",
       "example_vi": "Chúng ta cần thay máy in cũ bằng một mẫu nhanh hơn.",
       "family": "replacement (n)",
-      "collocations": ["replace A with B", "find a replacement"],
-      "note_vi": "replace A WITH B (thay A bằng B). replacement còn nghĩa là người thay thế."
+      "collocations": [
+        "replace A with B",
+        "find a replacement"
+      ],
+      "note_vi": "replace A WITH B (thay A bằng B). replacement còn nghĩa là người thay thế.",
+      "audio": "assets/audio/vocab/v01/replace.mp3",
+      "example_audio": "assets/audio/vocab/v01/replace-ex.mp3"
     },
     {
       "word": "review",
@@ -232,8 +333,14 @@
       "example": "The legal team will review the contract before signing.",
       "example_vi": "Nhóm pháp lý sẽ xem xét hợp đồng trước khi ký.",
       "family": "review (n), reviewer (n)",
-      "collocations": ["review a proposal", "under review", "performance review"],
-      "note_vi": "'under review' = đang được xem xét. review cũng là danh từ (bài đánh giá sản phẩm)."
+      "collocations": [
+        "review a proposal",
+        "under review",
+        "performance review"
+      ],
+      "note_vi": "'under review' = đang được xem xét. review cũng là danh từ (bài đánh giá sản phẩm).",
+      "audio": "assets/audio/vocab/v01/review.mp3",
+      "example_audio": "assets/audio/vocab/v01/review-ex.mp3"
     },
     {
       "word": "organize",
@@ -243,8 +350,13 @@
       "example": "Mr. Diaz organized the company's annual picnic.",
       "example_vi": "Ông Diaz đã tổ chức buổi dã ngoại thường niên của công ty.",
       "family": "organization (n), organizer (n), organized (adj)",
-      "collocations": ["organize an event", "well organized"],
-      "note_vi": "organizer = người tổ chức; organization = tổ chức/sự sắp xếp."
+      "collocations": [
+        "organize an event",
+        "well organized"
+      ],
+      "note_vi": "organizer = người tổ chức; organization = tổ chức/sự sắp xếp.",
+      "audio": "assets/audio/vocab/v01/organize.mp3",
+      "example_audio": "assets/audio/vocab/v01/organize-ex.mp3"
     },
     {
       "word": "recommend",
@@ -254,8 +366,13 @@
       "example": "I highly recommend the seafood restaurant near the hotel.",
       "example_vi": "Tôi rất khuyên bạn thử nhà hàng hải sản gần khách sạn.",
       "family": "recommendation (n)",
-      "collocations": ["highly recommend", "letter of recommendation"],
-      "note_vi": "recommend + V-ing hoặc recommend that S + V nguyên mẫu. KHÔNG dùng 'recommend sb to do' trong văn chuẩn TOEIC."
+      "collocations": [
+        "highly recommend",
+        "letter of recommendation"
+      ],
+      "note_vi": "recommend + V-ing hoặc recommend that S + V nguyên mẫu. KHÔNG dùng 'recommend sb to do' trong văn chuẩn TOEIC.",
+      "audio": "assets/audio/vocab/v01/recommend.mp3",
+      "example_audio": "assets/audio/vocab/v01/recommend-ex.mp3"
     },
     {
       "word": "request",
@@ -265,8 +382,13 @@
       "example": "Guests may request a late checkout at the front desk.",
       "example_vi": "Khách có thể yêu cầu trả phòng muộn tại quầy lễ tân.",
       "family": "request (n)",
-      "collocations": ["upon request", "a request for"],
-      "note_vi": "Động từ request KHÔNG có 'for' (request information); danh từ thì có: a request FOR information. 'available upon request' = có sẵn khi được yêu cầu."
+      "collocations": [
+        "upon request",
+        "a request for"
+      ],
+      "note_vi": "Động từ request KHÔNG có 'for' (request information); danh từ thì có: a request FOR information. 'available upon request' = có sẵn khi được yêu cầu.",
+      "audio": "assets/audio/vocab/v01/request.mp3",
+      "example_audio": "assets/audio/vocab/v01/request-ex.mp3"
     },
     {
       "word": "expect",
@@ -276,8 +398,13 @@
       "example": "The shipment is expected to arrive by Wednesday.",
       "example_vi": "Lô hàng dự kiến sẽ đến trước thứ Tư.",
       "family": "expectation (n), expected (adj), unexpected (adj)",
-      "collocations": ["be expected to do", "exceed expectations"],
-      "note_vi": "be expected to + V: rất hay gặp trong Part 5/7 khi nói về dự báo."
+      "collocations": [
+        "be expected to do",
+        "exceed expectations"
+      ],
+      "note_vi": "be expected to + V: rất hay gặp trong Part 5/7 khi nói về dự báo.",
+      "audio": "assets/audio/vocab/v01/expect.mp3",
+      "example_audio": "assets/audio/vocab/v01/expect-ex.mp3"
     },
     {
       "word": "improve",
@@ -287,8 +414,13 @@
       "example": "The training program helped improve customer satisfaction.",
       "example_vi": "Chương trình đào tạo đã giúp cải thiện sự hài lòng của khách hàng.",
       "family": "improvement (n), improved (adj)",
-      "collocations": ["improve efficiency", "make improvements to"],
-      "note_vi": "an improvement IN (sự cải thiện về) / improvements TO (cải tạo cái gì, ví dụ tòa nhà)."
+      "collocations": [
+        "improve efficiency",
+        "make improvements to"
+      ],
+      "note_vi": "an improvement IN (sự cải thiện về) / improvements TO (cải tạo cái gì, ví dụ tòa nhà).",
+      "audio": "assets/audio/vocab/v01/improve.mp3",
+      "example_audio": "assets/audio/vocab/v01/improve-ex.mp3"
     },
     {
       "word": "maintain",
@@ -298,8 +430,13 @@
       "example": "It is important to maintain good relationships with suppliers.",
       "example_vi": "Duy trì mối quan hệ tốt với nhà cung cấp là điều quan trọng.",
       "family": "maintenance (n)",
-      "collocations": ["maintain quality", "routine maintenance"],
-      "note_vi": "Danh từ là maintenance (KHÔNG phải 'maintainance'). Hay gặp: maintenance staff, maintenance work."
+      "collocations": [
+        "maintain quality",
+        "routine maintenance"
+      ],
+      "note_vi": "Danh từ là maintenance (KHÔNG phải 'maintainance'). Hay gặp: maintenance staff, maintenance work.",
+      "audio": "assets/audio/vocab/v01/maintain.mp3",
+      "example_audio": "assets/audio/vocab/v01/maintain-ex.mp3"
     },
     {
       "word": "notify",
@@ -309,8 +446,13 @@
       "example": "Customers will be notified by e-mail when their order ships.",
       "example_vi": "Khách hàng sẽ được thông báo qua email khi đơn hàng được gửi đi.",
       "family": "notification (n)",
-      "collocations": ["notify sb of sth", "written notification"],
-      "note_vi": "Giống inform: notify + NGƯỜI + of + việc. Không dùng 'notify to sb'."
+      "collocations": [
+        "notify sb of sth",
+        "written notification"
+      ],
+      "note_vi": "Giống inform: notify + NGƯỜI + of + việc. Không dùng 'notify to sb'.",
+      "audio": "assets/audio/vocab/v01/notify.mp3",
+      "example_audio": "assets/audio/vocab/v01/notify-ex.mp3"
     },
     {
       "word": "ensure",
@@ -319,8 +461,13 @@
       "meaning_vi": "đảm bảo",
       "example": "Please ensure that all windows are closed before you leave.",
       "example_vi": "Vui lòng đảm bảo tất cả cửa sổ đã đóng trước khi bạn rời đi.",
-      "collocations": ["ensure that", "ensure safety"],
-      "note_vi": "Phân biệt: ensure (đảm bảo việc gì xảy ra), assure (cam đoan với AI: assure sb that), insure (mua bảo hiểm)."
+      "collocations": [
+        "ensure that",
+        "ensure safety"
+      ],
+      "note_vi": "Phân biệt: ensure (đảm bảo việc gì xảy ra), assure (cam đoan với AI: assure sb that), insure (mua bảo hiểm).",
+      "audio": "assets/audio/vocab/v01/ensure.mp3",
+      "example_audio": "assets/audio/vocab/v01/ensure-ex.mp3"
     },
     {
       "word": "obtain",
@@ -330,8 +477,13 @@
       "example": "Visitors must obtain a pass from the security desk.",
       "example_vi": "Khách phải lấy thẻ ra vào tại bàn bảo vệ.",
       "family": "obtainable (adj)",
-      "collocations": ["obtain permission", "obtain a permit"],
-      "note_vi": "obtain mang nghĩa trang trọng của get; hay đi với permission, approval, a permit, a copy."
+      "collocations": [
+        "obtain permission",
+        "obtain a permit"
+      ],
+      "note_vi": "obtain mang nghĩa trang trọng của get; hay đi với permission, approval, a permit, a copy.",
+      "audio": "assets/audio/vocab/v01/obtain.mp3",
+      "example_audio": "assets/audio/vocab/v01/obtain-ex.mp3"
     }
   ]
 }

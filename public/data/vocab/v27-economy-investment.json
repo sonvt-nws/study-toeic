@@ -11,7 +11,9 @@
       "meaning_vi": "suy thoái kinh tế",
       "example": "Many small businesses closed during the recession.",
       "example_vi": "Nhiều doanh nghiệp nhỏ đã đóng cửa trong thời kỳ suy thoái.",
-      "family": "recede (v)"
+      "family": "recede (v)",
+      "audio": "assets/audio/vocab/v27/recession.mp3",
+      "example_audio": "assets/audio/vocab/v27/recession-ex.mp3"
     },
     {
       "word": "inflation",
@@ -21,7 +23,12 @@
       "example": "Wages have not kept pace with inflation.",
       "example_vi": "Tiền lương không theo kịp lạm phát.",
       "family": "inflate (v), inflationary (adj)",
-      "collocations": ["inflation rate", "rising inflation"]
+      "collocations": [
+        "inflation rate",
+        "rising inflation"
+      ],
+      "audio": "assets/audio/vocab/v27/inflation.mp3",
+      "example_audio": "assets/audio/vocab/v27/inflation-ex.mp3"
     },
     {
       "word": "stagnant",
@@ -30,7 +37,9 @@
       "meaning_vi": "trì trệ, đình đốn",
       "example": "Sales have remained stagnant for three consecutive quarters.",
       "example_vi": "Doanh số vẫn trì trệ trong ba quý liên tiếp.",
-      "family": "stagnate (v), stagnation (n)"
+      "family": "stagnate (v), stagnation (n)",
+      "audio": "assets/audio/vocab/v27/stagnant.mp3",
+      "example_audio": "assets/audio/vocab/v27/stagnant-ex.mp3"
     },
     {
       "word": "volatile",
@@ -39,7 +48,9 @@
       "meaning_vi": "biến động mạnh, bất ổn",
       "example": "Oil prices have been extremely volatile this year.",
       "example_vi": "Giá dầu năm nay biến động cực kỳ mạnh.",
-      "family": "volatility (n)"
+      "family": "volatility (n)",
+      "audio": "assets/audio/vocab/v27/volatile.mp3",
+      "example_audio": "assets/audio/vocab/v27/volatile-ex.mp3"
     },
     {
       "word": "portfolio",
@@ -48,7 +59,9 @@
       "meaning_vi": "danh mục đầu tư; hồ sơ năng lực",
       "example": "Financial advisors recommend a diversified investment portfolio.",
       "example_vi": "Các cố vấn tài chính khuyên nên có danh mục đầu tư đa dạng.",
-      "note_vi": "Trong tuyển dụng thiết kế: portfolio = bộ sưu tập tác phẩm."
+      "note_vi": "Trong tuyển dụng thiết kế: portfolio = bộ sưu tập tác phẩm.",
+      "audio": "assets/audio/vocab/v27/portfolio.mp3",
+      "example_audio": "assets/audio/vocab/v27/portfolio-ex.mp3"
     },
     {
       "word": "dividend",
@@ -57,8 +70,12 @@
       "meaning_vi": "cổ tức",
       "example": "The board announced a higher dividend for shareholders.",
       "example_vi": "Hội đồng quản trị công bố mức cổ tức cao hơn cho cổ đông.",
-      "collocations": ["pay dividends"],
-      "note_vi": "'pay dividends' (nghĩa bóng) = mang lại lợi ích về sau."
+      "collocations": [
+        "pay dividends"
+      ],
+      "note_vi": "'pay dividends' (nghĩa bóng) = mang lại lợi ích về sau.",
+      "audio": "assets/audio/vocab/v27/dividend.mp3",
+      "example_audio": "assets/audio/vocab/v27/dividend-ex.mp3"
     },
     {
       "word": "shareholder",
@@ -67,7 +84,9 @@
       "meaning_vi": "cổ đông",
       "example": "The annual shareholders' meeting will be held in April.",
       "example_vi": "Đại hội cổ đông thường niên sẽ được tổ chức vào tháng Tư.",
-      "note_vi": "Đồng nghĩa: stockholder."
+      "note_vi": "Đồng nghĩa: stockholder.",
+      "audio": "assets/audio/vocab/v27/shareholder.mp3",
+      "example_audio": "assets/audio/vocab/v27/shareholder-ex.mp3"
     },
     {
       "word": "equity",
@@ -76,7 +95,12 @@
       "meaning_vi": "vốn chủ sở hữu, cổ phần; sự công bằng",
       "example": "The investors received a 20% equity stake in the startup.",
       "example_vi": "Các nhà đầu tư nhận 20% cổ phần trong công ty khởi nghiệp.",
-      "collocations": ["equity stake", "private equity"]
+      "collocations": [
+        "equity stake",
+        "private equity"
+      ],
+      "audio": "assets/audio/vocab/v27/equity.mp3",
+      "example_audio": "assets/audio/vocab/v27/equity-ex.mp3"
     },
     {
       "word": "venture capital",
@@ -86,7 +110,12 @@
       "example": "The company raised $10 million in venture capital.",
       "example_vi": "Công ty đã huy động được 10 triệu đô la vốn đầu tư mạo hiểm.",
       "family": "venture (n, v), capitalize (v)",
-      "collocations": ["venture capitalist", "joint venture"]
+      "collocations": [
+        "venture capitalist",
+        "joint venture"
+      ],
+      "audio": "assets/audio/vocab/v27/venture-capital.mp3",
+      "example_audio": "assets/audio/vocab/v27/venture-capital-ex.mp3"
     },
     {
       "word": "return on investment",
@@ -95,7 +124,9 @@
       "meaning_vi": "tỷ suất hoàn vốn (ROI)",
       "example": "The marketing campaign delivered a strong return on investment.",
       "example_vi": "Chiến dịch tiếp thị mang lại tỷ suất hoàn vốn cao.",
-      "family": "invest (v), investor (n)"
+      "family": "invest (v), investor (n)",
+      "audio": "assets/audio/vocab/v27/return-on-investment.mp3",
+      "example_audio": "assets/audio/vocab/v27/return-on-investment-ex.mp3"
     },
     {
       "word": "commodity",
@@ -104,7 +135,11 @@
       "meaning_vi": "hàng hóa cơ bản (gạo, dầu, vàng...)",
       "example": "Coffee is one of the most traded commodities in the world.",
       "example_vi": "Cà phê là một trong những mặt hàng được giao dịch nhiều nhất thế giới.",
-      "collocations": ["commodity prices"]
+      "collocations": [
+        "commodity prices"
+      ],
+      "audio": "assets/audio/vocab/v27/commodity.mp3",
+      "example_audio": "assets/audio/vocab/v27/commodity-ex.mp3"
     },
     {
       "word": "lucrative",
@@ -113,7 +148,9 @@
       "meaning_vi": "sinh lời, béo bở",
       "example": "The firm won a lucrative contract with the government.",
       "example_vi": "Công ty đã giành được một hợp đồng béo bở với chính phủ.",
-      "note_vi": "Đồng nghĩa: profitable."
+      "note_vi": "Đồng nghĩa: profitable.",
+      "audio": "assets/audio/vocab/v27/lucrative.mp3",
+      "example_audio": "assets/audio/vocab/v27/lucrative-ex.mp3"
     },
     {
       "word": "fluctuate",
@@ -122,7 +159,9 @@
       "meaning_vi": "dao động, lên xuống",
       "example": "Exchange rates fluctuate daily.",
       "example_vi": "Tỷ giá hối đoái dao động hằng ngày.",
-      "family": "fluctuation (n)"
+      "family": "fluctuation (n)",
+      "audio": "assets/audio/vocab/v27/fluctuate.mp3",
+      "example_audio": "assets/audio/vocab/v27/fluctuate-ex.mp3"
     },
     {
       "word": "downturn",
@@ -131,7 +170,9 @@
       "meaning_vi": "sự suy giảm",
       "example": "The tourism industry was hit hard by the economic downturn.",
       "example_vi": "Ngành du lịch bị ảnh hưởng nặng nề bởi suy giảm kinh tế.",
-      "note_vi": "Trái nghĩa: upturn (sự khởi sắc)."
+      "note_vi": "Trái nghĩa: upturn (sự khởi sắc).",
+      "audio": "assets/audio/vocab/v27/downturn.mp3",
+      "example_audio": "assets/audio/vocab/v27/downturn-ex.mp3"
     },
     {
       "word": "prosperity",
@@ -140,7 +181,9 @@
       "meaning_vi": "sự thịnh vượng",
       "example": "The new factory brought prosperity to the region.",
       "example_vi": "Nhà máy mới đã mang lại sự thịnh vượng cho khu vực.",
-      "family": "prosper (v), prosperous (adj)"
+      "family": "prosper (v), prosperous (adj)",
+      "audio": "assets/audio/vocab/v27/prosperity.mp3",
+      "example_audio": "assets/audio/vocab/v27/prosperity-ex.mp3"
     },
     {
       "word": "tariff",
@@ -149,7 +192,12 @@
       "meaning_vi": "thuế quan; biểu giá",
       "example": "New tariffs on imported steel have raised construction costs.",
       "example_vi": "Thuế quan mới với thép nhập khẩu đã làm tăng chi phí xây dựng.",
-      "collocations": ["impose tariffs", "import tariff"]
+      "collocations": [
+        "impose tariffs",
+        "import tariff"
+      ],
+      "audio": "assets/audio/vocab/v27/tariff.mp3",
+      "example_audio": "assets/audio/vocab/v27/tariff-ex.mp3"
     },
     {
       "word": "monetary",
@@ -158,7 +206,12 @@
       "meaning_vi": "thuộc tiền tệ",
       "example": "The central bank adjusted its monetary policy to control inflation.",
       "example_vi": "Ngân hàng trung ương điều chỉnh chính sách tiền tệ để kiểm soát lạm phát.",
-      "collocations": ["monetary policy", "monetary value"]
+      "collocations": [
+        "monetary policy",
+        "monetary value"
+      ],
+      "audio": "assets/audio/vocab/v27/monetary.mp3",
+      "example_audio": "assets/audio/vocab/v27/monetary-ex.mp3"
     },
     {
       "word": "gross domestic product",
@@ -167,7 +220,9 @@
       "meaning_vi": "tổng sản phẩm quốc nội (GDP)",
       "example": "The country's gross domestic product grew by 6% last year.",
       "example_vi": "Tổng sản phẩm quốc nội của nước này tăng 6% năm ngoái.",
-      "note_vi": "'gross' = tổng (trước khi trừ); 'net' = ròng."
+      "note_vi": "'gross' = tổng (trước khi trừ); 'net' = ròng.",
+      "audio": "assets/audio/vocab/v27/gross-domestic-product.mp3",
+      "example_audio": "assets/audio/vocab/v27/gross-domestic-product-ex.mp3"
     },
     {
       "word": "speculate",
@@ -176,7 +231,9 @@
       "meaning_vi": "suy đoán; đầu cơ",
       "example": "Analysts speculate that the company will be sold.",
       "example_vi": "Các nhà phân tích suy đoán rằng công ty sẽ bị bán.",
-      "family": "speculation (n), speculative (adj)"
+      "family": "speculation (n), speculative (adj)",
+      "audio": "assets/audio/vocab/v27/speculate.mp3",
+      "example_audio": "assets/audio/vocab/v27/speculate-ex.mp3"
     },
     {
       "word": "infrastructure",
@@ -184,7 +241,9 @@
       "pos": "n",
       "meaning_vi": "cơ sở hạ tầng",
       "example": "The government plans to invest heavily in transportation infrastructure.",
-      "example_vi": "Chính phủ dự định đầu tư mạnh vào cơ sở hạ tầng giao thông."
+      "example_vi": "Chính phủ dự định đầu tư mạnh vào cơ sở hạ tầng giao thông.",
+      "audio": "assets/audio/vocab/v27/infrastructure.mp3",
+      "example_audio": "assets/audio/vocab/v27/infrastructure-ex.mp3"
     },
     {
       "word": "surge",
@@ -193,7 +252,11 @@
       "meaning_vi": "sự tăng vọt; (v) tăng vọt",
       "example": "There has been a surge in demand for electric vehicles.",
       "example_vi": "Nhu cầu xe điện đã tăng vọt.",
-      "collocations": ["a surge in"]
+      "collocations": [
+        "a surge in"
+      ],
+      "audio": "assets/audio/vocab/v27/surge.mp3",
+      "example_audio": "assets/audio/vocab/v27/surge-ex.mp3"
     },
     {
       "word": "plummet",
@@ -202,7 +265,9 @@
       "meaning_vi": "giảm mạnh, lao dốc",
       "example": "Shares plummeted after the disappointing earnings report.",
       "example_vi": "Cổ phiếu lao dốc sau báo cáo lợi nhuận đáng thất vọng.",
-      "note_vi": "Đồng nghĩa: plunge, drop sharply; trái nghĩa: soar."
+      "note_vi": "Đồng nghĩa: plunge, drop sharply; trái nghĩa: soar.",
+      "audio": "assets/audio/vocab/v27/plummet.mp3",
+      "example_audio": "assets/audio/vocab/v27/plummet-ex.mp3"
     },
     {
       "word": "soar",
@@ -211,7 +276,9 @@
       "meaning_vi": "tăng vọt",
       "example": "Housing prices have soared in the capital.",
       "example_vi": "Giá nhà ở thủ đô đã tăng vọt.",
-      "family": "soaring (adj)"
+      "family": "soaring (adj)",
+      "audio": "assets/audio/vocab/v27/soar.mp3",
+      "example_audio": "assets/audio/vocab/v27/soar-ex.mp3"
     },
     {
       "word": "stabilize",
@@ -220,7 +287,9 @@
       "meaning_vi": "ổn định",
       "example": "Prices are expected to stabilize by the end of the year.",
       "example_vi": "Giá dự kiến sẽ ổn định vào cuối năm.",
-      "family": "stable (adj), stability (n)"
+      "family": "stable (adj), stability (n)",
+      "audio": "assets/audio/vocab/v27/stabilize.mp3",
+      "example_audio": "assets/audio/vocab/v27/stabilize-ex.mp3"
     },
     {
       "word": "indicator",
@@ -230,7 +299,12 @@
       "example": "Consumer spending is a key indicator of economic health.",
       "example_vi": "Chi tiêu tiêu dùng là chỉ số quan trọng về sức khỏe nền kinh tế.",
       "family": "indicate (v), indication (n)",
-      "collocations": ["economic indicator", "key indicator"]
+      "collocations": [
+        "economic indicator",
+        "key indicator"
+      ],
+      "audio": "assets/audio/vocab/v27/indicator.mp3",
+      "example_audio": "assets/audio/vocab/v27/indicator-ex.mp3"
     },
     {
       "word": "sector",
@@ -239,7 +313,12 @@
       "meaning_vi": "lĩnh vực, khu vực (kinh tế)",
       "example": "The technology sector created thousands of new jobs.",
       "example_vi": "Lĩnh vực công nghệ đã tạo ra hàng nghìn việc làm mới.",
-      "collocations": ["private sector", "public sector"]
+      "collocations": [
+        "private sector",
+        "public sector"
+      ],
+      "audio": "assets/audio/vocab/v27/sector.mp3",
+      "example_audio": "assets/audio/vocab/v27/sector-ex.mp3"
     },
     {
       "word": "exponential",
@@ -248,7 +327,9 @@
       "meaning_vi": "theo cấp số nhân, cực nhanh",
       "example": "The company has experienced exponential growth since 2020.",
       "example_vi": "Công ty đã tăng trưởng theo cấp số nhân kể từ năm 2020.",
-      "family": "exponentially (adv)"
+      "family": "exponentially (adv)",
+      "audio": "assets/audio/vocab/v27/exponential.mp3",
+      "example_audio": "assets/audio/vocab/v27/exponential-ex.mp3"
     },
     {
       "word": "robust",
@@ -257,7 +338,12 @@
       "meaning_vi": "mạnh mẽ, vững chắc",
       "example": "Robust sales in Asia offset weaker results in Europe.",
       "example_vi": "Doanh số mạnh ở châu Á đã bù đắp kết quả yếu hơn ở châu Âu.",
-      "collocations": ["robust economy", "robust growth"]
+      "collocations": [
+        "robust economy",
+        "robust growth"
+      ],
+      "audio": "assets/audio/vocab/v27/robust.mp3",
+      "example_audio": "assets/audio/vocab/v27/robust-ex.mp3"
     },
     {
       "word": "deregulation",
@@ -266,7 +352,9 @@
       "meaning_vi": "sự bãi bỏ quy định, nới lỏng kiểm soát",
       "example": "Deregulation of the airline industry led to lower fares.",
       "example_vi": "Việc nới lỏng quy định ngành hàng không đã dẫn đến giá vé thấp hơn.",
-      "family": "deregulate (v), regulate (v)"
+      "family": "deregulate (v), regulate (v)",
+      "audio": "assets/audio/vocab/v27/deregulation.mp3",
+      "example_audio": "assets/audio/vocab/v27/deregulation-ex.mp3"
     },
     {
       "word": "sluggish",
@@ -275,7 +363,9 @@
       "meaning_vi": "chậm chạp, ì ạch",
       "example": "Retailers reported sluggish sales during the holiday season.",
       "example_vi": "Các nhà bán lẻ báo cáo doanh số ì ạch trong mùa lễ.",
-      "family": "sluggishly (adv)"
+      "family": "sluggishly (adv)",
+      "audio": "assets/audio/vocab/v27/sluggish.mp3",
+      "example_audio": "assets/audio/vocab/v27/sluggish-ex.mp3"
     }
   ]
 }

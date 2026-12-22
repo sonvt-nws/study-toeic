@@ -1,76 +1,68 @@
 import React, { useEffect, useState } from 'react'
+import { App as AntApp, Button, Card, DatePicker, Form, Select, Slider, Space, Switch, Typography, Upload } from 'antd'
+import { DownloadOutlined, UploadOutlined, DeleteOutlined } from '@ant-design/icons'
+import dayjs from 'dayjs'
 import { exportProgress, importProgress, resetProgress, update, useStore } from '../lib/store'
 import { englishVoices, speak, stop, ttsSupported } from '../lib/tts'
 import { PageHeader } from '../components/ui'
 
+const { Text } = Typography
+
 export default function Settings() {
   const st = useStore((s) => s.settings)
+  const { message, modal } = AntApp.useApp()
   const [voices, setVoices] = useState([])
-  const [msg, setMsg] = useState('')
-  useEffect(() => {
-    const load = () => setVoices(englishVoices())
-    load()
-    const t = setTimeout(load, 800)
-    return () => clearTimeout(t)
-  }, [])
+  useEffect(() => { const load = () => setVoices(englishVoices()); load(); const t = setTimeout(load, 800); return () => clearTimeout(t) }, [])
   const set = (k, v) => update((s) => { s.settings[k] = v })
   const setVoice = (k, v) => update((s) => { s.settings.voices = { ...s.settings.voices, [k]: v } })
   return (
-    <div>
+    <div className="stack">
       <PageHeader title="⚙️ Cài đặt" />
-      <div className="card form">
-        <h3>📅 Lộ trình</h3>
-        <label>Ngày bắt đầu lộ trình
-          <input type="date" value={st.startDate} onChange={(e) => set('startDate', e.target.value)} />
-        </label>
-        <small className="muted">Đổi ngày này nếu bạn học chậm hơn/nhanh hơn kế hoạch — trang "Hôm nay" sẽ hiện đúng ngày học.</small>
-      </div>
-
-      <div className="card form">
-        <h3>🔊 Giọng đọc (Text-to-Speech)</h3>
-        {!ttsSupported() && <p className="error-text">Trình duyệt không hỗ trợ đọc. Hãy dùng Chrome, Edge hoặc Safari.</p>}
-        <label>Tốc độ đọc: <b>{st.rate}</b>
-          <input type="range" min="0.6" max="1.3" step="0.05" value={st.rate} onChange={(e) => set('rate', Number(e.target.value))} />
-        </label>
-        <small className="muted">Mới học: 0.8 · Đề thật ≈ 1.0 · Luyện tai nâng cao: 1.1–1.2</small>
-        <label>Giọng ưu tiên
-          <select value={st.accent} onChange={(e) => set('accent', e.target.value)}>
-            <option value="auto">Theo đề (Mỹ/Anh/Úc/Canada luân phiên — giống thi thật)</option>
-            <option value="US">Luôn giọng Mỹ</option>
-            <option value="UK">Luôn giọng Anh</option>
-            <option value="AU">Luôn giọng Úc</option>
-          </select>
-        </label>
-        {['US', 'UK', 'AU', 'CA'].map((a) => (
-          <label key={a}>Voice cho giọng {a}
-            <div className="row">
-              <select value={st.voices?.[a] || ''} onChange={(e) => setVoice(a, e.target.value)}>
-                <option value="">Tự chọn</option>
-                {voices.map((v) => <option key={v.voiceURI} value={v.voiceURI}>{v.name} ({v.lang})</option>)}
-              </select>
-              <button className="btn ghost small" onClick={() => { stop(); speak('Welcome to the TOEIC listening practice. Please listen carefully.', { accent: a }) }}>▶ Thử</button>
-            </div>
-          </label>
-        ))}
-        <small className="muted">Mẹo: Edge có nhiều giọng "Natural" rất giống người thật. Trên Windows/macOS có thể cài thêm giọng tiếng Anh trong cài đặt hệ thống.</small>
-      </div>
-
-      <div className="card form">
-        <h3>💾 Sao lưu tiến độ</h3>
-        <p className="muted">Tiến độ lưu trong trình duyệt (localStorage). Xuất file để chuyển sang máy khác hoặc phòng mất dữ liệu.</p>
-        <div className="btn-row">
-          <button className="btn" onClick={exportProgress}>⬇ Xuất file JSON</button>
-          <label className="btn ghost file-btn">⬆ Nhập file JSON
-            <input type="file" accept="application/json" onChange={async (e) => {
-              const f = e.target.files?.[0]
-              if (!f) return
-              try { importProgress(await f.text()); setMsg('✅ Đã nhập tiến độ.') } catch (err) { setMsg('❌ ' + err.message) }
-            }} />
-          </label>
-          <button className="btn red" onClick={() => { if (window.confirm('Xóa toàn bộ tiến độ? Không thể hoàn tác.')) { resetProgress(); setMsg('Đã xóa tiến độ.') } }}>Xóa tiến độ</button>
+      <Card title="📅 Lộ trình & giao diện">
+        <Form layout="vertical">
+          <Form.Item label="Ngày bắt đầu lộ trình" extra="Đổi ngày này nếu bạn học chậm/nhanh hơn kế hoạch — trang Hôm nay sẽ hiện đúng ngày học.">
+            <DatePicker value={dayjs(st.startDate)} onChange={(d) => d && set('startDate', d.format('YYYY-MM-DD'))} format="DD/MM/YYYY" allowClear={false} />
+          </Form.Item>
+          <Form.Item label="Chế độ tối"><Switch checked={!!st.dark} onChange={(v) => set('dark', v)} /></Form.Item>
+        </Form>
+      </Card>
+      <Card title="🔊 Giọng đọc dự phòng (Text-to-Speech)">
+        <Text type="secondary">Phần lớn audio đã là file mp3 giọng neural. Cài đặt này dùng cho những chỗ chưa có file (ví dụ câu ví dụ ngữ pháp).</Text>
+        {!ttsSupported() && <div><Text type="danger">Trình duyệt không hỗ trợ đọc. Hãy dùng Chrome, Edge hoặc Safari.</Text></div>}
+        <Form layout="vertical" style={{ marginTop: 12 }}>
+          <Form.Item label={`Tốc độ đọc: ${st.rate}`} extra="Mới học: 0.8 · Đề thật ≈ 1.0 · Luyện tai nâng cao: 1.1–1.2">
+            <Slider min={0.6} max={1.3} step={0.05} value={st.rate} onChange={(v) => set('rate', v)} />
+          </Form.Item>
+          <Form.Item label="Giọng ưu tiên">
+            <Select value={st.accent} onChange={(v) => set('accent', v)} options={[
+              { value: 'auto', label: 'Theo đề (Mỹ/Anh/Úc/Canada luân phiên — giống thi thật)' },
+              { value: 'US', label: 'Luôn giọng Mỹ' }, { value: 'UK', label: 'Luôn giọng Anh' }, { value: 'AU', label: 'Luôn giọng Úc' },
+            ]} />
+          </Form.Item>
+          {['US', 'UK', 'AU', 'CA'].map((a) => (
+            <Form.Item key={a} label={`Voice cho giọng ${a}`}>
+              <Space.Compact style={{ width: '100%' }}>
+                <Select style={{ flex: 1 }} value={st.voices?.[a] || ''} onChange={(v) => setVoice(a, v)}
+                  options={[{ value: '', label: 'Tự chọn' }, ...voices.map((v) => ({ value: v.voiceURI, label: `${v.name} (${v.lang})` }))]} />
+                <Button onClick={() => { stop(); speak('Welcome to the TOEIC listening practice. Please listen carefully.', { accent: a }) }}>▶ Thử</Button>
+              </Space.Compact>
+            </Form.Item>
+          ))}
+        </Form>
+      </Card>
+      <Card title="💾 Sao lưu tiến độ">
+        <Text type="secondary">Tiến độ lưu trong trình duyệt (localStorage). Xuất file để chuyển sang máy khác hoặc phòng mất dữ liệu.</Text>
+        <div style={{ marginTop: 12 }}>
+          <Space wrap>
+            <Button type="primary" icon={<DownloadOutlined />} onClick={exportProgress}>Xuất file JSON</Button>
+            <Upload accept="application/json" showUploadList={false} beforeUpload={async (f) => {
+              try { importProgress(await f.text()); message.success('Đã nhập tiến độ.') } catch (err) { message.error(err.message) }
+              return false
+            }}><Button icon={<UploadOutlined />}>Nhập file JSON</Button></Upload>
+            <Button danger icon={<DeleteOutlined />} onClick={() => modal.confirm({ title: 'Xóa toàn bộ tiến độ?', content: 'Không thể hoàn tác. Hãy xuất file sao lưu trước.', okType: 'danger', okText: 'Xóa', cancelText: 'Hủy', onOk: () => { resetProgress(); message.success('Đã xóa tiến độ.') } })}>Xóa tiến độ</Button>
+          </Space>
         </div>
-        {msg && <p>{msg}</p>}
-      </div>
+      </Card>
     </div>
   )
 }

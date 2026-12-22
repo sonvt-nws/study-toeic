@@ -1,0 +1,1124 @@
+{
+  "part": 7,
+  "title": "Multiple Passages (Set B)",
+  "title_vi": "Đọc hiểu – nhiều đoạn (Bộ B)",
+  "directions_vi": "Mỗi bộ gồm 2 hoặc 3 văn bản liên quan đến nhau, đi kèm 5 câu hỏi. Chọn đáp án đúng nhất (A, B, C hoặc D). Mỗi bộ có ít nhất 2 câu 'liên kết' (cross-reference) cần ghép thông tin từ nhiều văn bản – ví dụ ngày trong email + lịch trong thông báo, hoặc số lượng + đơn giá để tính tổng. Xác định câu hỏi nhắc tới văn bản nào, rồi tìm thông tin bổ sung ở văn bản còn lại.",
+  "items": [
+    {
+      "id": "r7m-101",
+      "level": 1,
+      "doc_type": "advertisement",
+      "passages": [
+        {
+          "title": "Advertisement — Bayside Bicycle Tours",
+          "text": "Explore the coast with Bayside Bicycle Tours!\n\nTour options:\n• Harbor Loop — 2 hours, easy, $35 per person. Departs daily at 9:00 A.M. and 2:00 P.M.\n• Lighthouse Ride — 4 hours, moderate, $60 per person (lunch included). Departs Tuesday, Thursday, and Saturday at 10:00 A.M.\n• Cliffside Challenge — 6 hours, difficult, $85 per person (lunch included). Departs Saturday only at 8:00 A.M.\n\nAll prices include bicycle and helmet rental. Groups of five or more receive 10 percent off. Reservations must be made at least 24 hours in advance at www.baysidebiketours.com."
+        },
+        {
+          "title": "E-mail — To: info@baysidebiketours.com / From: Monica Reyes / Date: July 8 / Subject: Tour booking",
+          "text": "Hello,\n\nI would like to book a tour for this Thursday, July 10, for myself and four colleagues. We are in town for a conference and have the whole day free on Thursday. None of us are experienced cyclists, but we are all reasonably fit, and we would like to see the lighthouse if possible.\n\nOne of my colleagues is a vegetarian. Could you let me know whether a vegetarian lunch option is available?\n\nAlso, we will be staying at the Pacific View Hotel. Is it possible to arrange transportation from there to your starting point?\n\nThank you,\nMonica Reyes"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is included in the price of every tour?",
+          "options": [
+            "Equipment rental",
+            "Hotel transportation",
+            "Lunch",
+            "A souvenir photo"
+          ],
+          "answer": 0,
+          "explain_vi": "Quảng cáo: 'All prices include bicycle and helmet rental.' – bữa trưa chỉ có ở 2 tour.",
+          "type": "detail"
+        },
+        {
+          "q": "Why is Ms. Reyes in town?",
+          "options": [
+            "She is on vacation.",
+            "She is training for a race.",
+            "She is visiting relatives.",
+            "She is attending a conference."
+          ],
+          "answer": 3,
+          "explain_vi": "Email: 'We are in town for a conference'.",
+          "type": "detail"
+        },
+        {
+          "q": "Which tour will Ms. Reyes's group most likely take?",
+          "options": [
+            "Lighthouse Ride",
+            "Harbor Loop",
+            "Cliffside Challenge",
+            "A private custom tour"
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Email – muốn đi thứ Năm, 'would like to see the lighthouse', không phải người đạp xe nhiều kinh nghiệm. Quảng cáo – Lighthouse Ride (mức trung bình) khởi hành thứ Ba, thứ Năm, thứ Bảy. Cliffside chỉ thứ Bảy và khó.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What discount will the group most likely receive?",
+          "options": [
+            "None",
+            "10 percent",
+            "5 percent",
+            "15 percent"
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: Email – 'for myself and four colleagues' = 5 người. Quảng cáo – 'Groups of five or more receive 10 percent off.'",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is NOT something Ms. Reyes asks about?",
+          "options": [
+            "A meal option",
+            "Transportation from a hotel",
+            "Special dietary needs",
+            "Bicycle sizes"
+          ],
+          "answer": 3,
+          "explain_vi": "Email hỏi bữa trưa chay ('vegetarian lunch option') và đưa đón từ khách sạn ('arrange transportation'), không hỏi về kích cỡ xe đạp.",
+          "type": "not-true"
+        }
+      ],
+      "translation_vi": "Quảng cáo 3 tour xe đạp của Bayside: Harbor Loop (2 giờ, dễ, 35 đô, hằng ngày), Lighthouse Ride (4 giờ, trung bình, 60 đô, có trưa, thứ Ba/Năm/Bảy), Cliffside Challenge (6 giờ, khó, 85 đô, chỉ thứ Bảy); giá gồm thuê xe và mũ; nhóm từ 5 người giảm 10%; đặt trước 24 giờ. Email: Monica Reyes muốn đặt tour thứ Năm 10/7 cho 5 người (đi hội nghị, không quen đạp xe, muốn xem hải đăng), hỏi suất trưa chay và đưa đón từ khách sạn Pacific View."
+    },
+    {
+      "id": "r7m-102",
+      "level": 2,
+      "doc_type": "memo",
+      "passages": [
+        {
+          "title": "MEMO — To: All Employees, Orion Data Systems / From: Facilities Department / Date: September 2 / Subject: Parking garage repairs",
+          "text": "The parking garage beneath our building will undergo repairs from September 15 to October 10. During this time, levels B1 and B2 will be closed in stages:\n\n• September 15–26: Level B1 closed\n• September 29–October 10: Level B2 closed\n\nEmployees with assigned spaces on a closed level may park at the Hillcrest Public Garage on Pine Street, two blocks away. Orion will reimburse daily parking fees of up to $12 at Hillcrest. Please submit receipts to the Facilities Department by the end of each month.\n\nAlternatively, employees who choose to take public transportation during the repair period will receive a free monthly transit pass. Requests for passes must be made by September 10."
+        },
+        {
+          "title": "E-mail — To: facilities@oriondata.com / From: Arthur Benson / Date: October 1 / Subject: Parking receipts",
+          "text": "Hello,\n\nMy assigned parking space is number 48 on Level B2. As instructed in your memo, I have been parking at the Hillcrest garage since the repairs on my level began. I have attached my receipts for the dates so far.\n\nI should mention that Hillcrest charges $15 per day, which is more than I expected. Is there any chance the full amount could be covered?\n\nAlso, I will be working from our Denver office from October 6 to 10, so I will not need parking during that week.\n\nThank you,\nArthur Benson\nAccounting Department"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the purpose of the memo?",
+          "options": [
+            "To announce temporary parking changes",
+            "To introduce a new transit service",
+            "To explain a new parking fee",
+            "To assign new parking spaces"
+          ],
+          "answer": 0,
+          "explain_vi": "Memo thông báo sửa chữa bãi đỗ xe, đóng từng tầng, và các phương án thay thế.",
+          "type": "main-idea"
+        },
+        {
+          "q": "When did Mr. Benson most likely begin parking at Hillcrest?",
+          "options": [
+            "September 10",
+            "September 29",
+            "September 15",
+            "October 6"
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: Email – chỗ đỗ của ông ở 'Level B2', bắt đầu đỗ ở Hillcrest 'since the repairs on my level began'. Memo – 'September 29–October 10: Level B2 closed'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "How much of Mr. Benson's daily parking fee will Orion most likely pay, according to the memo?",
+          "options": [
+            "$10",
+            "$15",
+            "$12",
+            "Nothing"
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Email – Hillcrest thu 15 đô/ngày. Memo – 'Orion will reimburse daily parking fees of up to $12' → công ty trả tối đa 12 đô.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What does Mr. Benson ask about?",
+          "options": [
+            "Receiving a transit pass",
+            "Extending the repair period",
+            "Changing his parking space",
+            "Getting full reimbursement"
+          ],
+          "answer": 3,
+          "explain_vi": "'Is there any chance the full amount could be covered?'",
+          "type": "detail"
+        },
+        {
+          "q": "What is suggested about Mr. Benson?",
+          "options": [
+            "He will be away during the last week of the repairs.",
+            "He works in the Facilities Department.",
+            "He requested a transit pass.",
+            "His parking space is on Level B1."
+          ],
+          "answer": 0,
+          "explain_vi": "Email: làm ở Denver 6–10/10; memo: sửa chữa đến 10/10 → ông vắng mặt tuần cuối đợt sửa chữa.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Memo: bãi đỗ xe dưới tòa nhà Orion sửa từ 15/9 đến 10/10 – tầng B1 đóng 15–26/9, B2 đóng 29/9–10/10. Nhân viên có chỗ ở tầng đóng được đỗ ở bãi công cộng Hillcrest, hoàn tiền tối đa 12 đô/ngày; hoặc nhận vé phương tiện công cộng miễn phí (đăng ký trước 10/9). Email: Arthur Benson (chỗ số 48, tầng B2) gửi biên lai, cho biết Hillcrest thu 15 đô/ngày, hỏi có được hoàn đủ không; ông làm ở Denver 6–10/10."
+    },
+    {
+      "id": "r7m-103",
+      "level": 2,
+      "doc_type": "web-page",
+      "passages": [
+        {
+          "title": "www.northgatehall.com/rooms — Northgate Conference Hall Room Rental",
+          "text": "Room | Capacity | Half-day rate | Full-day rate\nCedar Room | 20 | $150 | $250\nMaple Room | 50 | $300 | $500\nOak Hall | 120 | $600 | $1,000\nSummit Ballroom | 300 | $1,200 | $2,000\n\nAll rooms include a projector, screen, and Wi-Fi. Oak Hall and the Summit Ballroom also include a sound system with wireless microphones.\n\nCatering is available from our in-house kitchen. Outside food is not permitted.\n\nNonprofit organizations receive 15 percent off room rental. A 25 percent deposit is required to confirm a booking."
+        },
+        {
+          "title": "E-mail — To: events@northgatehall.com / From: Diana Walsh, Greenfield Literacy Foundation / Date: February 14 / Subject: Booking request",
+          "text": "Dear Events Team,\n\nThe Greenfield Literacy Foundation, a nonprofit organization, would like to reserve a room for our volunteer training day on Saturday, March 22. We expect between 80 and 100 participants, and the event will run from 9:00 A.M. to 4:00 P.M.\n\nSeveral of our speakers will need microphones, as the presentations will be given to the whole group. We would also like to order lunch for all participants.\n\nCould you please confirm availability and send me an estimate? I would also like to know whether we can bring our own coffee and pastries for the morning break, as a local bakery has kindly offered to donate them.\n\nBest regards,\nDiana Walsh\nVolunteer Coordinator"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is indicated about all the rooms at Northgate Conference Hall?",
+          "options": [
+            "They have a sound system.",
+            "They include Wi-Fi access.",
+            "They can hold more than 50 people.",
+            "They are available only on weekdays."
+          ],
+          "answer": 1,
+          "explain_vi": "'All rooms include a projector, screen, and Wi-Fi.' Hệ thống âm thanh chỉ có ở Oak Hall và Summit Ballroom.",
+          "type": "detail"
+        },
+        {
+          "q": "Which room is most suitable for Ms. Walsh's event?",
+          "options": [
+            "Cedar Room",
+            "Maple Room",
+            "Oak Hall",
+            "Summit Ballroom"
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Email – 80–100 người, cần micro. Trang web – Oak Hall chứa 120 người và có 'sound system with wireless microphones'; Maple chỉ 50 người.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "How much will the room rental most likely cost before the deposit?",
+          "options": [
+            "$600",
+            "$850",
+            "$1,000",
+            "$1,700"
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: sự kiện 9h–16h → giá cả ngày Oak Hall 1.000 đô; tổ chức phi lợi nhuận giảm 15% → 1.000 × 0,85 = 850 đô.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What will Ms. Walsh most likely be told about her request regarding the morning break?",
+          "options": [
+            "The bakery items are welcome.",
+            "The break must be shortened.",
+            "Coffee is included free of charge.",
+            "Outside food is not allowed."
+          ],
+          "answer": 3,
+          "explain_vi": "Liên kết: Email – muốn mang cà phê và bánh do tiệm bánh tặng. Trang web – 'Outside food is not permitted.'",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is the purpose of the event Ms. Walsh is planning?",
+          "options": [
+            "To train volunteers",
+            "To raise funds for a library",
+            "To celebrate an anniversary",
+            "To hold a book fair"
+          ],
+          "answer": 0,
+          "explain_vi": "'reserve a room for our volunteer training day'.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Trang web cho thuê phòng hội nghị Northgate: Cedar (20 người), Maple (50), Oak Hall (120, 600/1.000 đô nửa/cả ngày), Summit Ballroom (300); mọi phòng có máy chiếu, màn, Wi-Fi; Oak Hall và Summit có âm thanh, micro không dây; không mang đồ ăn ngoài; tổ chức phi lợi nhuận giảm 15%, đặt cọc 25%. Email: Quỹ Greenfield Literacy (phi lợi nhuận) muốn đặt phòng ngày thứ Bảy 22/3 cho 80–100 tình nguyện viên tập huấn 9h–16h, cần micro và bữa trưa, hỏi có được mang cà phê, bánh được tặng không."
+    },
+    {
+      "id": "r7m-104",
+      "level": 2,
+      "doc_type": "review",
+      "passages": [
+        {
+          "title": "Product Page — QuietBrew 500 Coffee Maker",
+          "text": "QuietBrew 500 — $129.99\n\n• Brews up to 12 cups\n• Programmable timer up to 24 hours ahead\n• Ultra-quiet grinder\n• Stainless steel carafe keeps coffee hot for up to 4 hours\n• Available in black, silver, and red\n\nOne-year limited warranty. Customers who register their product online within 30 days of purchase receive an additional year of warranty coverage.\n\nReplacement filters: $9.99 for a pack of three."
+        },
+        {
+          "title": "Customer Review — Posted by R. Gupta, May 20",
+          "text": "★★★☆☆\n\nI bought the silver QuietBrew 500 in January, and for the first few months it worked perfectly. The coffee tastes great, and the grinder really is much quieter than my old machine. I especially like being able to set the timer the night before.\n\nUnfortunately, last week the timer stopped working. I contacted customer service, and they told me that the repair would be covered because I had registered the machine online the day after I bought it. They sent me a shipping label, and I'm now waiting for the repaired unit.\n\nMy only other complaint is that the carafe doesn't keep the coffee hot as long as advertised — in my experience, it gets lukewarm after about two hours."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What feature does R. Gupta especially like?",
+          "options": [
+            "The large capacity",
+            "The ability to schedule brewing",
+            "The color options",
+            "The low price of filters"
+          ],
+          "answer": 1,
+          "explain_vi": "'I especially like being able to set the timer the night before.'",
+          "type": "detail"
+        },
+        {
+          "q": "What is suggested about R. Gupta's warranty?",
+          "options": [
+            "It expired in January.",
+            "It does not cover the timer.",
+            "It lasts for two years.",
+            "It was purchased separately."
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Đánh giá – đăng ký online 'the day after I bought it'. Trang sản phẩm – đăng ký trong 30 ngày được thêm 1 năm, cộng 1 năm cơ bản → bảo hành 2 năm.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Which claim on the product page does R. Gupta disagree with?",
+          "options": [
+            "The machine brews up to 12 cups.",
+            "The grinder is ultra-quiet.",
+            "The machine comes in silver.",
+            "The carafe keeps coffee hot for up to four hours."
+          ],
+          "answer": 3,
+          "explain_vi": "Liên kết: Trang sản phẩm – 'keeps coffee hot for up to 4 hours'. Đánh giá – 'it gets lukewarm after about two hours'. Ngược lại, khách khen máy xay êm.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What did customer service provide to R. Gupta?",
+          "options": [
+            "A shipping label",
+            "A replacement filter",
+            "A refund",
+            "A discount coupon"
+          ],
+          "answer": 0,
+          "explain_vi": "'They sent me a shipping label'.",
+          "type": "detail"
+        },
+        {
+          "q": "In the review, the word \"lukewarm\" in paragraph 3, line 2, is closest in meaning to",
+          "options": [
+            "very bitter",
+            "slightly warm",
+            "boiling",
+            "frozen"
+          ],
+          "answer": 1,
+          "explain_vi": "Ngữ cảnh: bình không giữ nóng lâu như quảng cáo, sau 2 giờ thì 'lukewarm' = âm ấm, chỉ hơi ấm.",
+          "type": "vocabulary"
+        }
+      ],
+      "translation_vi": "Trang sản phẩm máy pha cà phê QuietBrew 500 (129,99 đô): pha 12 tách, hẹn giờ 24 giờ, máy xay siêu êm, bình inox giữ nóng 4 giờ, 3 màu; bảo hành 1 năm, đăng ký online trong 30 ngày được thêm 1 năm. Đánh giá 3 sao của R. Gupta: mua bản bạc tháng 1, cà phê ngon, máy xay êm, thích hẹn giờ; tuần trước hẹn giờ hỏng, được sửa miễn phí vì đã đăng ký ngay hôm sau; chê bình chỉ giữ ấm khoảng 2 giờ."
+    },
+    {
+      "id": "r7m-105",
+      "level": 2,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "Notice — Fernwood Public Library Workshop Series",
+          "text": "Free Digital Skills Workshops — April\n\n• April 3 (Thursday), 6:00–7:30 P.M.: Introduction to Spreadsheets — Instructor: Paul Nguyen\n• April 10 (Thursday), 6:00–7:30 P.M.: Creating a Professional Résumé Online — Instructor: Jasmine Ford\n• April 17 (Thursday), 6:00–7:30 P.M.: Online Safety and Privacy — Instructor: Paul Nguyen\n• April 26 (Saturday), 10:00–11:30 A.M.: Video Calling for Beginners — Instructor: Ellen Brooks\n\nWorkshops are held in Computer Lab 2. Space is limited to 15 participants per session. Register at the information desk or by calling 555-0182. A library card is required to register."
+        },
+        {
+          "title": "E-mail — To: Margaret Ellis / From: Jasmine Ford / Date: April 8 / Subject: Thursday's workshop",
+          "text": "Dear Margaret,\n\nI'm sorry to tell you that I have a family emergency and will need to travel out of town this week. Unfortunately, this means I won't be able to lead my workshop on Thursday.\n\nI've spoken with Ellen Brooks, who has agreed to teach the session in my place. She has led similar workshops at the Oakdale branch, and I've sent her all my materials.\n\nI know the session is fully booked, so I would appreciate it if you could let the participants know about the change. I expect to be back by next Monday and will be happy to help with any future events.\n\nBest regards,\nJasmine"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is required to register for a workshop?",
+          "options": [
+            "A registration fee",
+            "A personal laptop",
+            "A library card",
+            "Previous computer experience"
+          ],
+          "answer": 2,
+          "explain_vi": "Thông báo: 'A library card is required to register.'",
+          "type": "detail"
+        },
+        {
+          "q": "Which workshop will Ms. Ford be unable to teach?",
+          "options": [
+            "Introduction to Spreadsheets",
+            "Video Calling for Beginners",
+            "Online Safety and Privacy",
+            "Creating a Professional Résumé Online"
+          ],
+          "answer": 3,
+          "explain_vi": "Liên kết: Email (ngày 8/4) – không thể dạy 'my workshop on Thursday' tuần này. Thông báo – thứ Năm 10/4 là lớp 'Creating a Professional Résumé Online' của Jasmine Ford.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "How many people are probably registered for the session on April 10?",
+          "options": [
+            "10",
+            "12",
+            "15",
+            "20"
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Email – 'the session is fully booked' (đã kín chỗ). Thông báo – 'Space is limited to 15 participants per session.'",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is indicated about Ms. Brooks?",
+          "options": [
+            "She will teach two workshops in April.",
+            "She works at the information desk.",
+            "She created the workshop materials.",
+            "She has never taught a workshop before."
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Thông báo – Ellen Brooks dạy lớp 26/4. Email – cô cũng dạy thay lớp ngày 10/4 → dạy 2 lớp trong tháng 4.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What does Ms. Ford ask Ms. Ellis to do?",
+          "options": [
+            "Cancel the workshop",
+            "Inform participants of a change",
+            "Find a larger room",
+            "Send materials to Ms. Brooks"
+          ],
+          "answer": 1,
+          "explain_vi": "'I would appreciate it if you could let the participants know about the change.' Tài liệu Jasmine đã tự gửi cho Ellen.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Thông báo chuỗi hội thảo kỹ năng số miễn phí tháng 4 của thư viện Fernwood: 3/4 bảng tính (Paul Nguyen), 10/4 hồ sơ xin việc online (Jasmine Ford), 17/4 an toàn trực tuyến (Paul Nguyen), 26/4 gọi video (Ellen Brooks); tối đa 15 người/buổi, cần thẻ thư viện. Email ngày 8/4: Jasmine có việc gia đình gấp, không dạy được buổi thứ Năm; Ellen Brooks dạy thay; nhờ Margaret báo cho học viên vì lớp đã kín."
+    },
+    {
+      "id": "r7m-106",
+      "level": 3,
+      "doc_type": "invoice",
+      "passages": [
+        {
+          "title": "INVOICE — Precision Print & Sign Co.",
+          "text": "Invoice #7735 | Date: November 3\nCustomer: Lorenzo's Trattoria, 88 Market Street\n\nItem | Quantity | Unit price | Amount\nMenus (laminated, 4-page) | 60 | $6.50 | $390.00\nTable tent cards | 100 | $1.20 | $120.00\nOutdoor banner (3 m) | 1 | $175.00 | $175.00\nBusiness cards | 500 | $0.10 | $50.00\n\nSubtotal: $735.00\nRush delivery fee: $40.00\nTotal: $775.00\n\nAll items delivered November 2. Please report any errors within 7 days of delivery. Payment due within 30 days."
+        },
+        {
+          "title": "E-mail — To: billing@precisionprint.com / From: Lorenzo Bianchi / Date: November 5 / Subject: Invoice #7735",
+          "text": "Hello,\n\nThank you for completing our order so quickly. The banner looks fantastic, and we hung it outside the restaurant yesterday in time for our anniversary celebration.\n\nHowever, I noticed a problem with the invoice. We ordered 40 menus, not 60, and we received 40. I believe we have been overcharged for the difference.\n\nAlso, when I placed the order, your sales representative, Ms. Tan, told me that the rush delivery fee would be waived because we are a returning customer.\n\nCould you please send a corrected invoice? I will make the payment as soon as I receive it.\n\nBest regards,\nLorenzo Bianchi\nOwner, Lorenzo's Trattoria"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Mr. Bianchi write the e-mail?",
+          "options": [
+            "To place a new order",
+            "To complain about a late delivery",
+            "To report errors on an invoice",
+            "To request a different banner design"
+          ],
+          "answer": 2,
+          "explain_vi": "'I noticed a problem with the invoice... Could you please send a corrected invoice?'",
+          "type": "main-idea"
+        },
+        {
+          "q": "By how much does Mr. Bianchi believe the menu charge is too high?",
+          "options": [
+            "$40.00",
+            "$65.00",
+            "$130.00",
+            "$260.00"
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Email – đặt 40 thực đơn, không phải 60. Hóa đơn – đơn giá 6,50 đô → chênh 20 × 6,50 = 130 đô.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is indicated about Mr. Bianchi's e-mail?",
+          "options": [
+            "It was forwarded to Ms. Tan.",
+            "It was sent after the payment deadline.",
+            "It includes a copy of the order form.",
+            "It was sent within the period for reporting errors."
+          ],
+          "answer": 3,
+          "explain_vi": "Liên kết: Hóa đơn – hàng giao 2/11, báo lỗi trong 7 ngày. Email gửi ngày 5/11 → trong thời hạn báo lỗi.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is suggested about Lorenzo's Trattoria?",
+          "options": [
+            "It has done business with Precision Print before.",
+            "It is opening a second location.",
+            "It recently changed its name.",
+            "It did not receive the business cards."
+          ],
+          "answer": 0,
+          "explain_vi": "'the rush delivery fee would be waived because we are a returning customer' → đã từng là khách hàng.",
+          "type": "inference"
+        },
+        {
+          "q": "If the invoice is corrected as Mr. Bianchi requests, what will the new total be?",
+          "options": [
+            "$605.00",
+            "$645.00",
+            "$735.00",
+            "$775.00"
+          ],
+          "answer": 0,
+          "explain_vi": "Tổng ban đầu 775 đô; bỏ 130 đô tiền thực đơn dư và 40 đô phí giao gấp → 775 − 130 − 40 = 605 đô.",
+          "type": "cross-reference"
+        }
+      ],
+      "translation_vi": "Hóa đơn của Precision Print gửi nhà hàng Lorenzo's Trattoria (3/11): 60 thực đơn ép plastic (6,50 đô/cái = 390), 100 thẻ để bàn (120), băng rôn ngoài trời (175), 500 danh thiếp (50); tạm tính 735 + phí giao gấp 40 = 775 đô; giao 2/11, báo lỗi trong 7 ngày. Email 5/11 của chủ nhà hàng: khen băng rôn, nhưng chỉ đặt và nhận 40 thực đơn; nhân viên Tan từng hứa miễn phí giao gấp vì là khách quen; đề nghị gửi hóa đơn điều chỉnh."
+    },
+    {
+      "id": "r7m-107",
+      "level": 3,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Westvale Business Journal — Local Firm Wins Green Award",
+          "text": "WESTVALE (March 12) — Ardent Packaging, a Westvale-based manufacturer of shipping boxes, has received the Regional Sustainability Award for its new line of compostable packaging. The award, presented annually by the Westvale Chamber of Commerce, recognizes companies that have significantly reduced their environmental impact.\n\nArdent's new packaging, called EcoShell, is made entirely from agricultural waste such as wheat straw and corn husks. Unlike traditional foam packaging, EcoShell breaks down within 90 days in a home compost bin.\n\n\"We started developing EcoShell three years ago after several of our clients asked for alternatives to plastic foam,\" said company president Ingrid Solberg. The product has already been adopted by two national electronics retailers.\n\nArdent plans to double EcoShell production by the end of the year and is currently hiring for 25 positions at its plant on Rowe Road."
+        },
+        {
+          "title": "E-mail — To: Ingrid Solberg / From: Theo Marchetti, Brightline Home Goods / Date: March 18 / Subject: EcoShell inquiry",
+          "text": "Dear Ms. Solberg,\n\nCongratulations on your recent award. I read about it in the Westvale Business Journal last week.\n\nI am the purchasing manager at Brightline Home Goods, an online retailer of kitchenware and home decor. We currently ship about 8,000 orders a month, many of which contain fragile items such as glassware. Our customers have increasingly asked us to reduce our use of plastic, and EcoShell sounds like it could be an ideal solution.\n\nI would like to know whether EcoShell provides enough protection for breakable products. I would also appreciate it if you could send some samples so that we can test them with our own shipments.\n\nI look forward to hearing from you.\n\nSincerely,\nTheo Marchetti"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the article mainly about?",
+          "options": [
+            "A company's new factory",
+            "A shortage of shipping boxes",
+            "An award given to a manufacturer",
+            "A merger between two retailers"
+          ],
+          "answer": 2,
+          "explain_vi": "'Ardent Packaging... has received the Regional Sustainability Award for its new line of compostable packaging.'",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is NOT stated about EcoShell?",
+          "options": [
+            "It is made from farm waste.",
+            "It costs less than foam packaging.",
+            "It is used by electronics retailers.",
+            "It decomposes within three months."
+          ],
+          "answer": 1,
+          "explain_vi": "Bài báo nêu nguyên liệu nông nghiệp, phân hủy trong 90 ngày, đã được 2 nhà bán lẻ điện tử dùng – không nói về giá rẻ hơn mút xốp.",
+          "type": "not-true"
+        },
+        {
+          "q": "What do Ms. Solberg's clients and Mr. Marchetti's customers have in common?",
+          "options": [
+            "They prefer faster shipping.",
+            "They buy kitchenware online.",
+            "They live in Westvale.",
+            "They want less plastic packaging."
+          ],
+          "answer": 3,
+          "explain_vi": "Liên kết: Bài báo – khách hàng của Ardent 'asked for alternatives to plastic foam'. Email – 'Our customers have increasingly asked us to reduce our use of plastic.'",
+          "type": "cross-reference"
+        },
+        {
+          "q": "When was the article most likely published?",
+          "options": [
+            "March 12",
+            "March 15",
+            "March 18",
+            "March 25"
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Bài báo ghi 'WESTVALE (March 12)'; email ngày 18/3 nói 'I read about it ... last week' → khớp với ngày 12/3.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What does Mr. Marchetti request?",
+          "options": [
+            "A price list",
+            "A factory tour",
+            "Product samples",
+            "A job interview"
+          ],
+          "answer": 2,
+          "explain_vi": "'I would also appreciate it if you could send some samples so that we can test them with our own shipments.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Bài báo 12/3: Ardent Packaging (Westvale) nhận Giải thưởng Bền vững Khu vực cho bao bì phân hủy EcoShell làm từ rơm lúa mì, vỏ ngô, phân hủy trong 90 ngày; phát triển từ 3 năm trước vì khách hàng muốn thay mút xốp nhựa; đã được 2 nhà bán lẻ điện tử dùng; sẽ tăng gấp đôi sản xuất và tuyển 25 người. Email 18/3: Theo Marchetti, trưởng phòng mua hàng Brightline Home Goods (8.000 đơn/tháng, nhiều đồ dễ vỡ), hỏi EcoShell có bảo vệ đủ cho đồ dễ vỡ không và xin mẫu thử."
+    },
+    {
+      "id": "r7m-108",
+      "level": 3,
+      "doc_type": "schedule",
+      "passages": [
+        {
+          "title": "Training Schedule — Calloway Retail Group New Manager Orientation (Week of June 9)",
+          "text": "Monday, June 9 — Company History and Values — Room 101 — Presenter: Gloria Hunt, Vice President\nTuesday, June 10 — Inventory Management Systems — Room 204 — Presenter: Ravi Sandhu, Operations\nWednesday, June 11 — Hiring and Scheduling Staff — Room 101 — Presenter: Monique Lee, Human Resources\nThursday, June 12 — Customer Service Standards — Room 204 — Presenter: Felix Ortega, Customer Experience\nFriday, June 13 — Store Visit and Wrap-up — Calloway Store #12, Dayton Plaza\n\nAll sessions run from 9:00 A.M. to 4:00 P.M., except Friday, which ends at noon. Lunch is provided Monday through Thursday in the third-floor cafeteria. Transportation to Dayton Plaza will depart from the main entrance at 8:15 A.M. on Friday."
+        },
+        {
+          "title": "E-mail — To: New Managers / From: Monique Lee / Date: June 5 / Subject: Orientation update",
+          "text": "Dear New Managers,\n\nWelcome to Calloway Retail Group! I'm writing with a small change to next week's orientation schedule. Because I will be attending a regional meeting on June 11, I will switch sessions with Felix Ortega. He will present his session on my original day, and I will present mine on his original day. Rooms will stay the same as listed for each day.\n\nAlso, please bring a laptop to the Inventory Management Systems session, as you will be practicing with our software. If you do not have a laptop, contact the IT department by Friday, June 6, and they will lend you one.\n\nI look forward to meeting you all next week.\n\nBest regards,\nMonique Lee\nHuman Resources"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which session will be held on Wednesday, June 11?",
+          "options": [
+            "Company History and Values",
+            "Customer Service Standards",
+            "Hiring and Scheduling Staff",
+            "Inventory Management Systems"
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: Email – Monique Lee đổi buổi với Felix Ortega; Felix trình bày vào ngày gốc của Monique. Lịch – ngày gốc của Monique là thứ Tư 11/6; buổi của Felix là 'Customer Service Standards'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Where will Ms. Lee give her presentation?",
+          "options": [
+            "Room 101",
+            "Calloway Store #12",
+            "The third-floor cafeteria",
+            "Room 204"
+          ],
+          "answer": 3,
+          "explain_vi": "Liên kết: Email – Monique trình bày vào ngày gốc của Felix (thứ Năm 12/6), 'Rooms will stay the same as listed for each day'. Lịch – thứ Năm ở Room 204.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "On which day should the new managers bring a laptop?",
+          "options": [
+            "Tuesday",
+            "Monday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Email – mang laptop đến buổi 'Inventory Management Systems'. Lịch – buổi này vào thứ Ba 10/6.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is indicated about the Friday session?",
+          "options": [
+            "It includes lunch in the cafeteria.",
+            "It is shorter than the other sessions.",
+            "It will be led by Ms. Hunt.",
+            "It has been canceled."
+          ],
+          "answer": 1,
+          "explain_vi": "Lịch: 'All sessions run from 9:00 A.M. to 4:00 P.M., except Friday, which ends at noon.' Bữa trưa chỉ thứ Hai–thứ Năm.",
+          "type": "detail"
+        },
+        {
+          "q": "Why should some new managers contact the IT department?",
+          "options": [
+            "To set up an e-mail account",
+            "To install security software",
+            "To borrow a computer",
+            "To reserve a room"
+          ],
+          "answer": 2,
+          "explain_vi": "'If you do not have a laptop, contact the IT department by Friday, June 6, and they will lend you one.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Lịch đào tạo quản lý mới Calloway (tuần 9/6): thứ Hai lịch sử & giá trị công ty (P101), thứ Ba hệ thống quản lý kho (P204), thứ Tư tuyển dụng & xếp lịch (P101, Monique Lee), thứ Năm tiêu chuẩn dịch vụ khách hàng (P204, Felix Ortega), thứ Sáu thăm cửa hàng số 12 (kết thúc buổi trưa). Email của Monique Lee: cô đổi buổi với Felix vì họp vùng ngày 11/6, phòng giữ nguyên theo ngày; mang laptop cho buổi quản lý kho, ai không có thì liên hệ IT trước 6/6 để mượn."
+    },
+    {
+      "id": "r7m-109",
+      "level": 2,
+      "doc_type": "advertisement",
+      "passages": [
+        {
+          "title": "Advertisement — Hollis Valley Farmers Market Vendor Applications",
+          "text": "Hollis Valley Farmers Market — Summer Season (June 7–August 30)\n\nWe are now accepting vendor applications! The market is held every Saturday from 8:00 A.M. to 1:00 P.M. in Riverside Park.\n\nBooth fees for the season:\n• Standard booth (3 m × 3 m): $240\n• Large booth (3 m × 6 m): $400\n• Electricity hookup: additional $60\n\nPriority will be given to vendors who grow or produce their goods within 50 kilometers of Hollis Valley. Applications are due by May 10. Send completed forms to market manager Rosa Kimura at rkimura@hollisvalleymarket.org."
+        },
+        {
+          "title": "E-mail — To: Rosa Kimura / From: Dev Patel / Date: May 2 / Subject: Vendor application",
+          "text": "Dear Ms. Kimura,\n\nPlease find attached my application for a booth at this summer's market. I run Patel Family Honey, a small business located about 30 kilometers from Hollis Valley. In addition to honey, we sell beeswax candles and handmade soaps.\n\nI would like to request a large booth, since we display a wide range of products. I will also need electricity, as we use a small refrigerator to keep our honeycomb fresh.\n\nUnfortunately, my family will be attending a wedding on June 7, so we will not be able to participate on the market's opening day. We would be happy to begin the following week.\n\nThank you for your consideration.\n\nDev Patel"
+        },
+        {
+          "title": "E-mail — To: Dev Patel / From: Rosa Kimura / Date: May 14 / Subject: RE: Vendor application",
+          "text": "Dear Mr. Patel,\n\nI am pleased to inform you that your application has been accepted. As a local producer, you met our priority criteria, and our selection committee was impressed by your product range.\n\nYour booth, number 14, is located near the main entrance. Please note that there is no reduction in the seasonal fee for missing the first market day. Payment is due by May 31 and can be made online through our vendor portal.\n\nOn your first market day, please arrive by 7:00 A.M. to set up. A volunteer will help you find your space.\n\nWelcome to the market!\n\nRosa Kimura\nMarket Manager"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is indicated about the Hollis Valley Farmers Market?",
+          "options": [
+            "It takes place twice a week.",
+            "It accepts only food vendors.",
+            "It is open in the evenings.",
+            "It is held in a park."
+          ],
+          "answer": 3,
+          "explain_vi": "Quảng cáo: 'every Saturday from 8:00 A.M. to 1:00 P.M. in Riverside Park.'",
+          "type": "detail"
+        },
+        {
+          "q": "Why did Mr. Patel's application receive priority?",
+          "options": [
+            "His business is within 50 kilometers of Hollis Valley.",
+            "He applied before the deadline.",
+            "He has sold at the market before.",
+            "He requested a large booth."
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Quảng cáo – ưu tiên người sản xuất trong vòng 50 km. Email 1 – cơ sở cách Hollis Valley khoảng 30 km. Email 2 xác nhận 'As a local producer, you met our priority criteria'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "How much will Mr. Patel most likely pay for the season?",
+          "options": [
+            "$240",
+            "$300",
+            "$400",
+            "$460"
+          ],
+          "answer": 3,
+          "explain_vi": "Liên kết: Email 1 – xin gian lớn và cần điện. Quảng cáo – gian lớn 400 đô + điện 60 đô = 460 đô. Email 2 – không giảm phí dù vắng ngày đầu.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "When will Mr. Patel most likely first sell at the market?",
+          "options": [
+            "June 7",
+            "June 21",
+            "June 14",
+            "May 31"
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Quảng cáo – mùa chợ bắt đầu 7/6, họp mỗi thứ Bảy. Email 1 – không dự ngày khai mạc 7/6, 'begin the following week' → thứ Bảy 14/6.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What does Ms. Kimura ask Mr. Patel to do?",
+          "options": [
+            "Bring his own refrigerator",
+            "Arrive early on his first day",
+            "Submit a new application form",
+            "Contact a volunteer before June"
+          ],
+          "answer": 1,
+          "explain_vi": "Email 2: 'On your first market day, please arrive by 7:00 A.M. to set up.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Quảng cáo nhận đăng ký gian hàng chợ nông sản Hollis Valley mùa hè (7/6–30/8, thứ Bảy 8h–13h, công viên Riverside): gian chuẩn 240 đô, gian lớn 400 đô, điện thêm 60 đô; ưu tiên nhà sản xuất trong 50 km; hạn 10/5. Email 1: Dev Patel (mật ong, nến sáp, xà phòng; cách 30 km) xin gian lớn có điện, vắng ngày 7/6 vì đi đám cưới. Email 2: được chấp nhận, gian số 14 gần cổng chính; không giảm phí vì vắng ngày đầu; trả trước 31/5; ngày đầu đến trước 7h."
+    },
+    {
+      "id": "r7m-110",
+      "level": 3,
+      "doc_type": "web-page",
+      "passages": [
+        {
+          "title": "www.stellarairways.com/baggage — Checked Baggage Policy",
+          "text": "Economy Class: One checked bag up to 23 kg included.\nPremium Economy: Two checked bags, each up to 23 kg, included.\nBusiness Class: Two checked bags, each up to 32 kg, included.\n\nAdditional bags: $70 each.\nOverweight bags (23–32 kg) for Economy and Premium Economy: $50 per bag.\nBags over 32 kg are not accepted.\n\nStellar Rewards Gold members may check one additional bag free of charge on any fare.\n\nDelayed baggage: If your bag does not arrive with your flight, please file a report at our baggage service desk before leaving the airport. Reasonable expenses for essential items will be reimbursed up to $150 per day with receipts."
+        },
+        {
+          "title": "E-mail — To: baggage@stellarairways.com / From: Helen Cartwright / Date: October 19 / Subject: Delayed bag — Flight SA 482",
+          "text": "Hello,\n\nI traveled in Economy Class on Flight SA 482 from Toronto to Lisbon on October 17. I am a Stellar Rewards Gold member, and I checked two bags, each weighing about 20 kg. Only one of them arrived in Lisbon.\n\nI filed a report at the baggage desk in the airport (reference number LIS-55812), and I was told the bag would be delivered to my hotel within 24 hours. It has now been two days, and I have not received it.\n\nThe missing bag contains clothing I need for a business presentation on October 21. In the meantime, I have had to buy a suit and other essentials, which cost a total of $280. I have kept all the receipts.\n\nPlease let me know when I can expect my bag.\n\nHelen Cartwright"
+        },
+        {
+          "title": "E-mail — To: Helen Cartwright / From: Stellar Airways Baggage Services / Date: October 20 / Subject: RE: Delayed bag — Flight SA 482",
+          "text": "Dear Ms. Cartwright,\n\nWe sincerely apologize for the delay. Your bag was mistakenly sent to Madrid and has now been located. It will arrive in Lisbon on this evening's flight and will be delivered to your hotel by 10:00 P.M. tonight.\n\nRegarding your expenses, please submit your receipts through the online form on our Web site, together with your reference number. Your claim will be processed within ten business days.\n\nAs a gesture of apology, we have also added 5,000 bonus points to your Stellar Rewards account.\n\nSincerely,\nStellar Airways Baggage Services"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why was Ms. Cartwright not charged for her second bag?",
+          "options": [
+            "She was flying in Business Class.",
+            "She paid for it in advance.",
+            "Both bags were under 23 kg.",
+            "She is a Stellar Rewards Gold member."
+          ],
+          "answer": 3,
+          "explain_vi": "Liên kết: Email 1 – bay hạng Phổ thông, gửi 2 túi, là hội viên Gold. Trang web – hạng Phổ thông chỉ được 1 túi, nhưng 'Gold members may check one additional bag free of charge'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What did Ms. Cartwright do at the airport?",
+          "options": [
+            "She filed a report about a missing bag.",
+            "She bought a new suitcase.",
+            "She upgraded her seat.",
+            "She changed her hotel reservation."
+          ],
+          "answer": 0,
+          "explain_vi": "Email 1: 'I filed a report at the baggage desk in the airport (reference number LIS-55812)'.",
+          "type": "detail"
+        },
+        {
+          "q": "Why was the bag delayed?",
+          "options": [
+            "It was too heavy.",
+            "It was sent to the wrong city.",
+            "It was left in Toronto.",
+            "It was damaged during the flight."
+          ],
+          "answer": 1,
+          "explain_vi": "Email 2: 'Your bag was mistakenly sent to Madrid'.",
+          "type": "detail"
+        },
+        {
+          "q": "What is most likely true about Ms. Cartwright's expense claim?",
+          "options": [
+            "It will be fully reimbursed.",
+            "It will be rejected because she has no receipts.",
+            "It may be covered only up to the daily limit.",
+            "It must be submitted at the airport."
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Email 1 – mua đồ hết 280 đô (có hóa đơn). Trang web – hoàn chi phí thiết yếu 'up to $150 per day' → có thể chỉ được hoàn tối đa theo hạn mức mỗi ngày, không chắc được trả đủ.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What does the airline give Ms. Cartwright as an apology?",
+          "options": [
+            "A free flight",
+            "A hotel voucher",
+            "A seat upgrade",
+            "Bonus reward points"
+          ],
+          "answer": 3,
+          "explain_vi": "Email 2: 'we have also added 5,000 bonus points to your Stellar Rewards account.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Trang chính sách hành lý Stellar Airways: hạng Phổ thông 1 túi 23 kg; Phổ thông đặc biệt 2 túi; Thương gia 2 túi 32 kg; túi thêm 70 đô; hội viên Gold được thêm 1 túi miễn phí; hành lý chậm được hoàn chi phí thiết yếu tối đa 150 đô/ngày. Email 1: Helen Cartwright (hạng Phổ thông, hội viên Gold) gửi 2 túi chuyến Toronto–Lisbon 17/10, mất 1 túi, đã báo ở sân bay, 2 ngày chưa nhận; đã mua đồ 280 đô cho buổi thuyết trình 21/10. Email 2: túi bị gửi nhầm đến Madrid, sẽ giao tối nay; nộp hóa đơn online; tặng 5.000 điểm thưởng."
+    },
+    {
+      "id": "r7m-111",
+      "level": 3,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Clarkston Times — New Co-Working Café Opens Downtown",
+          "text": "CLARKSTON (August 4) — A new kind of café has opened on Bridge Street. Workbench Café combines a traditional coffee shop with a co-working space, offering customers comfortable desks, fast Internet, and private phone booths.\n\nOwner Simone Laurent, a former software engineer, came up with the idea after spending years working remotely. \"I was tired of coffee shops where you feel pressured to leave after one drink,\" she said.\n\nCustomers can use the café's regular seating free of charge with any purchase. Access to the quiet work area on the second floor costs $8 per day or $99 per month. Meeting rooms can be reserved for $20 per hour.\n\nThe café is open weekdays from 7:00 A.M. to 9:00 P.M. and weekends from 8:00 A.M. to 6:00 P.M. Ms. Laurent plans to start hosting evening networking events for local professionals in September."
+        },
+        {
+          "title": "Online Review — Workbench Café, Posted by Marcus Lee, September 22",
+          "text": "★★★★★\n\nI've been working from Workbench Café three days a week since it opened, and it has completely changed my routine. I bought the monthly pass for the second floor after my first week, and it's well worth it — the quiet area really helps me focus.\n\nThe coffee is excellent, and the staff remember my order. I also attended the first networking event last Thursday and met two potential clients for my design business.\n\nMy one suggestion: the meeting rooms are often fully booked, so it would be great if the café added one or two more."
+        },
+        {
+          "title": "E-mail — To: Marcus Lee / From: Simone Laurent / Date: September 25 / Subject: Thank you for your review",
+          "text": "Dear Mr. Lee,\n\nThank you so much for your kind review. I'm delighted to hear that Workbench has become part of your routine and that the networking event was useful for you.\n\nYou're not the first customer to mention the meeting rooms, and I'm happy to say that we will be converting part of the second floor into an additional meeting room next month. While construction takes place, the quiet work area will be temporarily reduced in size, but it will remain open.\n\nAs a thank-you for being one of our first regular customers, I'd like to offer you two free hours in the new meeting room once it opens.\n\nWarm regards,\nSimone Laurent"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Ms. Laurent open Workbench Café?",
+          "options": [
+            "She was dissatisfied with places available for remote work.",
+            "She wanted to expand her software company.",
+            "She was asked to by the city.",
+            "She had previously owned a bakery."
+          ],
+          "answer": 0,
+          "explain_vi": "Bài báo: 'came up with the idea after spending years working remotely. \"I was tired of coffee shops where you feel pressured to leave after one drink\"'.",
+          "type": "detail"
+        },
+        {
+          "q": "How much does Mr. Lee most likely pay to use the second floor?",
+          "options": [
+            "$8 per day",
+            "$99 per month",
+            "$20 per hour",
+            "Nothing"
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: Đánh giá – 'I bought the monthly pass for the second floor'. Bài báo – khu làm việc yên tĩnh tầng 2 '$99 per month'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is suggested about the networking event Mr. Lee attended?",
+          "options": [
+            "It took place on a weekend.",
+            "It was organized by his clients.",
+            "It was held in September.",
+            "It required a separate fee."
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Bài báo – bà Laurent định tổ chức sự kiện giao lưu buổi tối từ tháng 9. Đánh giá (22/9) – dự 'the first networking event last Thursday' → diễn ra trong tháng 9.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What change does Ms. Laurent announce?",
+          "options": [
+            "The café will extend its weekend hours.",
+            "The second floor will close permanently.",
+            "Monthly passes will cost more.",
+            "A new meeting room will be added."
+          ],
+          "answer": 3,
+          "explain_vi": "Email: 'we will be converting part of the second floor into an additional meeting room next month.'",
+          "type": "detail"
+        },
+        {
+          "q": "What is the value of the gift Ms. Laurent offers Mr. Lee?",
+          "options": [
+            "$8",
+            "$20",
+            "$40",
+            "$99"
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Email – tặng 'two free hours in the new meeting room'. Bài báo – phòng họp '$20 per hour' → 2 × 20 = 40 đô.",
+          "type": "cross-reference"
+        }
+      ],
+      "translation_vi": "Bài báo 4/8: Workbench Café trên phố Bridge kết hợp quán cà phê và không gian làm việc chung; chủ là cựu kỹ sư phần mềm Simone Laurent. Ghế thường miễn phí khi mua đồ; khu yên tĩnh tầng 2 giá 8 đô/ngày hoặc 99 đô/tháng; phòng họp 20 đô/giờ; từ tháng 9 có sự kiện giao lưu buổi tối. Đánh giá 5 sao của Marcus Lee (22/9): mua vé tháng tầng 2, dự sự kiện giao lưu đầu tiên, gặp khách tiềm năng; góp ý thêm phòng họp. Email trả lời: tháng tới chuyển một phần tầng 2 thành phòng họp mới, tặng anh 2 giờ dùng miễn phí."
+    },
+    {
+      "id": "r7m-112",
+      "level": 2,
+      "doc_type": "form",
+      "passages": [
+        {
+          "title": "Online Order Confirmation — Tallis Office Furniture",
+          "text": "Order #TF-20981 | Order date: January 6\nCustomer: Kim Nakamura, Nakamura Accounting, 412 Elm Avenue, Suite 3\n\nItem | Color | Qty | Price\nErgoPlus Desk Chair | Gray | 4 | $1,000.00\nStanding Desk (adjustable) | Walnut | 2 | $1,100.00\nFiling Cabinet (3-drawer) | Black | 1 | $230.00\n\nTotal: $2,330.00\nDelivery: Standard (5–7 business days), free\nAssembly service: Not selected\n\nReturns accepted within 30 days of delivery. Items must be unused and in original packaging."
+        },
+        {
+          "title": "E-mail — To: support@tallisfurniture.com / From: Kim Nakamura / Date: January 15 / Subject: Order #TF-20981",
+          "text": "Hello,\n\nOur furniture was delivered yesterday, and overall we are very pleased. However, one of the standing desks arrived in a black finish instead of the walnut color we ordered. The box has not been opened beyond checking the color.\n\nI would like to exchange it for the correct color. Could you also tell me whether it is still possible to add assembly service for the two desks? We assembled the chairs ourselves, but the desks look much more complicated.\n\nThank you,\nKim Nakamura"
+        },
+        {
+          "title": "E-mail — To: Kim Nakamura / From: Tallis Office Furniture Support / Date: January 16 / Subject: RE: Order #TF-20981",
+          "text": "Dear Ms. Nakamura,\n\nWe apologize for sending the wrong color. A walnut standing desk will be delivered on January 20, and our driver will collect the black desk at the same time.\n\nWe are happy to add assembly for both desks. Our usual fee is $45 per desk, but because of the error, we will assemble both desks free of charge. A technician will arrive with the replacement desk on January 20 and assemble both at that time.\n\nPlease let us know if this date is not convenient.\n\nSincerely,\nTallis Office Furniture Support"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is indicated about Ms. Nakamura's original order?",
+          "options": [
+            "It was delivered for free.",
+            "It included assembly service.",
+            "It was paid for in installments.",
+            "It contained six chairs."
+          ],
+          "answer": 0,
+          "explain_vi": "Xác nhận đơn: 'Delivery: Standard (5–7 business days), free'; 'Assembly service: Not selected'; 4 ghế.",
+          "type": "detail"
+        },
+        {
+          "q": "When was the furniture delivered?",
+          "options": [
+            "January 6",
+            "January 15",
+            "January 14",
+            "January 20"
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Email 1 gửi ngày 15/1 viết 'Our furniture was delivered yesterday' → 14/1.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is the problem with the order?",
+          "options": [
+            "A chair was damaged.",
+            "A desk was the wrong color.",
+            "A filing cabinet was missing.",
+            "The delivery was late."
+          ],
+          "answer": 1,
+          "explain_vi": "Email 1: 'one of the standing desks arrived in a black finish instead of the walnut color we ordered.'",
+          "type": "detail"
+        },
+        {
+          "q": "Why is the black desk eligible to be returned?",
+          "options": [
+            "It was delivered more than 30 days ago.",
+            "It was ordered with assembly service.",
+            "It cost more than $1,000.",
+            "It is still in its original packaging."
+          ],
+          "answer": 3,
+          "explain_vi": "Liên kết: Xác nhận đơn – đổi trả trong 30 ngày, hàng chưa dùng, còn bao bì gốc. Email 1 – 'The box has not been opened beyond checking the color' và mới giao hôm qua.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "How much money does Ms. Nakamura save on assembly?",
+          "options": [
+            "$45",
+            "$90",
+            "$110",
+            "$230"
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: Email 1 – muốn lắp ráp 2 bàn. Email 2 – phí thường 45 đô/bàn nhưng miễn phí cả hai → tiết kiệm 2 × 45 = 90 đô.",
+          "type": "cross-reference"
+        }
+      ],
+      "translation_vi": "Xác nhận đơn hàng Tallis ngày 6/1 của công ty kế toán Nakamura: 4 ghế ErgoPlus xám, 2 bàn đứng màu gỗ óc chó, 1 tủ hồ sơ đen; tổng 2.330 đô; giao tiêu chuẩn miễn phí, không chọn lắp ráp; đổi trả trong 30 ngày nếu chưa dùng, còn bao bì. Email 15/1: hàng giao hôm qua, một bàn đứng màu đen thay vì óc chó (chưa mở hộp); muốn đổi và hỏi thêm dịch vụ lắp 2 bàn. Email 16/1: giao bàn đúng màu và thu bàn đen ngày 20/1; miễn phí lắp 2 bàn (thường 45 đô/bàn)."
+    },
+    {
+      "id": "r7m-113",
+      "level": 3,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "Notice — Ashbury City Marathon Road Closures",
+          "text": "The 15th Ashbury City Marathon will take place on Sunday, April 27. The following roads will be closed to traffic:\n\n• Harbor Drive: 5:30 A.M.–11:00 A.M.\n• Central Avenue: 6:00 A.M.–1:00 P.M.\n• Kingsley Road: 7:00 A.M.–2:00 P.M.\n\nCity buses on affected routes will be detoured. Residents and businesses along the route are encouraged to plan accordingly. Volunteers are still needed to staff water stations; to sign up, visit www.ashburymarathon.org/volunteer. Each volunteer will receive a free event T-shirt and lunch."
+        },
+        {
+          "title": "E-mail — To: All Staff, Kingsley Road Branch / From: Nora Feld, Branch Manager, Ashbury Savings Bank / Date: April 14 / Subject: Marathon day",
+          "text": "Hi everyone,\n\nAs you may know, the city marathon will pass directly in front of our branch on Sunday, April 27. Although we are normally closed on Sundays, we had planned to open that day from 9:00 A.M. to noon for our special first-time homebuyer seminar.\n\nGiven the road closure on our street, I have decided to move the seminar to the following Sunday, May 4, at the same time. Please update any customers who have registered.\n\nAlso, our bank is a sponsor of the marathon this year, and several of you have asked about volunteering. Please feel free to sign up — the bank will give each volunteer an extra paid day off.\n\nThanks,\nNora"
+        },
+        {
+          "title": "Text message — From: Victor Salas / To: Nora Feld / Sent: April 28, 9:14 A.M.",
+          "text": "Hi Nora, just wanted to say thanks for encouraging us to volunteer yesterday. Liam and I worked at the water station on Harbor Drive and had a great time — the runners were so grateful! I'd like to use my extra day off on Friday, May 9, if that works for the branch schedule. Also, three more customers called about the seminar this morning, so we now have 22 people registered."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Ms. Feld reschedule the seminar?",
+          "options": [
+            "The road in front of the branch would be closed.",
+            "The speaker was unavailable.",
+            "Too few people had registered.",
+            "The bank decided not to open on Sundays."
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Email – chi nhánh ở Kingsley Road, 'Given the road closure on our street'. Thông báo – Kingsley Road đóng 7h–14h, trùng với giờ hội thảo 9h–12h.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is indicated about Ashbury Savings Bank?",
+          "options": [
+            "It is organizing the marathon.",
+            "It will open a new branch in May.",
+            "It is a sponsor of the marathon.",
+            "It provides lunch for runners."
+          ],
+          "answer": 2,
+          "explain_vi": "Email: 'our bank is a sponsor of the marathon this year'.",
+          "type": "detail"
+        },
+        {
+          "q": "What did Mr. Salas most likely receive on April 27?",
+          "options": [
+            "A paid day off",
+            "A free T-shirt and lunch",
+            "A bonus payment",
+            "A seminar registration"
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: Tin nhắn – Victor làm tình nguyện ở trạm nước 'yesterday' (27/4). Thông báo – 'Each volunteer will receive a free event T-shirt and lunch.' Ngày nghỉ có lương là để dùng sau.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "When will the seminar be held?",
+          "options": [
+            "April 27, 9:00 A.M.",
+            "May 9, 9:00 A.M.",
+            "May 4, 1:00 P.M.",
+            "May 4, 9:00 A.M."
+          ],
+          "answer": 3,
+          "explain_vi": "Email: 'move the seminar to the following Sunday, May 4, at the same time' (9h–12h).",
+          "type": "detail"
+        },
+        {
+          "q": "What does Mr. Salas request?",
+          "options": [
+            "Permission to take a day off",
+            "More volunteers for the seminar",
+            "A change of work location",
+            "Information about the marathon route"
+          ],
+          "answer": 0,
+          "explain_vi": "Tin nhắn: 'I'd like to use my extra day off on Friday, May 9, if that works for the branch schedule.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Thông báo cấm đường Marathon Ashbury Chủ nhật 27/4: Harbor Drive 5h30–11h, Central Avenue 6h–13h, Kingsley Road 7h–14h; cần tình nguyện viên trạm nước (tặng áo và bữa trưa). Email của quản lý chi nhánh ngân hàng Ashbury Savings (Kingsley Road): dời hội thảo cho người mua nhà lần đầu sang Chủ nhật 4/5 cùng giờ (9h–12h) vì cấm đường; ngân hàng tài trợ marathon, tình nguyện viên được thêm 1 ngày nghỉ có lương. Tin nhắn 28/4 của Victor Salas: đã làm tình nguyện ở Harbor Drive, xin nghỉ thứ Sáu 9/5; hội thảo đã có 22 người đăng ký."
+    },
+    {
+      "id": "r7m-114",
+      "level": 3,
+      "doc_type": "letter",
+      "passages": [
+        {
+          "title": "Job Posting — Marlowe Publishing",
+          "text": "Position: Editorial Assistant (Full-time)\nLocation: Marlowe Publishing, Boston office\n\nMarlowe Publishing, an independent publisher of travel guides and cookbooks, is seeking an editorial assistant to support its senior editors.\n\nResponsibilities include proofreading manuscripts, checking facts, coordinating with freelance photographers, and maintaining production schedules.\n\nRequirements:\n• Bachelor's degree in English, journalism, or a related field\n• Excellent attention to detail\n• At least one year of experience in publishing or media (internships accepted)\n• Familiarity with page layout software is preferred\n\nTo apply, submit a cover letter, résumé, and a short writing sample by March 15 via our Careers page."
+        },
+        {
+          "title": "Cover Letter — From: Amelia Chen / To: Hiring Committee, Marlowe Publishing / Date: March 3",
+          "text": "Dear Hiring Committee,\n\nI am writing to apply for the editorial assistant position at Marlowe Publishing. I recently graduated from Ridgeview University with a degree in journalism, and I have long admired your travel guides, which I relied on during a semester abroad in Portugal.\n\nLast summer, I completed a twelve-month internship at Harbor Light Magazine, where I proofread feature articles and verified sources for our food and travel section. I also have experience using page layout software, which I used to design the student newspaper during my final year at university.\n\nI have attached my résumé and, as a writing sample, a restaurant review I wrote for Harbor Light. I would welcome the opportunity to discuss how I can contribute to your team.\n\nSincerely,\nAmelia Chen"
+        },
+        {
+          "title": "E-mail — To: Amelia Chen / From: Gordon Reilly, Senior Editor / Date: March 20 / Subject: Interview invitation",
+          "text": "Dear Ms. Chen,\n\nThank you for applying for the editorial assistant position. The hiring committee was impressed by your application, particularly your writing sample, and we would like to invite you for an interview.\n\nThe interview will take place on Thursday, March 27, at 2:00 P.M. at our Boston office. You will meet with me and our managing editor, Laura Diaz. As part of the interview, you will be asked to complete a short proofreading exercise, which should take about 30 minutes.\n\nPlease reply to confirm your attendance. If the date is not convenient, we can also offer a video interview on March 28.\n\nBest regards,\nGordon Reilly\nSenior Editor"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What kind of books does Marlowe Publishing produce?",
+          "options": [
+            "Children's stories and novels",
+            "Business and finance guides",
+            "Textbooks and dictionaries",
+            "Travel guides and cookbooks"
+          ],
+          "answer": 3,
+          "explain_vi": "Tin tuyển dụng: 'an independent publisher of travel guides and cookbooks'.",
+          "type": "detail"
+        },
+        {
+          "q": "Which requirement does Ms. Chen meet through her internship?",
+          "options": [
+            "The degree requirement",
+            "The publishing or media experience requirement",
+            "The requirement to submit a writing sample",
+            "The deadline requirement"
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: Tin tuyển dụng – 'At least one year of experience in publishing or media (internships accepted)'. Thư – thực tập 12 tháng tại tạp chí Harbor Light.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What qualification mentioned in Ms. Chen's letter is listed as preferred?",
+          "options": [
+            "Studying abroad",
+            "Writing restaurant reviews",
+            "Designing with page layout software",
+            "Graduating from Ridgeview University"
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Tin tuyển dụng – 'Familiarity with page layout software is preferred'. Thư – 'experience using page layout software... to design the student newspaper'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What did the hiring committee particularly like about Ms. Chen's application?",
+          "options": [
+            "A review she wrote for a magazine",
+            "Her résumé design",
+            "Her letter of recommendation",
+            "Photos she took in Portugal"
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Email – ủy ban ấn tượng 'particularly your writing sample'. Thư – bài mẫu là 'a restaurant review I wrote for Harbor Light' (tạp chí).",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What will Ms. Chen be asked to do during the interview?",
+          "options": [
+            "Give a presentation",
+            "Submit a new writing sample",
+            "Complete a proofreading task",
+            "Meet with freelance photographers"
+          ],
+          "answer": 2,
+          "explain_vi": "Email: 'you will be asked to complete a short proofreading exercise, which should take about 30 minutes.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Tin tuyển trợ lý biên tập toàn thời gian của NXB Marlowe (sách du lịch, sách nấu ăn; Boston): đọc soát bản thảo, kiểm tra thông tin, phối hợp nhiếp ảnh gia; yêu cầu cử nhân Anh/báo chí, cẩn thận, ≥1 năm kinh nghiệm xuất bản/truyền thông (tính cả thực tập), ưu tiên biết phần mềm dàn trang; nộp trước 15/3. Thư xin việc của Amelia Chen: tốt nghiệp báo chí ĐH Ridgeview, thực tập 12 tháng ở tạp chí Harbor Light, từng dàn trang báo sinh viên, gửi bài mẫu là bài đánh giá nhà hàng. Email 20/3: mời phỏng vấn 14h thứ Năm 27/3 ở Boston, có bài đọc soát 30 phút; có thể phỏng vấn video 28/3."
+    }
+  ]
+}

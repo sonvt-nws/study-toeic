@@ -63,7 +63,9 @@
       "type": "agree-disagree",
       "prompt": "Do you agree or disagree with the following statement? \"Employees should be allowed to work from home at least two days a week.\" Give specific reasons or examples to support your opinion.",
       "sample": "Personally, I agree that employees should be allowed to work from home at least two days a week. The main reason is that it saves a lot of time and energy. Many people spend more than an hour commuting every day, and that time could be used for work or rest instead. Another reason is that people often concentrate better at home, without noise and interruptions. For example, at my company, we started a hybrid schedule last year. On my home days, I can finish reports much faster because nobody stops by my desk to chat. As a result, my manager has noticed that my productivity has increased. Of course, teams still need some time together in the office, but two days at home is a good balance. That's why I believe companies should offer this option.",
-      "sample_vi": "P: đồng ý → R1: tiết kiệm thời gian đi lại → R2: tập trung hơn → E: công ty mình làm hybrid, viết báo cáo nhanh hơn → P: 2 ngày là cân bằng."
+      "sample_vi": "P: đồng ý → R1: tiết kiệm thời gian đi lại → R2: tập trung hơn → E: công ty mình làm hybrid, viết báo cáo nhanh hơn → P: 2 ngày là cân bằng.",
+      "prompt_audio": "assets/audio/speaking/s-eo-001/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-001/sample.mp3"
     },
     {
       "id": "s-eo-002",
@@ -71,7 +73,9 @@
       "type": "preference",
       "prompt": "Which of the following do you think is the most important quality for a manager to have? Choose ONE and give reasons to support your opinion.\n- Good communication skills\n- Technical knowledge\n- Fairness",
       "sample": "If I had to choose, I would say that good communication skills are the most important quality for a manager. The main reason is that a manager's job is to make sure everyone understands the team's goals. If instructions are unclear, employees waste time and make mistakes. Another reason is that good communicators listen well, so team members feel comfortable sharing problems early. For example, my first manager was very knowledgeable, but she rarely explained her decisions. Our team was often confused, and two people quit within a year. My current manager, on the other hand, holds a short meeting every Monday and explains priorities clearly. Everyone knows what to do, and the atmosphere is much better. Technical knowledge is useful, but it can be learned. That's why I think communication matters most.",
-      "sample_vi": "P: kỹ năng giao tiếp → R1: truyền đạt mục tiêu → R2: biết lắng nghe → E: so sánh 2 quản lý cũ và hiện tại → P: kiến thức kỹ thuật có thể học."
+      "sample_vi": "P: kỹ năng giao tiếp → R1: truyền đạt mục tiêu → R2: biết lắng nghe → E: so sánh 2 quản lý cũ và hiện tại → P: kiến thức kỹ thuật có thể học.",
+      "prompt_audio": "assets/audio/speaking/s-eo-002/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-002/sample.mp3"
     },
     {
       "id": "s-eo-003",
@@ -79,7 +83,9 @@
       "type": "advantages-disadvantages",
       "prompt": "What are the advantages of shopping online compared to shopping in a store? Give specific reasons and examples to support your answer.",
       "sample": "In my opinion, shopping online has two big advantages compared to shopping in a store. First, it's extremely convenient. I can order anything from my phone at any time, even late at night, and the products are delivered right to my door. I don't need to drive, find parking, or wait in long lines. Second, it's much easier to compare prices online. With just a few clicks, I can see the same product on several websites and choose the cheapest one. I can also read reviews from other customers before I decide. For example, last month I needed a new rice cooker. Instead of visiting three different stores, I compared ten models online in about twenty minutes and saved almost thirty percent. For these reasons, I think online shopping is a smart choice for busy people.",
-      "sample_vi": "P: 2 ưu điểm → R1: tiện lợi, giao tận nơi → R2: dễ so sánh giá, đọc review → E: mua nồi cơm điện tiết kiệm 30% → P: phù hợp người bận rộn."
+      "sample_vi": "P: 2 ưu điểm → R1: tiện lợi, giao tận nơi → R2: dễ so sánh giá, đọc review → E: mua nồi cơm điện tiết kiệm 30% → P: phù hợp người bận rộn.",
+      "prompt_audio": "assets/audio/speaking/s-eo-003/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-003/sample.mp3"
     },
     {
       "id": "s-eo-004",
@@ -87,7 +93,9 @@
       "type": "agree-disagree",
       "prompt": "Do you agree or disagree with the following statement? \"Young people should get part-time jobs while they are in school.\" Give specific reasons or examples to support your opinion.",
       "sample": "I agree that young people should get part-time jobs while they are in school. The main reason is that part-time work teaches important skills that are not taught in the classroom, such as time management, teamwork, and communication with customers. Another reason is that students learn the value of money when they earn it themselves. For example, when I was a university student, I worked at a coffee shop three evenings a week. At first, it was difficult to balance work and study, but I learned to plan my time carefully. I also became more confident talking to strangers, which helped me a lot in job interviews after graduation. Of course, students shouldn't work too many hours. However, a few hours a week is very beneficial. That's why I support part-time jobs for students.",
-      "sample_vi": "P: đồng ý → R1: kỹ năng mềm → R2: hiểu giá trị đồng tiền → E: làm quán cà phê 3 tối/tuần → P: không nên làm quá nhiều giờ."
+      "sample_vi": "P: đồng ý → R1: kỹ năng mềm → R2: hiểu giá trị đồng tiền → E: làm quán cà phê 3 tối/tuần → P: không nên làm quá nhiều giờ.",
+      "prompt_audio": "assets/audio/speaking/s-eo-004/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-004/sample.mp3"
     },
     {
       "id": "s-eo-005",
@@ -95,7 +103,9 @@
       "type": "preference",
       "prompt": "Some companies hold their team-building events in the office, while others take employees on trips outside the city. Which do you think is more effective? Why?",
       "sample": "I think taking employees on trips outside the city is a more effective way to build a team. The main reason is that a new environment helps people relax and see each other differently. In the office, everyone is focused on deadlines and job titles, but on a trip, people talk more freely. Another reason is that shared experiences, like hiking or solving problems together, create memories that strengthen relationships. For example, last year my company organized a two-day trip to Ha Long Bay. I spent time with colleagues from the finance department whom I had hardly spoken to before. After the trip, it became much easier to ask them for help, and our projects ran more smoothly. Office events are cheaper and easier to organize, but they rarely have the same impact. That's why I prefer trips.",
-      "sample_vi": "P: đi du lịch hiệu quả hơn → R1: môi trường mới, thoải mái → R2: trải nghiệm chung → E: chuyến Hạ Long, thân với phòng tài chính → P: sự kiện tại văn phòng rẻ nhưng ít tác dụng."
+      "sample_vi": "P: đi du lịch hiệu quả hơn → R1: môi trường mới, thoải mái → R2: trải nghiệm chung → E: chuyến Hạ Long, thân với phòng tài chính → P: sự kiện tại văn phòng rẻ nhưng ít tác dụng.",
+      "prompt_audio": "assets/audio/speaking/s-eo-005/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-005/sample.mp3"
     },
     {
       "id": "s-eo-006",
@@ -103,7 +113,9 @@
       "type": "agree-disagree",
       "prompt": "Do you agree or disagree with the following statement? \"It is better to work for a large company than a small company.\" Give specific reasons or examples to support your opinion.",
       "sample": "Personally, I disagree with the idea that it's better to work for a large company. I believe small companies offer more opportunities to grow. The main reason is that employees in small companies usually handle many different tasks. Instead of doing one narrow job, you can learn about marketing, sales, and customer service at the same time. Another reason is that your work is more visible, so good performance is recognized quickly. For example, my friend joined a small software startup three years ago as a junior developer. Because the team had only fifteen people, she worked directly with the director and was promoted to team leader in just two years. In a big corporation, that would probably take much longer. Large companies may offer more stability, but for career growth, small companies are better.",
-      "sample_vi": "P: không đồng ý → R1: làm nhiều việc, học nhiều → R2: thành tích dễ được ghi nhận → E: bạn thăng chức sau 2 năm ở startup → P: công ty lớn ổn định nhưng công ty nhỏ phát triển nhanh."
+      "sample_vi": "P: không đồng ý → R1: làm nhiều việc, học nhiều → R2: thành tích dễ được ghi nhận → E: bạn thăng chức sau 2 năm ở startup → P: công ty lớn ổn định nhưng công ty nhỏ phát triển nhanh.",
+      "prompt_audio": "assets/audio/speaking/s-eo-006/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-006/sample.mp3"
     },
     {
       "id": "s-eo-007",
@@ -111,7 +123,9 @@
       "type": "advantages-disadvantages",
       "prompt": "What are the disadvantages of using social media for communication at work? Give specific reasons and examples to support your answer.",
       "sample": "In my opinion, using social media for work communication has some serious disadvantages. First, it blurs the line between work and personal life. When coworkers message you on the same app you use with friends, it feels like you are never off duty. People often receive work messages late at night or on weekends, which causes stress. Second, important information can easily get lost. Social media chats move quickly, so a key decision can be buried under dozens of jokes and photos. For example, at my previous job, our team used a group chat for everything. One day, a client changed the delivery date, but the message was hidden among many others, and we almost missed the deadline. After that, we switched to email and a project management tool. So, I think social media should be used carefully at work.",
-      "sample_vi": "P: có nhược điểm → R1: lẫn lộn công việc và đời tư → R2: thông tin quan trọng bị trôi → E: suýt trễ hạn vì tin nhắn bị trôi → P: nên dùng cẩn thận."
+      "sample_vi": "P: có nhược điểm → R1: lẫn lộn công việc và đời tư → R2: thông tin quan trọng bị trôi → E: suýt trễ hạn vì tin nhắn bị trôi → P: nên dùng cẩn thận.",
+      "prompt_audio": "assets/audio/speaking/s-eo-007/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-007/sample.mp3"
     },
     {
       "id": "s-eo-008",
@@ -119,7 +133,9 @@
       "type": "preference",
       "prompt": "When you travel, do you prefer to stay in a hotel or rent an apartment? Give specific reasons to support your choice.",
       "sample": "When I travel, I prefer to stay in a hotel for a couple of reasons. The main reason is convenience. Hotels provide everything I need, such as clean towels, daily room cleaning, and breakfast, so I can focus on enjoying my trip. Another reason is safety and service. Hotels have a front desk that is open twenty-four hours, so if I have a problem, someone can help me immediately. For example, during a business trip to Bangkok last year, I lost my phone charger. I just called the front desk, and they brought me one in five minutes. If I had rented an apartment, it would have been much more difficult to solve that problem late at night. Renting an apartment can be cheaper for big groups, but for me, a hotel is the best choice.",
-      "sample_vi": "P: khách sạn → R1: tiện nghi → R2: an toàn, lễ tân 24h → E: mất sạc ở Bangkok được hỗ trợ ngay → P: căn hộ rẻ hơn cho nhóm lớn nhưng chọn khách sạn."
+      "sample_vi": "P: khách sạn → R1: tiện nghi → R2: an toàn, lễ tân 24h → E: mất sạc ở Bangkok được hỗ trợ ngay → P: căn hộ rẻ hơn cho nhóm lớn nhưng chọn khách sạn.",
+      "prompt_audio": "assets/audio/speaking/s-eo-008/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-008/sample.mp3"
     },
     {
       "id": "s-eo-009",
@@ -127,7 +143,9 @@
       "type": "agree-disagree",
       "prompt": "Do you agree or disagree with the following statement? \"Companies should spend more money on employee training than on advertising.\" Give specific reasons or examples to support your opinion.",
       "sample": "I agree that companies should spend more money on employee training than on advertising. The main reason is that well-trained employees create long-term value. Advertising may attract customers once, but it's the staff who decide whether those customers come back. Another reason is that training improves employee loyalty. When people feel the company invests in them, they are less likely to leave, which reduces hiring costs. For example, a hotel near my house used to spend a lot on online ads, but its reviews were poor because the staff were rude and slow. Last year, the new manager cut the ad budget and introduced a customer service training program. Within six months, its online rating rose from three to four and a half stars, and bookings increased naturally. That's why I believe training is the better investment.",
-      "sample_vi": "P: đồng ý → R1: giá trị lâu dài, giữ khách → R2: tăng sự gắn bó của nhân viên → E: khách sạn giảm quảng cáo, đào tạo → rating tăng → P: đào tạo là đầu tư tốt hơn."
+      "sample_vi": "P: đồng ý → R1: giá trị lâu dài, giữ khách → R2: tăng sự gắn bó của nhân viên → E: khách sạn giảm quảng cáo, đào tạo → rating tăng → P: đào tạo là đầu tư tốt hơn.",
+      "prompt_audio": "assets/audio/speaking/s-eo-009/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-009/sample.mp3"
     },
     {
       "id": "s-eo-010",
@@ -135,7 +153,9 @@
       "type": "preference",
       "prompt": "Which of the following is the best way to relieve stress after work? Choose ONE and explain why.\n- Exercising\n- Spending time with friends\n- Watching movies at home",
       "sample": "In my opinion, exercising is the best way to relieve stress after work. The main reason is that physical activity has a direct effect on our mood. When we exercise, our bodies release chemicals that make us feel happier and calmer. Another reason is that exercise helps us stop thinking about work. When I'm running or swimming, I have to focus on my breathing and movement, so I forget about my problems. For example, I used to watch TV every evening after work, but I still felt tired and anxious. About a year ago, I started going to a swimming pool near my office three times a week. Now I sleep better, I have more energy, and I handle pressure at work much more easily. Spending time with friends is also nice, but exercise works best for me.",
-      "sample_vi": "P: tập thể dục → R1: cải thiện tâm trạng → R2: quên chuyện công việc → E: chuyển từ xem TV sang bơi 3 lần/tuần → P: chọn tập thể dục."
+      "sample_vi": "P: tập thể dục → R1: cải thiện tâm trạng → R2: quên chuyện công việc → E: chuyển từ xem TV sang bơi 3 lần/tuần → P: chọn tập thể dục.",
+      "prompt_audio": "assets/audio/speaking/s-eo-010/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-010/sample.mp3"
     },
     {
       "id": "s-eo-011",
@@ -143,7 +163,9 @@
       "type": "advantages-disadvantages",
       "prompt": "What are the advantages and disadvantages of living in a big city? Give specific reasons and examples to support your answer.",
       "sample": "Living in a big city has clear advantages and disadvantages. The biggest advantage is opportunity. Large cities have more jobs, better universities, and better hospitals. For example, when I moved to Ho Chi Minh City after graduation, I received three job offers within a month, which would have been impossible in my hometown. Cities also offer more entertainment, like concerts and international restaurants. However, the main disadvantage is the high cost of living, together with stress. Rent in the city center is very expensive, and traffic jams can turn a ten-kilometer trip into an hour-long journey. Many people also feel the city is crowded and noisy. In my case, I spend almost a third of my salary on rent. Overall, I think the advantages outweigh the disadvantages, especially for young people who want to build their careers.",
-      "sample_vi": "Dạng cả ưu và nhược: ưu điểm (cơ hội việc làm, giải trí + ví dụ 3 lời mời làm việc) → nhược điểm (chi phí, kẹt xe) → kết: ưu điểm nhiều hơn với người trẻ."
+      "sample_vi": "Dạng cả ưu và nhược: ưu điểm (cơ hội việc làm, giải trí + ví dụ 3 lời mời làm việc) → nhược điểm (chi phí, kẹt xe) → kết: ưu điểm nhiều hơn với người trẻ.",
+      "prompt_audio": "assets/audio/speaking/s-eo-011/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-011/sample.mp3"
     },
     {
       "id": "s-eo-012",
@@ -151,7 +173,149 @@
       "type": "agree-disagree",
       "prompt": "Do you agree or disagree with the following statement? \"Meetings are a waste of time and should be replaced by emails whenever possible.\" Give specific reasons or examples to support your opinion.",
       "sample": "I partly agree, but overall I disagree that meetings should be replaced by emails whenever possible. The main reason is that some topics need real discussion. When a team has to solve a complex problem, people can share ideas and respond to each other immediately in a meeting, while an email thread can go back and forth for days. Another reason is that meetings build relationships and trust, especially when they are face to face. For example, last month my team was planning a product launch. We tried to coordinate by email at first, but there were so many misunderstandings that we finally held a thirty-minute meeting. In that half hour, we solved more than we had in a whole week of emails. Of course, simple updates can be sent by email. But for important decisions, meetings are necessary.",
-      "sample_vi": "P: không đồng ý (thừa nhận một phần) → R1: vấn đề phức tạp cần thảo luận → R2: xây dựng quan hệ → E: họp 30 phút giải quyết hơn 1 tuần email → P: cập nhật đơn giản thì gửi email."
+      "sample_vi": "P: không đồng ý (thừa nhận một phần) → R1: vấn đề phức tạp cần thảo luận → R2: xây dựng quan hệ → E: họp 30 phút giải quyết hơn 1 tuần email → P: cập nhật đơn giản thì gửi email.",
+      "prompt_audio": "assets/audio/speaking/s-eo-012/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-012/sample.mp3"
+    },
+    {
+      "id": "s-eo-013",
+      "level": 2,
+      "type": "agree-disagree",
+      "prompt": "Do you agree or disagree with the following statement? \"Companies should allow employees to choose their own working hours.\" Give specific reasons or examples to support your opinion.",
+      "sample": "I agree that companies should allow employees to choose their own working hours. The main reason is that flexible hours make employees more productive. Some people work best early in the morning, while others focus better in the afternoon or evening. When people can work at their best time, the quality of their work improves. Another reason is that flexible hours reduce stress. Employees can avoid rush-hour traffic and take care of family responsibilities, such as picking up their children from school. For example, my company introduced flexible hours last year. I now start work at seven and finish at three, so I avoid heavy traffic and have time to exercise. Since then, I've felt healthier and my sales results have improved. Of course, teams still need some shared hours for meetings, but overall, flexible schedules benefit both employees and companies.",
+      "sample_vi": "P: đồng ý → R1: làm việc vào giờ hiệu quả nhất → R2: giảm căng thẳng, tránh kẹt xe, lo việc gia đình → E: công ty tôi áp dụng, tôi làm 7h–15h, khỏe hơn, doanh số tăng → P: cần vài giờ chung để họp nhưng nhìn chung có lợi.",
+      "prompt_audio": "assets/audio/speaking/s-eo-013/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-013/sample.mp3"
+    },
+    {
+      "id": "s-eo-014",
+      "level": 1,
+      "type": "preference",
+      "prompt": "Which do you prefer: working in a quiet private office or working in an open-plan office with your coworkers? Give specific reasons to support your preference.",
+      "sample": "I prefer working in an open-plan office with my coworkers. The first reason is communication. In an open office, I can ask a quick question or share an idea immediately, instead of sending an email and waiting for a reply. This saves a lot of time and helps the team solve problems faster. The second reason is that an open office creates a friendly atmosphere. Seeing my coworkers every day makes me feel like part of a team, and work becomes more enjoyable. For example, when I joined my current company, I sat next to an experienced colleague in the open office. I learned a lot just by listening to how she talked to clients, and she often helped me when I was stuck. Of course, it can be noisy sometimes, but I can use headphones when I need to concentrate.",
+      "sample_vi": "P: thích văn phòng mở → R1: giao tiếp nhanh, giải quyết vấn đề nhanh → R2: không khí thân thiện, tinh thần đồng đội → E: học hỏi từ đồng nghiệp ngồi cạnh khi mới vào công ty → P: ồn thì dùng tai nghe.",
+      "prompt_audio": "assets/audio/speaking/s-eo-014/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-014/sample.mp3"
+    },
+    {
+      "id": "s-eo-015",
+      "level": 2,
+      "type": "advantages-disadvantages",
+      "prompt": "What are the advantages of holding job interviews online by video call instead of in person? Give specific reasons and examples to support your answer.",
+      "sample": "In my opinion, holding job interviews online has several important advantages. The first advantage is convenience. Candidates do not need to travel to the office, so they save time and money. This is especially helpful for people who live in another city or who are currently working and cannot take a whole day off. The second advantage is that companies can reach a larger group of candidates. Because distance is no longer a problem, a company can interview talented people from all over the country, or even from abroad. For example, last year my company hired a software developer who lived five hundred kilometers away. We interviewed her three times by video call, and she turned out to be one of our best employees. Without online interviews, we might never have met her. So online interviews benefit both candidates and employers.",
+      "sample_vi": "P: phỏng vấn online có nhiều ưu điểm → R1: tiện lợi, ứng viên tiết kiệm thời gian, chi phí → R2: công ty tiếp cận nhiều ứng viên hơn → E: tuyển lập trình viên ở cách 500km qua 3 vòng video call → P: có lợi cho cả hai bên.",
+      "prompt_audio": "assets/audio/speaking/s-eo-015/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-015/sample.mp3"
+    },
+    {
+      "id": "s-eo-016",
+      "level": 3,
+      "type": "agree-disagree",
+      "prompt": "Do you agree or disagree with the following statement? \"Artificial intelligence will create more jobs than it eliminates.\" Give specific reasons or examples to support your opinion.",
+      "sample": "I agree that artificial intelligence will create more jobs than it eliminates, at least in the long run. First, history shows that new technology usually creates new types of work. When computers became common, some office jobs disappeared, but millions of new jobs appeared in software, IT support, and online business. I believe AI will follow the same pattern. Second, AI needs people to build, train, and manage it. Companies already need data analysts, AI trainers, and specialists who check whether AI systems work fairly and safely. For example, my cousin used to work in customer service. When her company started using an AI chatbot, she was retrained to monitor and improve the chatbot's answers, and now she earns a higher salary. Of course, some workers will lose their jobs, so governments and companies must provide training. But overall, AI will bring more opportunities.",
+      "sample_vi": "P: đồng ý (về lâu dài) → R1: lịch sử cho thấy công nghệ tạo việc mới (máy tính) → R2: AI cần người xây dựng, huấn luyện, giám sát → E: chị họ từ CSKH chuyển sang giám sát chatbot, lương cao hơn → P: cần đào tạo lại nhưng nhìn chung nhiều cơ hội.",
+      "prompt_audio": "assets/audio/speaking/s-eo-016/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-016/sample.mp3"
+    },
+    {
+      "id": "s-eo-017",
+      "level": 2,
+      "type": "preference",
+      "prompt": "Which of the following is the most effective way for a company to reward employees? Choose ONE and give reasons to support your choice.\n- A cash bonus\n- Extra vacation days\n- Public recognition at a company event",
+      "sample": "I think extra vacation days are the most effective way to reward employees. First, time off helps employees rest and recharge. Many workers today feel stressed and tired, and a few extra days off can improve their health and energy. When they come back, they usually work harder and make fewer mistakes. Second, vacation days are something money can't easily buy. A cash bonus is nice, but it is often spent quickly on bills and forgotten. Extra days off, on the other hand, give people time to travel or spend with their families, which creates lasting memories. For example, after finishing a difficult project last year, my manager gave our team three extra days off. I took my parents to the beach, and I still remember that trip. I returned to work feeling motivated and grateful to the company. So, time is the best reward.",
+      "sample_vi": "P: chọn thêm ngày nghỉ → R1: nghỉ ngơi, nạp năng lượng, làm việc tốt hơn → R2: thời gian khó mua bằng tiền, thưởng tiền dễ tiêu hết → E: được nghỉ thêm 3 ngày, đưa bố mẹ đi biển → P: thời gian là phần thưởng tốt nhất.",
+      "prompt_audio": "assets/audio/speaking/s-eo-017/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-017/sample.mp3"
+    },
+    {
+      "id": "s-eo-018",
+      "level": 2,
+      "type": "advantages-disadvantages",
+      "prompt": "What are the disadvantages of using a smartphone for many hours every day? Give specific reasons and examples to support your answer.",
+      "sample": "I think using a smartphone for many hours every day has some serious disadvantages. The first disadvantage is its effect on health. Looking at a small screen for a long time can cause eye strain, headaches, and neck pain. Using a phone late at night also makes it harder to fall asleep, so people feel tired the next day. The second disadvantage is that heavy phone use can damage relationships. When people are always checking their phones, they don't pay full attention to the people around them. For example, I often see families in restaurants where everyone is looking at a phone and no one is talking. I used to do the same thing with my friends, until one of them said she felt ignored. Since then, I put my phone away during meals. So, while smartphones are useful, we should limit our daily use.",
+      "sample_vi": "P: dùng điện thoại nhiều giờ có hại → R1: sức khỏe (mỏi mắt, đau cổ, mất ngủ) → R2: ảnh hưởng quan hệ, không chú ý người bên cạnh → E: gia đình ở nhà hàng ai cũng nhìn điện thoại; bạn tôi thấy bị bỏ rơi → P: nên hạn chế.",
+      "prompt_audio": "assets/audio/speaking/s-eo-018/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-018/sample.mp3"
+    },
+    {
+      "id": "s-eo-019",
+      "level": 1,
+      "type": "agree-disagree",
+      "prompt": "Do you agree or disagree with the following statement? \"It is better to live close to your workplace, even if the rent is more expensive.\" Give specific reasons or examples to support your opinion.",
+      "sample": "I agree that it is better to live close to your workplace, even if the rent is more expensive. The first reason is time. A long commute can take two or three hours every day, which is time I could spend resting, exercising, or being with my family. Over a whole year, that adds up to hundreds of hours. The second reason is that a short commute reduces stress and costs. Sitting in traffic every morning makes people tired before work even starts, and fuel or bus tickets also cost money, which almost covers the higher rent. For example, last year I moved from the suburbs to an apartment ten minutes from my office. My rent went up a little, but I now save over an hour a day and spend less on gas. I sleep better and feel more energetic at work. So, living nearby is worth the price.",
+      "sample_vi": "P: đồng ý → R1: tiết kiệm thời gian (hàng trăm giờ/năm) → R2: giảm căng thẳng và chi phí đi lại bù tiền thuê → E: chuyển nhà cách công ty 10 phút, tiết kiệm hơn 1 giờ/ngày → P: đáng đồng tiền.",
+      "prompt_audio": "assets/audio/speaking/s-eo-019/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-019/sample.mp3"
+    },
+    {
+      "id": "s-eo-020",
+      "level": 3,
+      "type": "preference",
+      "prompt": "When a company needs to fill a management position, some people think it should promote a current employee. Others think it should hire someone from outside the company. Which do you think is better? Why?",
+      "sample": "I believe it is better for a company to promote a current employee to a management position. First, a current employee already understands the company. He or she knows the products, the customers, and the way the team works, so there is almost no training period. An outside manager might need several months just to learn how things are done. Second, promoting from within motivates other employees. When workers see that hard work leads to promotion, they are more likely to stay with the company and do their best. For example, at my previous company, a sales representative named Minh was promoted to team leader. Because he already had good relationships with everyone, the team accepted him immediately, and our sales increased that quarter. Of course, hiring from outside can bring fresh ideas, but in most cases, an internal promotion is the smarter choice.",
+      "sample_vi": "P: nên đề bạt nhân viên hiện tại → R1: đã hiểu công ty, không cần đào tạo lâu → R2: tạo động lực cho nhân viên khác, giữ chân người giỏi → E: anh Minh được lên trưởng nhóm, cả nhóm ủng hộ, doanh số tăng → P: người ngoài mang ý tưởng mới nhưng đề bạt nội bộ thường tốt hơn.",
+      "prompt_audio": "assets/audio/speaking/s-eo-020/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-020/sample.mp3"
+    },
+    {
+      "id": "s-eo-021",
+      "level": 2,
+      "type": "agree-disagree",
+      "prompt": "Do you agree or disagree with the following statement? \"Students should be required to do volunteer work in their community.\" Give specific reasons or examples to support your opinion.",
+      "sample": "I agree that students should be required to do volunteer work in their community. The first reason is that volunteering teaches important life skills. When students help at a hospital, a library, or an animal shelter, they learn responsibility, teamwork, and communication, which are skills they will need in their future jobs. The second reason is that volunteering helps students understand other people's lives. Many students live comfortable lives and don't realize the difficulties that others face. Volunteering can make them more caring and grateful. For example, when I was in high school, my class had to volunteer at a center for elderly people for twenty hours. At first I didn't want to go, but I enjoyed talking with the residents, and I learned to be more patient. I even continued volunteering after the requirement ended. So, I think required volunteer work benefits both students and society.",
+      "sample_vi": "P: đồng ý → R1: học kỹ năng sống (trách nhiệm, làm việc nhóm, giao tiếp) → R2: hiểu cuộc sống người khác, biết quan tâm → E: 20 giờ tình nguyện ở trung tâm người cao tuổi, kiên nhẫn hơn, tiếp tục làm sau đó → P: có lợi cho học sinh và xã hội.",
+      "prompt_audio": "assets/audio/speaking/s-eo-021/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-021/sample.mp3"
+    },
+    {
+      "id": "s-eo-022",
+      "level": 2,
+      "type": "advantages-disadvantages",
+      "prompt": "What are the advantages and disadvantages of working for a family-owned business? Give specific reasons and examples to support your answer.",
+      "sample": "Working for a family-owned business has both advantages and disadvantages. The main advantage is the friendly, close atmosphere. Family businesses are often smaller, so employees are treated like family members, and the owners know everyone personally. Decisions can also be made quickly because there are fewer levels of management. However, there is also a big disadvantage: limited chances for promotion. In many family businesses, the top positions are given to family members, even if other employees are more qualified. This can make hardworking employees feel unfairly treated. For example, my uncle worked at a family-owned furniture company for ten years. He loved the warm atmosphere, and the owner even came to his wedding. But when the manager retired, the owner's son got the job instead of my uncle, so he eventually left. Overall, a family business can be a pleasant place to work, but it may limit your career growth.",
+      "sample_vi": "P: có cả ưu và nhược → Ưu: không khí thân thiện, quyết định nhanh → Nhược: ít cơ hội thăng tiến, vị trí cao dành cho người nhà → E: chú tôi làm 10 năm, chức quản lý về tay con trai chủ → P: dễ chịu nhưng hạn chế phát triển sự nghiệp.",
+      "prompt_audio": "assets/audio/speaking/s-eo-022/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-022/sample.mp3"
+    },
+    {
+      "id": "s-eo-023",
+      "level": 3,
+      "type": "agree-disagree",
+      "prompt": "Do you agree or disagree with the following statement? \"Governments should spend more money on public transportation than on building new roads.\" Give specific reasons or examples to support your opinion.",
+      "sample": "I agree that governments should spend more money on public transportation than on building new roads. First, public transportation can move many more people using less space. One train or bus can carry hundreds of passengers, while new roads often fill up with cars again within a few years. Building more roads simply encourages more driving, so traffic jams never really disappear. Second, public transportation is better for the environment. Fewer cars on the road means less air pollution and lower fuel use, which is important for people's health. For example, when my city opened its first metro line, many of my coworkers stopped driving to work. The trip became faster, and the air on the main street near the station feels noticeably cleaner. Of course, some roads still need repairs, but in the long term, investing in buses and trains is the better solution for growing cities.",
+      "sample_vi": "P: đồng ý → R1: chở nhiều người, tốn ít không gian; làm đường mới chỉ khuyến khích lái xe → R2: tốt cho môi trường, giảm ô nhiễm → E: tuyến metro đầu tiên khiến đồng nghiệp bỏ xe, không khí sạch hơn → P: đầu tư xe buýt, tàu là giải pháp lâu dài.",
+      "prompt_audio": "assets/audio/speaking/s-eo-023/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-023/sample.mp3"
+    },
+    {
+      "id": "s-eo-024",
+      "level": 1,
+      "type": "preference",
+      "prompt": "When you learn a new skill, do you prefer to learn by watching online videos or by taking a class in person? Give specific reasons to support your preference.",
+      "sample": "When I learn a new skill, I prefer to take a class in person. The first reason is that I can get immediate feedback. In a class, the teacher can watch what I'm doing and correct my mistakes right away. With online videos, I might practice the wrong way for weeks without noticing. The second reason is motivation. When I pay for a class and have a fixed schedule, I'm more likely to attend regularly. With free online videos, it's easy to say \"I'll do it tomorrow\" and then never finish. For example, I tried to learn the guitar from online videos for three months, but I made little progress and finally gave up. Then I joined a weekend guitar class. My teacher fixed my hand position in the first lesson, and after two months, I could play several songs. So, for me, in-person classes are much more effective.",
+      "sample_vi": "P: thích học trực tiếp → R1: được sửa lỗi ngay → R2: có động lực, lịch cố định, tránh trì hoãn → E: tự học guitar qua video 3 tháng không tiến bộ; lớp cuối tuần 2 tháng chơi được nhiều bài → P: học trực tiếp hiệu quả hơn.",
+      "prompt_audio": "assets/audio/speaking/s-eo-024/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-024/sample.mp3"
+    },
+    {
+      "id": "s-eo-025",
+      "level": 3,
+      "type": "advantages-disadvantages",
+      "prompt": "Some companies are replacing human cashiers with self-checkout machines. What are the advantages and disadvantages of this change? Give specific reasons and examples.",
+      "sample": "Replacing human cashiers with self-checkout machines has both advantages and disadvantages. The main advantage is speed and efficiency. Customers with only a few items can pay quickly without waiting in a long line, and stores can keep more checkout points open at busy times without hiring extra staff. However, the biggest disadvantage is the loss of human service. Many customers, especially older people, find the machines confusing, and when a machine has a problem, they still need help from an employee. Self-checkout can also reduce jobs for students and part-time workers. For example, at the supermarket near my home, half of the cashiers were replaced with machines last year. I like using them when I'm in a hurry, but I've often seen elderly customers struggling with the screens while only one employee was available to help. Overall, self-checkout is useful, but stores should still keep enough human cashiers.",
+      "sample_vi": "P: có cả ưu và nhược → Ưu: nhanh, hiệu quả, mở nhiều quầy không cần thêm người → Nhược: mất dịch vụ con người, người lớn tuổi khó dùng, giảm việc làm → E: siêu thị gần nhà thay một nửa thu ngân; người già loay hoay → P: hữu ích nhưng vẫn cần đủ thu ngân.",
+      "prompt_audio": "assets/audio/speaking/s-eo-025/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-025/sample.mp3"
+    },
+    {
+      "id": "s-eo-026",
+      "level": 2,
+      "type": "agree-disagree",
+      "prompt": "Do you agree or disagree with the following statement? \"Employees who work overtime should always receive extra pay.\" Give specific reasons or examples to support your opinion.",
+      "sample": "I agree that employees who work overtime should always receive extra pay. First, it is a matter of fairness. When employees work extra hours, they give up time with their families, rest, and personal activities. Paying them for that time shows that the company respects their effort. Second, extra pay encourages companies to plan better. If overtime is free, managers may give too much work and expect employees to stay late every day, which leads to stress and burnout. When overtime costs money, companies think more carefully about workloads. For example, at my first job, overtime was unpaid, and my team often worked until nine p.m. Many good employees quit within a year. At my current company, overtime is paid at one and a half times the normal rate, so it only happens during busy seasons, and people are much happier. So, overtime should always be paid.",
+      "sample_vi": "P: đồng ý → R1: công bằng, tôn trọng thời gian của nhân viên → R2: buộc công ty lập kế hoạch tốt, tránh quá tải → E: công ty đầu không trả tiền làm thêm, nhiều người nghỉ; công ty hiện tại trả 1,5 lần, mọi người vui hơn → P: làm thêm giờ phải được trả lương.",
+      "prompt_audio": "assets/audio/speaking/s-eo-026/prompt.mp3",
+      "sample_audio": "assets/audio/speaking/s-eo-026/sample.mp3"
     }
   ]
 }

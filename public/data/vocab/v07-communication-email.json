@@ -12,8 +12,13 @@
       "example": "Please keep copies of all correspondence with the client.",
       "example_vi": "Vui lòng giữ bản sao tất cả thư từ trao đổi với khách hàng.",
       "family": "correspond (v), correspondent (n)",
-      "collocations": ["business correspondence", "correspond with"],
-      "note_vi": "Không đếm được. correspond WITH sb (trao đổi thư) / correspond TO sth (tương ứng với)."
+      "collocations": [
+        "business correspondence",
+        "correspond with"
+      ],
+      "note_vi": "Không đếm được. correspond WITH sb (trao đổi thư) / correspond TO sth (tương ứng với).",
+      "audio": "assets/audio/vocab/v07/correspondence.mp3",
+      "example_audio": "assets/audio/vocab/v07/correspondence-ex.mp3"
     },
     {
       "word": "attach",
@@ -23,8 +28,13 @@
       "example": "I have attached the revised schedule to this e-mail.",
       "example_vi": "Tôi đã đính kèm lịch trình sửa đổi vào email này.",
       "family": "attachment (n), attached (adj)",
-      "collocations": ["attach a file", "please find attached"],
-      "note_vi": "attach A TO B. 'Please find attached...' / 'Attached is...' là mẫu câu email chuẩn."
+      "collocations": [
+        "attach a file",
+        "please find attached"
+      ],
+      "note_vi": "attach A TO B. 'Please find attached...' / 'Attached is...' là mẫu câu email chuẩn.",
+      "audio": "assets/audio/vocab/v07/attach.mp3",
+      "example_audio": "assets/audio/vocab/v07/attach-ex.mp3"
     },
     {
       "word": "enclose",
@@ -34,8 +44,13 @@
       "example": "A copy of the invoice is enclosed with this letter.",
       "example_vi": "Bản sao hóa đơn được gửi kèm thư này.",
       "family": "enclosure (n), enclosed (adj)",
-      "collocations": ["enclosed is", "please find enclosed"],
-      "note_vi": "enclose dùng cho thư giấy; attach dùng cho email."
+      "collocations": [
+        "enclosed is",
+        "please find enclosed"
+      ],
+      "note_vi": "enclose dùng cho thư giấy; attach dùng cho email.",
+      "audio": "assets/audio/vocab/v07/enclose.mp3",
+      "example_audio": "assets/audio/vocab/v07/enclose-ex.mp3"
     },
     {
       "word": "forward",
@@ -44,8 +59,13 @@
       "meaning_vi": "chuyển tiếp",
       "example": "Could you forward this message to the sales team?",
       "example_vi": "Bạn có thể chuyển tiếp tin nhắn này cho nhóm bán hàng không?",
-      "collocations": ["forward an e-mail", "look forward to"],
-      "note_vi": "forward A TO B. Đừng nhầm với 'look forward to + V-ing'."
+      "collocations": [
+        "forward an e-mail",
+        "look forward to"
+      ],
+      "note_vi": "forward A TO B. Đừng nhầm với 'look forward to + V-ing'.",
+      "audio": "assets/audio/vocab/v07/forward.mp3",
+      "example_audio": "assets/audio/vocab/v07/forward-ex.mp3"
     },
     {
       "word": "respond",
@@ -55,8 +75,13 @@
       "example": "We will respond to your inquiry within two business days.",
       "example_vi": "Chúng tôi sẽ phản hồi yêu cầu của bạn trong vòng hai ngày làm việc.",
       "family": "response (n), responsive (adj)",
-      "collocations": ["respond to", "in response to"],
-      "note_vi": "respond TO sth (bắt buộc có TO). 'in response to' = để đáp lại."
+      "collocations": [
+        "respond to",
+        "in response to"
+      ],
+      "note_vi": "respond TO sth (bắt buộc có TO). 'in response to' = để đáp lại.",
+      "audio": "assets/audio/vocab/v07/respond.mp3",
+      "example_audio": "assets/audio/vocab/v07/respond-ex.mp3"
     },
     {
       "word": "regarding",
@@ -66,8 +91,13 @@
       "example": "I am writing regarding your recent order.",
       "example_vi": "Tôi viết thư này về đơn hàng gần đây của bạn.",
       "family": "regard (v, n), regardless (adv)",
-      "collocations": ["regarding your request", "with regard to"],
-      "note_vi": "Đồng nghĩa: concerning, about, with regard to. 'regardless of' = bất kể (khác nghĩa)."
+      "collocations": [
+        "regarding your request",
+        "with regard to"
+      ],
+      "note_vi": "Đồng nghĩa: concerning, about, with regard to. 'regardless of' = bất kể (khác nghĩa).",
+      "audio": "assets/audio/vocab/v07/regarding.mp3",
+      "example_audio": "assets/audio/vocab/v07/regarding-ex.mp3"
     },
     {
       "word": "inquiry",
@@ -77,8 +107,13 @@
       "example": "Thank you for your inquiry about our services.",
       "example_vi": "Cảm ơn bạn đã hỏi về dịch vụ của chúng tôi.",
       "family": "inquire (v)",
-      "collocations": ["inquiry about", "make an inquiry"],
-      "note_vi": "inquire ABOUT sth. Cũng viết enquiry (Anh-Anh)."
+      "collocations": [
+        "inquiry about",
+        "make an inquiry"
+      ],
+      "note_vi": "inquire ABOUT sth. Cũng viết enquiry (Anh-Anh).",
+      "audio": "assets/audio/vocab/v07/inquiry.mp3",
+      "example_audio": "assets/audio/vocab/v07/inquiry-ex.mp3"
     },
     {
       "word": "recipient",
@@ -88,7 +123,12 @@
       "example": "The e-mail was sent to the wrong recipient.",
       "example_vi": "Email đã được gửi nhầm người nhận.",
       "family": "receive (v)",
-      "collocations": ["award recipient", "intended recipient"]
+      "collocations": [
+        "award recipient",
+        "intended recipient"
+      ],
+      "audio": "assets/audio/vocab/v07/recipient.mp3",
+      "example_audio": "assets/audio/vocab/v07/recipient-ex.mp3"
     },
     {
       "word": "draft",
@@ -98,8 +138,13 @@
       "example": "Please review the first draft of the press release.",
       "example_vi": "Vui lòng xem lại bản nháp đầu tiên của thông cáo báo chí.",
       "family": "draft (v)",
-      "collocations": ["first draft", "draft a contract"],
-      "note_vi": "Động từ draft = soạn thảo (draft a letter)."
+      "collocations": [
+        "first draft",
+        "draft a contract"
+      ],
+      "note_vi": "Động từ draft = soạn thảo (draft a letter).",
+      "audio": "assets/audio/vocab/v07/draft.mp3",
+      "example_audio": "assets/audio/vocab/v07/draft-ex.mp3"
     },
     {
       "word": "announcement",
@@ -109,8 +154,13 @@
       "example": "The CEO made an announcement about the merger.",
       "example_vi": "Tổng giám đốc đã ra thông báo về việc sáp nhập.",
       "family": "announce (v)",
-      "collocations": ["make an announcement", "official announcement"],
-      "note_vi": "announce sth TO sb (không nói 'announce sb sth')."
+      "collocations": [
+        "make an announcement",
+        "official announcement"
+      ],
+      "note_vi": "announce sth TO sb (không nói 'announce sb sth').",
+      "audio": "assets/audio/vocab/v07/announcement.mp3",
+      "example_audio": "assets/audio/vocab/v07/announcement-ex.mp3"
     },
     {
       "word": "clarify",
@@ -120,7 +170,12 @@
       "example": "Could you clarify the terms of the agreement?",
       "example_vi": "Bạn có thể làm rõ các điều khoản của thỏa thuận không?",
       "family": "clarification (n), clear (adj)",
-      "collocations": ["clarify a point", "ask for clarification"]
+      "collocations": [
+        "clarify a point",
+        "ask for clarification"
+      ],
+      "audio": "assets/audio/vocab/v07/clarify.mp3",
+      "example_audio": "assets/audio/vocab/v07/clarify-ex.mp3"
     },
     {
       "word": "acknowledge",
@@ -130,8 +185,13 @@
       "example": "Please acknowledge receipt of this letter.",
       "example_vi": "Vui lòng xác nhận đã nhận được thư này.",
       "family": "acknowledgment (n)",
-      "collocations": ["acknowledge receipt", "acknowledge the contribution"],
-      "note_vi": "'acknowledge receipt of' = xác nhận đã nhận được — cụm cố định trong thư thương mại."
+      "collocations": [
+        "acknowledge receipt",
+        "acknowledge the contribution"
+      ],
+      "note_vi": "'acknowledge receipt of' = xác nhận đã nhận được — cụm cố định trong thư thương mại.",
+      "audio": "assets/audio/vocab/v07/acknowledge.mp3",
+      "example_audio": "assets/audio/vocab/v07/acknowledge-ex.mp3"
     },
     {
       "word": "reminder",
@@ -141,8 +201,13 @@
       "example": "This is a reminder that your payment is due on Friday.",
       "example_vi": "Đây là lời nhắc rằng khoản thanh toán của bạn đến hạn vào thứ Sáu.",
       "family": "remind (v)",
-      "collocations": ["friendly reminder", "send a reminder"],
-      "note_vi": "remind sb OF sth / remind sb TO do / remind sb THAT. Không dùng 'remind' như 'remember'."
+      "collocations": [
+        "friendly reminder",
+        "send a reminder"
+      ],
+      "note_vi": "remind sb OF sth / remind sb TO do / remind sb THAT. Không dùng 'remind' như 'remember'.",
+      "audio": "assets/audio/vocab/v07/reminder.mp3",
+      "example_audio": "assets/audio/vocab/v07/reminder-ex.mp3"
     },
     {
       "word": "urgent",
@@ -152,7 +217,12 @@
       "example": "I need to speak with Mr. Kim about an urgent matter.",
       "example_vi": "Tôi cần nói chuyện với ông Kim về một việc khẩn cấp.",
       "family": "urgency (n), urgently (adv)",
-      "collocations": ["urgent matter", "urgently needed"]
+      "collocations": [
+        "urgent matter",
+        "urgently needed"
+      ],
+      "audio": "assets/audio/vocab/v07/urgent.mp3",
+      "example_audio": "assets/audio/vocab/v07/urgent-ex.mp3"
     },
     {
       "word": "feedback",
@@ -161,8 +231,13 @@
       "meaning_vi": "ý kiến phản hồi",
       "example": "We welcome your feedback on our new Web site.",
       "example_vi": "Chúng tôi hoan nghênh phản hồi của bạn về trang web mới.",
-      "collocations": ["customer feedback", "feedback on"],
-      "note_vi": "Không đếm được: không có 'a feedback' hay 'feedbacks'."
+      "collocations": [
+        "customer feedback",
+        "feedback on"
+      ],
+      "note_vi": "Không đếm được: không có 'a feedback' hay 'feedbacks'.",
+      "audio": "assets/audio/vocab/v07/feedback.mp3",
+      "example_audio": "assets/audio/vocab/v07/feedback-ex.mp3"
     },
     {
       "word": "mention",
@@ -172,8 +247,13 @@
       "example": "The speaker mentioned that the event was sold out.",
       "example_vi": "Diễn giả đã đề cập rằng sự kiện đã bán hết vé.",
       "family": "mention (n)",
-      "collocations": ["as mentioned above", "mention that"],
-      "note_vi": "mention + tân ngữ trực tiếp (không có 'about'). Câu hỏi Part 3/4: 'What does the man mention about...?'"
+      "collocations": [
+        "as mentioned above",
+        "mention that"
+      ],
+      "note_vi": "mention + tân ngữ trực tiếp (không có 'about'). Câu hỏi Part 3/4: 'What does the man mention about...?'",
+      "audio": "assets/audio/vocab/v07/mention.mp3",
+      "example_audio": "assets/audio/vocab/v07/mention-ex.mp3"
     },
     {
       "word": "voicemail",
@@ -182,8 +262,13 @@
       "meaning_vi": "thư thoại",
       "example": "I left a voicemail for the client this morning.",
       "example_vi": "Tôi đã để lại thư thoại cho khách hàng sáng nay.",
-      "collocations": ["leave a voicemail", "check voicemail"],
-      "note_vi": "Part 4 thường là tin nhắn thoại (telephone message)."
+      "collocations": [
+        "leave a voicemail",
+        "check voicemail"
+      ],
+      "note_vi": "Part 4 thường là tin nhắn thoại (telephone message).",
+      "audio": "assets/audio/vocab/v07/voicemail.mp3",
+      "example_audio": "assets/audio/vocab/v07/voicemail-ex.mp3"
     },
     {
       "word": "get back to",
@@ -192,8 +277,12 @@
       "meaning_vi": "liên lạc lại, trả lời sau",
       "example": "I'll check the schedule and get back to you this afternoon.",
       "example_vi": "Tôi sẽ kiểm tra lịch và liên lạc lại với bạn chiều nay.",
-      "collocations": ["get back to sb"],
-      "note_vi": "Rất hay gặp trong hội thoại Part 2, 3. Đồng nghĩa: call sb back."
+      "collocations": [
+        "get back to sb"
+      ],
+      "note_vi": "Rất hay gặp trong hội thoại Part 2, 3. Đồng nghĩa: call sb back.",
+      "audio": "assets/audio/vocab/v07/get-back-to.mp3",
+      "example_audio": "assets/audio/vocab/v07/get-back-to-ex.mp3"
     },
     {
       "word": "look forward to",
@@ -202,8 +291,12 @@
       "meaning_vi": "mong chờ",
       "example": "We look forward to working with you.",
       "example_vi": "Chúng tôi mong được hợp tác với bạn.",
-      "collocations": ["look forward to hearing from you"],
-      "note_vi": "TO là giới từ → theo sau V-ing: look forward to hearing (KHÔNG phải 'to hear'). Bẫy Part 5 kinh điển."
+      "collocations": [
+        "look forward to hearing from you"
+      ],
+      "note_vi": "TO là giới từ → theo sau V-ing: look forward to hearing (KHÔNG phải 'to hear'). Bẫy Part 5 kinh điển.",
+      "audio": "assets/audio/vocab/v07/look-forward-to.mp3",
+      "example_audio": "assets/audio/vocab/v07/look-forward-to-ex.mp3"
     },
     {
       "word": "concern",
@@ -213,8 +306,13 @@
       "example": "If you have any concerns, please contact me directly.",
       "example_vi": "Nếu bạn có bất kỳ lo ngại nào, vui lòng liên hệ trực tiếp với tôi.",
       "family": "concern (v), concerned (adj), concerning (prep)",
-      "collocations": ["express concern", "be concerned about"],
-      "note_vi": "be concerned ABOUT (lo lắng về); concerning = regarding (về)."
+      "collocations": [
+        "express concern",
+        "be concerned about"
+      ],
+      "note_vi": "be concerned ABOUT (lo lắng về); concerning = regarding (về).",
+      "audio": "assets/audio/vocab/v07/concern.mp3",
+      "example_audio": "assets/audio/vocab/v07/concern-ex.mp3"
     },
     {
       "word": "apologize",
@@ -224,8 +322,13 @@
       "example": "We apologize for the delay in shipping your order.",
       "example_vi": "Chúng tôi xin lỗi vì sự chậm trễ trong việc giao đơn hàng của bạn.",
       "family": "apology (n)",
-      "collocations": ["apologize for", "sincere apologies"],
-      "note_vi": "apologize TO sb FOR sth. Không dùng 'apologize sb'."
+      "collocations": [
+        "apologize for",
+        "sincere apologies"
+      ],
+      "note_vi": "apologize TO sb FOR sth. Không dùng 'apologize sb'.",
+      "audio": "assets/audio/vocab/v07/apologize.mp3",
+      "example_audio": "assets/audio/vocab/v07/apologize-ex.mp3"
     },
     {
       "word": "inconvenience",
@@ -235,7 +338,12 @@
       "example": "We apologize for any inconvenience this may cause.",
       "example_vi": "Chúng tôi xin lỗi vì bất kỳ sự bất tiện nào điều này có thể gây ra.",
       "family": "inconvenient (adj), convenience (n)",
-      "collocations": ["apologize for the inconvenience", "cause inconvenience"]
+      "collocations": [
+        "apologize for the inconvenience",
+        "cause inconvenience"
+      ],
+      "audio": "assets/audio/vocab/v07/inconvenience.mp3",
+      "example_audio": "assets/audio/vocab/v07/inconvenience-ex.mp3"
     },
     {
       "word": "sincerely",
@@ -245,8 +353,13 @@
       "example": "We sincerely appreciate your patience.",
       "example_vi": "Chúng tôi chân thành cảm ơn sự kiên nhẫn của bạn.",
       "family": "sincere (adj), sincerity (n)",
-      "collocations": ["Sincerely yours", "sincerely apologize"],
-      "note_vi": "Part 5 hay cho chỗ trống trước động từ appreciate/apologize → chọn trạng từ sincerely."
+      "collocations": [
+        "Sincerely yours",
+        "sincerely apologize"
+      ],
+      "note_vi": "Part 5 hay cho chỗ trống trước động từ appreciate/apologize → chọn trạng từ sincerely.",
+      "audio": "assets/audio/vocab/v07/sincerely.mp3",
+      "example_audio": "assets/audio/vocab/v07/sincerely-ex.mp3"
     },
     {
       "word": "courier",
@@ -255,7 +368,12 @@
       "meaning_vi": "dịch vụ chuyển phát, người đưa thư",
       "example": "The contract was sent by courier this morning.",
       "example_vi": "Hợp đồng đã được gửi bằng dịch vụ chuyển phát sáng nay.",
-      "collocations": ["by courier", "courier service"]
+      "collocations": [
+        "by courier",
+        "courier service"
+      ],
+      "audio": "assets/audio/vocab/v07/courier.mp3",
+      "example_audio": "assets/audio/vocab/v07/courier-ex.mp3"
     },
     {
       "word": "notice",
@@ -265,8 +383,14 @@
       "example": "Prices are subject to change without notice.",
       "example_vi": "Giá có thể thay đổi mà không cần báo trước.",
       "family": "notice (v), noticeable (adj), noticeably (adv)",
-      "collocations": ["without notice", "on short notice", "until further notice"],
-      "note_vi": "'on short notice' = báo gấp; 'until further notice' = cho đến khi có thông báo mới."
+      "collocations": [
+        "without notice",
+        "on short notice",
+        "until further notice"
+      ],
+      "note_vi": "'on short notice' = báo gấp; 'until further notice' = cho đến khi có thông báo mới.",
+      "audio": "assets/audio/vocab/v07/notice.mp3",
+      "example_audio": "assets/audio/vocab/v07/notice-ex.mp3"
     },
     {
       "word": "update",
@@ -276,7 +400,12 @@
       "example": "I'll send you an update on the project tomorrow.",
       "example_vi": "Tôi sẽ gửi bạn thông tin cập nhật về dự án vào ngày mai.",
       "family": "update (v) /ʌpˈdeɪt/, updated (adj)",
-      "collocations": ["update on", "software update"]
+      "collocations": [
+        "update on",
+        "software update"
+      ],
+      "audio": "assets/audio/vocab/v07/update.mp3",
+      "example_audio": "assets/audio/vocab/v07/update-ex.mp3"
     },
     {
       "word": "assure",
@@ -286,8 +415,13 @@
       "example": "I assure you that the problem will be fixed today.",
       "example_vi": "Tôi cam đoan với bạn rằng sự cố sẽ được khắc phục hôm nay.",
       "family": "assurance (n)",
-      "collocations": ["rest assured", "assure sb that"],
-      "note_vi": "assure + NGƯỜI + that (ensure không có tân ngữ chỉ người). 'Rest assured that...' = hãy yên tâm."
+      "collocations": [
+        "rest assured",
+        "assure sb that"
+      ],
+      "note_vi": "assure + NGƯỜI + that (ensure không có tân ngữ chỉ người). 'Rest assured that...' = hãy yên tâm.",
+      "audio": "assets/audio/vocab/v07/assure.mp3",
+      "example_audio": "assets/audio/vocab/v07/assure-ex.mp3"
     },
     {
       "word": "convey",
@@ -296,7 +430,12 @@
       "meaning_vi": "truyền đạt",
       "example": "Please convey my thanks to your team.",
       "example_vi": "Vui lòng chuyển lời cảm ơn của tôi đến nhóm của bạn.",
-      "collocations": ["convey a message", "convey thanks"]
+      "collocations": [
+        "convey a message",
+        "convey thanks"
+      ],
+      "audio": "assets/audio/vocab/v07/convey.mp3",
+      "example_audio": "assets/audio/vocab/v07/convey-ex.mp3"
     },
     {
       "word": "promptly",
@@ -306,8 +445,13 @@
       "example": "The meeting will begin promptly at 9 a.m.",
       "example_vi": "Cuộc họp sẽ bắt đầu đúng 9 giờ sáng.",
       "family": "prompt (adj, v)",
-      "collocations": ["respond promptly", "promptly at noon"],
-      "note_vi": "'promptly at + giờ' = đúng giờ. prompt (adj) = nhanh chóng (prompt reply)."
+      "collocations": [
+        "respond promptly",
+        "promptly at noon"
+      ],
+      "note_vi": "'promptly at + giờ' = đúng giờ. prompt (adj) = nhanh chóng (prompt reply).",
+      "audio": "assets/audio/vocab/v07/promptly.mp3",
+      "example_audio": "assets/audio/vocab/v07/promptly-ex.mp3"
     },
     {
       "word": "further",
@@ -317,8 +461,13 @@
       "example": "Please contact us if you need further assistance.",
       "example_vi": "Vui lòng liên hệ chúng tôi nếu bạn cần hỗ trợ thêm.",
       "family": "furthermore (adv)",
-      "collocations": ["further information", "until further notice"],
-      "note_vi": "further = thêm (trừu tượng); farther = xa hơn (khoảng cách). furthermore = hơn nữa (liên từ trạng ngữ)."
+      "collocations": [
+        "further information",
+        "until further notice"
+      ],
+      "note_vi": "further = thêm (trừu tượng); farther = xa hơn (khoảng cách). furthermore = hơn nữa (liên từ trạng ngữ).",
+      "audio": "assets/audio/vocab/v07/further.mp3",
+      "example_audio": "assets/audio/vocab/v07/further-ex.mp3"
     }
   ]
 }

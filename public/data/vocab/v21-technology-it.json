@@ -14,7 +14,9 @@
       "collocations": [
         "security patch",
         "install a patch"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v21/patch.mp3",
+      "example_audio": "assets/audio/vocab/v21/patch-ex.mp3"
     },
     {
       "word": "compatible",
@@ -26,7 +28,9 @@
       "family": "compatibility (n), incompatible (adj)",
       "collocations": [
         "compatible with"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v21/compatible.mp3",
+      "example_audio": "assets/audio/vocab/v21/compatible-ex.mp3"
     },
     {
       "word": "troubleshoot",
@@ -38,7 +42,9 @@
       "family": "troubleshooting (n), troubleshooter (n)",
       "collocations": [
         "troubleshooting guide"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v21/troubleshoot.mp3",
+      "example_audio": "assets/audio/vocab/v21/troubleshoot-ex.mp3"
     },
     {
       "word": "database",
@@ -50,7 +56,9 @@
       "collocations": [
         "customer database",
         "update the database"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v21/database.mp3",
+      "example_audio": "assets/audio/vocab/v21/database-ex.mp3"
     },
     {
       "word": "server",
@@ -59,7 +67,9 @@
       "meaning_vi": "máy chủ",
       "example": "The email server will be down for maintenance tonight.",
       "example_vi": "Máy chủ email sẽ ngừng hoạt động để bảo trì tối nay.",
-      "note_vi": "Ở nhà hàng, 'server' = người phục vụ bàn."
+      "note_vi": "Ở nhà hàng, 'server' = người phục vụ bàn.",
+      "audio": "assets/audio/vocab/v21/server.mp3",
+      "example_audio": "assets/audio/vocab/v21/server-ex.mp3"
     },
     {
       "word": "bandwidth",
@@ -67,7 +77,9 @@
       "pos": "n",
       "meaning_vi": "băng thông; (nghĩa bóng) khả năng xử lý thêm việc",
       "example": "Video calls use a lot of bandwidth.",
-      "example_vi": "Cuộc gọi video tiêu tốn nhiều băng thông."
+      "example_vi": "Cuộc gọi video tiêu tốn nhiều băng thông.",
+      "audio": "assets/audio/vocab/v21/bandwidth.mp3",
+      "example_audio": "assets/audio/vocab/v21/bandwidth-ex.mp3"
     },
     {
       "word": "encrypt",
@@ -76,7 +88,9 @@
       "meaning_vi": "mã hóa",
       "example": "All payment data is encrypted for your security.",
       "example_vi": "Mọi dữ liệu thanh toán đều được mã hóa để bảo đảm an toàn cho bạn.",
-      "family": "encryption (n), decrypt (v)"
+      "family": "encryption (n), decrypt (v)",
+      "audio": "assets/audio/vocab/v21/encrypt.mp3",
+      "example_audio": "assets/audio/vocab/v21/encrypt-ex.mp3"
     },
     {
       "word": "backup",
@@ -90,7 +104,9 @@
         "backup copy",
         "backup generator"
       ],
-      "note_vi": "backup (n/adj, viết liền) vs back up (động từ, viết rời)."
+      "note_vi": "backup (n/adj, viết liền) vs back up (động từ, viết rời).",
+      "audio": "assets/audio/vocab/v21/backup.mp3",
+      "example_audio": "assets/audio/vocab/v21/backup-ex.mp3"
     },
     {
       "word": "glitch",
@@ -101,7 +117,9 @@
       "example_vi": "Một trục trặc kỹ thuật đã làm chậm việc ra mắt trang web.",
       "collocations": [
         "technical glitch"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v21/glitch.mp3",
+      "example_audio": "assets/audio/vocab/v21/glitch-ex.mp3"
     },
     {
       "word": "outage",
@@ -113,7 +131,9 @@
       "collocations": [
         "power outage",
         "network outage"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v21/outage.mp3",
+      "example_audio": "assets/audio/vocab/v21/outage-ex.mp3"
     },
     {
       "word": "interface",
@@ -124,7 +144,9 @@
       "example_vi": "Ứng dụng có giao diện đơn giản và trực quan.",
       "collocations": [
         "user interface"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v21/interface.mp3",
+      "example_audio": "assets/audio/vocab/v21/interface-ex.mp3"
     },
     {
       "word": "cutting-edge",
@@ -133,7 +155,9 @@
       "meaning_vi": "tiên tiến nhất, hiện đại",
       "example": "Our lab is equipped with cutting-edge technology.",
       "example_vi": "Phòng thí nghiệm của chúng tôi được trang bị công nghệ tiên tiến nhất.",
-      "note_vi": "Đồng nghĩa: state-of-the-art, advanced."
+      "note_vi": "Đồng nghĩa: state-of-the-art, advanced.",
+      "audio": "assets/audio/vocab/v21/cutting-edge.mp3",
+      "example_audio": "assets/audio/vocab/v21/cutting-edge-ex.mp3"
     },
     {
       "word": "obsolete",
@@ -142,7 +166,9 @@
       "meaning_vi": "lỗi thời",
       "example": "Many of our computers are now obsolete and need replacing.",
       "example_vi": "Nhiều máy tính của chúng tôi giờ đã lỗi thời và cần thay mới.",
-      "note_vi": "Đồng nghĩa: outdated."
+      "note_vi": "Đồng nghĩa: outdated.",
+      "audio": "assets/audio/vocab/v21/obsolete.mp3",
+      "example_audio": "assets/audio/vocab/v21/obsolete-ex.mp3"
     },
     {
       "word": "malware",
@@ -151,7 +177,9 @@
       "meaning_vi": "phần mềm độc hại",
       "example": "Do not open attachments from unknown senders, as they may contain malware.",
       "example_vi": "Không mở tệp đính kèm từ người gửi lạ vì có thể chứa phần mềm độc hại.",
-      "note_vi": "Tiền tố mal- = xấu, hỏng (malfunction, malpractice)."
+      "note_vi": "Tiền tố mal- = xấu, hỏng (malfunction, malpractice).",
+      "audio": "assets/audio/vocab/v21/malware.mp3",
+      "example_audio": "assets/audio/vocab/v21/malware-ex.mp3"
     },
     {
       "word": "functionality",
@@ -160,7 +188,9 @@
       "meaning_vi": "chức năng, tính năng",
       "example": "The update adds new functionality to the mobile app.",
       "example_vi": "Bản cập nhật bổ sung tính năng mới cho ứng dụng di động.",
-      "family": "function (n, v), functional (adj)"
+      "family": "function (n, v), functional (adj)",
+      "audio": "assets/audio/vocab/v21/functionality.mp3",
+      "example_audio": "assets/audio/vocab/v21/functionality-ex.mp3"
     },
     {
       "word": "configure",
@@ -169,7 +199,9 @@
       "meaning_vi": "cấu hình, thiết lập",
       "example": "A technician will configure your laptop on your first day.",
       "example_vi": "Một kỹ thuật viên sẽ cài đặt máy tính xách tay cho bạn vào ngày đầu tiên.",
-      "family": "configuration (n)"
+      "family": "configuration (n)",
+      "audio": "assets/audio/vocab/v21/configure.mp3",
+      "example_audio": "assets/audio/vocab/v21/configure-ex.mp3"
     },
     {
       "word": "user-friendly",
@@ -177,7 +209,9 @@
       "pos": "adj",
       "meaning_vi": "dễ sử dụng",
       "example": "The new booking system is very user-friendly.",
-      "example_vi": "Hệ thống đặt chỗ mới rất dễ sử dụng."
+      "example_vi": "Hệ thống đặt chỗ mới rất dễ sử dụng.",
+      "audio": "assets/audio/vocab/v21/user-friendly.mp3",
+      "example_audio": "assets/audio/vocab/v21/user-friendly-ex.mp3"
     },
     {
       "word": "cloud computing",
@@ -186,7 +220,9 @@
       "meaning_vi": "điện toán đám mây",
       "example": "Cloud computing allows staff to access files from anywhere.",
       "example_vi": "Điện toán đám mây cho phép nhân viên truy cập tệp từ bất cứ đâu.",
-      "family": "compute (v), computer (n)"
+      "family": "compute (v), computer (n)",
+      "audio": "assets/audio/vocab/v21/cloud-computing.mp3",
+      "example_audio": "assets/audio/vocab/v21/cloud-computing-ex.mp3"
     },
     {
       "word": "authentication",
@@ -195,7 +231,9 @@
       "meaning_vi": "sự xác thực",
       "example": "Two-step authentication is required to access your account.",
       "example_vi": "Cần xác thực hai bước để truy cập tài khoản của bạn.",
-      "family": "authenticate (v), authentic (adj)"
+      "family": "authenticate (v), authentic (adj)",
+      "audio": "assets/audio/vocab/v21/authentication.mp3",
+      "example_audio": "assets/audio/vocab/v21/authentication-ex.mp3"
     },
     {
       "word": "firewall",
@@ -203,7 +241,9 @@
       "pos": "n",
       "meaning_vi": "tường lửa",
       "example": "The firewall blocks unauthorized access to our network.",
-      "example_vi": "Tường lửa chặn truy cập trái phép vào mạng của chúng tôi."
+      "example_vi": "Tường lửa chặn truy cập trái phép vào mạng của chúng tôi.",
+      "audio": "assets/audio/vocab/v21/firewall.mp3",
+      "example_audio": "assets/audio/vocab/v21/firewall-ex.mp3"
     },
     {
       "word": "device",
@@ -213,7 +253,9 @@
       "example": "Please turn off all electronic devices during the presentation.",
       "example_vi": "Vui lòng tắt mọi thiết bị điện tử trong buổi thuyết trình.",
       "family": "devise (v)",
-      "note_vi": "device (n, /-s/) vs devise (v, /-z/ = nghĩ ra)."
+      "note_vi": "device (n, /-s/) vs devise (v, /-z/ = nghĩ ra).",
+      "audio": "assets/audio/vocab/v21/device.mp3",
+      "example_audio": "assets/audio/vocab/v21/device-ex.mp3"
     },
     {
       "word": "peripheral",
@@ -221,7 +263,9 @@
       "pos": "n",
       "meaning_vi": "thiết bị ngoại vi; (adj) thứ yếu",
       "example": "Printers, scanners, and other peripherals are stored in Room 5.",
-      "example_vi": "Máy in, máy quét và các thiết bị ngoại vi khác được cất ở phòng 5."
+      "example_vi": "Máy in, máy quét và các thiết bị ngoại vi khác được cất ở phòng 5.",
+      "audio": "assets/audio/vocab/v21/peripheral.mp3",
+      "example_audio": "assets/audio/vocab/v21/peripheral-ex.mp3"
     },
     {
       "word": "bug",
@@ -233,7 +277,9 @@
       "collocations": [
         "fix a bug",
         "bug report"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v21/bug.mp3",
+      "example_audio": "assets/audio/vocab/v21/bug-ex.mp3"
     },
     {
       "word": "wireless",
@@ -246,7 +292,9 @@
       "collocations": [
         "wireless network",
         "wireless connection"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v21/wireless.mp3",
+      "example_audio": "assets/audio/vocab/v21/wireless-ex.mp3"
     },
     {
       "word": "access",
@@ -260,7 +308,9 @@
         "have access to",
         "gain access"
       ],
-      "note_vi": "Danh từ: access TO sth; động từ: access sth (không có 'to')."
+      "note_vi": "Danh từ: access TO sth; động từ: access sth (không có 'to').",
+      "audio": "assets/audio/vocab/v21/access.mp3",
+      "example_audio": "assets/audio/vocab/v21/access-ex.mp3"
     },
     {
       "word": "log in",
@@ -270,7 +320,9 @@
       "example": "Log in to the employee portal to view your pay stubs.",
       "example_vi": "Đăng nhập vào cổng nhân viên để xem phiếu lương.",
       "family": "login (n)",
-      "note_vi": "Trái nghĩa: log out / log off."
+      "note_vi": "Trái nghĩa: log out / log off.",
+      "audio": "assets/audio/vocab/v21/log-in.mp3",
+      "example_audio": "assets/audio/vocab/v21/log-in-ex.mp3"
     },
     {
       "word": "restore",
@@ -279,7 +331,9 @@
       "meaning_vi": "khôi phục",
       "example": "Internet service was restored after two hours.",
       "example_vi": "Dịch vụ Internet đã được khôi phục sau hai giờ.",
-      "family": "restoration (n)"
+      "family": "restoration (n)",
+      "audio": "assets/audio/vocab/v21/restore.mp3",
+      "example_audio": "assets/audio/vocab/v21/restore-ex.mp3"
     },
     {
       "word": "reboot",
@@ -287,7 +341,9 @@
       "pos": "v",
       "meaning_vi": "khởi động lại",
       "example": "Try rebooting your computer before calling the help desk.",
-      "example_vi": "Hãy thử khởi động lại máy tính trước khi gọi bộ phận hỗ trợ."
+      "example_vi": "Hãy thử khởi động lại máy tính trước khi gọi bộ phận hỗ trợ.",
+      "audio": "assets/audio/vocab/v21/reboot.mp3",
+      "example_audio": "assets/audio/vocab/v21/reboot-ex.mp3"
     },
     {
       "word": "disrupt",
@@ -296,7 +352,9 @@
       "meaning_vi": "làm gián đoạn",
       "example": "The maintenance work may disrupt email service briefly.",
       "example_vi": "Công tác bảo trì có thể làm gián đoạn dịch vụ email trong thời gian ngắn.",
-      "family": "disruption (n), disruptive (adj)"
+      "family": "disruption (n), disruptive (adj)",
+      "audio": "assets/audio/vocab/v21/disrupt.mp3",
+      "example_audio": "assets/audio/vocab/v21/disrupt-ex.mp3"
     },
     {
       "word": "deploy",
@@ -305,7 +363,9 @@
       "meaning_vi": "triển khai",
       "example": "The new security software will be deployed company-wide next month.",
       "example_vi": "Phần mềm bảo mật mới sẽ được triển khai trên toàn công ty vào tháng tới.",
-      "family": "deployment (n)"
+      "family": "deployment (n)",
+      "audio": "assets/audio/vocab/v21/deploy.mp3",
+      "example_audio": "assets/audio/vocab/v21/deploy-ex.mp3"
     }
   ]
 }

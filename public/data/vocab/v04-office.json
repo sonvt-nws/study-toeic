@@ -11,8 +11,13 @@
       "meaning_vi": "văn phòng phẩm",
       "example": "Please order more stationery before Friday.",
       "example_vi": "Vui lòng đặt thêm văn phòng phẩm trước thứ Sáu.",
-      "collocations": ["office stationery", "company stationery"],
-      "note_vi": "Đừng nhầm với stationary (adj, đứng yên). Mẹo: stationEry có E như Envelope."
+      "collocations": [
+        "office stationery",
+        "company stationery"
+      ],
+      "note_vi": "Đừng nhầm với stationary (adj, đứng yên). Mẹo: stationEry có E như Envelope.",
+      "audio": "assets/audio/vocab/v04/stationery.mp3",
+      "example_audio": "assets/audio/vocab/v04/stationery-ex.mp3"
     },
     {
       "word": "photocopier",
@@ -22,8 +27,13 @@
       "example": "The photocopier on the third floor is out of order.",
       "example_vi": "Máy photocopy ở tầng ba đang bị hỏng.",
       "family": "photocopy (n, v)",
-      "collocations": ["make photocopies", "use the photocopier"],
-      "note_vi": "Part 1 hay mô tả: 'A man is making copies' / 'She is using a photocopier'."
+      "collocations": [
+        "make photocopies",
+        "use the photocopier"
+      ],
+      "note_vi": "Part 1 hay mô tả: 'A man is making copies' / 'She is using a photocopier'.",
+      "audio": "assets/audio/vocab/v04/photocopier.mp3",
+      "example_audio": "assets/audio/vocab/v04/photocopier-ex.mp3"
     },
     {
       "word": "supplies",
@@ -33,8 +43,13 @@
       "example": "Office supplies are kept in the cabinet next to the kitchen.",
       "example_vi": "Đồ dùng văn phòng được cất trong tủ cạnh bếp.",
       "family": "supply (v), supplier (n)",
-      "collocations": ["office supplies", "run out of supplies"],
-      "note_vi": "Nghĩa 'vật tư' thường ở số nhiều: supplies. 'in short supply' = khan hiếm."
+      "collocations": [
+        "office supplies",
+        "run out of supplies"
+      ],
+      "note_vi": "Nghĩa 'vật tư' thường ở số nhiều: supplies. 'in short supply' = khan hiếm.",
+      "audio": "assets/audio/vocab/v04/supplies.mp3",
+      "example_audio": "assets/audio/vocab/v04/supplies-ex.mp3"
     },
     {
       "word": "filing cabinet",
@@ -44,8 +59,13 @@
       "example": "The contracts are stored in the filing cabinet.",
       "example_vi": "Các hợp đồng được cất trong tủ hồ sơ.",
       "family": "file (n, v)",
-      "collocations": ["open a filing cabinet", "file a report"],
-      "note_vi": "Động từ file = lưu hồ sơ / nộp (file a complaint = nộp đơn khiếu nại)."
+      "collocations": [
+        "open a filing cabinet",
+        "file a report"
+      ],
+      "note_vi": "Động từ file = lưu hồ sơ / nộp (file a complaint = nộp đơn khiếu nại).",
+      "audio": "assets/audio/vocab/v04/filing-cabinet.mp3",
+      "example_audio": "assets/audio/vocab/v04/filing-cabinet-ex.mp3"
     },
     {
       "word": "cubicle",
@@ -54,8 +74,12 @@
       "meaning_vi": "buồng làm việc ngăn vách",
       "example": "Each employee has a cubicle with a desk and a computer.",
       "example_vi": "Mỗi nhân viên có một buồng làm việc với bàn và máy tính.",
-      "collocations": ["office cubicle"],
-      "note_vi": "Hay xuất hiện trong mô tả tranh Part 1 về văn phòng mở."
+      "collocations": [
+        "office cubicle"
+      ],
+      "note_vi": "Hay xuất hiện trong mô tả tranh Part 1 về văn phòng mở.",
+      "audio": "assets/audio/vocab/v04/cubicle.mp3",
+      "example_audio": "assets/audio/vocab/v04/cubicle-ex.mp3"
     },
     {
       "word": "workstation",
@@ -64,7 +88,12 @@
       "meaning_vi": "chỗ làm việc, bàn làm việc",
       "example": "Please keep your workstation clean and organized.",
       "example_vi": "Vui lòng giữ chỗ làm việc sạch sẽ và gọn gàng.",
-      "collocations": ["shared workstation", "set up a workstation"]
+      "collocations": [
+        "shared workstation",
+        "set up a workstation"
+      ],
+      "audio": "assets/audio/vocab/v04/workstation.mp3",
+      "example_audio": "assets/audio/vocab/v04/workstation-ex.mp3"
     },
     {
       "word": "document",
@@ -74,8 +103,13 @@
       "example": "Please sign the documents and return them by mail.",
       "example_vi": "Vui lòng ký các tài liệu và gửi lại qua bưu điện.",
       "family": "document (v), documentation (n)",
-      "collocations": ["sign a document", "supporting documents"],
-      "note_vi": "documentation (không đếm được) = giấy tờ chứng minh."
+      "collocations": [
+        "sign a document",
+        "supporting documents"
+      ],
+      "note_vi": "documentation (không đếm được) = giấy tờ chứng minh.",
+      "audio": "assets/audio/vocab/v04/document.mp3",
+      "example_audio": "assets/audio/vocab/v04/document-ex.mp3"
     },
     {
       "word": "folder",
@@ -85,7 +119,12 @@
       "example": "The agenda is in the blue folder on your desk.",
       "example_vi": "Chương trình họp ở trong bìa hồ sơ màu xanh trên bàn bạn.",
       "family": "fold (v)",
-      "collocations": ["shared folder", "file folder"]
+      "collocations": [
+        "shared folder",
+        "file folder"
+      ],
+      "audio": "assets/audio/vocab/v04/folder.mp3",
+      "example_audio": "assets/audio/vocab/v04/folder-ex.mp3"
     },
     {
       "word": "memo",
@@ -95,8 +134,13 @@
       "example": "The manager sent a memo about the new dress code.",
       "example_vi": "Quản lý đã gửi một thông báo nội bộ về quy định trang phục mới.",
       "family": "memorandum (n)",
-      "collocations": ["send a memo", "internal memo"],
-      "note_vi": "Một dạng văn bản quen thuộc trong Part 6 & 7 (doc_type: memo)."
+      "collocations": [
+        "send a memo",
+        "internal memo"
+      ],
+      "note_vi": "Một dạng văn bản quen thuộc trong Part 6 & 7 (doc_type: memo).",
+      "audio": "assets/audio/vocab/v04/memo.mp3",
+      "example_audio": "assets/audio/vocab/v04/memo-ex.mp3"
     },
     {
       "word": "colleague",
@@ -105,8 +149,13 @@
       "meaning_vi": "đồng nghiệp",
       "example": "I'd like to introduce my colleague, Mr. Tanaka.",
       "example_vi": "Tôi muốn giới thiệu đồng nghiệp của tôi, ông Tanaka.",
-      "collocations": ["work colleague", "former colleague"],
-      "note_vi": "Đồng nghĩa: coworker, associate. Đừng nhầm với college (trường cao đẳng)."
+      "collocations": [
+        "work colleague",
+        "former colleague"
+      ],
+      "note_vi": "Đồng nghĩa: coworker, associate. Đừng nhầm với college (trường cao đẳng).",
+      "audio": "assets/audio/vocab/v04/colleague.mp3",
+      "example_audio": "assets/audio/vocab/v04/colleague-ex.mp3"
     },
     {
       "word": "supervisor",
@@ -116,8 +165,13 @@
       "example": "Report any problems to your supervisor immediately.",
       "example_vi": "Hãy báo cáo mọi sự cố cho cấp trên trực tiếp ngay lập tức.",
       "family": "supervise (v), supervision (n), supervisory (adj)",
-      "collocations": ["immediate supervisor", "under the supervision of"],
-      "note_vi": "Part 5: 'under the ------- of' → supervision (danh từ trừu tượng), không phải supervisor."
+      "collocations": [
+        "immediate supervisor",
+        "under the supervision of"
+      ],
+      "note_vi": "Part 5: 'under the ------- of' → supervision (danh từ trừu tượng), không phải supervisor.",
+      "audio": "assets/audio/vocab/v04/supervisor.mp3",
+      "example_audio": "assets/audio/vocab/v04/supervisor-ex.mp3"
     },
     {
       "word": "headquarters",
@@ -127,8 +181,13 @@
       "example": "The company's headquarters is located in Singapore.",
       "example_vi": "Trụ sở chính của công ty đặt tại Singapore.",
       "family": "headquartered (adj)",
-      "collocations": ["corporate headquarters", "be headquartered in"],
-      "note_vi": "Luôn có -s nhưng có thể dùng động từ số ít hoặc số nhiều. 'be headquartered in' = có trụ sở tại."
+      "collocations": [
+        "corporate headquarters",
+        "be headquartered in"
+      ],
+      "note_vi": "Luôn có -s nhưng có thể dùng động từ số ít hoặc số nhiều. 'be headquartered in' = có trụ sở tại.",
+      "audio": "assets/audio/vocab/v04/headquarters.mp3",
+      "example_audio": "assets/audio/vocab/v04/headquarters-ex.mp3"
     },
     {
       "word": "branch",
@@ -137,8 +196,13 @@
       "meaning_vi": "chi nhánh",
       "example": "The bank is opening a new branch downtown.",
       "example_vi": "Ngân hàng đang mở một chi nhánh mới ở trung tâm.",
-      "collocations": ["branch office", "branch manager"],
-      "note_vi": "Part 1: branch còn là cành cây."
+      "collocations": [
+        "branch office",
+        "branch manager"
+      ],
+      "note_vi": "Part 1: branch còn là cành cây.",
+      "audio": "assets/audio/vocab/v04/branch.mp3",
+      "example_audio": "assets/audio/vocab/v04/branch-ex.mp3"
     },
     {
       "word": "extension",
@@ -148,8 +212,13 @@
       "example": "You can reach me at extension 205.",
       "example_vi": "Bạn có thể liên hệ tôi qua số máy lẻ 205.",
       "family": "extend (v), extensive (adj), extensively (adv)",
-      "collocations": ["extension number", "deadline extension"],
-      "note_vi": "extensive = rộng lớn, bao quát (extensive experience). Đừng nhầm với expensive."
+      "collocations": [
+        "extension number",
+        "deadline extension"
+      ],
+      "note_vi": "extensive = rộng lớn, bao quát (extensive experience). Đừng nhầm với expensive.",
+      "audio": "assets/audio/vocab/v04/extension.mp3",
+      "example_audio": "assets/audio/vocab/v04/extension-ex.mp3"
     },
     {
       "word": "storage",
@@ -159,7 +228,12 @@
       "example": "Old files have been moved to the storage room.",
       "example_vi": "Hồ sơ cũ đã được chuyển vào phòng lưu trữ.",
       "family": "store (v)",
-      "collocations": ["storage room", "storage space"]
+      "collocations": [
+        "storage room",
+        "storage space"
+      ],
+      "audio": "assets/audio/vocab/v04/storage.mp3",
+      "example_audio": "assets/audio/vocab/v04/storage-ex.mp3"
     },
     {
       "word": "malfunction",
@@ -169,8 +243,13 @@
       "example": "The printer malfunctioned during the presentation.",
       "example_vi": "Máy in bị trục trặc trong buổi thuyết trình.",
       "family": "malfunction (n)",
-      "collocations": ["equipment malfunction", "technical malfunction"],
-      "note_vi": "Đồng nghĩa trong Part 7: out of order, not working properly, broken."
+      "collocations": [
+        "equipment malfunction",
+        "technical malfunction"
+      ],
+      "note_vi": "Đồng nghĩa trong Part 7: out of order, not working properly, broken.",
+      "audio": "assets/audio/vocab/v04/malfunction.mp3",
+      "example_audio": "assets/audio/vocab/v04/malfunction-ex.mp3"
     },
     {
       "word": "repair",
@@ -180,8 +259,13 @@
       "example": "A technician is coming to repair the air conditioner.",
       "example_vi": "Một kỹ thuật viên sẽ đến sửa máy điều hòa.",
       "family": "repair (n)",
-      "collocations": ["under repair", "repair work"],
-      "note_vi": "Danh từ: 'make repairs to sth', 'under repair' = đang sửa."
+      "collocations": [
+        "under repair",
+        "repair work"
+      ],
+      "note_vi": "Danh từ: 'make repairs to sth', 'under repair' = đang sửa.",
+      "audio": "assets/audio/vocab/v04/repair.mp3",
+      "example_audio": "assets/audio/vocab/v04/repair-ex.mp3"
     },
     {
       "word": "install",
@@ -191,8 +275,13 @@
       "example": "New security cameras were installed in the lobby.",
       "example_vi": "Camera an ninh mới đã được lắp đặt ở sảnh.",
       "family": "installation (n), installment (n)",
-      "collocations": ["install software", "installation fee"],
-      "note_vi": "installment = khoản trả góp (khác nghĩa hoàn toàn với installation)."
+      "collocations": [
+        "install software",
+        "installation fee"
+      ],
+      "note_vi": "installment = khoản trả góp (khác nghĩa hoàn toàn với installation).",
+      "audio": "assets/audio/vocab/v04/install.mp3",
+      "example_audio": "assets/audio/vocab/v04/install-ex.mp3"
     },
     {
       "word": "technician",
@@ -202,8 +291,13 @@
       "example": "Call the IT technician if your computer will not start.",
       "example_vi": "Gọi kỹ thuật viên IT nếu máy tính của bạn không khởi động.",
       "family": "technical (adj), technique (n), technology (n)",
-      "collocations": ["IT technician", "repair technician"],
-      "note_vi": "technician (người), technique (kỹ thuật/phương pháp), technical (thuộc kỹ thuật)."
+      "collocations": [
+        "IT technician",
+        "repair technician"
+      ],
+      "note_vi": "technician (người), technique (kỹ thuật/phương pháp), technical (thuộc kỹ thuật).",
+      "audio": "assets/audio/vocab/v04/technician.mp3",
+      "example_audio": "assets/audio/vocab/v04/technician-ex.mp3"
     },
     {
       "word": "maintenance",
@@ -213,8 +307,13 @@
       "example": "The elevator will be closed for maintenance on Saturday.",
       "example_vi": "Thang máy sẽ ngừng hoạt động để bảo trì vào thứ Bảy.",
       "family": "maintain (v)",
-      "collocations": ["routine maintenance", "maintenance department"],
-      "note_vi": "Chính tả: maintEnance (không phải maintainance)."
+      "collocations": [
+        "routine maintenance",
+        "maintenance department"
+      ],
+      "note_vi": "Chính tả: maintEnance (không phải maintainance).",
+      "audio": "assets/audio/vocab/v04/maintenance.mp3",
+      "example_audio": "assets/audio/vocab/v04/maintenance-ex.mp3"
     },
     {
       "word": "renovate",
@@ -224,8 +323,13 @@
       "example": "The second floor is being renovated this month.",
       "example_vi": "Tầng hai đang được cải tạo trong tháng này.",
       "family": "renovation (n)",
-      "collocations": ["closed for renovations", "renovation project"],
-      "note_vi": "'closed for renovations' (số nhiều) rất hay gặp trong thông báo."
+      "collocations": [
+        "closed for renovations",
+        "renovation project"
+      ],
+      "note_vi": "'closed for renovations' (số nhiều) rất hay gặp trong thông báo.",
+      "audio": "assets/audio/vocab/v04/renovate.mp3",
+      "example_audio": "assets/audio/vocab/v04/renovate-ex.mp3"
     },
     {
       "word": "relocate",
@@ -235,8 +339,13 @@
       "example": "Our office will relocate to the Westfield Building in May.",
       "example_vi": "Văn phòng của chúng tôi sẽ chuyển đến tòa Westfield vào tháng Năm.",
       "family": "relocation (n)",
-      "collocations": ["relocate to", "relocation expenses"],
-      "note_vi": "Đồng nghĩa paraphrase: move to a new location."
+      "collocations": [
+        "relocate to",
+        "relocation expenses"
+      ],
+      "note_vi": "Đồng nghĩa paraphrase: move to a new location.",
+      "audio": "assets/audio/vocab/v04/relocate.mp3",
+      "example_audio": "assets/audio/vocab/v04/relocate-ex.mp3"
     },
     {
       "word": "premises",
@@ -245,8 +354,13 @@
       "meaning_vi": "khuôn viên, cơ sở (nhà, đất)",
       "example": "Smoking is not permitted anywhere on the premises.",
       "example_vi": "Không được phép hút thuốc ở bất kỳ đâu trong khuôn viên.",
-      "collocations": ["on the premises", "off the premises"],
-      "note_vi": "Luôn ở số nhiều với nghĩa này, đi với giới từ ON: on the premises."
+      "collocations": [
+        "on the premises",
+        "off the premises"
+      ],
+      "note_vi": "Luôn ở số nhiều với nghĩa này, đi với giới từ ON: on the premises.",
+      "audio": "assets/audio/vocab/v04/premises.mp3",
+      "example_audio": "assets/audio/vocab/v04/premises-ex.mp3"
     },
     {
       "word": "badge",
@@ -255,7 +369,12 @@
       "meaning_vi": "thẻ tên, thẻ ra vào",
       "example": "Employees must wear their ID badges at all times.",
       "example_vi": "Nhân viên phải đeo thẻ nhân viên mọi lúc.",
-      "collocations": ["ID badge", "name badge"]
+      "collocations": [
+        "ID badge",
+        "name badge"
+      ],
+      "audio": "assets/audio/vocab/v04/badge.mp3",
+      "example_audio": "assets/audio/vocab/v04/badge-ex.mp3"
     },
     {
       "word": "lounge",
@@ -264,7 +383,12 @@
       "meaning_vi": "phòng chờ, phòng nghỉ",
       "example": "Coffee is available in the employee lounge.",
       "example_vi": "Có cà phê trong phòng nghỉ nhân viên.",
-      "collocations": ["employee lounge", "departure lounge"]
+      "collocations": [
+        "employee lounge",
+        "departure lounge"
+      ],
+      "audio": "assets/audio/vocab/v04/lounge.mp3",
+      "example_audio": "assets/audio/vocab/v04/lounge-ex.mp3"
     },
     {
       "word": "reception",
@@ -274,8 +398,13 @@
       "example": "Please leave the package at reception.",
       "example_vi": "Vui lòng để gói hàng ở quầy tiếp tân.",
       "family": "receptionist (n), receive (v)",
-      "collocations": ["reception desk", "welcome reception"],
-      "note_vi": "reception còn nghĩa là tiệc chiêu đãi (a reception for new employees) và sóng điện thoại (poor reception)."
+      "collocations": [
+        "reception desk",
+        "welcome reception"
+      ],
+      "note_vi": "reception còn nghĩa là tiệc chiêu đãi (a reception for new employees) và sóng điện thoại (poor reception).",
+      "audio": "assets/audio/vocab/v04/reception.mp3",
+      "example_audio": "assets/audio/vocab/v04/reception-ex.mp3"
     },
     {
       "word": "assistant",
@@ -285,8 +414,13 @@
       "example": "My assistant will send you the meeting details.",
       "example_vi": "Trợ lý của tôi sẽ gửi bạn thông tin cuộc họp.",
       "family": "assist (v), assistance (n)",
-      "collocations": ["administrative assistant", "for assistance"],
-      "note_vi": "Part 5: 'If you need -------, ...' → assistance (danh từ không đếm được), không phải assistant."
+      "collocations": [
+        "administrative assistant",
+        "for assistance"
+      ],
+      "note_vi": "Part 5: 'If you need -------, ...' → assistance (danh từ không đếm được), không phải assistant.",
+      "audio": "assets/audio/vocab/v04/assistant.mp3",
+      "example_audio": "assets/audio/vocab/v04/assistant-ex.mp3"
     },
     {
       "word": "shift",
@@ -296,8 +430,13 @@
       "example": "Mr. Russo works the night shift on weekends.",
       "example_vi": "Ông Russo làm ca đêm vào cuối tuần.",
       "family": "shift (v)",
-      "collocations": ["night shift", "cover a shift"],
-      "note_vi": "'cover sb's shift' = làm thay ca cho ai — tình huống quen thuộc ở Part 3."
+      "collocations": [
+        "night shift",
+        "cover a shift"
+      ],
+      "note_vi": "'cover sb's shift' = làm thay ca cho ai — tình huống quen thuộc ở Part 3.",
+      "audio": "assets/audio/vocab/v04/shift.mp3",
+      "example_audio": "assets/audio/vocab/v04/shift-ex.mp3"
     },
     {
       "word": "overtime",
@@ -307,8 +446,13 @@
       "example": "Staff will be paid for any overtime this weekend.",
       "example_vi": "Nhân viên sẽ được trả tiền cho giờ làm thêm vào cuối tuần này.",
       "family": "overtime (adv)",
-      "collocations": ["work overtime", "overtime pay"],
-      "note_vi": "'work overtime' — overtime là trạng từ ở đây, không thêm giới từ."
+      "collocations": [
+        "work overtime",
+        "overtime pay"
+      ],
+      "note_vi": "'work overtime' — overtime là trạng từ ở đây, không thêm giới từ.",
+      "audio": "assets/audio/vocab/v04/overtime.mp3",
+      "example_audio": "assets/audio/vocab/v04/overtime-ex.mp3"
     },
     {
       "word": "paperwork",
@@ -317,8 +461,13 @@
       "meaning_vi": "giấy tờ, thủ tục giấy tờ",
       "example": "Please complete the paperwork before your first day.",
       "example_vi": "Vui lòng hoàn tất giấy tờ trước ngày làm việc đầu tiên.",
-      "collocations": ["fill out paperwork", "a lot of paperwork"],
-      "note_vi": "Không đếm được: không có 'paperworks'."
+      "collocations": [
+        "fill out paperwork",
+        "a lot of paperwork"
+      ],
+      "note_vi": "Không đếm được: không có 'paperworks'.",
+      "audio": "assets/audio/vocab/v04/paperwork.mp3",
+      "example_audio": "assets/audio/vocab/v04/paperwork-ex.mp3"
     }
   ]
 }

@@ -14,7 +14,9 @@
       "collocations": [
         "general ledger",
         "ledger entry"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v16/ledger.mp3",
+      "example_audio": "assets/audio/vocab/v16/ledger-ex.mp3"
     },
     {
       "word": "fiscal",
@@ -28,7 +30,9 @@
         "fiscal year",
         "fiscal policy"
       ],
-      "note_vi": "'fiscal year' rất hay gặp trong Part 7 — không nhất thiết trùng năm dương lịch."
+      "note_vi": "'fiscal year' rất hay gặp trong Part 7 — không nhất thiết trùng năm dương lịch.",
+      "audio": "assets/audio/vocab/v16/fiscal.mp3",
+      "example_audio": "assets/audio/vocab/v16/fiscal-ex.mp3"
     },
     {
       "word": "expenditure",
@@ -41,7 +45,9 @@
       "collocations": [
         "capital expenditure",
         "reduce expenditure"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v16/expenditure.mp3",
+      "example_audio": "assets/audio/vocab/v16/expenditure-ex.mp3"
     },
     {
       "word": "deficit",
@@ -54,7 +60,9 @@
         "budget deficit",
         "run a deficit"
       ],
-      "note_vi": "Trái nghĩa: surplus (thặng dư)."
+      "note_vi": "Trái nghĩa: surplus (thặng dư).",
+      "audio": "assets/audio/vocab/v16/deficit.mp3",
+      "example_audio": "assets/audio/vocab/v16/deficit-ex.mp3"
     },
     {
       "word": "surplus",
@@ -66,7 +74,9 @@
       "collocations": [
         "budget surplus",
         "surplus inventory"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v16/surplus.mp3",
+      "example_audio": "assets/audio/vocab/v16/surplus-ex.mp3"
     },
     {
       "word": "budgetary",
@@ -80,7 +90,9 @@
         "budgetary constraints",
         "budgetary control"
       ],
-      "note_vi": "Part 5: budget (n) vs budgetary (adj) — trước danh từ 'constraints' cần tính từ."
+      "note_vi": "Part 5: budget (n) vs budgetary (adj) — trước danh từ 'constraints' cần tính từ.",
+      "audio": "assets/audio/vocab/v16/budgetary.mp3",
+      "example_audio": "assets/audio/vocab/v16/budgetary-ex.mp3"
     },
     {
       "word": "allocate",
@@ -95,7 +107,9 @@
         "allocate resources",
         "budget allocation"
       ],
-      "note_vi": "allocate sth to/for sth."
+      "note_vi": "allocate sth to/for sth.",
+      "audio": "assets/audio/vocab/v16/allocate.mp3",
+      "example_audio": "assets/audio/vocab/v16/allocate-ex.mp3"
     },
     {
       "word": "depreciation",
@@ -105,7 +119,9 @@
       "example": "The depreciation of the delivery vans is calculated annually.",
       "example_vi": "Khấu hao của các xe tải giao hàng được tính hằng năm.",
       "family": "depreciate (v)",
-      "note_vi": "Trái nghĩa: appreciation (sự tăng giá)."
+      "note_vi": "Trái nghĩa: appreciation (sự tăng giá).",
+      "audio": "assets/audio/vocab/v16/depreciation.mp3",
+      "example_audio": "assets/audio/vocab/v16/depreciation-ex.mp3"
     },
     {
       "word": "profit margin",
@@ -119,7 +135,9 @@
         "narrow profit margin",
         "improve margins"
       ],
-      "note_vi": "'marginally' = một chút, không đáng kể (marginally higher)."
+      "note_vi": "'marginally' = một chút, không đáng kể (marginally higher).",
+      "audio": "assets/audio/vocab/v16/profit-margin.mp3",
+      "example_audio": "assets/audio/vocab/v16/profit-margin-ex.mp3"
     },
     {
       "word": "liability",
@@ -132,7 +150,9 @@
       "collocations": [
         "be liable for",
         "limited liability"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v16/liability.mp3",
+      "example_audio": "assets/audio/vocab/v16/liability-ex.mp3"
     },
     {
       "word": "accrue",
@@ -145,7 +165,9 @@
       "collocations": [
         "accrued interest",
         "accrue vacation days"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v16/accrue.mp3",
+      "example_audio": "assets/audio/vocab/v16/accrue-ex.mp3"
     },
     {
       "word": "balance sheet",
@@ -156,7 +178,9 @@
       "example_vi": "Bảng cân đối kế toán thể hiện tài sản và nợ phải trả của công ty.",
       "collocations": [
         "year-end balance sheet"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v16/balance-sheet.mp3",
+      "example_audio": "assets/audio/vocab/v16/balance-sheet-ex.mp3"
     },
     {
       "word": "bookkeeping",
@@ -165,7 +189,9 @@
       "meaning_vi": "công việc ghi sổ sách kế toán",
       "example": "We hired a part-time assistant to handle bookkeeping.",
       "example_vi": "Chúng tôi đã thuê một trợ lý bán thời gian để lo việc ghi sổ sách.",
-      "family": "bookkeeper (n)"
+      "family": "bookkeeper (n)",
+      "audio": "assets/audio/vocab/v16/bookkeeping.mp3",
+      "example_audio": "assets/audio/vocab/v16/bookkeeping-ex.mp3"
     },
     {
       "word": "payable",
@@ -179,7 +205,9 @@
         "accounts payable",
         "payable to"
       ],
-      "note_vi": "'Make checks payable to ABC Inc.' = Ghi séc trả cho công ty ABC."
+      "note_vi": "'Make checks payable to ABC Inc.' = Ghi séc trả cho công ty ABC.",
+      "audio": "assets/audio/vocab/v16/payable.mp3",
+      "example_audio": "assets/audio/vocab/v16/payable-ex.mp3"
     },
     {
       "word": "receivable",
@@ -191,7 +219,9 @@
       "family": "receive (v), receipt (n)",
       "collocations": [
         "accounts receivable"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v16/receivable.mp3",
+      "example_audio": "assets/audio/vocab/v16/receivable-ex.mp3"
     },
     {
       "word": "itemize",
@@ -204,7 +234,9 @@
       "collocations": [
         "itemized receipt",
         "itemized bill"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v16/itemize.mp3",
+      "example_audio": "assets/audio/vocab/v16/itemize-ex.mp3"
     },
     {
       "word": "overrun",
@@ -216,7 +248,9 @@
       "collocations": [
         "cost overrun",
         "budget overrun"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v16/overrun.mp3",
+      "example_audio": "assets/audio/vocab/v16/overrun-ex.mp3"
     },
     {
       "word": "projection",
@@ -230,7 +264,9 @@
         "financial projections",
         "exceed projections"
       ],
-      "note_vi": "projected (adj): 'projected costs' = chi phí dự kiến."
+      "note_vi": "projected (adj): 'projected costs' = chi phí dự kiến.",
+      "audio": "assets/audio/vocab/v16/projection.mp3",
+      "example_audio": "assets/audio/vocab/v16/projection-ex.mp3"
     },
     {
       "word": "cash flow",
@@ -242,7 +278,9 @@
       "collocations": [
         "positive cash flow",
         "cash flow problems"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v16/cash-flow.mp3",
+      "example_audio": "assets/audio/vocab/v16/cash-flow-ex.mp3"
     },
     {
       "word": "reconcile",
@@ -254,7 +292,9 @@
       "family": "reconciliation (n)",
       "collocations": [
         "reconcile accounts"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v16/reconcile.mp3",
+      "example_audio": "assets/audio/vocab/v16/reconcile-ex.mp3"
     },
     {
       "word": "discrepancy",
@@ -266,7 +306,9 @@
       "collocations": [
         "discrepancy between A and B",
         "notice a discrepancy"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v16/discrepancy.mp3",
+      "example_audio": "assets/audio/vocab/v16/discrepancy-ex.mp3"
     },
     {
       "word": "tally",
@@ -278,7 +320,9 @@
       "collocations": [
         "tally up",
         "keep a tally"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v16/tally.mp3",
+      "example_audio": "assets/audio/vocab/v16/tally-ex.mp3"
     },
     {
       "word": "deductible",
@@ -290,7 +334,9 @@
       "family": "deduct (v), deduction (n)",
       "collocations": [
         "tax-deductible"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v16/deductible.mp3",
+      "example_audio": "assets/audio/vocab/v16/deductible-ex.mp3"
     },
     {
       "word": "overhead",
@@ -303,7 +349,9 @@
         "overhead costs",
         "reduce overhead"
       ],
-      "note_vi": "Part 1: 'overhead compartment' = ngăn hành lý phía trên (nghĩa khác)."
+      "note_vi": "Part 1: 'overhead compartment' = ngăn hành lý phía trên (nghĩa khác).",
+      "audio": "assets/audio/vocab/v16/overhead.mp3",
+      "example_audio": "assets/audio/vocab/v16/overhead-ex.mp3"
     },
     {
       "word": "outlay",
@@ -315,7 +363,9 @@
       "collocations": [
         "initial outlay",
         "capital outlay"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v16/outlay.mp3",
+      "example_audio": "assets/audio/vocab/v16/outlay-ex.mp3"
     },
     {
       "word": "petty cash",
@@ -323,7 +373,9 @@
       "pos": "n",
       "meaning_vi": "quỹ tiền mặt nhỏ (chi tiêu vặt)",
       "example": "Small office purchases can be paid for from petty cash.",
-      "example_vi": "Các khoản mua nhỏ cho văn phòng có thể chi từ quỹ tiền mặt."
+      "example_vi": "Các khoản mua nhỏ cho văn phòng có thể chi từ quỹ tiền mặt.",
+      "audio": "assets/audio/vocab/v16/petty-cash.mp3",
+      "example_audio": "assets/audio/vocab/v16/petty-cash-ex.mp3"
     },
     {
       "word": "line item",
@@ -331,7 +383,9 @@
       "pos": "n",
       "meaning_vi": "hạng mục (trong ngân sách)",
       "example": "Marketing is the largest line item in this year's budget.",
-      "example_vi": "Tiếp thị là hạng mục lớn nhất trong ngân sách năm nay."
+      "example_vi": "Tiếp thị là hạng mục lớn nhất trong ngân sách năm nay.",
+      "audio": "assets/audio/vocab/v16/line-item.mp3",
+      "example_audio": "assets/audio/vocab/v16/line-item-ex.mp3"
     },
     {
       "word": "earmark",
@@ -343,7 +397,9 @@
       "collocations": [
         "earmark funds for"
       ],
-      "note_vi": "Thường dùng bị động: be earmarked for."
+      "note_vi": "Thường dùng bị động: be earmarked for.",
+      "audio": "assets/audio/vocab/v16/earmark.mp3",
+      "example_audio": "assets/audio/vocab/v16/earmark-ex.mp3"
     },
     {
       "word": "spreadsheet",
@@ -351,7 +407,9 @@
       "pos": "n",
       "meaning_vi": "bảng tính",
       "example": "Please update the budget spreadsheet before the meeting.",
-      "example_vi": "Vui lòng cập nhật bảng tính ngân sách trước cuộc họp."
+      "example_vi": "Vui lòng cập nhật bảng tính ngân sách trước cuộc họp.",
+      "audio": "assets/audio/vocab/v16/spreadsheet.mp3",
+      "example_audio": "assets/audio/vocab/v16/spreadsheet-ex.mp3"
     },
     {
       "word": "cost-effective",
@@ -360,7 +418,9 @@
       "meaning_vi": "hiệu quả về chi phí, tiết kiệm",
       "example": "Outsourcing payroll proved to be more cost-effective.",
       "example_vi": "Thuê ngoài việc tính lương đã chứng tỏ hiệu quả về chi phí hơn.",
-      "family": "cost-effectiveness (n)"
+      "family": "cost-effectiveness (n)",
+      "audio": "assets/audio/vocab/v16/cost-effective.mp3",
+      "example_audio": "assets/audio/vocab/v16/cost-effective-ex.mp3"
     }
   ]
 }

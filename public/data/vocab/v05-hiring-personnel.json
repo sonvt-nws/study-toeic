@@ -12,8 +12,13 @@
       "example": "All applicants must submit two letters of reference.",
       "example_vi": "Tất cả ứng viên phải nộp hai thư giới thiệu.",
       "family": "apply (v), application (n), applicable (adj)",
-      "collocations": ["job applicant", "apply for a position"],
-      "note_vi": "apply FOR + vị trí; apply TO + công ty. Part 5 hay hỏi applicant (người) vs application (đơn)."
+      "collocations": [
+        "job applicant",
+        "apply for a position"
+      ],
+      "note_vi": "apply FOR + vị trí; apply TO + công ty. Part 5 hay hỏi applicant (người) vs application (đơn).",
+      "audio": "assets/audio/vocab/v05/applicant.mp3",
+      "example_audio": "assets/audio/vocab/v05/applicant-ex.mp3"
     },
     {
       "word": "candidate",
@@ -22,8 +27,13 @@
       "meaning_vi": "ứng viên",
       "example": "We interviewed five candidates for the marketing position.",
       "example_vi": "Chúng tôi đã phỏng vấn năm ứng viên cho vị trí marketing.",
-      "collocations": ["qualified candidate", "successful candidate"],
-      "note_vi": "'the successful candidate' = người trúng tuyển."
+      "collocations": [
+        "qualified candidate",
+        "successful candidate"
+      ],
+      "note_vi": "'the successful candidate' = người trúng tuyển.",
+      "audio": "assets/audio/vocab/v05/candidate.mp3",
+      "example_audio": "assets/audio/vocab/v05/candidate-ex.mp3"
     },
     {
       "word": "qualified",
@@ -33,8 +43,13 @@
       "example": "She is highly qualified for the role of project manager.",
       "example_vi": "Cô ấy rất đủ năng lực cho vai trò quản lý dự án.",
       "family": "qualify (v), qualification (n)",
-      "collocations": ["highly qualified", "qualified for"],
-      "note_vi": "qualified FOR sth / qualified TO do. qualifications (số nhiều) = bằng cấp, trình độ."
+      "collocations": [
+        "highly qualified",
+        "qualified for"
+      ],
+      "note_vi": "qualified FOR sth / qualified TO do. qualifications (số nhiều) = bằng cấp, trình độ.",
+      "audio": "assets/audio/vocab/v05/qualified.mp3",
+      "example_audio": "assets/audio/vocab/v05/qualified-ex.mp3"
     },
     {
       "word": "résumé",
@@ -43,8 +58,13 @@
       "meaning_vi": "sơ yếu lý lịch, CV",
       "example": "Please e-mail your résumé and cover letter to hr@example.com.",
       "example_vi": "Vui lòng gửi email sơ yếu lý lịch và thư xin việc đến hr@example.com.",
-      "collocations": ["submit a résumé", "cover letter"],
-      "note_vi": "Cũng viết resume. Đừng nhầm với động từ resume /rɪˈzuːm/ (tiếp tục lại)."
+      "collocations": [
+        "submit a résumé",
+        "cover letter"
+      ],
+      "note_vi": "Cũng viết resume. Đừng nhầm với động từ resume /rɪˈzuːm/ (tiếp tục lại).",
+      "audio": "assets/audio/vocab/v05/résumé.mp3",
+      "example_audio": "assets/audio/vocab/v05/résumé-ex.mp3"
     },
     {
       "word": "reference",
@@ -54,8 +74,13 @@
       "example": "Please provide the names of three professional references.",
       "example_vi": "Vui lòng cung cấp tên ba người giới thiệu chuyên môn.",
       "family": "refer (v), referral (n)",
-      "collocations": ["letter of reference", "for future reference"],
-      "note_vi": "refer TO = tham khảo / đề cập đến. 'for future reference' = để tham khảo sau này."
+      "collocations": [
+        "letter of reference",
+        "for future reference"
+      ],
+      "note_vi": "refer TO = tham khảo / đề cập đến. 'for future reference' = để tham khảo sau này.",
+      "audio": "assets/audio/vocab/v05/reference.mp3",
+      "example_audio": "assets/audio/vocab/v05/reference-ex.mp3"
     },
     {
       "word": "position",
@@ -64,8 +89,13 @@
       "meaning_vi": "vị trí (công việc)",
       "example": "The position offers a competitive salary and benefits.",
       "example_vi": "Vị trí này có mức lương và phúc lợi cạnh tranh.",
-      "collocations": ["apply for a position", "fill a position"],
-      "note_vi": "'fill a position' = tuyển được người cho vị trí."
+      "collocations": [
+        "apply for a position",
+        "fill a position"
+      ],
+      "note_vi": "'fill a position' = tuyển được người cho vị trí.",
+      "audio": "assets/audio/vocab/v05/position.mp3",
+      "example_audio": "assets/audio/vocab/v05/position-ex.mp3"
     },
     {
       "word": "vacancy",
@@ -75,8 +105,13 @@
       "example": "We have a vacancy for an experienced accountant.",
       "example_vi": "Chúng tôi có một vị trí trống cho kế toán có kinh nghiệm.",
       "family": "vacant (adj), vacate (v)",
-      "collocations": ["fill a vacancy", "no vacancy"],
-      "note_vi": "Ở khách sạn: 'No vacancy' = hết phòng. vacate = rời khỏi (vacate the room)."
+      "collocations": [
+        "fill a vacancy",
+        "no vacancy"
+      ],
+      "note_vi": "Ở khách sạn: 'No vacancy' = hết phòng. vacate = rời khỏi (vacate the room).",
+      "audio": "assets/audio/vocab/v05/vacancy.mp3",
+      "example_audio": "assets/audio/vocab/v05/vacancy-ex.mp3"
     },
     {
       "word": "recruit",
@@ -86,8 +121,13 @@
       "example": "The firm recruits graduates from top universities.",
       "example_vi": "Công ty tuyển sinh viên tốt nghiệp từ các trường đại học hàng đầu.",
       "family": "recruitment (n), recruiter (n), recruit (n)",
-      "collocations": ["recruitment process", "recruit staff"],
-      "note_vi": "recruit (n) = người mới được tuyển; recruiter = người tuyển dụng."
+      "collocations": [
+        "recruitment process",
+        "recruit staff"
+      ],
+      "note_vi": "recruit (n) = người mới được tuyển; recruiter = người tuyển dụng.",
+      "audio": "assets/audio/vocab/v05/recruit.mp3",
+      "example_audio": "assets/audio/vocab/v05/recruit-ex.mp3"
     },
     {
       "word": "hire",
@@ -97,8 +137,13 @@
       "example": "We plan to hire ten new employees next quarter.",
       "example_vi": "Chúng tôi dự định tuyển mười nhân viên mới vào quý tới.",
       "family": "hire (n), hiring (n)",
-      "collocations": ["new hire", "hiring manager"],
-      "note_vi": "'a new hire' = nhân viên mới tuyển. Đồng nghĩa: employ, take on."
+      "collocations": [
+        "new hire",
+        "hiring manager"
+      ],
+      "note_vi": "'a new hire' = nhân viên mới tuyển. Đồng nghĩa: employ, take on.",
+      "audio": "assets/audio/vocab/v05/hire.mp3",
+      "example_audio": "assets/audio/vocab/v05/hire-ex.mp3"
     },
     {
       "word": "interview",
@@ -108,8 +153,13 @@
       "example": "Your interview is scheduled for 10 a.m. on Tuesday.",
       "example_vi": "Buổi phỏng vấn của bạn được lên lịch lúc 10 giờ sáng thứ Ba.",
       "family": "interview (v), interviewer (n), interviewee (n)",
-      "collocations": ["job interview", "conduct an interview"],
-      "note_vi": "interviewer (người hỏi) vs interviewee (người được phỏng vấn)."
+      "collocations": [
+        "job interview",
+        "conduct an interview"
+      ],
+      "note_vi": "interviewer (người hỏi) vs interviewee (người được phỏng vấn).",
+      "audio": "assets/audio/vocab/v05/interview.mp3",
+      "example_audio": "assets/audio/vocab/v05/interview-ex.mp3"
     },
     {
       "word": "promote",
@@ -119,8 +169,13 @@
       "example": "Ms. Ito was promoted to regional manager last month.",
       "example_vi": "Cô Ito được thăng chức lên quản lý khu vực vào tháng trước.",
       "family": "promotion (n), promotional (adj)",
-      "collocations": ["be promoted to", "promote a product"],
-      "note_vi": "Hai nghĩa: thăng chức (be promoted TO + chức vụ) và quảng bá sản phẩm (promotional materials)."
+      "collocations": [
+        "be promoted to",
+        "promote a product"
+      ],
+      "note_vi": "Hai nghĩa: thăng chức (be promoted TO + chức vụ) và quảng bá sản phẩm (promotional materials).",
+      "audio": "assets/audio/vocab/v05/promote.mp3",
+      "example_audio": "assets/audio/vocab/v05/promote-ex.mp3"
     },
     {
       "word": "retire",
@@ -130,8 +185,13 @@
       "example": "Mr. Wilson will retire after 30 years with the company.",
       "example_vi": "Ông Wilson sẽ nghỉ hưu sau 30 năm gắn bó với công ty.",
       "family": "retirement (n), retiree (n)",
-      "collocations": ["retirement party", "retire from"],
-      "note_vi": "'retirement party/dinner' là chủ đề quen thuộc trong Part 3, 4."
+      "collocations": [
+        "retirement party",
+        "retire from"
+      ],
+      "note_vi": "'retirement party/dinner' là chủ đề quen thuộc trong Part 3, 4.",
+      "audio": "assets/audio/vocab/v05/retire.mp3",
+      "example_audio": "assets/audio/vocab/v05/retire-ex.mp3"
     },
     {
       "word": "resign",
@@ -141,8 +201,13 @@
       "example": "The director resigned to start his own business.",
       "example_vi": "Giám đốc đã từ chức để khởi nghiệp riêng.",
       "family": "resignation (n)",
-      "collocations": ["resign from", "letter of resignation"],
-      "note_vi": "Phát âm /rɪˈzaɪn/, chữ g câm. Đừng nhầm với re-sign (ký lại)."
+      "collocations": [
+        "resign from",
+        "letter of resignation"
+      ],
+      "note_vi": "Phát âm /rɪˈzaɪn/, chữ g câm. Đừng nhầm với re-sign (ký lại).",
+      "audio": "assets/audio/vocab/v05/resign.mp3",
+      "example_audio": "assets/audio/vocab/v05/resign-ex.mp3"
     },
     {
       "word": "eligible",
@@ -152,8 +217,13 @@
       "example": "Full-time employees are eligible for health insurance.",
       "example_vi": "Nhân viên toàn thời gian đủ điều kiện nhận bảo hiểm y tế.",
       "family": "eligibility (n), ineligible (adj)",
-      "collocations": ["eligible for", "eligible to receive"],
-      "note_vi": "eligible FOR + N / eligible TO + V. Bẫy: legible (dễ đọc)."
+      "collocations": [
+        "eligible for",
+        "eligible to receive"
+      ],
+      "note_vi": "eligible FOR + N / eligible TO + V. Bẫy: legible (dễ đọc).",
+      "audio": "assets/audio/vocab/v05/eligible.mp3",
+      "example_audio": "assets/audio/vocab/v05/eligible-ex.mp3"
     },
     {
       "word": "benefit",
@@ -163,8 +233,13 @@
       "example": "The job comes with excellent benefits, including paid vacation.",
       "example_vi": "Công việc đi kèm phúc lợi tuyệt vời, bao gồm nghỉ phép có lương.",
       "family": "benefit (v), beneficial (adj)",
-      "collocations": ["benefits package", "benefit from"],
-      "note_vi": "Động từ benefit FROM sth (được hưởng lợi từ). beneficial TO sb."
+      "collocations": [
+        "benefits package",
+        "benefit from"
+      ],
+      "note_vi": "Động từ benefit FROM sth (được hưởng lợi từ). beneficial TO sb.",
+      "audio": "assets/audio/vocab/v05/benefit.mp3",
+      "example_audio": "assets/audio/vocab/v05/benefit-ex.mp3"
     },
     {
       "word": "salary",
@@ -173,8 +248,13 @@
       "meaning_vi": "lương (tháng/năm)",
       "example": "The starting salary depends on experience.",
       "example_vi": "Mức lương khởi điểm tùy thuộc vào kinh nghiệm.",
-      "collocations": ["starting salary", "annual salary"],
-      "note_vi": "salary = lương cố định theo tháng/năm; wage = lương theo giờ/tuần."
+      "collocations": [
+        "starting salary",
+        "annual salary"
+      ],
+      "note_vi": "salary = lương cố định theo tháng/năm; wage = lương theo giờ/tuần.",
+      "audio": "assets/audio/vocab/v05/salary.mp3",
+      "example_audio": "assets/audio/vocab/v05/salary-ex.mp3"
     },
     {
       "word": "wage",
@@ -183,7 +263,12 @@
       "meaning_vi": "tiền công (theo giờ)",
       "example": "The company raised the hourly wage for warehouse staff.",
       "example_vi": "Công ty đã tăng tiền công theo giờ cho nhân viên kho.",
-      "collocations": ["hourly wage", "minimum wage"]
+      "collocations": [
+        "hourly wage",
+        "minimum wage"
+      ],
+      "audio": "assets/audio/vocab/v05/wage.mp3",
+      "example_audio": "assets/audio/vocab/v05/wage-ex.mp3"
     },
     {
       "word": "compensation",
@@ -193,8 +278,13 @@
       "example": "Compensation will be based on qualifications and experience.",
       "example_vi": "Thù lao sẽ dựa trên trình độ và kinh nghiệm.",
       "family": "compensate (v)",
-      "collocations": ["compensation package", "compensate for"],
-      "note_vi": "compensate (sb) FOR sth = bồi thường cho."
+      "collocations": [
+        "compensation package",
+        "compensate for"
+      ],
+      "note_vi": "compensate (sb) FOR sth = bồi thường cho.",
+      "audio": "assets/audio/vocab/v05/compensation.mp3",
+      "example_audio": "assets/audio/vocab/v05/compensation-ex.mp3"
     },
     {
       "word": "personnel",
@@ -203,8 +293,13 @@
       "meaning_vi": "nhân sự, toàn bộ nhân viên",
       "example": "Only authorized personnel may enter this area.",
       "example_vi": "Chỉ nhân sự được ủy quyền mới được vào khu vực này.",
-      "collocations": ["authorized personnel", "personnel department"],
-      "note_vi": "Đừng nhầm với personal (cá nhân). Trọng âm cuối: per-son-NEL."
+      "collocations": [
+        "authorized personnel",
+        "personnel department"
+      ],
+      "note_vi": "Đừng nhầm với personal (cá nhân). Trọng âm cuối: per-son-NEL.",
+      "audio": "assets/audio/vocab/v05/personnel.mp3",
+      "example_audio": "assets/audio/vocab/v05/personnel-ex.mp3"
     },
     {
       "word": "workforce",
@@ -213,7 +308,12 @@
       "meaning_vi": "lực lượng lao động",
       "example": "The company plans to expand its workforce by 20 percent.",
       "example_vi": "Công ty dự định mở rộng lực lượng lao động thêm 20 phần trăm.",
-      "collocations": ["skilled workforce", "expand the workforce"]
+      "collocations": [
+        "skilled workforce",
+        "expand the workforce"
+      ],
+      "audio": "assets/audio/vocab/v05/workforce.mp3",
+      "example_audio": "assets/audio/vocab/v05/workforce-ex.mp3"
     },
     {
       "word": "orientation",
@@ -223,7 +323,12 @@
       "example": "New staff will attend an orientation session on Monday.",
       "example_vi": "Nhân viên mới sẽ tham dự buổi định hướng vào thứ Hai.",
       "family": "orient (v)",
-      "collocations": ["orientation session", "new employee orientation"]
+      "collocations": [
+        "orientation session",
+        "new employee orientation"
+      ],
+      "audio": "assets/audio/vocab/v05/orientation.mp3",
+      "example_audio": "assets/audio/vocab/v05/orientation-ex.mp3"
     },
     {
       "word": "trainee",
@@ -233,8 +338,13 @@
       "example": "Each trainee will be assigned a mentor.",
       "example_vi": "Mỗi học viên sẽ được phân công một người hướng dẫn.",
       "family": "train (v), trainer (n), training (n)",
-      "collocations": ["management trainee", "training session"],
-      "note_vi": "Đuôi -ee = người nhận hành động (trainee, employee); -er = người làm (trainer)."
+      "collocations": [
+        "management trainee",
+        "training session"
+      ],
+      "note_vi": "Đuôi -ee = người nhận hành động (trainee, employee); -er = người làm (trainer).",
+      "audio": "assets/audio/vocab/v05/trainee.mp3",
+      "example_audio": "assets/audio/vocab/v05/trainee-ex.mp3"
     },
     {
       "word": "evaluate",
@@ -244,8 +354,13 @@
       "example": "Managers evaluate employee performance twice a year.",
       "example_vi": "Quản lý đánh giá hiệu suất nhân viên hai lần một năm.",
       "family": "evaluation (n)",
-      "collocations": ["performance evaluation", "evaluate results"],
-      "note_vi": "Đồng nghĩa: assess, review."
+      "collocations": [
+        "performance evaluation",
+        "evaluate results"
+      ],
+      "note_vi": "Đồng nghĩa: assess, review.",
+      "audio": "assets/audio/vocab/v05/evaluate.mp3",
+      "example_audio": "assets/audio/vocab/v05/evaluate-ex.mp3"
     },
     {
       "word": "performance",
@@ -255,7 +370,12 @@
       "example": "Bonuses are based on individual performance.",
       "example_vi": "Tiền thưởng dựa trên hiệu suất cá nhân.",
       "family": "perform (v), performer (n)",
-      "collocations": ["performance review", "job performance"]
+      "collocations": [
+        "performance review",
+        "job performance"
+      ],
+      "audio": "assets/audio/vocab/v05/performance.mp3",
+      "example_audio": "assets/audio/vocab/v05/performance-ex.mp3"
     },
     {
       "word": "dedicated",
@@ -265,8 +385,13 @@
       "example": "We thank Ms. Brown for her many years of dedicated service.",
       "example_vi": "Chúng tôi cảm ơn cô Brown vì nhiều năm cống hiến tận tụy.",
       "family": "dedicate (v), dedication (n)",
-      "collocations": ["dedicated to", "dedicated staff"],
-      "note_vi": "be dedicated TO + N/V-ing (to là giới từ): dedicated to providing quality service."
+      "collocations": [
+        "dedicated to",
+        "dedicated staff"
+      ],
+      "note_vi": "be dedicated TO + N/V-ing (to là giới từ): dedicated to providing quality service.",
+      "audio": "assets/audio/vocab/v05/dedicated.mp3",
+      "example_audio": "assets/audio/vocab/v05/dedicated-ex.mp3"
     },
     {
       "word": "expertise",
@@ -276,8 +401,13 @@
       "example": "Her expertise in finance made her the ideal candidate.",
       "example_vi": "Chuyên môn tài chính của cô ấy khiến cô trở thành ứng viên lý tưởng.",
       "family": "expert (n, adj)",
-      "collocations": ["expertise in", "technical expertise"],
-      "note_vi": "Không đếm được. expert = chuyên gia (người)."
+      "collocations": [
+        "expertise in",
+        "technical expertise"
+      ],
+      "note_vi": "Không đếm được. expert = chuyên gia (người).",
+      "audio": "assets/audio/vocab/v05/expertise.mp3",
+      "example_audio": "assets/audio/vocab/v05/expertise-ex.mp3"
     },
     {
       "word": "credentials",
@@ -286,8 +416,13 @@
       "meaning_vi": "bằng cấp, chứng chỉ, giấy chứng nhận năng lực",
       "example": "The committee reviewed each candidate's credentials carefully.",
       "example_vi": "Hội đồng đã xem xét kỹ bằng cấp của từng ứng viên.",
-      "collocations": ["impressive credentials", "academic credentials"],
-      "note_vi": "Thường dùng số nhiều. Đồng nghĩa paraphrase: qualifications."
+      "collocations": [
+        "impressive credentials",
+        "academic credentials"
+      ],
+      "note_vi": "Thường dùng số nhiều. Đồng nghĩa paraphrase: qualifications.",
+      "audio": "assets/audio/vocab/v05/credentials.mp3",
+      "example_audio": "assets/audio/vocab/v05/credentials-ex.mp3"
     },
     {
       "word": "internship",
@@ -297,7 +432,12 @@
       "example": "She completed a summer internship at a law firm.",
       "example_vi": "Cô ấy đã hoàn thành kỳ thực tập mùa hè tại một công ty luật.",
       "family": "intern (n)",
-      "collocations": ["paid internship", "internship program"]
+      "collocations": [
+        "paid internship",
+        "internship program"
+      ],
+      "audio": "assets/audio/vocab/v05/internship.mp3",
+      "example_audio": "assets/audio/vocab/v05/internship-ex.mp3"
     },
     {
       "word": "transfer",
@@ -307,8 +447,13 @@
       "example": "Mr. Lopez will transfer to the Tokyo office in June.",
       "example_vi": "Ông Lopez sẽ chuyển công tác sang văn phòng Tokyo vào tháng Sáu.",
       "family": "transfer (n) /ˈtrænsfɜːr/, transferable (adj)",
-      "collocations": ["transfer to", "transfer a call"],
-      "note_vi": "Động từ trọng âm sau (trans-FER), danh từ trọng âm trước (TRANS-fer)."
+      "collocations": [
+        "transfer to",
+        "transfer a call"
+      ],
+      "note_vi": "Động từ trọng âm sau (trans-FER), danh từ trọng âm trước (TRANS-fer).",
+      "audio": "assets/audio/vocab/v05/transfer.mp3",
+      "example_audio": "assets/audio/vocab/v05/transfer-ex.mp3"
     },
     {
       "word": "proficient",
@@ -318,8 +463,13 @@
       "example": "Applicants must be proficient in Spanish and English.",
       "example_vi": "Ứng viên phải thành thạo tiếng Tây Ban Nha và tiếng Anh.",
       "family": "proficiency (n), proficiently (adv)",
-      "collocations": ["proficient in", "language proficiency"],
-      "note_vi": "proficient IN + kỹ năng. Danh từ proficiency (English proficiency)."
+      "collocations": [
+        "proficient in",
+        "language proficiency"
+      ],
+      "note_vi": "proficient IN + kỹ năng. Danh từ proficiency (English proficiency).",
+      "audio": "assets/audio/vocab/v05/proficient.mp3",
+      "example_audio": "assets/audio/vocab/v05/proficient-ex.mp3"
     }
   ]
 }

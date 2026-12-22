@@ -1,0 +1,307 @@
+{
+  "part": 5,
+  "set": 10,
+  "title": "Set 10 – Mixed real-test B (900+)",
+  "items": [
+    {
+      "id": "r5-271",
+      "level": 3,
+      "q": "The investment firm's analysts have been ------- accurate in their forecasts over the past decade.",
+      "options": ["remarkably", "remarkable", "remark", "remarked"],
+      "answer": 0,
+      "category": "adverb",
+      "explain_vi": "Trước tính từ 'accurate' cần trạng từ chỉ mức độ → 'remarkably accurate' (chính xác đáng kinh ngạc). Bẫy: 'remarkable' đứng ngay sau 'have been' dễ được chọn, nhưng vị trí tính từ đã thuộc về 'accurate'.",
+      "translation_vi": "Các nhà phân tích của công ty đầu tư đã dự báo chính xác đáng kinh ngạc trong suốt thập kỷ qua."
+    },
+    {
+      "id": "r5-272",
+      "level": 3,
+      "q": "------- the board approve the acquisition, the company will become the third-largest retailer in the country.",
+      "options": ["Would", "Had", "Should", "Were"],
+      "answer": 2,
+      "category": "conjunction",
+      "explain_vi": "Đảo ngữ câu điều kiện loại 1: 'Should + S + V nguyên mẫu' = If the board approves. Tín hiệu: động từ nguyên mẫu 'approve' và mệnh đề chính 'will become'. 'Had' (loại 3) cần V3; 'Were' (loại 2) cần 'to V'; 'Would' không dùng để đảo ngữ điều kiện.",
+      "translation_vi": "Nếu hội đồng quản trị chấp thuận thương vụ mua lại, công ty sẽ trở thành nhà bán lẻ lớn thứ ba cả nước."
+    },
+    {
+      "id": "r5-273",
+      "level": 3,
+      "q": "Ms. Adeyemi's proposal was ------- by the committee on the grounds that it lacked sufficient data.",
+      "options": ["dispersed", "dismissed", "displaced", "discharged"],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'dismiss a proposal/an idea' = bác bỏ; tín hiệu 'on the grounds that it lacked sufficient data' (với lý do thiếu dữ liệu). 'disperse' = giải tán (đám đông), 'displace' = thay thế/di dời, 'discharge' = thải ra/cho ra viện.",
+      "translation_vi": "Đề xuất của cô Adeyemi đã bị ủy ban bác bỏ với lý do thiếu dữ liệu đầy đủ."
+    },
+    {
+      "id": "r5-274",
+      "level": 3,
+      "q": "The firm's legal team is reviewing the contract to ensure that it ------- with international trade regulations.",
+      "options": ["obeys", "adheres", "follows", "complies"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'comply with' = tuân thủ — tín hiệu là giới từ 'with'. Bẫy: 'adhere' cũng nghĩa tuân thủ nhưng đi với 'to' (adhere to); 'obey/follow' là ngoại động từ, không cần giới từ.",
+      "translation_vi": "Nhóm pháp lý của công ty đang rà soát hợp đồng để đảm bảo nó tuân thủ các quy định thương mại quốc tế."
+    },
+    {
+      "id": "r5-275",
+      "level": 3,
+      "q": "The new CFO has implemented a series of cost-cutting measures, ------- have already saved the company millions.",
+      "options": ["they", "what", "which", "those"],
+      "answer": 2,
+      "category": "relative",
+      "explain_vi": "Hai mệnh đề nối bằng dấu phẩy mà không có liên từ → cần đại từ quan hệ làm chủ ngữ: ', which' (thay cho 'measures'). 'they' tạo lỗi nối câu bằng dấu phẩy (comma splice); 'what' không có tiền ngữ; 'those' là đại từ chỉ định.",
+      "translation_vi": "Giám đốc tài chính mới đã thực hiện một loạt biện pháp cắt giảm chi phí, những biện pháp này đã giúp công ty tiết kiệm hàng triệu đô."
+    },
+    {
+      "id": "r5-276",
+      "level": 3,
+      "q": "Visitors are reminded that photography is ------- prohibited inside the exhibition hall.",
+      "options": ["strictly", "strongly", "highly", "deeply"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "Collocation 'strictly prohibited/forbidden' = nghiêm cấm. 'strongly' đi với recommend/encourage/oppose; 'highly' đi với recommended/qualified; 'deeply' đi với concerned/regret.",
+      "translation_vi": "Khách tham quan được nhắc nhở rằng việc chụp ảnh bị nghiêm cấm bên trong sảnh triển lãm."
+    },
+    {
+      "id": "r5-277",
+      "level": 3,
+      "q": "------- its relatively small size, Varnex Systems has become a major player in the cybersecurity market.",
+      "options": ["Nevertheless", "Even though", "Whereas", "Notwithstanding"],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "Sau chỗ trống là cụm danh từ 'its relatively small size' → cần giới từ chỉ tương phản: 'Notwithstanding' (= despite, in spite of). 'Even though/Whereas' là liên từ cần mệnh đề; 'Nevertheless' là trạng từ nối.",
+      "translation_vi": "Mặc dù quy mô tương đối nhỏ, Varnex Systems đã trở thành một tên tuổi lớn trên thị trường an ninh mạng."
+    },
+    {
+      "id": "r5-278",
+      "level": 3,
+      "q": "The report recommends that the company diversify its supplier base ------- reduce its dependence on a single manufacturer.",
+      "options": ["so that", "so as to", "in order that", "as a result"],
+      "answer": 1,
+      "category": "conjunction",
+      "explain_vi": "Sau chỗ trống là động từ nguyên mẫu 'reduce' → 'so as to / in order to + V' (để). 'so that' và 'in order that' phải theo sau bởi mệnh đề có chủ ngữ (so that it can reduce); 'as a result' chỉ kết quả.",
+      "translation_vi": "Báo cáo khuyến nghị công ty đa dạng hóa nguồn cung ứng để giảm sự phụ thuộc vào một nhà sản xuất duy nhất."
+    },
+    {
+      "id": "r5-279",
+      "level": 3,
+      "q": "Mr. Hoang has proven to be an ------- negotiator, securing favorable terms in every contract he has handled.",
+      "options": ["acute", "astute", "abrupt", "adverse"],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'astute' = sắc sảo, khôn ngoan (astute negotiator/businessperson). Bẫy: 'acute' (cấp tính, gay gắt: acute shortage) có hình thức gần giống; 'abrupt' = đột ngột/cộc lốc; 'adverse' = bất lợi.",
+      "translation_vi": "Ông Hoàng đã chứng tỏ là một nhà đàm phán sắc sảo, giành được điều khoản có lợi trong mọi hợp đồng ông phụ trách."
+    },
+    {
+      "id": "r5-280",
+      "level": 2,
+      "q": "Under the terms of the warranty, the manufacturer will repair or replace any ------- parts free of charge.",
+      "options": ["defiant", "deferred", "defective", "definitive"],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'defective parts/products' = bị lỗi — từ khóa quen thuộc trong bảo hành. 'defiant' = thách thức, 'deferred' = trì hoãn (deferred payment), 'definitive' = dứt khoát, cuối cùng.",
+      "translation_vi": "Theo điều khoản bảo hành, nhà sản xuất sẽ sửa chữa hoặc thay thế miễn phí mọi bộ phận bị lỗi."
+    },
+    {
+      "id": "r5-281",
+      "level": 3,
+      "q": "Rarely ------- a start-up attracted so much investor interest in its first year.",
+      "options": ["has", "have", "is", "does"],
+      "answer": 0,
+      "category": "verb-tense",
+      "explain_vi": "Trạng từ phủ định 'Rarely' đứng đầu câu → đảo ngữ trợ động từ + S. Động từ chính 'attracted' (V3) → trợ động từ 'has' (hiện tại hoàn thành), chủ ngữ số ít 'a start-up' nên không dùng 'have'. 'does' cần V nguyên mẫu (attract).",
+      "translation_vi": "Hiếm khi một công ty khởi nghiệp thu hút được nhiều sự quan tâm của nhà đầu tư như vậy ngay trong năm đầu tiên."
+    },
+    {
+      "id": "r5-282",
+      "level": 3,
+      "q": "The candidates were evaluated ------- their leadership skills, technical expertise, and communication ability.",
+      "options": ["on behalf of", "in place of", "by means of", "on the basis of"],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "'evaluate sb on the basis of sth' = đánh giá dựa trên tiêu chí. 'on behalf of' = thay mặt cho, 'in place of' = thay thế cho, 'by means of' = bằng phương tiện — không hợp với danh sách tiêu chí.",
+      "translation_vi": "Các ứng viên được đánh giá dựa trên kỹ năng lãnh đạo, chuyên môn kỹ thuật và khả năng giao tiếp."
+    },
+    {
+      "id": "r5-283",
+      "level": 3,
+      "q": "The merger talks broke down after the two companies failed to reach a ------- on the valuation.",
+      "options": ["census", "consent", "consequence", "consensus"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'reach a consensus (on sth)' = đạt được sự đồng thuận. Bẫy: 'consent' (sự cho phép, chấp thuận) dùng với 'give consent', không 'reach'; 'census' = điều tra dân số; 'consequence' = hậu quả.",
+      "translation_vi": "Các cuộc đàm phán sáp nhập đổ vỡ sau khi hai công ty không đạt được đồng thuận về định giá."
+    },
+    {
+      "id": "r5-284",
+      "level": 3,
+      "q": "Employees ------- to attend the leadership retreat will be notified by e-mail.",
+      "options": ["selecting", "selected", "select", "are selected"],
+      "answer": 1,
+      "category": "passive",
+      "explain_vi": "Câu đã có động từ chính 'will be notified' → chỗ trống là mệnh đề quan hệ rút gọn bổ nghĩa cho 'Employees'. Nhân viên ĐƯỢC chọn → phân từ quá khứ 'selected' (= who are selected). 'are selected' tạo hai động từ chính; 'selecting' mang nghĩa chủ động sai.",
+      "translation_vi": "Những nhân viên được chọn tham dự khóa tu nghiệp lãnh đạo sẽ được thông báo qua e-mail."
+    },
+    {
+      "id": "r5-285",
+      "level": 3,
+      "q": "The company's latest quarterly results were ------- below market expectations.",
+      "options": ["good", "very", "well", "many"],
+      "answer": 2,
+      "category": "adverb",
+      "explain_vi": "Trạng từ 'well' đứng trước giới từ/cụm so sánh để nhấn mạnh mức độ: 'well below/above/over' (thấp hơn nhiều). Bẫy: 'very' chỉ bổ nghĩa cho tính từ/trạng từ, không đứng trước giới từ 'below'; 'good' là tính từ.",
+      "translation_vi": "Kết quả quý gần nhất của công ty thấp hơn nhiều so với kỳ vọng của thị trường."
+    },
+    {
+      "id": "r5-286",
+      "level": 3,
+      "q": "The guidelines are intended to help managers ------- between legitimate business expenses and personal purchases.",
+      "options": ["distinguish", "identify", "recognize", "classify"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'distinguish between A and B' = phân biệt giữa A và B — tín hiệu 'between ... and'. 'identify/recognize/classify' là ngoại động từ đi thẳng với tân ngữ, không dùng 'between'.",
+      "translation_vi": "Các hướng dẫn nhằm giúp các quản lý phân biệt giữa chi phí kinh doanh hợp lệ và các khoản mua sắm cá nhân."
+    },
+    {
+      "id": "r5-287",
+      "level": 3,
+      "q": "The architect's design, ------- innovative, was considered too expensive to build.",
+      "options": ["despite", "however", "albeit", "nevertheless"],
+      "answer": 2,
+      "category": "conjunction",
+      "explain_vi": "'albeit' (= although, dù) đứng trước tính từ/cụm rút gọn: 'albeit innovative' = dù sáng tạo. 'despite' cần danh từ (despite its innovation); 'however/nevertheless' là trạng từ nối, không đứng trực tiếp trước tính từ với nghĩa 'mặc dù'.",
+      "translation_vi": "Thiết kế của kiến trúc sư, dù sáng tạo, vẫn bị coi là quá tốn kém để xây dựng."
+    },
+    {
+      "id": "r5-288",
+      "level": 3,
+      "q": "So successful ------- the pilot program that it will be expanded to all branches next year.",
+      "options": ["has", "did", "being", "was"],
+      "answer": 3,
+      "category": "verb-tense",
+      "explain_vi": "Đảo ngữ 'So + adj + be + S + that...' (câu gốc: The pilot program was so successful that...). Tính từ 'successful' đi với động từ to be → 'was'. 'has/did' không đi trực tiếp với tính từ; 'being' không làm động từ chính.",
+      "translation_vi": "Chương trình thí điểm thành công đến mức nó sẽ được mở rộng ra tất cả các chi nhánh vào năm sau."
+    },
+    {
+      "id": "r5-289",
+      "level": 3,
+      "q": "Ms. Morales will serve as interim director ------- a permanent replacement is found.",
+      "options": ["until", "by", "during", "once"],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Hành động kéo dài ('serve as interim director' – giám đốc tạm thời) cho đến một thời điểm → 'until'. Bẫy: 'once' (một khi) là liên từ đúng ngữ pháp nhưng sai logic; 'by/during' là giới từ, không theo sau bởi mệnh đề.",
+      "translation_vi": "Cô Morales sẽ giữ chức giám đốc tạm thời cho đến khi tìm được người thay thế chính thức."
+    },
+    {
+      "id": "r5-290",
+      "level": 3,
+      "q": "Fluctuations in currency exchange rates can have a ------- effect on profit margins.",
+      "options": ["pronounce", "pronounced", "pronouncing", "pronouncement"],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "'a ___ effect' cần tính từ → 'pronounced' (rõ rệt, đáng kể) — đây là tính từ đuôi -ed mang nghĩa riêng, không phải 'được phát âm'. 'pronouncement' là danh từ (lời tuyên bố), 'pronouncing' không mang nghĩa phù hợp.",
+      "translation_vi": "Biến động tỷ giá hối đoái có thể tác động rõ rệt đến biên lợi nhuận."
+    },
+    {
+      "id": "r5-291",
+      "level": 3,
+      "q": "Staff are reminded that all expense claims must be ------- by original receipts.",
+      "options": ["escorted", "accompanied", "attended", "joined"],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'be accompanied by' = kèm theo (tài liệu, chứng từ). 'escort' = hộ tống (người), 'attend' = tham dự, 'join' = gia nhập — đều không dùng cho giấy tờ đính kèm.",
+      "translation_vi": "Nhân viên được nhắc rằng mọi yêu cầu thanh toán chi phí phải kèm theo hóa đơn gốc."
+    },
+    {
+      "id": "r5-292",
+      "level": 2,
+      "q": "Of the three proposals submitted, the one from Bexley Partners is by far the ------- cost-effective.",
+      "options": ["most", "more", "much", "very"],
+      "answer": 0,
+      "category": "comparison",
+      "explain_vi": "'Of the three' (trong số ba) + 'the' + 'by far' (dùng để nhấn mạnh so sánh nhất) → 'the most cost-effective'. 'more' là so sánh hơn (dùng cho hai đối tượng); 'much/very' không đi sau 'the' trong cấu trúc này.",
+      "translation_vi": "Trong ba đề xuất được nộp, đề xuất của Bexley Partners là tiết kiệm chi phí nhất, vượt trội hẳn."
+    },
+    {
+      "id": "r5-293",
+      "level": 3,
+      "q": "The company's sustainability report, ------- release was delayed by two weeks, received widespread praise.",
+      "options": ["which", "that", "its", "whose"],
+      "answer": 3,
+      "category": "relative",
+      "explain_vi": "Sau chỗ trống là danh từ 'release' + động từ → đại từ quan hệ sở hữu 'whose' (việc phát hành CỦA báo cáo). 'which' phải theo sau bởi động từ hoặc chủ ngữ khác; 'that' không dùng sau dấu phẩy; 'its' tạo hai mệnh đề không có liên từ.",
+      "translation_vi": "Báo cáo phát triển bền vững của công ty, vốn bị hoãn phát hành hai tuần, đã nhận được nhiều lời khen ngợi."
+    },
+    {
+      "id": "r5-294",
+      "level": 3,
+      "q": "Given the ------- nature of the negotiations, all participants were required to sign a nondisclosure agreement.",
+      "options": ["sensible", "sensitivity", "sensitive", "sensory"],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "'the ___ nature' cần tính từ; nghĩa 'nhạy cảm, cần bảo mật' → 'sensitive'. Bẫy: 'sensible' (hợp lý, khôn ngoan) cùng gốc nhưng khác nghĩa; 'sensory' = thuộc giác quan; 'sensitivity' là danh từ.",
+      "translation_vi": "Do tính chất nhạy cảm của các cuộc đàm phán, tất cả người tham gia phải ký thỏa thuận bảo mật."
+    },
+    {
+      "id": "r5-295",
+      "level": 3,
+      "q": "The supplier has agreed to ------- any losses resulting from late deliveries.",
+      "options": ["reimburse", "compensate", "apologize", "reward"],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'reimburse + chi phí/khoản lỗ' = hoàn trả, bồi hoàn. Bẫy: 'compensate' đúng nghĩa nhưng khi tân ngữ là khoản tổn thất phải dùng 'compensate for losses' (hoặc compensate sb for sth); 'apologize' cần 'for'; 'reward' = khen thưởng.",
+      "translation_vi": "Nhà cung cấp đã đồng ý bồi hoàn mọi tổn thất phát sinh do giao hàng trễ."
+    },
+    {
+      "id": "r5-296",
+      "level": 3,
+      "q": "Had the marketing team conducted more research, the product ------- better received.",
+      "options": ["was", "had been", "would have been", "would be"],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "'Had + S + V3' đầu câu = đảo ngữ điều kiện loại 3 (If the marketing team had conducted...) → mệnh đề chính: 'would have + V3' → 'would have been'. 'had been' là bẫy lặp lại thì của mệnh đề điều kiện; 'would be' là loại 2.",
+      "translation_vi": "Nếu nhóm tiếp thị đã nghiên cứu kỹ hơn, sản phẩm đã được đón nhận tốt hơn."
+    },
+    {
+      "id": "r5-297",
+      "level": 2,
+      "q": "Attendance at the quarterly briefing is optional for interns but ------- for all full-time staff.",
+      "options": ["compulsive", "compulsory", "complimentary", "comprehensive"],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "Đối lập với 'optional' (tùy chọn) qua 'but' → 'compulsory' (bắt buộc). Bẫy hình thức: 'compulsive' = có tính ám ảnh, 'complimentary' = miễn phí/khen ngợi, 'comprehensive' = toàn diện.",
+      "translation_vi": "Việc tham dự buổi họp giao ban hằng quý là tùy chọn với thực tập sinh nhưng bắt buộc với toàn bộ nhân viên chính thức."
+    },
+    {
+      "id": "r5-298",
+      "level": 3,
+      "q": "The proceeds from the charity auction will be ------- among three local organizations.",
+      "options": ["detached", "separated", "differed", "divided"],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'divide sth among/between' = chia (tiền, tài sản) cho các bên. 'separate' = tách rời (separate A from B), 'detach' = tháo rời, 'differ' là nội động từ (khác nhau), không có bị động.",
+      "translation_vi": "Số tiền thu được từ buổi đấu giá từ thiện sẽ được chia cho ba tổ chức địa phương."
+    },
+    {
+      "id": "r5-299",
+      "level": 3,
+      "q": "The CEO attributed the company's turnaround ------- a combination of cost controls and strategic acquisitions.",
+      "options": ["to", "for", "with", "from"],
+      "answer": 0,
+      "category": "preposition",
+      "explain_vi": "Cấu trúc 'attribute A to B' = cho rằng A là nhờ/do B (set 4 có dạng tính từ 'attributable to'). Các giới từ khác không kết hợp với 'attribute'.",
+      "translation_vi": "CEO cho rằng sự hồi phục của công ty là nhờ sự kết hợp giữa kiểm soát chi phí và các thương vụ mua lại chiến lược."
+    },
+    {
+      "id": "r5-300",
+      "level": 3,
+      "q": "------- who wish to attend the gala dinner should RSVP no later than June 10.",
+      "options": ["Anyone", "Whoever", "They", "Those"],
+      "answer": 3,
+      "category": "pronoun",
+      "explain_vi": "'Those who + V số nhiều' = những ai. Động từ 'wish' (không -s) cho thấy chủ ngữ số nhiều → 'Those'. Bẫy: 'Anyone who' cần 'wishes' (số ít); 'Whoever' đã bao hàm 'who' nên không đi với 'who'; 'They who' không dùng trong tiếng Anh hiện đại.",
+      "translation_vi": "Những ai muốn tham dự bữa tiệc tối dạ hội vui lòng phản hồi chậm nhất vào ngày 10 tháng Sáu."
+    }
+  ]
+}

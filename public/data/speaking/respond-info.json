@@ -5,8 +5,19 @@
   "questions": "8-10",
   "reading_seconds": 45,
   "prep_seconds": 3,
-  "response_seconds": [15, 15, 30],
-  "timings": { "reading_seconds": 45, "prep_seconds": 3, "q8_seconds": 15, "q9_seconds": 15, "q10_seconds": 30, "q10_note": "Câu 10 được đọc 2 lần" },
+  "response_seconds": [
+    15,
+    15,
+    30
+  ],
+  "timings": {
+    "reading_seconds": 45,
+    "prep_seconds": 3,
+    "q8_seconds": 15,
+    "q9_seconds": 15,
+    "q10_seconds": 30,
+    "q10_note": "Câu 10 được đọc 2 lần"
+  },
   "scoring_vi": [
     "Phát âm, ngữ điệu và trọng âm",
     "Ngữ pháp và từ vựng",
@@ -24,12 +35,30 @@
     "Giữ vai nhân viên trả lời điện thoại: giọng thân thiện, có thể mở bằng 'Sure, let me check that for you.' nhưng đừng tốn quá 2 giây."
   ],
   "templates": [
-    { "label_vi": "Mở đầu thân thiện", "en": "Sure, let me check the schedule for you." },
-    { "label_vi": "Cung cấp thời gian / địa điểm", "en": "The conference will be held on ... at ..., and it starts at ..." },
-    { "label_vi": "Sửa thông tin sai (Q9)", "en": "Actually, I'm afraid that's not correct. ... has been changed to ..." },
-    { "label_vi": "Xác nhận đúng (Q9)", "en": "Yes, that's right. In addition, ..." },
-    { "label_vi": "Q10 – liệt kê", "en": "There are two ... First, at ..., ... Then, at ..., ..." },
-    { "label_vi": "Q10 – kết", "en": "So those are the ... you might be interested in." }
+    {
+      "label_vi": "Mở đầu thân thiện",
+      "en": "Sure, let me check the schedule for you."
+    },
+    {
+      "label_vi": "Cung cấp thời gian / địa điểm",
+      "en": "The conference will be held on ... at ..., and it starts at ..."
+    },
+    {
+      "label_vi": "Sửa thông tin sai (Q9)",
+      "en": "Actually, I'm afraid that's not correct. ... has been changed to ..."
+    },
+    {
+      "label_vi": "Xác nhận đúng (Q9)",
+      "en": "Yes, that's right. In addition, ..."
+    },
+    {
+      "label_vi": "Q10 – liệt kê",
+      "en": "There are two ... First, at ..., ... Then, at ..., ..."
+    },
+    {
+      "label_vi": "Q10 – kết",
+      "en": "So those are the ... you might be interested in."
+    }
   ],
   "items": [
     {
@@ -38,10 +67,32 @@
       "context": "Pacific Marketing Conference\nGrand Harbor Hotel, Seattle — Saturday, April 18\nRegistration fee: $120 (members $90)\n\n8:30 – 9:00 a.m.    Registration & breakfast (Main Lobby)\n9:00 – 10:00 a.m.   Keynote: The Future of Digital Advertising — Laura Chen\n10:15 – 11:15 a.m.  Workshop: Writing Effective Social Media Posts — Kevin Park\n11:30 – 12:30 p.m.  Panel: Building Customer Loyalty\n12:30 – 1:30 p.m.   Lunch (Ballroom)\n1:30 – 2:30 p.m.    Workshop: Video Marketing on a Budget — Sara Ortiz\n2:45 – 3:45 p.m.    Workshop: Measuring Social Media Success — Kevin Park\n3:45 p.m.           Closing remarks",
       "prompt": "Hi, I'm planning to attend the marketing conference next month, and I'd like to ask you some questions about it.",
       "sub_questions": [
-        { "q": "Where will the conference be held, and what date is it?", "prep_seconds": 3, "response_seconds": 15, "sample": "The conference will be held at the Grand Harbor Hotel in Seattle on Saturday, April eighteenth. Registration and breakfast start at eight thirty a.m." },
-        { "q": "I heard the registration fee is ninety dollars for everyone. Is that right?", "prep_seconds": 3, "response_seconds": 15, "sample": "Actually, I'm afraid that's not quite right. The fee is ninety dollars only for members. For non-members, the registration fee is one hundred twenty dollars." },
-        { "q": "I'm especially interested in social media. Could you tell me about all the sessions on that topic?", "prep_seconds": 3, "response_seconds": 30, "sample": "Sure. There are two workshops on social media, and both are led by Kevin Park. The first one is from ten fifteen to eleven fifteen a.m., and it's about writing effective social media posts. The second one is in the afternoon, from two forty-five to three forty-five, and it's called Measuring Social Media Success. So you could attend both of them, one in the morning and one after lunch." }
-      ]
+        {
+          "q": "Where will the conference be held, and what date is it?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "The conference will be held at the Grand Harbor Hotel in Seattle on Saturday, April eighteenth. Registration and breakfast start at eight thirty a.m.",
+          "q_audio": "assets/audio/speaking/s-ri-001/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-001/q1-sample.mp3"
+        },
+        {
+          "q": "I heard the registration fee is ninety dollars for everyone. Is that right?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "Actually, I'm afraid that's not quite right. The fee is ninety dollars only for members. For non-members, the registration fee is one hundred twenty dollars.",
+          "q_audio": "assets/audio/speaking/s-ri-001/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-001/q2-sample.mp3"
+        },
+        {
+          "q": "I'm especially interested in social media. Could you tell me about all the sessions on that topic?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "Sure. There are two workshops on social media, and both are led by Kevin Park. The first one is from ten fifteen to eleven fifteen a.m., and it's about writing effective social media posts. The second one is in the afternoon, from two forty-five to three forty-five, and it's called Measuring Social Media Success. So you could attend both of them, one in the morning and one after lunch.",
+          "q_audio": "assets/audio/speaking/s-ri-001/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-001/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-001/prompt.mp3"
     },
     {
       "id": "s-ri-002",
@@ -49,10 +100,32 @@
       "context": "Interview Schedule — Position: Sales Associate\nInterviewer: Mark Davis, Sales Manager\nDate: Tuesday, June 9 — Location: Room 204\n\n9:00 a.m.    Jessica Lee — 3 years retail experience, Brookside Mall\n10:00 a.m.   Tom Fischer — recent graduate, Business degree (CANCELED)\n11:00 a.m.   Nadia Ahmed — 5 years sales experience, Delta Electronics\n12:00 p.m.   Lunch\n1:30 p.m.    Ryan Cooper — 2 years customer service, Sunrise Hotels\n2:30 p.m.    Emily Tran — 4 years sales experience, Metro Furniture",
       "prompt": "Hi, this is Mark Davis. I'm going to interview candidates for the sales associate position, but I left my schedule at home. Could you answer a few questions for me?",
       "sub_questions": [
-        { "q": "Where are the interviews going to take place, and what time is the first one?", "prep_seconds": 3, "response_seconds": 15, "sample": "The interviews will take place in Room two-oh-four on Tuesday, June ninth. Your first interview is at nine a.m. with Jessica Lee." },
-        { "q": "I believe I'm meeting Tom Fischer at ten o'clock, right?", "prep_seconds": 3, "response_seconds": 15, "sample": "Actually, that interview has been canceled. So you'll be free from ten to eleven, and your next interview is with Nadia Ahmed at eleven a.m." },
-        { "q": "Can you tell me about the candidates who have previous sales experience?", "prep_seconds": 3, "response_seconds": 30, "sample": "Sure. There are two candidates with sales experience. First, at eleven a.m., you'll meet Nadia Ahmed. She has five years of sales experience at Delta Electronics. Then, in the afternoon at two thirty, you'll interview Emily Tran, who has four years of sales experience at Metro Furniture. Jessica Lee also has three years of retail experience at Brookside Mall, which might be relevant as well." }
-      ]
+        {
+          "q": "Where are the interviews going to take place, and what time is the first one?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "The interviews will take place in Room two-oh-four on Tuesday, June ninth. Your first interview is at nine a.m. with Jessica Lee.",
+          "q_audio": "assets/audio/speaking/s-ri-002/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-002/q1-sample.mp3"
+        },
+        {
+          "q": "I believe I'm meeting Tom Fischer at ten o'clock, right?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "Actually, that interview has been canceled. So you'll be free from ten to eleven, and your next interview is with Nadia Ahmed at eleven a.m.",
+          "q_audio": "assets/audio/speaking/s-ri-002/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-002/q2-sample.mp3"
+        },
+        {
+          "q": "Can you tell me about the candidates who have previous sales experience?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "Sure. There are two candidates with sales experience. First, at eleven a.m., you'll meet Nadia Ahmed. She has five years of sales experience at Delta Electronics. Then, in the afternoon at two thirty, you'll interview Emily Tran, who has four years of sales experience at Metro Furniture. Jessica Lee also has three years of retail experience at Brookside Mall, which might be relevant as well.",
+          "q_audio": "assets/audio/speaking/s-ri-002/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-002/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-002/prompt.mp3"
     },
     {
       "id": "s-ri-003",
@@ -60,10 +133,32 @@
       "context": "Travel Itinerary — Ms. Angela Ruiz\nBusiness Trip to Singapore\n\nMon, Oct 5   Depart Chicago 11:40 p.m. — Skyline Air SA 218\nWed, Oct 7   Arrive Singapore 6:15 a.m.\n             Hotel: Marina Park Hotel (check-in 2 p.m.)\n             3:00 p.m. Meeting with Orion Tech — Orion office, 12th floor\nThu, Oct 8   9:00 a.m. Factory tour — Jurong Industrial Park\n             7:00 p.m. Dinner with Orion Tech managers — Lotus Restaurant\nFri, Oct 9   10:00 a.m. Contract signing — Orion office\n             Depart Singapore 8:50 p.m. — Skyline Air SA 219",
       "prompt": "Hi, this is Angela Ruiz. I'm calling about my business trip to Singapore. I don't have my itinerary with me, so I hope you can help.",
       "sub_questions": [
-        { "q": "What's my flight number, and what time do I leave Chicago?", "prep_seconds": 3, "response_seconds": 15, "sample": "Your flight is Skyline Air SA two-one-eight. It departs from Chicago on Monday, October fifth, at eleven forty p.m." },
-        { "q": "I can check in to my hotel as soon as I arrive in the morning, can't I?", "prep_seconds": 3, "response_seconds": 15, "sample": "Unfortunately, no. You arrive at six fifteen a.m. on Wednesday, but check-in at the Marina Park Hotel isn't until two p.m." },
-        { "q": "Could you tell me about all of my plans with Orion Tech?", "prep_seconds": 3, "response_seconds": 30, "sample": "Of course. You have three events with Orion Tech. First, on Wednesday at three p.m., you have a meeting at the Orion office on the twelfth floor. Second, on Thursday evening at seven, you'll have dinner with Orion Tech managers at Lotus Restaurant. Finally, on Friday at ten a.m., you'll sign the contract at the Orion office. You also have a factory tour on Thursday morning at Jurong Industrial Park." }
-      ]
+        {
+          "q": "What's my flight number, and what time do I leave Chicago?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "Your flight is Skyline Air SA two-one-eight. It departs from Chicago on Monday, October fifth, at eleven forty p.m.",
+          "q_audio": "assets/audio/speaking/s-ri-003/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-003/q1-sample.mp3"
+        },
+        {
+          "q": "I can check in to my hotel as soon as I arrive in the morning, can't I?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "Unfortunately, no. You arrive at six fifteen a.m. on Wednesday, but check-in at the Marina Park Hotel isn't until two p.m.",
+          "q_audio": "assets/audio/speaking/s-ri-003/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-003/q2-sample.mp3"
+        },
+        {
+          "q": "Could you tell me about all of my plans with Orion Tech?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "Of course. You have three events with Orion Tech. First, on Wednesday at three p.m., you have a meeting at the Orion office on the twelfth floor. Second, on Thursday evening at seven, you'll have dinner with Orion Tech managers at Lotus Restaurant. Finally, on Friday at ten a.m., you'll sign the contract at the Orion office. You also have a factory tour on Thursday morning at Jurong Industrial Park.",
+          "q_audio": "assets/audio/speaking/s-ri-003/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-003/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-003/prompt.mp3"
     },
     {
       "id": "s-ri-004",
@@ -71,10 +166,32 @@
       "context": "Westside Community Center — Spring Classes\nAll classes run 8 weeks, starting March 2\n\nClass                    Day / Time               Fee    Room\nBeginner Photography     Mon 6:00–8:00 p.m.        $95    Room 3\nYoga for Everyone        Tue & Thu 7:00–8:00 a.m.   $80    Studio A\nIntroduction to Spanish  Wed 6:30–8:00 p.m.        $110   Room 5\nHome Cooking Basics      Sat 10:00 a.m.–12:00 p.m.  $130*  Kitchen\nWatercolor Painting      Sat 1:00–3:00 p.m.        $100   Room 3\n* Fee includes all ingredients",
       "prompt": "Hello, I saw an advertisement for your spring classes, and I'd like some information.",
       "sub_questions": [
-        { "q": "When do the classes start, and how long do they last?", "prep_seconds": 3, "response_seconds": 15, "sample": "All of our spring classes start on March second, and each class runs for eight weeks." },
-        { "q": "The cooking class costs one hundred thirty dollars. Do I have to pay extra for ingredients?", "prep_seconds": 3, "response_seconds": 15, "sample": "No, you don't. The fee of one hundred thirty dollars includes all the ingredients, so there's no extra cost." },
-        { "q": "I work on weekdays, so I can only take classes on weekends. Which classes could I take?", "prep_seconds": 3, "response_seconds": 30, "sample": "There are two classes on weekends, and both are on Saturday. In the morning, from ten a.m. to noon, there's Home Cooking Basics in the kitchen. It costs one hundred thirty dollars. Then, in the afternoon from one to three p.m., there's Watercolor Painting in Room three, which costs one hundred dollars. Since they don't overlap, you could actually take both of them." }
-      ]
+        {
+          "q": "When do the classes start, and how long do they last?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "All of our spring classes start on March second, and each class runs for eight weeks.",
+          "q_audio": "assets/audio/speaking/s-ri-004/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-004/q1-sample.mp3"
+        },
+        {
+          "q": "The cooking class costs one hundred thirty dollars. Do I have to pay extra for ingredients?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "No, you don't. The fee of one hundred thirty dollars includes all the ingredients, so there's no extra cost.",
+          "q_audio": "assets/audio/speaking/s-ri-004/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-004/q2-sample.mp3"
+        },
+        {
+          "q": "I work on weekdays, so I can only take classes on weekends. Which classes could I take?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "There are two classes on weekends, and both are on Saturday. In the morning, from ten a.m. to noon, there's Home Cooking Basics in the kitchen. It costs one hundred thirty dollars. Then, in the afternoon from one to three p.m., there's Watercolor Painting in Room three, which costs one hundred dollars. Since they don't overlap, you could actually take both of them.",
+          "q_audio": "assets/audio/speaking/s-ri-004/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-004/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-004/prompt.mp3"
     },
     {
       "id": "s-ri-005",
@@ -82,10 +199,32 @@
       "context": "RESUME — Daniel Morgan\nApplying for: Marketing Manager\n\nEducation\n  2012  Master of Business Administration — Northfield University\n  2009  B.A. in Communications — Lakeview College\n\nWork Experience\n  2018 – present  Senior Marketing Specialist, Brightline Foods\n  2013 – 2018     Marketing Assistant, Cole & Partners Advertising\n  2009 – 2012     Sales Representative, Vista Home Products\n\nSkills\n  Fluent in Spanish; data analysis software; social media campaigns\nAward\n  2021 Brightline Foods Employee of the Year",
       "prompt": "Hi, this is Karen from Human Resources. I'm about to interview Daniel Morgan for the marketing manager position, but I can't find his resume. Can you help me?",
       "sub_questions": [
-        { "q": "Where does Daniel work now, and what is his position?", "prep_seconds": 3, "response_seconds": 15, "sample": "Daniel currently works at Brightline Foods. He has been a senior marketing specialist there since twenty eighteen." },
-        { "q": "I think he got his MBA in two thousand nine. Is that correct?", "prep_seconds": 3, "response_seconds": 15, "sample": "No, that's not correct. He received his bachelor's degree in Communications from Lakeview College in two thousand nine. He got his MBA from Northfield University in twenty twelve." },
-        { "q": "Could you give me the details of his work experience?", "prep_seconds": 3, "response_seconds": 30, "sample": "Sure. Daniel has three positions on his resume. First, from two thousand nine to twenty twelve, he was a sales representative at Vista Home Products. Then, from twenty thirteen to twenty eighteen, he worked as a marketing assistant at Cole and Partners Advertising. Since twenty eighteen, he has been a senior marketing specialist at Brightline Foods, and he was named Employee of the Year there in twenty twenty-one." }
-      ]
+        {
+          "q": "Where does Daniel work now, and what is his position?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "Daniel currently works at Brightline Foods. He has been a senior marketing specialist there since twenty eighteen.",
+          "q_audio": "assets/audio/speaking/s-ri-005/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-005/q1-sample.mp3"
+        },
+        {
+          "q": "I think he got his MBA in two thousand nine. Is that correct?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "No, that's not correct. He received his bachelor's degree in Communications from Lakeview College in two thousand nine. He got his MBA from Northfield University in twenty twelve.",
+          "q_audio": "assets/audio/speaking/s-ri-005/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-005/q2-sample.mp3"
+        },
+        {
+          "q": "Could you give me the details of his work experience?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "Sure. Daniel has three positions on his resume. First, from two thousand nine to twenty twelve, he was a sales representative at Vista Home Products. Then, from twenty thirteen to twenty eighteen, he worked as a marketing assistant at Cole and Partners Advertising. Since twenty eighteen, he has been a senior marketing specialist at Brightline Foods, and he was named Employee of the Year there in twenty twenty-one.",
+          "q_audio": "assets/audio/speaking/s-ri-005/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-005/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-005/prompt.mp3"
     },
     {
       "id": "s-ri-006",
@@ -93,10 +232,32 @@
       "context": "Greenfield Public Library — Events in May\n\nDate        Time            Event                                  Location\nMay 4 (Sat)  10:00 a.m.     Story Time for Children (ages 3-6)    Children's Room\nMay 9 (Thu)  6:30 p.m.      Author Talk: Helen Brooks              Main Hall\nMay 15 (Wed) 7:00 p.m.      Book Club: \"The Silent River\"          Room 2\nMay 18 (Sat) 2:00 p.m.      Computer Basics Workshop               Computer Lab\nMay 25 (Sat) 10:00 a.m.     Used Book Sale (until 4 p.m.)          Lobby\n\nAll events are free. Registration required for the Computer Basics Workshop.",
       "prompt": "Hi, I'm interested in some of the library's events this month. Could you give me some information?",
       "sub_questions": [
-        { "q": "When is the author talk, and where will it be held?", "prep_seconds": 3, "response_seconds": 15, "sample": "The author talk with Helen Brooks is on Thursday, May ninth, at six thirty p.m. It will be held in the Main Hall." },
-        { "q": "I'd like to go to the computer workshop. I can just show up, right?", "prep_seconds": 3, "response_seconds": 15, "sample": "Actually, you need to register in advance for the Computer Basics Workshop. It's free, but registration is required. It's on May eighteenth at two p.m." },
-        { "q": "What events are happening on Saturdays this month?", "prep_seconds": 3, "response_seconds": 30, "sample": "There are three Saturday events this month. First, on May fourth at ten a.m., there's Story Time for children aged three to six in the Children's Room. Second, on May eighteenth at two p.m., we have the Computer Basics Workshop in the Computer Lab. And finally, on May twenty-fifth, there's a used book sale in the lobby from ten a.m. to four p.m. All of them are free." }
-      ]
+        {
+          "q": "When is the author talk, and where will it be held?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "The author talk with Helen Brooks is on Thursday, May ninth, at six thirty p.m. It will be held in the Main Hall.",
+          "q_audio": "assets/audio/speaking/s-ri-006/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-006/q1-sample.mp3"
+        },
+        {
+          "q": "I'd like to go to the computer workshop. I can just show up, right?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "Actually, you need to register in advance for the Computer Basics Workshop. It's free, but registration is required. It's on May eighteenth at two p.m.",
+          "q_audio": "assets/audio/speaking/s-ri-006/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-006/q2-sample.mp3"
+        },
+        {
+          "q": "What events are happening on Saturdays this month?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "There are three Saturday events this month. First, on May fourth at ten a.m., there's Story Time for children aged three to six in the Children's Room. Second, on May eighteenth at two p.m., we have the Computer Basics Workshop in the Computer Lab. And finally, on May twenty-fifth, there's a used book sale in the lobby from ten a.m. to four p.m. All of them are free.",
+          "q_audio": "assets/audio/speaking/s-ri-006/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-006/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-006/prompt.mp3"
     },
     {
       "id": "s-ri-007",
@@ -104,10 +265,32 @@
       "context": "New Employee Orientation — Halvorsen Engineering\nMonday, September 14 — Building C\n\n8:45 a.m.    Welcome coffee (Lobby)\n9:00 a.m.    Company history and values — CEO Robert Halvorsen (Auditorium)\n10:00 a.m.   Health and safety training — Linda Wu (Room 110)\n11:00 a.m.   IT setup: email and security passwords — IT Dept. (Computer Room)\n12:00 p.m.   Lunch with team leaders (Cafeteria)\n1:30 p.m.    Employee benefits overview — HR Dept. (Room 110)\n2:30 p.m.    Building tour — moved to Tuesday, 9:00 a.m.\n3:00 p.m.    Q&A session — HR Dept. (Room 110)",
       "prompt": "Hi, I'm starting work at Halvorsen Engineering next week, and I have some questions about the orientation.",
       "sub_questions": [
-        { "q": "What time should I arrive, and where should I go first?", "prep_seconds": 3, "response_seconds": 15, "sample": "The orientation is on Monday, September fourteenth, in Building C. You should arrive by eight forty-five for the welcome coffee in the lobby." },
-        { "q": "There's a building tour on Monday afternoon, right?", "prep_seconds": 3, "response_seconds": 15, "sample": "Actually, the building tour has been moved. It will now take place on Tuesday morning at nine a.m. instead of Monday afternoon." },
-        { "q": "Could you tell me about all the sessions led by the Human Resources department?", "prep_seconds": 3, "response_seconds": 30, "sample": "Sure. The HR department is leading two sessions, both in Room one-ten. First, at one thirty p.m., there's an overview of employee benefits. Then, at three p.m., HR will hold a question-and-answer session, so you can ask anything you'd like to know about the company. Both sessions are in the afternoon, after lunch with your team leaders." }
-      ]
+        {
+          "q": "What time should I arrive, and where should I go first?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "The orientation is on Monday, September fourteenth, in Building C. You should arrive by eight forty-five for the welcome coffee in the lobby.",
+          "q_audio": "assets/audio/speaking/s-ri-007/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-007/q1-sample.mp3"
+        },
+        {
+          "q": "There's a building tour on Monday afternoon, right?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "Actually, the building tour has been moved. It will now take place on Tuesday morning at nine a.m. instead of Monday afternoon.",
+          "q_audio": "assets/audio/speaking/s-ri-007/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-007/q2-sample.mp3"
+        },
+        {
+          "q": "Could you tell me about all the sessions led by the Human Resources department?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "Sure. The HR department is leading two sessions, both in Room one-ten. First, at one thirty p.m., there's an overview of employee benefits. Then, at three p.m., HR will hold a question-and-answer session, so you can ask anything you'd like to know about the company. Both sessions are in the afternoon, after lunch with your team leaders.",
+          "q_audio": "assets/audio/speaking/s-ri-007/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-007/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-007/prompt.mp3"
     },
     {
       "id": "s-ri-008",
@@ -115,10 +298,362 @@
       "context": "Riverside Dental Clinic — Dr. Sophia Kim\nAppointments for Friday, November 20\n\nTime         Patient           Treatment            Notes\n9:00 a.m.    Paul Harris       Cleaning\n9:45 a.m.    Grace Lin         Tooth filling         New patient — bring insurance card\n10:30 a.m.   (open)\n11:00 a.m.   Omar Haddad       Check-up\n12:00 p.m.   Lunch\n1:00 p.m.    Lucy Bennett      Cleaning\n2:00 p.m.    Victor Moreno     Tooth filling         Rescheduled from Nov. 13\n3:00 p.m.    Clinic closes early — staff meeting",
       "prompt": "Hi, this is Dr. Kim. I'm on my way to the clinic, and I'd like to check my schedule for today.",
       "sub_questions": [
-        { "q": "Who is my first patient, and what time is the appointment?", "prep_seconds": 3, "response_seconds": 15, "sample": "Your first patient is Paul Harris at nine a.m. He's coming in for a cleaning." },
-        { "q": "I'll be seeing patients until five today, won't I?", "prep_seconds": 3, "response_seconds": 15, "sample": "No, the clinic closes early today at three p.m., because there's a staff meeting. Your last appointment is at two p.m. with Victor Moreno." },
-        { "q": "Can you tell me about the patients who are coming in for tooth fillings?", "prep_seconds": 3, "response_seconds": 30, "sample": "Sure. You have two patients for tooth fillings today. The first is Grace Lin at nine forty-five a.m. She's a new patient, so she'll bring her insurance card. The second is Victor Moreno at two p.m. His appointment was rescheduled from November thirteenth. Also, there's an open slot at ten thirty, in case you need extra time." }
-      ]
+        {
+          "q": "Who is my first patient, and what time is the appointment?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "Your first patient is Paul Harris at nine a.m. He's coming in for a cleaning.",
+          "q_audio": "assets/audio/speaking/s-ri-008/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-008/q1-sample.mp3"
+        },
+        {
+          "q": "I'll be seeing patients until five today, won't I?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "No, the clinic closes early today at three p.m., because there's a staff meeting. Your last appointment is at two p.m. with Victor Moreno.",
+          "q_audio": "assets/audio/speaking/s-ri-008/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-008/q2-sample.mp3"
+        },
+        {
+          "q": "Can you tell me about the patients who are coming in for tooth fillings?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "Sure. You have two patients for tooth fillings today. The first is Grace Lin at nine forty-five a.m. She's a new patient, so she'll bring her insurance card. The second is Victor Moreno at two p.m. His appointment was rescheduled from November thirteenth. Also, there's an open slot at ten thirty, in case you need extra time.",
+          "q_audio": "assets/audio/speaking/s-ri-008/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-008/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-008/prompt.mp3"
+    },
+    {
+      "id": "s-ri-009",
+      "level": 2,
+      "context": "Quarterly Sales Meeting — Agenda\nBrennan Office Supplies\nThursday, April 10 | Conference Room 3B\n\n9:00 a.m.    Welcome and coffee                    Laura Chen, Sales Director\n9:15 a.m.    First-quarter sales results           Mark Ortiz\n10:00 a.m.   New product line: eco-friendly paper  Priya Nair\n10:45 a.m.   Break\n11:00 a.m.   Customer feedback survey results      Tom Walsh\n11:45 a.m.   Sales targets for the second quarter  Laura Chen\n12:30 p.m.   Lunch (provided — cafeteria)",
+      "prompt": "Hi, this is Kevin from the Denver branch. I'll be attending the sales meeting next week, but I don't have the agenda. Could you answer a few questions for me?",
+      "sub_questions": [
+        {
+          "q": "What time does the meeting start, and where is it being held?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "The meeting starts at nine a.m. on Thursday, April tenth, and it's being held in Conference Room 3B.",
+          "q_audio": "assets/audio/speaking/s-ri-009/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-009/q1-sample.mp3"
+        },
+        {
+          "q": "I heard that we have to bring our own lunch. Is that right?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "Actually, no. Lunch is provided, so you don't need to bring anything. It will be served in the cafeteria at twelve thirty.",
+          "q_audio": "assets/audio/speaking/s-ri-009/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-009/q2-sample.mp3"
+        },
+        {
+          "q": "Can you tell me about the sessions that Laura Chen is leading?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "Sure. Laura Chen, the sales director, is leading two sessions. First, she'll give the welcome at nine a.m., and coffee will be served. Then, at the end of the meeting, at eleven forty-five, she'll talk about the sales targets for the second quarter. After her second session, everyone will have lunch together in the cafeteria.",
+          "q_audio": "assets/audio/speaking/s-ri-009/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-009/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-009/prompt.mp3"
+    },
+    {
+      "id": "s-ri-010",
+      "level": 2,
+      "context": "Travel Itinerary — Mr. Jacob Fischer\nSales Trip to Tokyo, Japan\n\nMon., Sept. 8     Depart Chicago 11:30 a.m. (Skyway Airlines 207)\nTue., Sept. 9     Arrive Tokyo Narita 3:10 p.m. — Hotel: Ginza Park Hotel\nWed., Sept. 10    10:00 a.m. Meeting with Hoshino Trading\n                  6:30 p.m. Dinner with Hoshino managers\nThu., Sept. 11    9:00 a.m. Factory tour — Yokohama (train from hotel)\n                  3:00 p.m. Meeting with Akira Electronics\nFri., Sept. 12    Depart Tokyo 5:45 p.m. (Skyway Airlines 208)",
+      "prompt": "Hello, this is Jacob Fischer. I'm preparing for my trip to Tokyo, but I can't find my itinerary. Could you check a few details for me?",
+      "sub_questions": [
+        {
+          "q": "What time does my flight leave Chicago, and which airline am I flying?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "Your flight leaves Chicago at eleven thirty a.m. on Monday, September eighth. You're flying Skyway Airlines, flight two-oh-seven.",
+          "q_audio": "assets/audio/speaking/s-ri-010/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-010/q1-sample.mp3"
+        },
+        {
+          "q": "I'll be driving to the factory tour in Yokohama, right?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "Actually, you won't be driving. You're taking the train from your hotel to Yokohama. The factory tour begins at nine a.m. on Thursday.",
+          "q_audio": "assets/audio/speaking/s-ri-010/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-010/q2-sample.mp3"
+        },
+        {
+          "q": "Could you tell me about all of my meetings during the trip?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "Of course. You have two meetings. The first one is with Hoshino Trading on Wednesday, September tenth, at ten a.m. On the same day, you'll also have dinner with the Hoshino managers at six thirty p.m. The second meeting is with Akira Electronics on Thursday at three p.m., after your factory tour in Yokohama.",
+          "q_audio": "assets/audio/speaking/s-ri-010/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-010/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-010/prompt.mp3"
+    },
+    {
+      "id": "s-ri-011",
+      "level": 1,
+      "context": "Lakeview Fitness Center — Weekly Class Schedule\n\nClass              Day(s)            Time            Instructor\nMorning Yoga       Mon. / Wed.       7:00–8:00 a.m.  Emma Rossi\nIndoor Cycling     Tue. / Thu.       6:00–6:45 p.m.  Ben Carter\nPilates            Wed.              6:00–7:00 p.m.  Emma Rossi\nBoxing Basics      Fri.              7:00–8:00 p.m.  Luis Gomez\nFamily Swim        Sat.              10:00–11:30 a.m. (Pool)\n\nAll classes free for members. Non-members: $12 per class.",
+      "prompt": "Hi, I'm thinking about joining your fitness center, and I'd like to know about your classes.",
+      "sub_questions": [
+        {
+          "q": "What time is the indoor cycling class, and who teaches it?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "The indoor cycling class is on Tuesdays and Thursdays from six to six forty-five p.m. It's taught by Ben Carter.",
+          "q_audio": "assets/audio/speaking/s-ri-011/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-011/q1-sample.mp3"
+        },
+        {
+          "q": "I'm not a member yet. Do I have to pay for classes?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "Yes, you do. Classes are free for members, but non-members pay twelve dollars per class. You might save money by becoming a member.",
+          "q_audio": "assets/audio/speaking/s-ri-011/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-011/q2-sample.mp3"
+        },
+        {
+          "q": "I really like Emma Rossi. Could you tell me about the classes she teaches?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "Sure. Emma Rossi teaches two classes. The first is Morning Yoga, on Mondays and Wednesdays from seven to eight a.m. The second is Pilates, which is on Wednesdays from six to seven p.m. So if you want, you could take both of her classes on Wednesday, one in the morning and one in the evening.",
+          "q_audio": "assets/audio/speaking/s-ri-011/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-011/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-011/prompt.mp3"
+    },
+    {
+      "id": "s-ri-012",
+      "level": 3,
+      "context": "RESUME — Natalie Brooks\nApplying for: Senior Accountant\n\nEducation\n  2016   Master of Accounting, Westfield University\n  2014   B.A. in Economics, Westfield University\n\nWork Experience\n  2020–present   Accountant, Harlow & Pierce Consulting\n  2016–2020      Junior Accountant, Greenline Logistics\n\nCertifications\n  Certified Public Accountant (CPA), 2018\n\nSkills\n  Financial reporting software, budgeting, fluent in Spanish",
+      "prompt": "Hi, this is Robert from the finance department. I'm interviewing Natalie Brooks this afternoon, and I'd like to review her resume before I meet her.",
+      "sub_questions": [
+        {
+          "q": "Where is she working now, and what is her position?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "She's currently working as an accountant at Harlow and Pierce Consulting. She has been there since 2020.",
+          "q_audio": "assets/audio/speaking/s-ri-012/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-012/q1-sample.mp3"
+        },
+        {
+          "q": "She doesn't have a professional certification, does she?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "Actually, she does. She became a Certified Public Accountant, or CPA, in 2018, so she's fully qualified.",
+          "q_audio": "assets/audio/speaking/s-ri-012/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-012/q2-sample.mp3"
+        },
+        {
+          "q": "Can you tell me about her education and her previous work experience?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "Of course. For her education, she received a bachelor's degree in economics from Westfield University in 2014. Then she earned a master's degree in accounting from the same university in 2016. As for her previous work experience, before joining Harlow and Pierce, she worked as a junior accountant at Greenline Logistics from 2016 to 2020. She also speaks Spanish fluently, which could be useful.",
+          "q_audio": "assets/audio/speaking/s-ri-012/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-012/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-012/prompt.mp3"
+    },
+    {
+      "id": "s-ri-013",
+      "level": 2,
+      "context": "Riverside Community College — Evening Courses, Fall Term\nAll courses run 10 weeks, starting September 15\n\nCourse                       Day      Time            Room    Fee\nIntroduction to Photography   Mon.     6:30–8:30 p.m.  A102    $180\nBusiness English              Tue.     7:00–9:00 p.m.  B210    $150\nWeb Design Basics             Wed.     6:00–8:00 p.m.  Lab 3   $220\nSpanish for Beginners         Thu.     6:30–8:00 p.m.  B105    $150\nPublic Speaking               Thu.     7:00–9:00 p.m.  A204    $160\n\n* Register online by September 5 for a 10% discount.",
+      "prompt": "Hello, I'm interested in taking an evening course at your college this fall. Could I ask you a few questions?",
+      "sub_questions": [
+        {
+          "q": "When do the courses start, and how long do they last?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "All of the courses start on September fifteenth, and each one runs for ten weeks.",
+          "q_audio": "assets/audio/speaking/s-ri-013/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-013/q1-sample.mp3"
+        },
+        {
+          "q": "I heard the Web Design course costs one hundred fifty dollars. Is that correct?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "No, I'm afraid that's not correct. Web Design Basics costs two hundred twenty dollars. However, if you register online by September fifth, you'll get a ten percent discount.",
+          "q_audio": "assets/audio/speaking/s-ri-013/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-013/q2-sample.mp3"
+        },
+        {
+          "q": "I can only take classes on Thursdays. What courses are available on that day?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "There are two courses on Thursdays. The first is Spanish for Beginners, from six thirty to eight p.m. in Room B105, and it costs one hundred fifty dollars. The second is Public Speaking, from seven to nine p.m. in Room A204, and the fee is one hundred sixty dollars. Since the times overlap, you'll need to choose one of them.",
+          "q_audio": "assets/audio/speaking/s-ri-013/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-013/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-013/prompt.mp3"
+    },
+    {
+      "id": "s-ri-014",
+      "level": 2,
+      "context": "Harbor City Food & Music Festival — Saturday, July 19\nCentral Park, Main Lawn\n\n11:00 a.m.   Opening ceremony — Mayor Diane Wallace\n11:30 a.m.   Cooking demonstration: Seafood Pasta — Chef Marco Bellini\n1:00 p.m.    Live music: The Blue Harbor Jazz Band\n2:30 p.m.    Children's craft workshop (Tent B)\n4:00 p.m.    Cooking demonstration: Thai Street Food — Chef Anong Siri\n6:00 p.m.    Live music: Sunset Drive (rock)\n8:30 p.m.    Fireworks over the lake\n\nAdmission: free | Food tickets: $5 each",
+      "prompt": "Hi, I saw a poster about the food and music festival, and I'd like to get some more information.",
+      "sub_questions": [
+        {
+          "q": "Where is the festival being held, and how much does it cost to get in?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "The festival is being held on the main lawn in Central Park on Saturday, July nineteenth, and admission is free. Food tickets cost five dollars each.",
+          "q_audio": "assets/audio/speaking/s-ri-014/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-014/q1-sample.mp3"
+        },
+        {
+          "q": "The festival ends at six o'clock, right?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "Actually, it goes on later than that. At six p.m. there's a rock concert by Sunset Drive, and the festival ends with fireworks over the lake at eight thirty.",
+          "q_audio": "assets/audio/speaking/s-ri-014/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-014/q2-sample.mp3"
+        },
+        {
+          "q": "I love cooking. Can you tell me about the cooking demonstrations?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "Sure. There are two cooking demonstrations. The first is at eleven thirty a.m., right after the opening ceremony. Chef Marco Bellini will show you how to make seafood pasta. The second is at four p.m., when Chef Anong Siri will demonstrate Thai street food. So you can enjoy both Italian and Thai cooking during the day.",
+          "q_audio": "assets/audio/speaking/s-ri-014/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-014/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-014/prompt.mp3"
+    },
+    {
+      "id": "s-ri-015",
+      "level": 3,
+      "context": "Annual Conference on Healthcare Technology\nMarlowe Convention Center — Day 2 Program (Friday, March 7)\n\n8:30 a.m.    Registration and breakfast (Lobby)\n9:00 a.m.    Keynote: The Future of Telemedicine — Dr. Alan Pierce\n10:15 a.m.   Panel: Protecting Patient Data — Room 201\n11:30 a.m.   Workshop: AI Tools for Diagnosis — Room 305 (cancelled)\n12:30 p.m.   Lunch\n2:00 p.m.    Workshop: Wearable Health Devices — Room 305\n3:30 p.m.    Presentation: Hospital Robotics — Dr. Maya Singh\n5:00 p.m.    Closing reception (Rooftop Terrace)",
+      "prompt": "Hi, I'm attending the healthcare technology conference, and I have some questions about the second day.",
+      "sub_questions": [
+        {
+          "q": "What is the first event of the day, and where is it?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "The first event is registration and breakfast, starting at eight thirty a.m. in the lobby. Then the keynote speech begins at nine.",
+          "q_audio": "assets/audio/speaking/s-ri-015/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-015/q1-sample.mp3"
+        },
+        {
+          "q": "I'm planning to go to the workshop on AI tools for diagnosis at eleven thirty. That's in Room 305, right?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "I'm sorry, but that workshop has been cancelled. However, there's another workshop in Room 305 at two p.m., about wearable health devices.",
+          "q_audio": "assets/audio/speaking/s-ri-015/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-015/q2-sample.mp3"
+        },
+        {
+          "q": "Can you tell me about the sessions that are given by doctors?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "Sure. There are two sessions given by doctors. The first is the keynote speech at nine a.m., by Dr. Alan Pierce, called The Future of Telemedicine. The second is a presentation on hospital robotics by Dr. Maya Singh at three thirty p.m. After that, at five p.m., there's a closing reception on the rooftop terrace, where you might have a chance to talk with the speakers.",
+          "q_audio": "assets/audio/speaking/s-ri-015/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-015/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-015/prompt.mp3"
+    },
+    {
+      "id": "s-ri-016",
+      "level": 1,
+      "context": "Greenwood Apartments — Moving Day Checklist & Schedule\nNew resident: Ms. Hannah Lee, Unit 5C\nSaturday, June 21\n\n8:00 a.m.    Pick up keys at the management office (bring photo ID)\n9:00 a.m.    Moving truck arrives — use the service elevator only\n12:00 p.m.   Internet installation (Speedline technician)\n2:00 p.m.    Furniture delivery — sofa and dining table\n4:00 p.m.    Building orientation with manager Mr. Diaz\n\nNote: Parking for moving trucks available at the rear entrance until 1:00 p.m.",
+      "prompt": "Hi, this is Hannah Lee. I'm moving into my new apartment on Saturday, and I'd like to confirm the schedule.",
+      "sub_questions": [
+        {
+          "q": "Where do I pick up my keys, and what time?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "You can pick up your keys at the management office at eight a.m. Please remember to bring a photo ID.",
+          "q_audio": "assets/audio/speaking/s-ri-016/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-016/q1-sample.mp3"
+        },
+        {
+          "q": "My moving truck can use the main elevator, can't it?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "No, I'm sorry. The movers have to use the service elevator only. Also, the truck can park at the rear entrance until one p.m.",
+          "q_audio": "assets/audio/speaking/s-ri-016/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-016/q2-sample.mp3"
+        },
+        {
+          "q": "What will happen after lunch on moving day?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "In the afternoon, two things are scheduled. First, at two p.m., your furniture will be delivered: a sofa and a dining table. Then, at four p.m., you'll have a building orientation with the manager, Mr. Diaz. He'll show you around and explain the building rules. Also, just before lunch, at noon, a Speedline technician will come to install your internet.",
+          "q_audio": "assets/audio/speaking/s-ri-016/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-016/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-016/prompt.mp3"
+    },
+    {
+      "id": "s-ri-017",
+      "level": 3,
+      "context": "Staff Training Schedule — Customer Service Department\nWeek of October 13 | Training Room 2\n\nDate        Time              Topic                              Trainer\nMon. 13     9:00–11:00 a.m.   Handling customer complaints       Sarah Kim\nTue. 14     2:00–4:00 p.m.    New ticketing software             IT Team\nWed. 15     9:00–10:30 a.m.   Phone etiquette                    Sarah Kim\nThu. 16     —                 No training (company holiday)\nFri. 17     1:00–3:00 p.m.    Product updates: Model X200 series  James Holt\n\nAttendance required for all full-time staff. Part-time staff: Monday and Friday only.",
+      "prompt": "Hi, this is Daniel. I just started in customer service, and I'd like to ask about the training sessions next week.",
+      "sub_questions": [
+        {
+          "q": "Where are the training sessions held, and who teaches the session on Monday?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "All the sessions are held in Training Room 2. The Monday session, on handling customer complaints, is taught by Sarah Kim.",
+          "q_audio": "assets/audio/speaking/s-ri-017/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-017/q1-sample.mp3"
+        },
+        {
+          "q": "There's training every day next week, right?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "Not quite. There's no training on Thursday, October sixteenth, because it's a company holiday. There are sessions on the other four days.",
+          "q_audio": "assets/audio/speaking/s-ri-017/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-017/q2-sample.mp3"
+        },
+        {
+          "q": "I work part-time. Could you tell me about the sessions I need to attend?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "Sure. Part-time staff only need to attend the sessions on Monday and Friday. On Monday, October thirteenth, from nine to eleven a.m., Sarah Kim will teach you how to handle customer complaints. Then on Friday, from one to three p.m., James Holt will give you product updates on the Model X200 series. Both sessions are in Training Room 2.",
+          "q_audio": "assets/audio/speaking/s-ri-017/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-017/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-017/prompt.mp3"
+    },
+    {
+      "id": "s-ri-018",
+      "level": 2,
+      "context": "Seaside Hotel — Wedding Reception Program\nThe Wedding of Michael Tran & Olivia Grant\nSaturday, May 24 | Crystal Ballroom\n\n5:00 p.m.    Guest arrival and welcome drinks (Garden Terrace)\n6:00 p.m.    Entrance of the bride and groom\n6:15 p.m.    Speeches — best man (David Tran) and maid of honor (Emily Ross)\n6:45 p.m.    Dinner served\n8:00 p.m.    Cake cutting\n8:15 p.m.    Live band and dancing\n10:30 p.m.   Reception ends\n\nParking: free in the hotel garage",
+      "prompt": "Hi, I've been invited to Michael and Olivia's wedding reception, but I lost the invitation. Could you give me some details?",
+      "sub_questions": [
+        {
+          "q": "What time should guests arrive, and where should we go first?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "Guests should arrive at five p.m. and go to the Garden Terrace first, where welcome drinks will be served.",
+          "q_audio": "assets/audio/speaking/s-ri-018/q1.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-018/q1-sample.mp3"
+        },
+        {
+          "q": "I'll need to pay for parking at the hotel, won't I?",
+          "prep_seconds": 3,
+          "response_seconds": 15,
+          "sample": "No, you won't. Parking is free in the hotel garage, so you don't need to worry about it.",
+          "q_audio": "assets/audio/speaking/s-ri-018/q2.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-018/q2-sample.mp3"
+        },
+        {
+          "q": "What will happen during the reception after the bride and groom arrive?",
+          "prep_seconds": 3,
+          "response_seconds": 30,
+          "sample": "After the bride and groom enter at six p.m., there will be speeches at six fifteen by the best man, David Tran, and the maid of honor, Emily Ross. Dinner will be served at six forty-five. Then, at eight p.m., the couple will cut the cake, and at eight fifteen, a live band will start playing for dancing. The reception ends at ten thirty.",
+          "q_audio": "assets/audio/speaking/s-ri-018/q3.mp3",
+          "sample_audio": "assets/audio/speaking/s-ri-018/q3-sample.mp3"
+        }
+      ],
+      "prompt_audio": "assets/audio/speaking/s-ri-018/prompt.mp3"
     }
   ]
 }

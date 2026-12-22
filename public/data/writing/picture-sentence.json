@@ -21,86 +21,455 @@
     "Chỉ viết điều thấy trong tranh; đừng đoán chi tiết không có (tên người, màu sắc không rõ)."
   ],
   "templates": [
-    { "label_vi": "Hành động đang diễn ra", "en": "[Subject] is/are + V-ing + [object] + [place]." },
-    { "label_vi": "Vị trí vật thể", "en": "There is/are + [noun] + [preposition] + [place]." },
-    { "label_vi": "Bị động trạng thái", "en": "[Noun] is/are + V3 + [preposition] + [place]. (Boxes are stacked on the shelves.)" },
-    { "label_vi": "Liên từ while", "en": "[Clause 1] while [clause 2]. (A man is reading while a woman is jogging.)" },
-    { "label_vi": "Liên từ because / so", "en": "[Clause], because [clause]. / [Clause], so [clause]." },
-    { "label_vi": "So that (mục đích)", "en": "[Clause] so that [subject] can + V." },
-    { "label_vi": "Mệnh đề quan hệ", "en": "[Noun] who/which + [verb] ..." }
+    {
+      "label_vi": "Hành động đang diễn ra",
+      "en": "[Subject] is/are + V-ing + [object] + [place]."
+    },
+    {
+      "label_vi": "Vị trí vật thể",
+      "en": "There is/are + [noun] + [preposition] + [place]."
+    },
+    {
+      "label_vi": "Bị động trạng thái",
+      "en": "[Noun] is/are + V3 + [preposition] + [place]. (Boxes are stacked on the shelves.)"
+    },
+    {
+      "label_vi": "Liên từ while",
+      "en": "[Clause 1] while [clause 2]. (A man is reading while a woman is jogging.)"
+    },
+    {
+      "label_vi": "Liên từ because / so",
+      "en": "[Clause], because [clause]. / [Clause], so [clause]."
+    },
+    {
+      "label_vi": "So that (mục đích)",
+      "en": "[Clause] so that [subject] can + V."
+    },
+    {
+      "label_vi": "Mệnh đề quan hệ",
+      "en": "[Noun] who/which + [verb] ..."
+    }
   ],
   "items": [
-    { "id": "w-ps-001", "level": 1, "image": "assets/images/scenes/office-typing.svg", "keywords": ["man", "type"],
-      "samples": ["A man is typing on a laptop keyboard.", "The man is typing at his desk in front of a window."],
-      "notes_vi": "'type' đổi thành 'typing' (hiện tại tiếp diễn). type + on a keyboard/laptop." },
-    { "id": "w-ps-002", "level": 2, "image": "assets/images/scenes/meeting-room.svg", "keywords": ["point", "while"],
-      "samples": ["A woman is pointing at a chart while her colleagues are sitting around the table.", "While four people are seated at the table, a woman is pointing at the screen."],
-      "notes_vi": "'while' nối 2 mệnh đề cùng diễn ra; 'point at/to + vật'. Mỗi vế cần chủ ngữ + động từ." },
-    { "id": "w-ps-003", "level": 1, "image": "assets/images/scenes/woman-phone-window.svg", "keywords": ["talk", "phone"],
-      "samples": ["A woman is talking on her phone by the window.", "The woman is talking on a mobile phone while holding a folder."],
-      "notes_vi": "Cụm cố định 'talk on the phone' (giới từ ON, không dùng 'in' hay 'by')." },
-    { "id": "w-ps-004", "level": 1, "image": "assets/images/scenes/photocopier.svg", "keywords": ["make", "copies"],
-      "samples": ["A man is making copies at the photocopier.", "The man in a tie is making copies of some documents."],
-      "notes_vi": "Collocation 'make copies' (không dùng 'do copies'). 'make' đổi thành 'making'." },
-    { "id": "w-ps-005", "level": 2, "image": "assets/images/scenes/warehouse-boxes.svg", "keywords": ["push", "loaded"],
-      "samples": ["A worker is pushing a hand truck loaded with boxes.", "The man is pushing a cart that is loaded with cardboard boxes."],
-      "notes_vi": "'loaded with' là phân từ bị động rút gọn bổ nghĩa cho danh từ (a hand truck (which is) loaded with...)." },
-    { "id": "w-ps-006", "level": 2, "image": "assets/images/scenes/construction-ladder.svg", "keywords": ["ladder", "hold"],
-      "samples": ["One worker is holding the ladder while another is climbing it.", "A man is holding a ladder that is leaning against the house."],
-      "notes_vi": "'hold' → 'holding'. Có thể dùng 'one ... another ...' để nói về 2 người. lean against: dựa vào." },
-    { "id": "w-ps-007", "level": 1, "image": "assets/images/scenes/restaurant-waiter.svg", "keywords": ["waiter", "pour"],
-      "samples": ["A waiter is pouring water into a glass.", "The waiter is pouring water for a couple at their table."],
-      "notes_vi": "pour + chất lỏng + into + vật chứa. Chủ ngữ số ít 'A waiter' → 'is pouring'." },
-    { "id": "w-ps-008", "level": 2, "image": "assets/images/scenes/cafe-outdoor.svg", "keywords": ["empty", "under"],
-      "samples": ["The tables under the umbrellas are empty.", "There are empty chairs and tables under the umbrellas."],
-      "notes_vi": "'empty' là tính từ (đứng sau to be hoặc trước danh từ); 'under' là giới từ + cụm danh từ. Tranh không có người — đừng viết 'people are sitting'." },
-    { "id": "w-ps-009", "level": 1, "image": "assets/images/scenes/kitchen-chef.svg", "keywords": ["chef", "vegetables"],
-      "samples": ["A chef is chopping vegetables on a cutting board.", "The chef in a white hat is cutting some vegetables in the kitchen."],
-      "notes_vi": "'vegetables' danh từ đếm được số nhiều. Động từ phù hợp: chop, cut, slice." },
-    { "id": "w-ps-010", "level": 2, "image": "assets/images/scenes/grocery-shelves.svg", "keywords": ["reach", "shelf"],
-      "samples": ["A woman is reaching for a product on the shelf.", "The shopper is reaching for a can on a shelf while pushing her cart."],
-      "notes_vi": "'reach for + vật' = với tay lấy. 'shelf' số nhiều là 'shelves' nếu muốn đổi dạng." },
-    { "id": "w-ps-011", "level": 2, "image": "assets/images/scenes/store-cashier.svg", "keywords": ["hand", "customer"],
-      "samples": ["A cashier is handing a shopping bag to a customer.", "The customer is taking a bag that the cashier is handing to him across the counter."],
-      "notes_vi": "'hand' ở đây là ĐỘNG TỪ (đưa): hand something to someone / hand someone something." },
-    { "id": "w-ps-012", "level": 3, "image": "assets/images/scenes/train-platform.svg", "keywords": ["as", "arrive"],
-      "samples": ["Passengers are waiting on the platform as a train arrives.", "As the train is arriving, a man is checking the departure board."],
-      "notes_vi": "'as' là liên từ (khi/trong lúc) nối 2 mệnh đề. 'arrive' là nội động từ — không có tân ngữ trực tiếp (arrive at/in + nơi)." },
-    { "id": "w-ps-013", "level": 2, "image": "assets/images/scenes/airport-checkin.svg", "keywords": ["suitcase", "place"],
-      "samples": ["A traveler is placing a suitcase on the scale.", "The suitcase has been placed on a scale at the check-in counter."],
-      "notes_vi": "'place' là động từ (đặt): place something on something. Có thể dùng bị động 'has been placed'." },
-    { "id": "w-ps-014", "level": 3, "image": "assets/images/scenes/bus-stop.svg", "keywords": ["line", "because"],
-      "samples": ["People are standing in line because a bus is pulling up to the stop.", "Several people have lined up at the bus stop because they are waiting for the bus."],
-      "notes_vi": "'line' có thể là danh từ (stand in line) hoặc động từ (line up). 'because' + mệnh đề đầy đủ; 'because of' + danh từ." },
-    { "id": "w-ps-015", "level": 2, "image": "assets/images/scenes/parking-lot.svg", "keywords": ["load", "trunk"],
-      "samples": ["A man is loading a bag into the trunk of his car.", "The man is loading something into the trunk in a parking lot."],
-      "notes_vi": "load + vật + into/onto + nơi chứa. trunk (Mỹ) = boot (Anh): cốp xe." },
-    { "id": "w-ps-016", "level": 3, "image": "assets/images/scenes/park-bench.svg", "keywords": ["read", "while"],
-      "samples": ["An elderly man is reading a newspaper on a bench while a woman is jogging nearby.", "While a woman jogs along the path, a man is reading on a bench."],
-      "notes_vi": "'while' + mệnh đề (S + V). Nếu cùng chủ ngữ có thể rút gọn: 'He is relaxing while reading a newspaper.'" },
-    { "id": "w-ps-017", "level": 3, "image": "assets/images/scenes/library-reading.svg", "keywords": ["student", "so that"],
-      "samples": ["A student is reading at a table so that he can prepare for an exam.", "The student has opened his laptop so that he can take notes while he reads."],
-      "notes_vi": "'so that' + S + can/could/will + V (chỉ mục đích). Phần mục đích là suy luận hợp lý, phần mô tả phải đúng tranh." },
-    { "id": "w-ps-018", "level": 2, "image": "assets/images/scenes/doctor-clinic.svg", "keywords": ["examine", "patient"],
-      "samples": ["A doctor is examining a patient with a stethoscope.", "The patient is being examined by a doctor in a white coat."],
-      "notes_vi": "'examine' ngoại động từ + tân ngữ. Bị động tiếp diễn: is being examined." },
-    { "id": "w-ps-019", "level": 2, "image": "assets/images/scenes/hotel-lobby.svg", "keywords": ["receptionist", "key card"],
-      "samples": ["The receptionist is handing a key card to a guest.", "A guest is receiving a key card from the receptionist at the front desk."],
-      "notes_vi": "'key card' là danh từ ghép đếm được — cần mạo từ a/the." },
-    { "id": "w-ps-020", "level": 2, "image": "assets/images/scenes/gardening.svg", "keywords": ["kneel", "plant"],
-      "samples": ["A woman is kneeling on the ground and planting flowers.", "The woman is kneeling while she plants some flowers in the garden."],
-      "notes_vi": "'plant' có thể là động từ (trồng) hoặc danh từ (cây). 'kneel' → 'kneeling'. Hai động từ nối bằng 'and' cùng chủ ngữ." },
-    { "id": "w-ps-021", "level": 2, "image": "assets/images/scenes/dock-boats.svg", "keywords": ["boats", "tie"],
-      "samples": ["Several boats are tied up at the dock.", "Boats have been tied to the pier while a man coils a rope."],
-      "notes_vi": "'tie' dùng bị động: boats are tied (up) at the dock. Đổi 'tie' → 'tied' là hợp lệ." },
-    { "id": "w-ps-022", "level": 2, "image": "assets/images/scenes/lab-scientist.svg", "keywords": ["look", "microscope"],
-      "samples": ["A scientist is looking into a microscope.", "The woman wearing safety goggles is looking through a microscope in the lab."],
-      "notes_vi": "look into/through a microscope (không dùng 'look a microscope'). 'look' là nội động từ — cần giới từ." },
-    { "id": "w-ps-023", "level": 3, "image": "assets/images/scenes/presentation-audience.svg", "keywords": ["speak", "audience"],
-      "samples": ["A man is speaking to the audience from a podium.", "Some members of the audience are taking notes while a man is speaking at the podium."],
-      "notes_vi": "'audience' là danh từ tập hợp: 'the audience is...' hoặc 'members of the audience are...'. speak to/at." },
-    { "id": "w-ps-024", "level": 3, "image": "assets/images/scenes/bike-street.svg", "keywords": ["ride", "in front of"],
-      "samples": ["A man is riding a bicycle in front of a shop.", "Bicycles are parked in a rack in front of a shop while a man rides past."],
-      "notes_vi": "'in front of' là giới từ + danh từ. 'ride' → 'riding' (bỏ e thêm -ing); ride a bike/bicycle." }
+    {
+      "id": "w-ps-001",
+      "level": 1,
+      "image": "assets/images/photos/p01-office-typing.jpg",
+      "keywords": [
+        "man",
+        "type"
+      ],
+      "samples": [
+        "A man is typing on a laptop.",
+        "The man is typing on his laptop at a wooden table."
+      ],
+      "notes_vi": "'type' → 'typing' (hiện tại tiếp diễn). type on a laptop/keyboard."
+    },
+    {
+      "id": "w-ps-002",
+      "level": 2,
+      "image": "assets/images/photos/p03-conference-room.jpg",
+      "keywords": [
+        "chair",
+        "around"
+      ],
+      "samples": [
+        "Many chairs have been placed around the table.",
+        "There are a lot of chairs around the long table."
+      ],
+      "notes_vi": "'around' là giới từ + cụm danh từ (around the table). Phòng không có người — đừng viết 'people are sitting'. 'chair' → 'chairs' (số nhiều)."
+    },
+    {
+      "id": "w-ps-003",
+      "level": 2,
+      "image": "assets/images/photos/p04-cafe-meeting.jpg",
+      "keywords": [
+        "write",
+        "while"
+      ],
+      "samples": [
+        "The man is writing in his planner while the woman is taking notes.",
+        "While the woman is writing in a notebook, the man is writing in a planner."
+      ],
+      "notes_vi": "'while' là liên từ → cần HAI mệnh đề có chủ ngữ + động từ. write in a notebook: viết vào sổ."
+    },
+    {
+      "id": "w-ps-004",
+      "level": 3,
+      "image": "assets/images/photos/p05-meeting-notes.jpg",
+      "keywords": [
+        "take",
+        "notes"
+      ],
+      "samples": [
+        "Some people are taking notes during a meeting.",
+        "A person is taking notes next to a laptop."
+      ],
+      "notes_vi": "take notes = ghi chép. Có thể dùng 'take' ở dạng V-ing. Chỉ thấy bàn tay, không thấy mặt — đừng đoán giới tính."
+    },
+    {
+      "id": "w-ps-005",
+      "level": 1,
+      "image": "assets/images/photos/p06-woman-phone.jpg",
+      "keywords": [
+        "woman",
+        "phone"
+      ],
+      "samples": [
+        "A woman is looking at her phone.",
+        "The woman is smiling at her phone."
+      ],
+      "notes_vi": "look at + tân ngữ. Cô ấy KHÔNG nói chuyện điện thoại — tránh 'talking on the phone'."
+    },
+    {
+      "id": "w-ps-006",
+      "level": 2,
+      "image": "assets/images/photos/p07-photocopiers.jpg",
+      "keywords": [
+        "copier",
+        "open"
+      ],
+      "samples": [
+        "The lid of one copier is open.",
+        "One of the copiers has an open lid."
+      ],
+      "notes_vi": "'open' có thể là tính từ (is open / an open lid). 'One of the + danh từ số nhiều' + động từ số ít."
+    },
+    {
+      "id": "w-ps-007",
+      "level": 1,
+      "image": "assets/images/photos/p08-forklift-boxes.jpg",
+      "keywords": [
+        "drive",
+        "forklift"
+      ],
+      "samples": [
+        "A man is driving a forklift in a warehouse.",
+        "The worker is driving a forklift that is carrying boxes."
+      ],
+      "notes_vi": "drive → driving. Mệnh đề quan hệ 'that is carrying boxes' bổ nghĩa cho forklift."
+    },
+    {
+      "id": "w-ps-008",
+      "level": 3,
+      "image": "assets/images/photos/p09-scaffolding.jpg",
+      "keywords": [
+        "stand",
+        "scaffolding"
+      ],
+      "samples": [
+        "Two workers are standing on bamboo scaffolding.",
+        "The workers are standing on scaffolding next to a white wall."
+      ],
+      "notes_vi": "'scaffolding' là danh từ không đếm được (không thêm -s, không dùng 'a'). stand on: đứng trên."
+    },
+    {
+      "id": "w-ps-009",
+      "level": 2,
+      "image": "assets/images/photos/p10-facade-platform.jpg",
+      "keywords": [
+        "platform",
+        "wear"
+      ],
+      "samples": [
+        "The workers on the platform are wearing hard hats.",
+        "Two men are wearing helmets while they stand on a platform."
+      ],
+      "notes_vi": "wear = mặc/đội (trạng thái). 'The workers on the platform' — cụm giới từ bổ nghĩa cho chủ ngữ số nhiều → 'are'."
+    },
+    {
+      "id": "w-ps-010",
+      "level": 1,
+      "image": "assets/images/photos/p11-window-cleaning.jpg",
+      "keywords": [
+        "clean",
+        "ladder"
+      ],
+      "samples": [
+        "A woman is cleaning a window on a ladder.",
+        "The woman is standing on a ladder to clean the window."
+      ],
+      "notes_vi": "clean → cleaning. 'to clean' chỉ mục đích. on a ladder: trên thang."
+    },
+    {
+      "id": "w-ps-011",
+      "level": 2,
+      "image": "assets/images/photos/p12-self-checkout.jpg",
+      "keywords": [
+        "cart",
+        "empty"
+      ],
+      "samples": [
+        "There is an empty shopping cart near the machines.",
+        "The shopping cart on the right is empty."
+      ],
+      "notes_vi": "'empty' là tính từ: an empty cart / the cart is empty. Dùng 'an' trước nguyên âm."
+    },
+    {
+      "id": "w-ps-012",
+      "level": 1,
+      "image": "assets/images/photos/p13-empty-checkout.jpg",
+      "keywords": [
+        "checkout",
+        "no"
+      ],
+      "samples": [
+        "There are no customers at the checkout counters.",
+        "There is no cashier at the checkout."
+      ],
+      "notes_vi": "'no' + danh từ: There are no customers / There is no cashier."
+    },
+    {
+      "id": "w-ps-013",
+      "level": 2,
+      "image": "assets/images/photos/p14-supermarket-aisle.jpg",
+      "keywords": [
+        "flag",
+        "hang"
+      ],
+      "samples": [
+        "Many small flags are hanging from the ceiling.",
+        "Rows of flags have been hung above the aisle."
+      ],
+      "notes_vi": "hang → hanging (đang treo – trạng thái) hoặc bị động 'have been hung'. Đừng viết 'someone is hanging flags'."
+    },
+    {
+      "id": "w-ps-014",
+      "level": 1,
+      "image": "assets/images/photos/p15-parking-lot.jpg",
+      "keywords": [
+        "car",
+        "park"
+      ],
+      "samples": [
+        "Many cars are parked in the parking lot.",
+        "Some cars are parked in front of the supermarket."
+      ],
+      "notes_vi": "be parked = được đỗ (bị động chỉ trạng thái). car → cars."
+    },
+    {
+      "id": "w-ps-015",
+      "level": 2,
+      "image": "assets/images/photos/p16-fruit-stall.jpg",
+      "keywords": [
+        "reach",
+        "fruit"
+      ],
+      "samples": [
+        "A woman is reaching for some fruit at a market stall.",
+        "The woman is reaching over a big pile of fruit."
+      ],
+      "notes_vi": "reach for: với lấy. 'fruit' thường không đếm được (some fruit)."
+    },
+    {
+      "id": "w-ps-016",
+      "level": 3,
+      "image": "assets/images/photos/p17-outdoor-market.jpg",
+      "keywords": [
+        "bend",
+        "because"
+      ],
+      "samples": [
+        "A woman is bending over the stall because she wants to choose some vegetables.",
+        "Because the vegetables are on a low table, the shopper is bending over."
+      ],
+      "notes_vi": "'because' là liên từ → hai mệnh đề đầy đủ. bend → bending. Phần lý do dùng điều hợp lý với tranh."
+    },
+    {
+      "id": "w-ps-017",
+      "level": 2,
+      "image": "assets/images/photos/p18-courtyard-cafe.jpg",
+      "keywords": [
+        "umbrella",
+        "over"
+      ],
+      "samples": [
+        "Large umbrellas are open over the tables.",
+        "There are white umbrellas over some of the tables."
+      ],
+      "notes_vi": "'over' = phía trên (che). umbrella → umbrellas; 'are open' (tính từ)."
+    },
+    {
+      "id": "w-ps-018",
+      "level": 1,
+      "image": "assets/images/photos/p19-sidewalk-cafe.jpg",
+      "keywords": [
+        "sit",
+        "cafe"
+      ],
+      "samples": [
+        "Many people are sitting at an outdoor cafe.",
+        "People are sitting outside a cafe and having drinks."
+      ],
+      "notes_vi": "sit → sitting (gấp đôi t). at a cafe / outside a cafe."
+    },
+    {
+      "id": "w-ps-019",
+      "level": 2,
+      "image": "assets/images/photos/p20-chefs-kitchen.jpg",
+      "keywords": [
+        "tray",
+        "vegetable"
+      ],
+      "samples": [
+        "The trays are full of sliced vegetables.",
+        "A chef is putting vegetables into a metal tray."
+      ],
+      "notes_vi": "be full of: đầy. vegetable → vegetables. Hai từ có thể đổi thứ tự."
+    },
+    {
+      "id": "w-ps-020",
+      "level": 1,
+      "image": "assets/images/photos/p21-cooking-class.jpg",
+      "keywords": [
+        "woman",
+        "chop"
+      ],
+      "samples": [
+        "Two women are chopping vegetables.",
+        "The women are chopping green vegetables on cutting boards."
+      ],
+      "notes_vi": "chop → chopping (gấp đôi p). Chủ ngữ số nhiều → 'are'."
+    },
+    {
+      "id": "w-ps-021",
+      "level": 3,
+      "image": "assets/images/photos/p22-kitchen-salads.jpg",
+      "keywords": [
+        "plate",
+        "prepare"
+      ],
+      "samples": [
+        "Many plates of salad have been prepared on the counters.",
+        "The cooks have prepared a lot of plates of salad."
+      ],
+      "notes_vi": "Dùng bị động hoàn thành 'have been prepared' hoặc chủ động 'have prepared'. plate → plates."
+    },
+    {
+      "id": "w-ps-022",
+      "level": 2,
+      "image": "assets/images/photos/p23-platform-waiting.jpg",
+      "keywords": [
+        "wait",
+        "platform"
+      ],
+      "samples": [
+        "Some passengers are waiting on the platform.",
+        "People are waiting on the platform for the next train."
+      ],
+      "notes_vi": "wait on the platform: chờ trên sân ga; wait for + đối tượng chờ."
+    },
+    {
+      "id": "w-ps-023",
+      "level": 1,
+      "image": "assets/images/photos/p24-woman-train.jpg",
+      "keywords": [
+        "woman",
+        "next to"
+      ],
+      "samples": [
+        "A woman is standing next to a train.",
+        "The woman next to the train is holding some bags."
+      ],
+      "notes_vi": "'next to' là giới từ + cụm danh từ (next to a train)."
+    },
+    {
+      "id": "w-ps-024",
+      "level": 2,
+      "image": "assets/images/photos/p25-platform-benches.jpg",
+      "keywords": [
+        "bench",
+        "along"
+      ],
+      "samples": [
+        "Wooden benches are lined up along the platform.",
+        "There are many benches along the station platform."
+      ],
+      "notes_vi": "'along' = dọc theo. be lined up: được xếp hàng."
+    },
+    {
+      "id": "w-ps-025",
+      "level": 1,
+      "image": "assets/images/photos/p27-bus-shelter.jpg",
+      "keywords": [
+        "bench",
+        "shelter"
+      ],
+      "samples": [
+        "There is a long bench in the bus shelter.",
+        "The bus shelter has a metal bench."
+      ],
+      "notes_vi": "There is + danh từ số ít. Nhà chờ trống — đừng viết 'people are waiting'."
+    },
+    {
+      "id": "w-ps-026",
+      "level": 1,
+      "image": "assets/images/photos/p29-double-decker.jpg",
+      "keywords": [
+        "bus",
+        "stop"
+      ],
+      "samples": [
+        "A double-decker bus has stopped at the bus stop.",
+        "The bus is parked at a bus stop on the street."
+      ],
+      "notes_vi": "'stop' có thể là động từ (has stopped) hoặc danh từ (a bus stop)."
+    },
+    {
+      "id": "w-ps-027",
+      "level": 1,
+      "image": "assets/images/photos/p30-bicycles-parked.jpg",
+      "keywords": [
+        "bicycle",
+        "row"
+      ],
+      "samples": [
+        "Many bicycles are parked in rows.",
+        "There are two long rows of bicycles."
+      ],
+      "notes_vi": "in rows: thành hàng. bicycle → bicycles; row → rows."
+    },
+    {
+      "id": "w-ps-028",
+      "level": 2,
+      "image": "assets/images/photos/p32-library-newspaper.jpg",
+      "keywords": [
+        "read",
+        "newspaper"
+      ],
+      "samples": [
+        "A man is reading a newspaper in the library.",
+        "The man with glasses is reading a newspaper at a table."
+      ],
+      "notes_vi": "read → reading. 'The man with glasses' — cụm giới từ mô tả người."
+    },
+    {
+      "id": "w-ps-029",
+      "level": 3,
+      "image": "assets/images/photos/p34-doctor-blood-pressure.jpg",
+      "keywords": [
+        "doctor",
+        "measure"
+      ],
+      "samples": [
+        "A doctor is measuring a patient's blood pressure.",
+        "The doctor is measuring the woman's blood pressure with a cuff."
+      ],
+      "notes_vi": "measure → measuring. Sở hữu cách: a patient's blood pressure."
+    },
+    {
+      "id": "w-ps-030",
+      "level": 2,
+      "image": "assets/images/photos/p40-mechanic.jpg",
+      "keywords": [
+        "pour",
+        "into"
+      ],
+      "samples": [
+        "A mechanic is pouring oil into a car engine.",
+        "The man is pouring oil into the engine through a funnel."
+      ],
+      "notes_vi": "pour + chất lỏng + into + vật chứa. through a funnel: qua cái phễu."
+    }
   ]
 }

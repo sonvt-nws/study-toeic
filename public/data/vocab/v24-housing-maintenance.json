@@ -12,7 +12,9 @@
       "example": "Tenants must give 30 days' notice before moving out.",
       "example_vi": "Người thuê phải báo trước 30 ngày trước khi chuyển đi.",
       "family": "tenancy (n)",
-      "note_vi": "tenant (người thuê) vs landlord (chủ nhà)."
+      "note_vi": "tenant (người thuê) vs landlord (chủ nhà).",
+      "audio": "assets/audio/vocab/v24/tenant.mp3",
+      "example_audio": "assets/audio/vocab/v24/tenant-ex.mp3"
     },
     {
       "word": "landlord",
@@ -21,7 +23,9 @@
       "meaning_vi": "chủ nhà (cho thuê)",
       "example": "The landlord agreed to repair the heating system.",
       "example_vi": "Chủ nhà đã đồng ý sửa hệ thống sưởi.",
-      "note_vi": "Nữ: landlady."
+      "note_vi": "Nữ: landlady.",
+      "audio": "assets/audio/vocab/v24/landlord.mp3",
+      "example_audio": "assets/audio/vocab/v24/landlord-ex.mp3"
     },
     {
       "word": "lease",
@@ -34,7 +38,9 @@
         "sign a lease",
         "renew a lease",
         "lease agreement"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v24/lease.mp3",
+      "example_audio": "assets/audio/vocab/v24/lease-ex.mp3"
     },
     {
       "word": "property",
@@ -46,7 +52,9 @@
       "collocations": [
         "property manager",
         "property value"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v24/property.mp3",
+      "example_audio": "assets/audio/vocab/v24/property-ex.mp3"
     },
     {
       "word": "real estate agent",
@@ -55,7 +63,9 @@
       "meaning_vi": "người môi giới bất động sản",
       "example": "A real estate agent showed us three apartments near the station.",
       "example_vi": "Một môi giới bất động sản đã cho chúng tôi xem ba căn hộ gần nhà ga.",
-      "note_vi": "Đồng nghĩa: realtor."
+      "note_vi": "Đồng nghĩa: realtor.",
+      "audio": "assets/audio/vocab/v24/real-estate-agent.mp3",
+      "example_audio": "assets/audio/vocab/v24/real-estate-agent-ex.mp3"
     },
     {
       "word": "residential",
@@ -65,7 +75,9 @@
       "example": "The building is located in a quiet residential area.",
       "example_vi": "Tòa nhà nằm trong một khu dân cư yên tĩnh.",
       "family": "reside (v), resident (n), residence (n)",
-      "note_vi": "resident (người cư trú) vs residence (nơi ở) vs residential (adj)."
+      "note_vi": "resident (người cư trú) vs residence (nơi ở) vs residential (adj).",
+      "audio": "assets/audio/vocab/v24/residential.mp3",
+      "example_audio": "assets/audio/vocab/v24/residential-ex.mp3"
     },
     {
       "word": "zoning",
@@ -78,7 +90,9 @@
       "collocations": [
         "zoning regulations",
         "zoned for commercial use"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v24/zoning.mp3",
+      "example_audio": "assets/audio/vocab/v24/zoning-ex.mp3"
     },
     {
       "word": "remodel",
@@ -87,7 +101,9 @@
       "meaning_vi": "tu sửa, thiết kế lại",
       "example": "We plan to remodel the kitchen next year.",
       "example_vi": "Chúng tôi định tu sửa nhà bếp vào năm tới.",
-      "family": "remodeling (n)"
+      "family": "remodeling (n)",
+      "audio": "assets/audio/vocab/v24/remodel.mp3",
+      "example_audio": "assets/audio/vocab/v24/remodel-ex.mp3"
     },
     {
       "word": "refurbish",
@@ -99,7 +115,9 @@
       "family": "refurbishment (n), refurbished (adj)",
       "collocations": [
         "refurbished laptop"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v24/refurbish.mp3",
+      "example_audio": "assets/audio/vocab/v24/refurbish-ex.mp3"
     },
     {
       "word": "plumber",
@@ -109,7 +127,9 @@
       "example": "We called a plumber to fix the leaking pipe.",
       "example_vi": "Chúng tôi đã gọi thợ ống nước để sửa đường ống bị rò.",
       "family": "plumbing (n)",
-      "note_vi": "Chữ b câm: /ˈplʌmər/."
+      "note_vi": "Chữ b câm: /ˈplʌmər/.",
+      "audio": "assets/audio/vocab/v24/plumber.mp3",
+      "example_audio": "assets/audio/vocab/v24/plumber-ex.mp3"
     },
     {
       "word": "leak",
@@ -118,7 +138,9 @@
       "meaning_vi": "chỗ rò rỉ; (v) rò rỉ",
       "example": "Please report any water leaks to building maintenance.",
       "example_vi": "Vui lòng báo mọi chỗ rò nước cho bộ phận bảo trì tòa nhà.",
-      "family": "leakage (n)"
+      "family": "leakage (n)",
+      "audio": "assets/audio/vocab/v24/leak.mp3",
+      "example_audio": "assets/audio/vocab/v24/leak-ex.mp3"
     },
     {
       "word": "upkeep",
@@ -127,7 +149,9 @@
       "meaning_vi": "chi phí/việc bảo dưỡng",
       "example": "The tenant is responsible for the upkeep of the garden.",
       "example_vi": "Người thuê chịu trách nhiệm chăm sóc khu vườn.",
-      "family": "keep up (phrv)"
+      "family": "keep up (phrv)",
+      "audio": "assets/audio/vocab/v24/upkeep.mp3",
+      "example_audio": "assets/audio/vocab/v24/upkeep-ex.mp3"
     },
     {
       "word": "utilities",
@@ -139,7 +163,9 @@
       "collocations": [
         "utility bill",
         "utilities included"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v24/utilities.mp3",
+      "example_audio": "assets/audio/vocab/v24/utilities-ex.mp3"
     },
     {
       "word": "listing",
@@ -152,7 +178,9 @@
       "collocations": [
         "property listing",
         "job listing"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v24/listing.mp3",
+      "example_audio": "assets/audio/vocab/v24/listing-ex.mp3"
     },
     {
       "word": "move-in date",
@@ -161,7 +189,9 @@
       "meaning_vi": "ngày dọn vào ở",
       "example": "The earliest move-in date is September 1.",
       "example_vi": "Ngày dọn vào sớm nhất là 1 tháng 9.",
-      "family": "move in (phrv), move out (phrv)"
+      "family": "move in (phrv), move out (phrv)",
+      "audio": "assets/audio/vocab/v24/move-in-date.mp3",
+      "example_audio": "assets/audio/vocab/v24/move-in-date-ex.mp3"
     },
     {
       "word": "down payment",
@@ -172,7 +202,9 @@
       "example_vi": "Họ đã trả trước 20% giá trị căn nhà.",
       "collocations": [
         "make a down payment"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v24/down-payment.mp3",
+      "example_audio": "assets/audio/vocab/v24/down-payment-ex.mp3"
     },
     {
       "word": "furnished",
@@ -182,7 +214,9 @@
       "example": "Fully furnished units are available for short-term rental.",
       "example_vi": "Các căn đầy đủ nội thất có sẵn để thuê ngắn hạn.",
       "family": "furnish (v), furniture (n)",
-      "note_vi": "furniture là danh từ không đếm được: 'a piece of furniture'."
+      "note_vi": "furniture là danh từ không đếm được: 'a piece of furniture'.",
+      "audio": "assets/audio/vocab/v24/furnished.mp3",
+      "example_audio": "assets/audio/vocab/v24/furnished-ex.mp3"
     },
     {
       "word": "neighborhood",
@@ -194,7 +228,9 @@
       "collocations": [
         "in the neighborhood of"
       ],
-      "note_vi": "'in the neighborhood of $500' = khoảng 500 đô la."
+      "note_vi": "'in the neighborhood of $500' = khoảng 500 đô la.",
+      "audio": "assets/audio/vocab/v24/neighborhood.mp3",
+      "example_audio": "assets/audio/vocab/v24/neighborhood-ex.mp3"
     },
     {
       "word": "square footage",
@@ -202,7 +238,9 @@
       "pos": "n",
       "meaning_vi": "diện tích (tính bằng feet vuông)",
       "example": "The rent is calculated based on square footage.",
-      "example_vi": "Tiền thuê được tính dựa trên diện tích."
+      "example_vi": "Tiền thuê được tính dựa trên diện tích.",
+      "audio": "assets/audio/vocab/v24/square-footage.mp3",
+      "example_audio": "assets/audio/vocab/v24/square-footage-ex.mp3"
     },
     {
       "word": "appraisal",
@@ -215,7 +253,9 @@
       "collocations": [
         "performance appraisal"
       ],
-      "note_vi": "'performance appraisal' = đánh giá hiệu quả công việc nhân viên."
+      "note_vi": "'performance appraisal' = đánh giá hiệu quả công việc nhân viên.",
+      "audio": "assets/audio/vocab/v24/appraisal.mp3",
+      "example_audio": "assets/audio/vocab/v24/appraisal-ex.mp3"
     },
     {
       "word": "contractor",
@@ -227,7 +267,9 @@
       "family": "contract (n, v)",
       "collocations": [
         "general contractor"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v24/contractor.mp3",
+      "example_audio": "assets/audio/vocab/v24/contractor-ex.mp3"
     },
     {
       "word": "blueprint",
@@ -235,7 +277,9 @@
       "pos": "n",
       "meaning_vi": "bản thiết kế; kế hoạch chi tiết",
       "example": "The architect reviewed the blueprints with the clients.",
-      "example_vi": "Kiến trúc sư đã xem lại bản thiết kế cùng khách hàng."
+      "example_vi": "Kiến trúc sư đã xem lại bản thiết kế cùng khách hàng.",
+      "audio": "assets/audio/vocab/v24/blueprint.mp3",
+      "example_audio": "assets/audio/vocab/v24/blueprint-ex.mp3"
     },
     {
       "word": "floor plan",
@@ -244,7 +288,9 @@
       "meaning_vi": "sơ đồ mặt bằng",
       "example": "The floor plan shows an open kitchen and three bedrooms.",
       "example_vi": "Sơ đồ mặt bằng cho thấy bếp mở và ba phòng ngủ.",
-      "note_vi": "Hay xuất hiện dạng graphic trong Part 3/4."
+      "note_vi": "Hay xuất hiện dạng graphic trong Part 3/4.",
+      "audio": "assets/audio/vocab/v24/floor-plan.mp3",
+      "example_audio": "assets/audio/vocab/v24/floor-plan-ex.mp3"
     },
     {
       "word": "handyman",
@@ -254,7 +300,9 @@
       "example": "We hired a handyman to fix the doors and paint the walls.",
       "example_vi": "Chúng tôi thuê một thợ sửa chữa vặt để sửa cửa và sơn tường.",
       "family": "handy (adj)",
-      "note_vi": "handy (adj) = tiện dụng; 'come in handy' = hữu ích."
+      "note_vi": "handy (adj) = tiện dụng; 'come in handy' = hữu ích.",
+      "audio": "assets/audio/vocab/v24/handyman.mp3",
+      "example_audio": "assets/audio/vocab/v24/handyman-ex.mp3"
     },
     {
       "word": "janitor",
@@ -264,7 +312,9 @@
       "example": "The janitor is mopping the floor in the hallway.",
       "example_vi": "Người lao công đang lau sàn ở hành lang.",
       "family": "janitorial (adj)",
-      "note_vi": "Đồng nghĩa: custodian, cleaning staff."
+      "note_vi": "Đồng nghĩa: custodian, cleaning staff.",
+      "audio": "assets/audio/vocab/v24/janitor.mp3",
+      "example_audio": "assets/audio/vocab/v24/janitor-ex.mp3"
     },
     {
       "word": "electrician",
@@ -273,7 +323,9 @@
       "meaning_vi": "thợ điện",
       "example": "An electrician is replacing the wiring in the conference room.",
       "example_vi": "Một thợ điện đang thay hệ thống dây trong phòng họp.",
-      "family": "electric (adj), electrical (adj), electricity (n)"
+      "family": "electric (adj), electrical (adj), electricity (n)",
+      "audio": "assets/audio/vocab/v24/electrician.mp3",
+      "example_audio": "assets/audio/vocab/v24/electrician-ex.mp3"
     },
     {
       "word": "fixture",
@@ -285,7 +337,9 @@
       "family": "fix (v)",
       "collocations": [
         "light fixture"
-      ]
+      ],
+      "audio": "assets/audio/vocab/v24/fixture.mp3",
+      "example_audio": "assets/audio/vocab/v24/fixture-ex.mp3"
     },
     {
       "word": "vacate",
@@ -294,7 +348,9 @@
       "meaning_vi": "dọn đi, bỏ trống",
       "example": "Tenants must vacate the apartment by noon on the last day.",
       "example_vi": "Người thuê phải dọn khỏi căn hộ trước trưa ngày cuối cùng.",
-      "family": "vacant (adj), vacancy (n)"
+      "family": "vacant (adj), vacancy (n)",
+      "audio": "assets/audio/vocab/v24/vacate.mp3",
+      "example_audio": "assets/audio/vocab/v24/vacate-ex.mp3"
     },
     {
       "word": "sublet",
@@ -302,7 +358,9 @@
       "pos": "v",
       "meaning_vi": "cho thuê lại",
       "example": "Tenants may not sublet the unit without written permission.",
-      "example_vi": "Người thuê không được cho thuê lại căn hộ khi chưa có sự cho phép bằng văn bản."
+      "example_vi": "Người thuê không được cho thuê lại căn hộ khi chưa có sự cho phép bằng văn bản.",
+      "audio": "assets/audio/vocab/v24/sublet.mp3",
+      "example_audio": "assets/audio/vocab/v24/sublet-ex.mp3"
     },
     {
       "word": "landscaping",
@@ -311,7 +369,9 @@
       "meaning_vi": "việc thiết kế, chăm sóc cảnh quan sân vườn",
       "example": "The landscaping around the office park is maintained weekly.",
       "example_vi": "Cảnh quan xung quanh khu văn phòng được chăm sóc hằng tuần.",
-      "family": "landscape (n, v), landscaper (n)"
+      "family": "landscape (n, v), landscaper (n)",
+      "audio": "assets/audio/vocab/v24/landscaping.mp3",
+      "example_audio": "assets/audio/vocab/v24/landscaping-ex.mp3"
     }
   ]
 }

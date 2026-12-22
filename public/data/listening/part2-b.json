@@ -1,0 +1,2528 @@
+{
+  "part": 2,
+  "title": "Question-Response (Set B)",
+  "title_vi": "Hỏi – đáp (Bộ B)",
+  "directions_vi": "Bạn sẽ nghe một câu hỏi hoặc câu nói, sau đó là ba câu trả lời (A), (B), (C). Tất cả chỉ được đọc một lần và không in trong đề. Chọn câu đáp lại phù hợp nhất. Bộ B tập trung vào các dạng người đạt 800–900 hay mất điểm: câu trả lời gián tiếp ('Tôi phải hỏi lại Ms. Lee'), trả lời bằng một câu hỏi khác, câu hỏi đuôi/phủ định, câu trần thuật, câu hỏi lựa chọn được đáp bằng 'Neither/Whichever/Either way', và các đáp án nhiễu có âm giống, lặp từ hoặc từ liên tưởng.",
+  "items": [
+    {
+      "id": "l2-101",
+      "level": 1,
+      "accent": "US",
+      "question": "Who's going to lead the safety inspection tomorrow?",
+      "options": [
+        "Someone from the head office.",
+        "It starts at nine.",
+        "Yes, the inspection went well."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hỏi AI sẽ chủ trì đợt kiểm tra an toàn → 'Một người từ trụ sở chính' trả lời đúng về người. (B) sai: trả lời thời gian (When), không nói ai. (C) sai: câu hỏi Who không trả lời bằng Yes; còn lặp từ inspection và sai thì (quá khứ).",
+      "type": "wh-who",
+      "audio_marks": [
+        0.3,
+        5.1,
+        8.84,
+        12.26
+      ],
+      "audio": "assets/audio/listening/l2-101.mp3"
+    },
+    {
+      "id": "l2-102",
+      "level": 1,
+      "accent": "UK",
+      "question": "Who's responsible for ordering office supplies?",
+      "options": [
+        "Daniel handles that now.",
+        "On the second shelf.",
+        "Yes, we need more paper."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hỏi AI phụ trách đặt văn phòng phẩm → 'Daniel lo việc đó' nêu đúng tên người. (B) sai: trả lời địa điểm (Where); 'shelf' là từ liên tưởng tới đồ dùng văn phòng. (C) sai: Who không trả lời Yes; 'paper' là từ liên quan tới supplies – bẫy từ liên tưởng.",
+      "type": "wh-who",
+      "audio_marks": [
+        0.3,
+        5.39,
+        9.18,
+        12.96
+      ],
+      "audio": "assets/audio/listening/l2-102.mp3"
+    },
+    {
+      "id": "l2-103",
+      "level": 3,
+      "accent": "AU",
+      "question": "Who's the new receptionist at the front desk?",
+      "options": [
+        "I haven't met her yet either.",
+        "The desk is made of oak.",
+        "Please receive it by Friday."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Trả lời gián tiếp: 'Tôi cũng chưa gặp cô ấy' → người nói không biết. Dạng 'không biết' rất hay là đáp án đúng ở mức 800+. (B) sai: lặp từ desk, nói về chất liệu bàn. (C) sai: 'receive' có âm gần 'receptionist' – bẫy âm giống.",
+      "type": "wh-who",
+      "audio_marks": [
+        0.3,
+        5.25,
+        9.32,
+        13.2
+      ],
+      "audio": "assets/audio/listening/l2-103.mp3"
+    },
+    {
+      "id": "l2-104",
+      "level": 3,
+      "accent": "CA",
+      "question": "Who should we invite to speak at the product launch?",
+      "options": [
+        "We had lunch at the cafeteria.",
+        "The product is selling well.",
+        "Let's see who's available that week first."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Trả lời gián tiếp: chưa chọn ngay mà đề nghị xem ai rảnh tuần đó trước – hợp lý. (A) sai: 'lunch' nghe gần 'launch' – bẫy âm tương tự. (B) sai: lặp từ product, không trả lời ai.",
+      "type": "wh-who",
+      "audio_marks": [
+        0.3,
+        5.2,
+        9.68,
+        13.87
+      ],
+      "audio": "assets/audio/listening/l2-104.mp3"
+    },
+    {
+      "id": "l2-105",
+      "level": 1,
+      "accent": "US",
+      "question": "Who left this umbrella in the lobby?",
+      "options": [
+        "Yes, it's raining.",
+        "It might be Mr. Garcia's.",
+        "On the left side."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi AI để quên ô → 'Có thể là của ông Garcia' – trả lời người (có phỏng đoán). (A) sai: Who không trả lời Yes; 'raining' là từ liên tưởng tới umbrella. (C) sai: lặp 'left' nhưng theo nghĩa 'bên trái' – bẫy lặp từ khác nghĩa.",
+      "type": "wh-who",
+      "audio_marks": [
+        0.3,
+        4.48,
+        8.19,
+        12.07
+      ],
+      "audio": "assets/audio/listening/l2-105.mp3"
+    },
+    {
+      "id": "l2-106",
+      "level": 2,
+      "accent": "UK",
+      "question": "Who's been chosen to replace Ms. Wong as team leader?",
+      "options": [
+        "She's leaving for Toronto.",
+        "They're announcing it on Monday.",
+        "A new team logo."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Gián tiếp: 'Thứ Hai họ mới công bố' → hiện chưa biết là ai. Hợp lý. (A) sai: nói về Ms. Wong (người được thay), không trả lời ai sẽ thay. (C) sai: lặp từ team; kiểu trả lời What.",
+      "type": "wh-who",
+      "audio_marks": [
+        0.3,
+        5.58,
+        9.37,
+        13.46
+      ],
+      "audio": "assets/audio/listening/l2-106.mp3"
+    },
+    {
+      "id": "l2-107",
+      "level": 3,
+      "accent": "AU",
+      "question": "Who do I talk to about getting a parking permit?",
+      "options": [
+        "I parked on Elm Street.",
+        "It's a permanent position.",
+        "The form is on the company intranet."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Không nêu tên người nhưng chỉ ra cách giải quyết: mẫu đơn có trên mạng nội bộ – kiểu đáp gián tiếp điển hình. (A) sai: 'parked' lặp gốc từ parking, trả lời nơi đậu xe. (B) sai: 'permanent' có âm gần 'permit' – bẫy âm giống, nói về vị trí công việc.",
+      "type": "wh-who",
+      "audio_marks": [
+        0.3,
+        5.18,
+        9.08,
+        12.86
+      ],
+      "audio": "assets/audio/listening/l2-107.mp3"
+    },
+    {
+      "id": "l2-108",
+      "level": 1,
+      "accent": "CA",
+      "question": "What's the password for the guest Wi-Fi?",
+      "options": [
+        "Yes, the guests arrived.",
+        "I passed the exam.",
+        "It's printed on the back of your key card."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Hỏi mật khẩu Wi-Fi → 'In ở mặt sau thẻ phòng' – chỉ chỗ tìm thông tin, hợp lý. (A) sai: lặp từ guest; What không trả lời Yes. (B) sai: 'passed' nghe gần 'password' – bẫy âm giống.",
+      "type": "wh-what",
+      "audio_marks": [
+        0.3,
+        4.91,
+        9.39,
+        13.27
+      ],
+      "audio": "assets/audio/listening/l2-108.mp3"
+    },
+    {
+      "id": "l2-109",
+      "level": 1,
+      "accent": "US",
+      "question": "What floor is the accounting department on?",
+      "options": [
+        "A new carpet.",
+        "The fifth, next to the elevators.",
+        "About three hundred accounts."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi tầng mấy → 'Tầng năm, cạnh thang máy'. (A) sai: 'floor' gợi liên tưởng sàn nhà/thảm – bẫy từ liên quan. (C) sai: 'accounts' gần âm với 'accounting'.",
+      "type": "wh-what",
+      "audio_marks": [
+        0.3,
+        4.96,
+        8.48,
+        13.34
+      ],
+      "audio": "assets/audio/listening/l2-109.mp3"
+    },
+    {
+      "id": "l2-110",
+      "level": 2,
+      "accent": "UK",
+      "question": "What did the client say about the revised budget?",
+      "options": [
+        "We revised it twice.",
+        "She hasn't responded yet.",
+        "About ten thousand dollars."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Gián tiếp: khách hàng chưa phản hồi → chưa nói gì. Hợp lý. (A) sai: lặp gốc từ revised, không nói khách nhận xét gì. (C) sai: con số tiền là liên tưởng tới budget nhưng không trả lời câu hỏi.",
+      "type": "wh-what",
+      "audio_marks": [
+        0.3,
+        4.79,
+        8.84,
+        13.06
+      ],
+      "audio": "assets/audio/listening/l2-110.mp3"
+    },
+    {
+      "id": "l2-111",
+      "level": 2,
+      "accent": "AU",
+      "question": "What's on the agenda for this afternoon's meeting?",
+      "options": [
+        "In meeting room four.",
+        "Mostly the hiring plan.",
+        "Around three thirty."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi nội dung chương trình họp → 'Chủ yếu là kế hoạch tuyển dụng'. (A) sai: trả lời Where, lặp từ meeting. (C) sai: trả lời When – bẫy liên tưởng tới 'afternoon'.",
+      "type": "wh-what",
+      "audio_marks": [
+        0.3,
+        5.25,
+        9.06,
+        13.08
+      ],
+      "audio": "assets/audio/listening/l2-111.mp3"
+    },
+    {
+      "id": "l2-112",
+      "level": 3,
+      "accent": "CA",
+      "question": "What should we do with these old filing cabinets?",
+      "options": [
+        "I filed the report yesterday.",
+        "Facilities is collecting them on Friday.",
+        "They're very old friends."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Gián tiếp: bộ phận cơ sở vật chất sẽ đến thu gom thứ Sáu → không cần làm gì. (A) sai: 'filed' lặp gốc từ filing – bẫy lặp từ. (C) sai: lặp từ old, không liên quan.",
+      "type": "wh-what",
+      "audio_marks": [
+        0.3,
+        5.2,
+        9.03,
+        13.58
+      ],
+      "audio": "assets/audio/listening/l2-112.mp3"
+    },
+    {
+      "id": "l2-113",
+      "level": 2,
+      "accent": "US",
+      "question": "What do you think of the proposed merger?",
+      "options": [
+        "I proposed it last week.",
+        "It could open up some new markets.",
+        "Yes, I think so."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi ý kiến → nêu nhận định 'có thể mở ra thị trường mới'. (A) sai: lặp 'proposed', nói ai/khi nào đề xuất chứ không nêu ý kiến. (C) sai: What không trả lời Yes; lặp 'think'.",
+      "type": "wh-what",
+      "audio_marks": [
+        0.3,
+        4.48,
+        8.12,
+        12.19
+      ],
+      "audio": "assets/audio/listening/l2-113.mp3"
+    },
+    {
+      "id": "l2-114",
+      "level": 3,
+      "accent": "UK",
+      "question": "What's the deadline for submitting the grant application?",
+      "options": [
+        "A government grant.",
+        "He applied for the position.",
+        "Let me look it up in the guidelines."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Gián tiếp: 'Để tôi tra trong hướng dẫn' – chưa nhớ hạn nhưng sẽ kiểm tra. (A) sai: lặp 'grant', nói loại tài trợ (What kind). (B) sai: 'applied' lặp gốc từ application – bẫy lặp từ.",
+      "type": "wh-what",
+      "audio_marks": [
+        0.3,
+        5.7,
+        9.37,
+        13.44
+      ],
+      "audio": "assets/audio/listening/l2-114.mp3"
+    },
+    {
+      "id": "l2-115",
+      "level": 1,
+      "accent": "AU",
+      "question": "What kind of food does the new café serve?",
+      "options": [
+        "It's on Pine Street.",
+        "Yes, the service is fast.",
+        "Mainly sandwiches and salads."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Hỏi loại đồ ăn → 'Chủ yếu bánh mì kẹp và salad'. (A) sai: trả lời Where. (B) sai: 'service' gần 'serve'; What không trả lời Yes.",
+      "type": "wh-what",
+      "audio_marks": [
+        0.3,
+        5.2,
+        8.89,
+        13.25
+      ],
+      "audio": "assets/audio/listening/l2-115.mp3"
+    },
+    {
+      "id": "l2-116",
+      "level": 1,
+      "accent": "CA",
+      "question": "When does the museum close on Sundays?",
+      "options": [
+        "It's close to the station.",
+        "Modern art, mostly.",
+        "At five o'clock."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Hỏi giờ đóng cửa → 'Lúc 5 giờ'. (A) sai: 'close' (gần) – bẫy đồng âm khác nghĩa với 'close' (đóng cửa). (B) sai: trả lời What (loại hình trưng bày).",
+      "type": "wh-when",
+      "audio_marks": [
+        0.3,
+        4.84,
+        8.82,
+        13.06
+      ],
+      "audio": "assets/audio/listening/l2-116.mp3"
+    },
+    {
+      "id": "l2-117",
+      "level": 2,
+      "accent": "US",
+      "question": "When are the new laptops being delivered?",
+      "options": [
+        "To the IT department.",
+        "Sometime next week, I believe.",
+        "They're lighter than the old ones."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi khi nào giao → 'Khoảng tuần sau'. (A) sai: trả lời Where (giao đến đâu). (C) sai: liên tưởng tới laptop mới nhưng không nói thời gian.",
+      "type": "wh-when",
+      "audio_marks": [
+        0.3,
+        4.53,
+        8.22,
+        12.72
+      ],
+      "audio": "assets/audio/listening/l2-117.mp3"
+    },
+    {
+      "id": "l2-118",
+      "level": 2,
+      "accent": "UK",
+      "question": "When will the quarterly figures be available?",
+      "options": [
+        "Four quarters a year.",
+        "She's available tomorrow.",
+        "Not until the auditors finish."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Trả lời thời gian theo điều kiện: 'Phải đợi kiểm toán xong' – cách nói thời gian gián tiếp. (A) sai: lặp gốc từ quarter. (B) sai: lặp 'available' nhưng nói về một người.",
+      "type": "wh-when",
+      "audio_marks": [
+        0.3,
+        4.43,
+        8.17,
+        12.34
+      ],
+      "audio": "assets/audio/listening/l2-118.mp3"
+    },
+    {
+      "id": "l2-119",
+      "level": 2,
+      "accent": "AU",
+      "question": "When did Mr. Patel say he'd send the samples?",
+      "options": [
+        "Several fabric samples.",
+        "He didn't give a date.",
+        "Send them by express mail."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Gián tiếp: ông Patel không nói ngày cụ thể → hợp lý. (A) sai: lặp samples, trả lời What. (C) sai: lặp send, trả lời How (cách gửi).",
+      "type": "wh-when",
+      "audio_marks": [
+        0.3,
+        5.3,
+        9.44,
+        13.2
+      ],
+      "audio": "assets/audio/listening/l2-119.mp3"
+    },
+    {
+      "id": "l2-120",
+      "level": 1,
+      "accent": "CA",
+      "question": "When is your flight to Melbourne?",
+      "options": [
+        "Early Thursday morning.",
+        "From gate twelve.",
+        "Yes, I booked it online."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hỏi khi nào bay → 'Sáng sớm thứ Năm'. (B) sai: trả lời Where. (C) sai: When không trả lời Yes.",
+      "type": "wh-when",
+      "audio_marks": [
+        0.3,
+        4.19,
+        7.76,
+        11.38
+      ],
+      "audio": "assets/audio/listening/l2-120.mp3"
+    },
+    {
+      "id": "l2-121",
+      "level": 3,
+      "accent": "US",
+      "question": "When can we start using the new conference room?",
+      "options": [
+        "Ask Ms. Kim—she's managing the renovation.",
+        "About twenty people.",
+        "It's a three-day conference."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Gián tiếp: chuyển sang người biết rõ (Ms. Kim quản lý việc sửa chữa). (B) sai: trả lời How many – liên tưởng sức chứa phòng. (C) sai: lặp từ conference.",
+      "type": "wh-when",
+      "audio_marks": [
+        0.3,
+        4.91,
+        9.75,
+        13.2
+      ],
+      "audio": "assets/audio/listening/l2-121.mp3"
+    },
+    {
+      "id": "l2-122",
+      "level": 2,
+      "accent": "UK",
+      "question": "When was this building constructed?",
+      "options": [
+        "By a local architect.",
+        "It's built of brick.",
+        "In the early nineteen-eighties."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Hỏi xây khi nào → 'Đầu thập niên 1980'. (A) sai: trả lời Who (ai thiết kế/xây). (B) sai: nói vật liệu – liên quan constructed nhưng không trả lời When.",
+      "type": "wh-when",
+      "audio_marks": [
+        0.3,
+        4.53,
+        8.46,
+        12.19
+      ],
+      "audio": "assets/audio/listening/l2-122.mp3"
+    },
+    {
+      "id": "l2-123",
+      "level": 1,
+      "accent": "AU",
+      "question": "Where can I buy a ticket for the shuttle bus?",
+      "options": [
+        "Every twenty minutes.",
+        "Yes, it's a big bus.",
+        "From the machine by the entrance."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Hỏi mua vé ở đâu → 'Ở máy cạnh lối vào'. (A) sai: trả lời How often (tần suất xe chạy). (B) sai: Where không trả lời Yes; lặp từ bus.",
+      "type": "wh-where",
+      "audio_marks": [
+        0.3,
+        4.89,
+        8.72,
+        12.94
+      ],
+      "audio": "assets/audio/listening/l2-123.mp3"
+    },
+    {
+      "id": "l2-124",
+      "level": 1,
+      "accent": "CA",
+      "question": "Where should I park for the job fair?",
+      "options": [
+        "At ten o'clock.",
+        "In the lot behind the gym.",
+        "Several large companies."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi đậu xe ở đâu → 'Bãi phía sau nhà thể chất'. (A) sai: trả lời When. (C) sai: nói ai tham gia hội chợ việc làm – liên tưởng job fair.",
+      "type": "wh-where",
+      "audio_marks": [
+        0.3,
+        4.46,
+        8.05,
+        12.1
+      ],
+      "audio": "assets/audio/listening/l2-124.mp3"
+    },
+    {
+      "id": "l2-125",
+      "level": 1,
+      "accent": "US",
+      "question": "Where did Ms. Rossi move her office to?",
+      "options": [
+        "Last Tuesday.",
+        "The movers are expensive.",
+        "She's on the third floor now."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Hỏi chuyển văn phòng đến đâu → 'Giờ cô ấy ở tầng ba'. (A) sai: trả lời When. (B) sai: 'movers' lặp gốc từ move – bẫy lặp từ.",
+      "type": "wh-where",
+      "audio_marks": [
+        0.3,
+        4.77,
+        8.41,
+        12.55
+      ],
+      "audio": "assets/audio/listening/l2-125.mp3"
+    },
+    {
+      "id": "l2-126",
+      "level": 2,
+      "accent": "UK",
+      "question": "Where are the extra chairs for the seminar?",
+      "options": [
+        "Yes, there are extras.",
+        "Check the storage room downstairs.",
+        "Dr. Lim will chair it."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi ghế ở đâu → 'Xem phòng kho dưới tầng'. (A) sai: Where không trả lời Yes; lặp extra. (C) sai: 'chair' (chủ trì) – đồng âm khác nghĩa với 'chairs' (ghế).",
+      "type": "wh-where",
+      "audio_marks": [
+        0.3,
+        4.43,
+        8.46,
+        13.13
+      ],
+      "audio": "assets/audio/listening/l2-126.mp3"
+    },
+    {
+      "id": "l2-127",
+      "level": 2,
+      "accent": "AU",
+      "question": "Where do you want these brochures displayed?",
+      "options": [
+        "Wherever customers will notice them.",
+        "About two hundred copies.",
+        "The display was very impressive."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Trả lời linh hoạt 'Chỗ nào khách dễ thấy' – vẫn đúng trọng tâm Where. (B) sai: trả lời How many. (C) sai: lặp gốc từ display, sai thì.",
+      "type": "wh-where",
+      "audio_marks": [
+        0.3,
+        4.79,
+        9.15,
+        13.1
+      ],
+      "audio": "assets/audio/listening/l2-127.mp3"
+    },
+    {
+      "id": "l2-128",
+      "level": 3,
+      "accent": "CA",
+      "question": "Where will the regional sales conference be held this year?",
+      "options": [
+        "The committee is still deciding.",
+        "Sales increased by ten percent.",
+        "It was held last May."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Gián tiếp: ủy ban vẫn đang quyết định → chưa biết. (B) sai: lặp sales, nói doanh số. (C) sai: lặp held, sai thì và trả lời thời gian.",
+      "type": "wh-where",
+      "audio_marks": [
+        0.3,
+        5.56,
+        9.44,
+        13.78
+      ],
+      "audio": "assets/audio/listening/l2-128.mp3"
+    },
+    {
+      "id": "l2-129",
+      "level": 2,
+      "accent": "US",
+      "question": "Where did you get that printer cartridge?",
+      "options": [
+        "It prints in color.",
+        "There's a supply cabinet near the copier.",
+        "I got here at eight."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi lấy ở đâu → 'Có tủ vật tư cạnh máy photo'. (A) sai: liên tưởng tới printer, không trả lời nơi lấy. (C) sai: lặp 'got', trả lời giờ đến.",
+      "type": "wh-where",
+      "audio_marks": [
+        0.3,
+        4.6,
+        7.98,
+        12.14
+      ],
+      "audio": "assets/audio/listening/l2-129.mp3"
+    },
+    {
+      "id": "l2-130",
+      "level": 1,
+      "accent": "UK",
+      "question": "Why is the store so crowded today?",
+      "options": [
+        "There's a big sale on.",
+        "Yes, it's very crowded.",
+        "It closes at nine."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Hỏi lý do đông → 'Đang có đợt giảm giá lớn'. (B) sai: Why không trả lời Yes; lặp crowded. (C) sai: trả lời When.",
+      "type": "wh-why",
+      "audio_marks": [
+        0.3,
+        4.24,
+        8.07,
+        12.1
+      ],
+      "audio": "assets/audio/listening/l2-130.mp3"
+    },
+    {
+      "id": "l2-131",
+      "level": 2,
+      "accent": "AU",
+      "question": "Why did the marketing team change the slogan?",
+      "options": [
+        "The old one tested poorly with customers.",
+        "Yes, the team is meeting now.",
+        "I have some change for the machine."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Lý do: khẩu hiệu cũ bị khách hàng đánh giá kém khi thử nghiệm. (B) sai: Why không trả lời Yes; lặp team. (C) sai: 'change' nghĩa tiền lẻ – đồng âm khác nghĩa.",
+      "type": "wh-why",
+      "audio_marks": [
+        0.3,
+        5.01,
+        9.99,
+        14.45
+      ],
+      "audio": "assets/audio/listening/l2-131.mp3"
+    },
+    {
+      "id": "l2-132",
+      "level": 2,
+      "accent": "CA",
+      "question": "Why hasn't the delivery truck arrived yet?",
+      "options": [
+        "About fifty boxes.",
+        "Yes, it's a large truck.",
+        "There's heavy traffic on the highway."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Lý do: kẹt xe trên cao tốc. (A) sai: trả lời How many – liên tưởng hàng giao. (B) sai: Why không trả lời Yes; lặp truck.",
+      "type": "wh-why",
+      "audio_marks": [
+        0.3,
+        5.01,
+        9.01,
+        13.25
+      ],
+      "audio": "assets/audio/listening/l2-132.mp3"
+    },
+    {
+      "id": "l2-133",
+      "level": 3,
+      "accent": "US",
+      "question": "Why are we switching to a new payroll provider?",
+      "options": [
+        "Didn't you read Ms. Brown's memo?",
+        "Pay at the front counter.",
+        "Switch off the lights, please."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Trả lời bằng câu hỏi: lý do đã có trong bản ghi nhớ của Ms. Brown – dạng đáp gián tiếp hay bị bỏ qua. (B) sai: 'pay' gần âm 'payroll' – bẫy âm giống. (C) sai: lặp 'switch' với nghĩa khác (tắt đèn).",
+      "type": "wh-why",
+      "audio_marks": [
+        0.3,
+        4.94,
+        9.2,
+        12.82
+      ],
+      "audio": "assets/audio/listening/l2-133.mp3"
+    },
+    {
+      "id": "l2-134",
+      "level": 3,
+      "accent": "UK",
+      "question": "Why was the training session moved to Friday?",
+      "options": [
+        "In the training center.",
+        "We're moving next month.",
+        "The instructor had a scheduling conflict."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Lý do: người hướng dẫn bị trùng lịch. (A) sai: trả lời Where, lặp training. (B) sai: 'moving' (chuyển nhà/văn phòng) lặp gốc từ moved.",
+      "type": "wh-why",
+      "audio_marks": [
+        0.3,
+        5.18,
+        8.91,
+        12.72
+      ],
+      "audio": "assets/audio/listening/l2-134.mp3"
+    },
+    {
+      "id": "l2-135",
+      "level": 2,
+      "accent": "AU",
+      "question": "Why is Mr. Novak working from home this week?",
+      "options": [
+        "His office is being repainted.",
+        "He lives near the river.",
+        "Since last Wednesday."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Lý do: văn phòng đang được sơn lại. (B) sai: liên tưởng tới home nhưng không giải thích lý do. (C) sai: trả lời Since when.",
+      "type": "wh-why",
+      "audio_marks": [
+        0.3,
+        5.49,
+        9.8,
+        13.56
+      ],
+      "audio": "assets/audio/listening/l2-135.mp3"
+    },
+    {
+      "id": "l2-136",
+      "level": 1,
+      "accent": "CA",
+      "question": "Why are you taking the train instead of driving?",
+      "options": [
+        "My car is in the repair shop.",
+        "The train leaves at six.",
+        "I'm training new staff."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Lý do: xe đang ở tiệm sửa. (B) sai: lặp train, trả lời When. (C) sai: 'training' (đào tạo) – đồng âm khác nghĩa với train (tàu).",
+      "type": "wh-why",
+      "audio_marks": [
+        0.3,
+        4.96,
+        9.27,
+        13.54
+      ],
+      "audio": "assets/audio/listening/l2-136.mp3"
+    },
+    {
+      "id": "l2-137",
+      "level": 1,
+      "accent": "US",
+      "question": "How was your vacation in Spain?",
+      "options": [
+        "For two weeks.",
+        "By plane.",
+        "Relaxing, thanks."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): How was...? hỏi cảm nhận → 'Thư giãn lắm'. (A) sai: trả lời How long. (B) sai: trả lời phương tiện (How did you go).",
+      "type": "wh-how",
+      "audio_marks": [
+        0.3,
+        4.29,
+        7.69,
+        10.82
+      ],
+      "audio": "assets/audio/listening/l2-137.mp3"
+    },
+    {
+      "id": "l2-138",
+      "level": 1,
+      "accent": "UK",
+      "question": "How do I turn on this projector?",
+      "options": [
+        "Turn left at the corner.",
+        "It's a new project.",
+        "The switch is on the side."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Hỏi cách bật → 'Công tắc ở bên hông'. (A) sai: lặp 'turn' với nghĩa rẽ. (B) sai: 'project' gần âm 'projector'.",
+      "type": "wh-how",
+      "audio_marks": [
+        0.3,
+        3.98,
+        7.88,
+        11.69
+      ],
+      "audio": "assets/audio/listening/l2-138.mp3"
+    },
+    {
+      "id": "l2-139",
+      "level": 2,
+      "accent": "AU",
+      "question": "How many copies of the handout do we need?",
+      "options": [
+        "Black coffee, please.",
+        "Hand it to the manager.",
+        "One for each participant."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Hỏi số lượng → 'Mỗi người tham dự một bản'. (A) sai: 'coffee' nghe gần 'copies' – bẫy âm giống. (B) sai: 'hand' lặp một phần từ handout.",
+      "type": "wh-how",
+      "audio_marks": [
+        0.3,
+        4.98,
+        8.94,
+        12.55
+      ],
+      "audio": "assets/audio/listening/l2-139.mp3"
+    },
+    {
+      "id": "l2-140",
+      "level": 2,
+      "accent": "CA",
+      "question": "How long has Ms. Ito been with the firm?",
+      "options": [
+        "She's very firm with her staff.",
+        "About two meters.",
+        "Almost a decade."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Hỏi đã làm bao lâu → 'Gần mười năm'. (A) sai: 'firm' (nghiêm khắc) – đồng âm khác nghĩa với firm (công ty). (B) sai: hiểu 'long' theo nghĩa chiều dài.",
+      "type": "wh-how",
+      "audio_marks": [
+        0.3,
+        4.84,
+        8.86,
+        12.34
+      ],
+      "audio": "assets/audio/listening/l2-140.mp3"
+    },
+    {
+      "id": "l2-141",
+      "level": 2,
+      "accent": "US",
+      "question": "How can I get a refund for this order?",
+      "options": [
+        "In order of importance.",
+        "You'll need the original receipt.",
+        "About two weeks ago."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi cách được hoàn tiền → 'Cần hóa đơn gốc'. (A) sai: lặp 'order' với nghĩa thứ tự. (C) sai: trả lời When.",
+      "type": "wh-how",
+      "audio_marks": [
+        0.3,
+        4.72,
+        8.77,
+        13.01
+      ],
+      "audio": "assets/audio/listening/l2-141.mp3"
+    },
+    {
+      "id": "l2-142",
+      "level": 2,
+      "accent": "UK",
+      "question": "How did the focus group respond to the new packaging?",
+      "options": [
+        "The group meets on Tuesdays.",
+        "Most found it hard to open.",
+        "Pack the boxes carefully."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi phản ứng → 'Đa số thấy khó mở'. (A) sai: lặp từ group. (C) sai: 'pack' lặp gốc từ packaging.",
+      "type": "wh-how",
+      "audio_marks": [
+        0.3,
+        4.89,
+        9.18,
+        13.46
+      ],
+      "audio": "assets/audio/listening/l2-142.mp3"
+    },
+    {
+      "id": "l2-143",
+      "level": 3,
+      "accent": "AU",
+      "question": "How soon can you finish the translation?",
+      "options": [
+        "It's been translated into Spanish.",
+        "I finished second.",
+        "How soon do you need it?"
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Trả lời bằng câu hỏi ngược: hỏi lại khi nào cần – rất tự nhiên trong giao tiếp. (A) sai: lặp gốc translate, không nói thời gian. (B) sai: lặp finish (về nhì trong cuộc thi).",
+      "type": "wh-how",
+      "audio_marks": [
+        0.3,
+        4.82,
+        9.13,
+        12.74
+      ],
+      "audio": "assets/audio/listening/l2-143.mp3"
+    },
+    {
+      "id": "l2-144",
+      "level": 3,
+      "accent": "CA",
+      "question": "How much would it cost to upgrade our software licenses?",
+      "options": [
+        "I'll get a quote from the vendor.",
+        "We hired two software engineers.",
+        "Yes, it's a major upgrade."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Gián tiếp: chưa biết giá, sẽ xin báo giá từ nhà cung cấp. (B) sai: lặp software, không nói chi phí. (C) sai: How much không trả lời Yes; lặp upgrade.",
+      "type": "wh-how",
+      "audio_marks": [
+        0.3,
+        5.85,
+        9.56,
+        13.97
+      ],
+      "audio": "assets/audio/listening/l2-144.mp3"
+    },
+    {
+      "id": "l2-145",
+      "level": 1,
+      "accent": "US",
+      "question": "Is there a pharmacy near here?",
+      "options": [
+        "He's a pharmacist.",
+        "Yes, just around the corner.",
+        "Here you are."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Hỏi có hiệu thuốc gần đây không → 'Có, ngay góc phố'. (A) sai: 'pharmacist' lặp gốc từ pharmacy. (C) sai: lặp 'here'; câu dùng khi đưa đồ cho ai.",
+      "type": "yes-no",
+      "audio_marks": [
+        0.3,
+        4.1,
+        7.35,
+        11.52
+      ],
+      "audio": "assets/audio/listening/l2-145.mp3"
+    },
+    {
+      "id": "l2-146",
+      "level": 2,
+      "accent": "UK",
+      "question": "Did you remember to book the meeting room?",
+      "options": [
+        "I read that book.",
+        "Oh no, I completely forgot.",
+        "It's a big room."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Câu trả lời 'Ôi, tôi quên mất' = No, tự nhiên. (A) sai: 'book' (cuốn sách) – đồng âm khác nghĩa với book (đặt chỗ). (C) sai: lặp room.",
+      "type": "yes-no",
+      "audio_marks": [
+        0.3,
+        4.1,
+        7.47,
+        11.9
+      ],
+      "audio": "assets/audio/listening/l2-146.mp3"
+    },
+    {
+      "id": "l2-147",
+      "level": 2,
+      "accent": "AU",
+      "question": "Have you seen the latest sales figures?",
+      "options": [
+        "The sale ends on Sunday.",
+        "She's our latest hire.",
+        "Not yet—are they good?"
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): 'Chưa – số liệu tốt không?' trả lời rồi hỏi lại, tự nhiên. (A) sai: 'sale' (đợt giảm giá) gần 'sales' (doanh số). (B) sai: lặp 'latest'.",
+      "type": "yes-no",
+      "audio_marks": [
+        0.3,
+        4.79,
+        8.86,
+        12.79
+      ],
+      "audio": "assets/audio/listening/l2-147.mp3"
+    },
+    {
+      "id": "l2-148",
+      "level": 3,
+      "accent": "CA",
+      "question": "Do you know if the bank on Main Street is open late?",
+      "options": [
+        "I need to open an account.",
+        "It closes at four on weekdays.",
+        "Sorry I'm late."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Không nói Yes/No nhưng cho thông tin: đóng cửa lúc 4 giờ → tức là không mở muộn. (A) sai: lặp 'open' theo nghĩa mở tài khoản. (C) sai: lặp 'late' nghĩa đến muộn.",
+      "type": "yes-no",
+      "audio_marks": [
+        0.3,
+        5.32,
+        8.98,
+        13.25
+      ],
+      "audio": "assets/audio/listening/l2-148.mp3"
+    },
+    {
+      "id": "l2-149",
+      "level": 3,
+      "accent": "US",
+      "question": "Are the new uniforms ready to be distributed?",
+      "options": [
+        "It's a large distribution center.",
+        "I'm ready when you are.",
+        "The supplier sent the wrong sizes."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Gián tiếp: nhà cung cấp gửi sai cỡ → chưa phát được. (A) sai: 'distribution' lặp gốc từ distributed. (B) sai: lặp 'ready', không liên quan đồng phục.",
+      "type": "yes-no",
+      "audio_marks": [
+        0.3,
+        4.86,
+        8.89,
+        12.36
+      ],
+      "audio": "assets/audio/listening/l2-149.mp3"
+    },
+    {
+      "id": "l2-150",
+      "level": 2,
+      "accent": "UK",
+      "question": "Will you be at the client dinner tonight?",
+      "options": [
+        "I wouldn't miss it.",
+        "The client called this morning.",
+        "Dinner was delicious."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): 'Tôi không bỏ lỡ đâu' = chắc chắn sẽ đến (Yes gián tiếp). (B) sai: lặp client. (C) sai: lặp dinner, sai thì (bữa tối chưa diễn ra).",
+      "type": "yes-no",
+      "audio_marks": [
+        0.3,
+        4.82,
+        8.26,
+        12.31
+      ],
+      "audio": "assets/audio/listening/l2-150.mp3"
+    },
+    {
+      "id": "l2-151",
+      "level": 1,
+      "accent": "AU",
+      "question": "Can you help me carry these files?",
+      "options": [
+        "They're from last year.",
+        "Car insurance.",
+        "Sure, where are they going?"
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Đồng ý giúp và hỏi mang đi đâu. (A) sai: nói về hồ sơ, không trả lời có giúp không. (B) sai: 'car' gần âm 'carry'.",
+      "type": "yes-no",
+      "audio_marks": [
+        0.3,
+        4.58,
+        8.29,
+        11.86
+      ],
+      "audio": "assets/audio/listening/l2-151.mp3"
+    },
+    {
+      "id": "l2-152",
+      "level": 3,
+      "accent": "CA",
+      "question": "Has the board approved the new hiring policy?",
+      "options": [
+        "They're voting on it this afternoon.",
+        "It's on the bulletin board.",
+        "I'm hiring a car for the trip."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Gián tiếp: chiều nay mới bỏ phiếu → chưa phê duyệt. (B) sai: 'board' (bảng tin) – đồng âm khác nghĩa với board (hội đồng quản trị). (C) sai: lặp 'hiring' với nghĩa thuê xe.",
+      "type": "yes-no",
+      "audio_marks": [
+        0.3,
+        5.06,
+        8.94,
+        12.55
+      ],
+      "audio": "assets/audio/listening/l2-152.mp3"
+    },
+    {
+      "id": "l2-153",
+      "level": 1,
+      "accent": "US",
+      "question": "Is this seat taken?",
+      "options": [
+        "No, go right ahead.",
+        "I've taken that course twice.",
+        "The theater seats three hundred."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): 'Không, cứ ngồi đi' – trả lời đúng ý ghế còn trống. (B) sai: lặp 'taken' khác ngữ cảnh. (C) sai: lặp 'seat' (động từ: có sức chứa).",
+      "type": "yes-no",
+      "audio_marks": [
+        0.3,
+        3.71,
+        7.54,
+        11.45
+      ],
+      "audio": "assets/audio/listening/l2-153.mp3"
+    },
+    {
+      "id": "l2-154",
+      "level": 1,
+      "accent": "UK",
+      "question": "Do you want to walk or take a taxi?",
+      "options": [
+        "The tax office is closed.",
+        "Let's walk—it's not far.",
+        "Yes, I want to."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Chọn một phương án (đi bộ) kèm lý do. (A) sai: 'tax' gần âm 'taxi'. (C) sai: câu hỏi lựa chọn không trả lời Yes/No.",
+      "type": "choice",
+      "audio_marks": [
+        0.3,
+        4.62,
+        8.67,
+        12.65
+      ],
+      "audio": "assets/audio/listening/l2-154.mp3"
+    },
+    {
+      "id": "l2-155",
+      "level": 2,
+      "accent": "AU",
+      "question": "Should I print the slides or e-mail them?",
+      "options": [
+        "They slid off the table.",
+        "Whichever is easier for you.",
+        "My e-mail address has changed."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): 'Cách nào tiện cho bạn cũng được' – dạng 'Whichever' đúng với câu hỏi lựa chọn. (A) sai: 'slid' gần âm 'slides'. (C) sai: lặp e-mail, không chọn phương án.",
+      "type": "choice",
+      "audio_marks": [
+        0.3,
+        4.72,
+        8.5,
+        12.58
+      ],
+      "audio": "assets/audio/listening/l2-155.mp3"
+    },
+    {
+      "id": "l2-156",
+      "level": 2,
+      "accent": "CA",
+      "question": "Is the presentation on Tuesday or Wednesday?",
+      "options": [
+        "It's a sales presentation.",
+        "Neither—it's been postponed.",
+        "Two hours long."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): 'Không ngày nào cả – đã hoãn' – dạng 'Neither' người học hay bỏ qua. (A) sai: lặp presentation, trả lời What. (C) sai: trả lời How long; 'two' gần âm 'Tue-'.",
+      "type": "choice",
+      "audio_marks": [
+        0.3,
+        5.06,
+        9.25,
+        13.7
+      ],
+      "audio": "assets/audio/listening/l2-156.mp3"
+    },
+    {
+      "id": "l2-157",
+      "level": 3,
+      "accent": "US",
+      "question": "Would you rather discuss this now or after the client leaves?",
+      "options": [
+        "The leaves are changing color.",
+        "I'm free either way.",
+        "The client is from Seoul."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): 'Lúc nào tôi cũng rảnh' – không chọn nhưng vẫn đáp đúng câu hỏi lựa chọn. (A) sai: 'leaves' (lá cây) – đồng âm khác nghĩa với leaves (rời đi). (C) sai: lặp client.",
+      "type": "choice",
+      "audio_marks": [
+        0.3,
+        5.75,
+        9.39,
+        12.79
+      ],
+      "audio": "assets/audio/listening/l2-157.mp3"
+    },
+    {
+      "id": "l2-158",
+      "level": 3,
+      "accent": "UK",
+      "question": "Are you taking the early shift or the late one this week?",
+      "options": [
+        "I haven't seen the schedule yet.",
+        "Shift the boxes to the left.",
+        "It's too late now."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Gián tiếp: chưa xem lịch → chưa biết ca nào. (B) sai: lặp 'shift' với nghĩa dịch chuyển. (C) sai: lặp 'late'.",
+      "type": "choice",
+      "audio_marks": [
+        0.3,
+        5.63,
+        9.78,
+        14.04
+      ],
+      "audio": "assets/audio/listening/l2-158.mp3"
+    },
+    {
+      "id": "l2-159",
+      "level": 2,
+      "accent": "AU",
+      "question": "Should we hire a caterer or cook the food ourselves?",
+      "options": [
+        "A caterer would save us time.",
+        "Higher than last year.",
+        "The food was delicious."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Chọn thuê dịch vụ ăn uống vì tiết kiệm thời gian. (B) sai: 'higher' đồng âm với 'hire'. (C) sai: lặp food, sai thì.",
+      "type": "choice",
+      "audio_marks": [
+        0.3,
+        5.75,
+        10.02,
+        13.8
+      ],
+      "audio": "assets/audio/listening/l2-159.mp3"
+    },
+    {
+      "id": "l2-160",
+      "level": 1,
+      "accent": "CA",
+      "question": "Is your office on the fourth floor or the fifth?",
+      "options": [
+        "The fifth, near the stairs.",
+        "Four o'clock is fine.",
+        "Yes, it's quite big."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Chọn tầng năm. (B) sai: 'four' lặp âm 'fourth', nói giờ. (C) sai: câu hỏi lựa chọn không trả lời Yes.",
+      "type": "choice",
+      "audio_marks": [
+        0.3,
+        5.15,
+        9.18,
+        12.7
+      ],
+      "audio": "assets/audio/listening/l2-160.mp3"
+    },
+    {
+      "id": "l2-161",
+      "level": 3,
+      "accent": "US",
+      "question": "Do you want the report in color or black and white?",
+      "options": [
+        "It doesn't matter to me.",
+        "The colors are very bright.",
+        "He reported it yesterday."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): 'Sao cũng được' – kiểu trả lời không chọn, đúng với câu hỏi lựa chọn. (B) sai: lặp colors. (C) sai: lặp gốc report.",
+      "type": "choice",
+      "audio_marks": [
+        0.3,
+        5.13,
+        8.65,
+        12.46
+      ],
+      "audio": "assets/audio/listening/l2-161.mp3"
+    },
+    {
+      "id": "l2-162",
+      "level": 2,
+      "accent": "UK",
+      "question": "Do you prefer working in a team or on your own?",
+      "options": [
+        "I own two cars.",
+        "It depends on the project.",
+        "Our team won the game."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): 'Tùy dự án' – trả lời không chọn cứng, hợp lý. (A) sai: 'own' (sở hữu) lặp từ 'on your own'. (C) sai: lặp team.",
+      "type": "choice",
+      "audio_marks": [
+        0.3,
+        4.7,
+        8.6,
+        12.67
+      ],
+      "audio": "assets/audio/listening/l2-162.mp3"
+    },
+    {
+      "id": "l2-163",
+      "level": 3,
+      "accent": "AU",
+      "question": "Should we renew the contract with Bayside or look for another supplier?",
+      "options": [
+        "It's a new contact number.",
+        "Let's compare a few quotes first.",
+        "Look at the board."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Gián tiếp: so sánh báo giá trước rồi mới quyết định. (A) sai: 'contact' gần 'contract', 'new' gần 'renew' – bẫy âm giống kép. (C) sai: lặp look.",
+      "type": "choice",
+      "audio_marks": [
+        0.3,
+        6.3,
+        10.4,
+        14.76
+      ],
+      "audio": "assets/audio/listening/l2-163.mp3"
+    },
+    {
+      "id": "l2-164",
+      "level": 1,
+      "accent": "CA",
+      "question": "You've met our new director, haven't you?",
+      "options": [
+        "Yes, at the orientation last week.",
+        "The meat is very fresh.",
+        "She directed the film."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Xác nhận đã gặp và nói gặp ở đâu/khi nào. (B) sai: 'meat' đồng âm với 'met'. (C) sai: 'directed' lặp gốc từ director.",
+      "type": "tag",
+      "audio_marks": [
+        0.3,
+        4.91,
+        10.23,
+        14.3
+      ],
+      "audio": "assets/audio/listening/l2-164.mp3"
+    },
+    {
+      "id": "l2-165",
+      "level": 2,
+      "accent": "US",
+      "question": "The library closes early on Fridays, doesn't it?",
+      "options": [
+        "Only during the summer.",
+        "It's close to my house.",
+        "I borrowed three books."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Trả lời bổ sung điều kiện: chỉ vào mùa hè – vẫn đúng trọng tâm. (B) sai: 'close' (gần) – đồng âm khác nghĩa. (C) sai: liên tưởng tới library nhưng không trả lời.",
+      "type": "tag",
+      "audio_marks": [
+        0.3,
+        5.58,
+        9.54,
+        13.49
+      ],
+      "audio": "assets/audio/listening/l2-165.mp3"
+    },
+    {
+      "id": "l2-166",
+      "level": 2,
+      "accent": "UK",
+      "question": "This bus goes to the airport, doesn't it?",
+      "options": [
+        "The airport is very busy.",
+        "No, you need the number fifteen.",
+        "It goes well with rice."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Phủ định và chỉ tuyến đúng (xe số 15). (A) sai: lặp airport, không xác nhận tuyến xe. (C) sai: lặp 'goes' trong 'go well with' (hợp với).",
+      "type": "tag",
+      "audio_marks": [
+        0.3,
+        4.6,
+        8.67,
+        13.08
+      ],
+      "audio": "assets/audio/listening/l2-166.mp3"
+    },
+    {
+      "id": "l2-167",
+      "level": 2,
+      "accent": "AU",
+      "question": "Mr. Hassan is retiring at the end of the year, isn't he?",
+      "options": [
+        "He looks tired.",
+        "At the end of the hall.",
+        "That's what I heard, but it's not official."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Xác nhận một phần: nghe nói vậy nhưng chưa chính thức – cách trả lời tinh tế. (A) sai: 'tired' gần âm 'retiring'. (B) sai: lặp 'end' với nghĩa cuối hành lang.",
+      "type": "tag",
+      "audio_marks": [
+        0.3,
+        6.21,
+        9.78,
+        13.51
+      ],
+      "audio": "assets/audio/listening/l2-167.mp3"
+    },
+    {
+      "id": "l2-168",
+      "level": 3,
+      "accent": "CA",
+      "question": "We're supposed to submit our timesheets by noon, aren't we?",
+      "options": [
+        "It's about time.",
+        "There are sheets of paper in the drawer.",
+        "The deadline was changed to five."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Gián tiếp: hạn đã đổi sang 5 giờ → không phải trưa. (A) sai: lặp 'time'. (B) sai: lặp 'sheets'.",
+      "type": "tag",
+      "audio_marks": [
+        0.3,
+        5.99,
+        9.15,
+        13.2
+      ],
+      "audio": "assets/audio/listening/l2-168.mp3"
+    },
+    {
+      "id": "l2-169",
+      "level": 2,
+      "accent": "US",
+      "question": "You can work this Saturday, can't you?",
+      "options": [
+        "It works well.",
+        "On Saturday mornings.",
+        "Sorry, I've already made plans."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Từ chối lịch sự: đã có kế hoạch. (A) sai: lặp 'work' với nghĩa hoạt động (máy móc). (B) sai: lặp Saturday, trả lời When.",
+      "type": "tag",
+      "audio_marks": [
+        0.3,
+        4.67,
+        8.22,
+        12.19
+      ],
+      "audio": "assets/audio/listening/l2-169.mp3"
+    },
+    {
+      "id": "l2-170",
+      "level": 1,
+      "accent": "UK",
+      "question": "That restaurant has great reviews, doesn't it?",
+      "options": [
+        "I'll review the file.",
+        "Yes, it's always full.",
+        "The rest of the team."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Đồng ý và thêm chi tiết: luôn đông khách. (A) sai: 'review' động từ (xem lại) – khác nghĩa. (C) sai: 'rest' gần âm phần đầu 'restaurant'.",
+      "type": "tag",
+      "audio_marks": [
+        0.3,
+        5.58,
+        9.25,
+        13.22
+      ],
+      "audio": "assets/audio/listening/l2-170.mp3"
+    },
+    {
+      "id": "l2-171",
+      "level": 3,
+      "accent": "AU",
+      "question": "The new hires start on Monday, don't they?",
+      "options": [
+        "Higher than expected.",
+        "Start the engine.",
+        "Actually, it was pushed back a week."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): 'Thật ra đã lùi một tuần' – phủ định gián tiếp. (A) sai: 'higher' đồng âm với 'hires'. (B) sai: lặp start.",
+      "type": "tag",
+      "audio_marks": [
+        0.3,
+        4.84,
+        8.62,
+        12.22
+      ],
+      "audio": "assets/audio/listening/l2-171.mp3"
+    },
+    {
+      "id": "l2-172",
+      "level": 2,
+      "accent": "CA",
+      "question": "You didn't forget the client's birthday card, did you?",
+      "options": [
+        "A card reader.",
+        "Happy birthday!",
+        "It's right here in my bag."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Gián tiếp: thiệp ở ngay trong túi → không quên. (A) sai: lặp card. (B) sai: lặp birthday, không phù hợp ngữ cảnh.",
+      "type": "tag",
+      "audio_marks": [
+        0.3,
+        5.34,
+        8.91,
+        12.5
+      ],
+      "audio": "assets/audio/listening/l2-172.mp3"
+    },
+    {
+      "id": "l2-173",
+      "level": 3,
+      "accent": "US",
+      "question": "The parking garage is closed for repairs, isn't it?",
+      "options": [
+        "I bought two pairs of shoes.",
+        "Only the top level.",
+        "It's close by."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Chỉ đóng tầng trên cùng – trả lời bổ sung chính xác. (A) sai: 'pairs' gần âm 'repairs'. (C) sai: 'close' (gần) – đồng âm khác nghĩa với closed.",
+      "type": "tag",
+      "audio_marks": [
+        0.3,
+        5.54,
+        9.32,
+        12.74
+      ],
+      "audio": "assets/audio/listening/l2-173.mp3"
+    },
+    {
+      "id": "l2-174",
+      "level": 1,
+      "accent": "UK",
+      "question": "Isn't the cafeteria serving lunch today?",
+      "options": [
+        "She's a cafeteria worker.",
+        "Serve the guests first.",
+        "Not until twelve thirty."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): 'Phải 12 rưỡi mới phục vụ' – trả lời đúng trọng tâm. (A) sai: lặp cafeteria. (B) sai: lặp gốc 'serve'.",
+      "type": "negative",
+      "audio_marks": [
+        0.3,
+        4.36,
+        8.65,
+        12.74
+      ],
+      "audio": "assets/audio/listening/l2-174.mp3"
+    },
+    {
+      "id": "l2-175",
+      "level": 2,
+      "accent": "AU",
+      "question": "Didn't Ms. Okafor call you back?",
+      "options": [
+        "My back hurts.",
+        "She left a message while I was out.",
+        "Call me Tom."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Gián tiếp: cô ấy có gọi, để lại tin nhắn khi tôi ra ngoài. (A) sai: lặp 'back' (lưng). (C) sai: lặp 'call' với nghĩa 'gọi tên'.",
+      "type": "negative",
+      "audio_marks": [
+        0.3,
+        4.58,
+        8.14,
+        12.5
+      ],
+      "audio": "assets/audio/listening/l2-175.mp3"
+    },
+    {
+      "id": "l2-176",
+      "level": 2,
+      "accent": "CA",
+      "question": "Aren't you going to the trade show in Chicago?",
+      "options": [
+        "Trade in your old phone.",
+        "My manager is going instead.",
+        "Show me the way."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Gián tiếp: quản lý đi thay → tôi không đi. (A) sai: lặp 'trade' với nghĩa đổi cũ lấy mới. (C) sai: lặp 'show' (động từ).",
+      "type": "negative",
+      "audio_marks": [
+        0.3,
+        4.82,
+        8.79,
+        13.18
+      ],
+      "audio": "assets/audio/listening/l2-176.mp3"
+    },
+    {
+      "id": "l2-177",
+      "level": 2,
+      "accent": "US",
+      "question": "Shouldn't we confirm the hotel booking before we buy the plane tickets?",
+      "options": [
+        "The plain one looks nicer.",
+        "Good idea—rooms are filling up fast.",
+        "It's a five-star hotel."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Đồng ý và nêu lý do: phòng đang kín nhanh. (A) sai: 'plain' đồng âm với 'plane'. (C) sai: lặp hotel, không trả lời.",
+      "type": "negative",
+      "audio_marks": [
+        0.3,
+        6.09,
+        9.73,
+        14.3
+      ],
+      "audio": "assets/audio/listening/l2-177.mp3"
+    },
+    {
+      "id": "l2-178",
+      "level": 3,
+      "accent": "UK",
+      "question": "Hasn't the warehouse inventory been completed yet?",
+      "options": [
+        "We invented a new tool.",
+        "It completes the set.",
+        "We're still counting the last aisle."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Gián tiếp: vẫn đang đếm dãy cuối → chưa xong. (A) sai: 'invented' gần âm 'inventory'. (B) sai: lặp gốc complete.",
+      "type": "negative",
+      "audio_marks": [
+        0.3,
+        4.74,
+        8.79,
+        12.53
+      ],
+      "audio": "assets/audio/listening/l2-178.mp3"
+    },
+    {
+      "id": "l2-179",
+      "level": 2,
+      "accent": "AU",
+      "question": "Don't you need a visa to travel to Brazil?",
+      "options": [
+        "I paid by Visa.",
+        "Travel insurance is cheap.",
+        "Not for short business trips."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): 'Không cần cho chuyến công tác ngắn' – trả lời có điều kiện. (A) sai: 'Visa' (thẻ thanh toán) – đồng âm khác nghĩa. (B) sai: lặp travel.",
+      "type": "negative",
+      "audio_marks": [
+        0.3,
+        4.98,
+        8.7,
+        12.72
+      ],
+      "audio": "assets/audio/listening/l2-179.mp3"
+    },
+    {
+      "id": "l2-180",
+      "level": 3,
+      "accent": "CA",
+      "question": "Wasn't the quarterly report supposed to be on my desk this morning?",
+      "options": [
+        "It's a quarter past ten.",
+        "Sorry, the data came in late.",
+        "I suppose so."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Xin lỗi và giải thích lý do trễ – đáp đúng hàm ý trách móc. (A) sai: 'quarter' lặp gốc quarterly. (C) sai: 'suppose' lặp gốc 'supposed'.",
+      "type": "negative",
+      "audio_marks": [
+        0.3,
+        6.04,
+        9.58,
+        13.8
+      ],
+      "audio": "assets/audio/listening/l2-180.mp3"
+    },
+    {
+      "id": "l2-181",
+      "level": 1,
+      "accent": "US",
+      "question": "Doesn't this train stop at Central Station?",
+      "options": [
+        "No, it's an express.",
+        "Stop at the red light.",
+        "The station staff are helpful."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): 'Không, đây là tàu tốc hành' (không dừng). (B) sai: lặp stop. (C) sai: lặp station.",
+      "type": "negative",
+      "audio_marks": [
+        0.3,
+        4.79,
+        8.65,
+        12.22
+      ],
+      "audio": "assets/audio/listening/l2-181.mp3"
+    },
+    {
+      "id": "l2-182",
+      "level": 2,
+      "accent": "UK",
+      "question": "Isn't Mr. Dubois presenting at the conference?",
+      "options": [
+        "He bought a present for his wife.",
+        "The conference room is booked.",
+        "He had to cancel because of a family matter."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Gián tiếp: ông ấy hủy vì việc gia đình → không trình bày. (A) sai: 'present' (món quà) – đồng âm khác nghĩa với presenting. (B) sai: lặp conference.",
+      "type": "negative",
+      "audio_marks": [
+        0.3,
+        5.44,
+        9.51,
+        13.56
+      ],
+      "audio": "assets/audio/listening/l2-182.mp3"
+    },
+    {
+      "id": "l2-183",
+      "level": 2,
+      "accent": "AU",
+      "question": "Can't we just order the parts online?",
+      "options": [
+        "In alphabetical order.",
+        "The supplier doesn't have a website.",
+        "Parts of the city are flooded."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Gián tiếp: nhà cung cấp không có website → không đặt online được. (A) sai: lặp 'order' với nghĩa thứ tự. (C) sai: lặp 'parts' nghĩa khu vực.",
+      "type": "negative",
+      "audio_marks": [
+        0.3,
+        4.74,
+        8.67,
+        13.27
+      ],
+      "audio": "assets/audio/listening/l2-183.mp3"
+    },
+    {
+      "id": "l2-184",
+      "level": 1,
+      "accent": "CA",
+      "question": "Why don't we eat outside today?",
+      "options": [
+        "Because I already ate.",
+        "Good idea—it's sunny.",
+        "Outside the building."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): 'Why don't we...?' là lời đề nghị → đồng ý kèm lý do. (A) sai: bẫy: 'Why don't...' là đề nghị, không hỏi lý do – trả lời 'Because' là sai. (C) sai: lặp outside, trả lời Where.",
+      "type": "suggestion",
+      "audio_marks": [
+        0.3,
+        4.53,
+        8.5,
+        12.86
+      ],
+      "audio": "assets/audio/listening/l2-184.mp3"
+    },
+    {
+      "id": "l2-185",
+      "level": 2,
+      "accent": "US",
+      "question": "Would you like me to call a taxi for you?",
+      "options": [
+        "Thanks, but my colleague is driving me.",
+        "Yes, I called him yesterday.",
+        "It's a tax form."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Từ chối lịch sự lời đề nghị giúp, kèm lý do. (B) sai: sai thì và ngữ cảnh; lặp call. (C) sai: 'tax' gần âm 'taxi'.",
+      "type": "suggestion",
+      "audio_marks": [
+        0.3,
+        4.62,
+        9.61,
+        14.14
+      ],
+      "audio": "assets/audio/listening/l2-185.mp3"
+    },
+    {
+      "id": "l2-186",
+      "level": 2,
+      "accent": "UK",
+      "question": "Let's ask the IT team to look at the server.",
+      "options": [
+        "I've already sent them a request.",
+        "The waiter served us quickly.",
+        "Look at the team photo."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Gián tiếp: đã gửi yêu cầu rồi → hợp lý. (B) sai: 'served' gần âm 'server'. (C) sai: lặp look và team.",
+      "type": "suggestion",
+      "audio_marks": [
+        0.3,
+        4.55,
+        9.01,
+        13.1
+      ],
+      "audio": "assets/audio/listening/l2-186.mp3"
+    },
+    {
+      "id": "l2-187",
+      "level": 3,
+      "accent": "AU",
+      "question": "Why don't you take tomorrow off and rest?",
+      "options": [
+        "Because the office is closed.",
+        "I can't—I have a client visit.",
+        "Take it off the shelf."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Từ chối đề nghị, nêu lý do có khách đến. (A) sai: bẫy 'Why don't' – trả lời Because là hiểu sai thành câu hỏi lý do. (C) sai: lặp 'take off' với nghĩa lấy xuống.",
+      "type": "suggestion",
+      "audio_marks": [
+        0.3,
+        4.72,
+        8.94,
+        13.66
+      ],
+      "audio": "assets/audio/listening/l2-187.mp3"
+    },
+    {
+      "id": "l2-188",
+      "level": 2,
+      "accent": "CA",
+      "question": "How about moving the deadline to next Friday?",
+      "options": [
+        "The movie was great.",
+        "About ten pages.",
+        "That would give us more breathing room."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Đồng ý: sẽ có thêm thời gian thở. (A) sai: 'movie' gần âm 'moving'. (B) sai: lặp 'about' với nghĩa khoảng.",
+      "type": "suggestion",
+      "audio_marks": [
+        0.3,
+        5.13,
+        8.46,
+        12.0
+      ],
+      "audio": "assets/audio/listening/l2-188.mp3"
+    },
+    {
+      "id": "l2-189",
+      "level": 3,
+      "accent": "US",
+      "question": "Shall we go over the figures once more before the meeting?",
+      "options": [
+        "Go over the bridge.",
+        "I think we've checked them enough.",
+        "She loves figure skating."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Từ chối nhẹ: đã kiểm tra đủ rồi. (A) sai: lặp 'go over' với nghĩa đi qua. (C) sai: lặp 'figure' khác nghĩa.",
+      "type": "suggestion",
+      "audio_marks": [
+        0.3,
+        5.42,
+        9.15,
+        13.27
+      ],
+      "audio": "assets/audio/listening/l2-189.mp3"
+    },
+    {
+      "id": "l2-190",
+      "level": 1,
+      "accent": "UK",
+      "question": "Could you open the window, please?",
+      "options": [
+        "The store opens at nine.",
+        "I'd like a window seat.",
+        "Sure, it's a bit warm in here."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Đồng ý làm theo yêu cầu kèm lý do. (A) sai: lặp 'open'. (B) sai: lặp window.",
+      "type": "suggestion",
+      "audio_marks": [
+        0.3,
+        4.14,
+        8.14,
+        12.22
+      ],
+      "audio": "assets/audio/listening/l2-190.mp3"
+    },
+    {
+      "id": "l2-191",
+      "level": 3,
+      "accent": "AU",
+      "question": "You should probably back up your files before the update.",
+      "options": [
+        "IT already did it for everyone last night.",
+        "I'll be back at three.",
+        "An updated version."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Gián tiếp: IT đã sao lưu cho mọi người → không cần làm. (B) sai: lặp 'back' nghĩa quay lại. (C) sai: lặp gốc update.",
+      "type": "suggestion",
+      "audio_marks": [
+        0.3,
+        5.7,
+        10.69,
+        14.45
+      ],
+      "audio": "assets/audio/listening/l2-191.mp3"
+    },
+    {
+      "id": "l2-192",
+      "level": 2,
+      "accent": "CA",
+      "question": "Why don't we split the cost of the gift?",
+      "options": [
+        "Sure, how much was it?",
+        "Because it's expensive.",
+        "The bag split in half."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Đồng ý chia tiền và hỏi giá. (B) sai: bẫy 'Why don't' – trả lời Because là sai. (C) sai: lặp 'split' nghĩa rách đôi.",
+      "type": "suggestion",
+      "audio_marks": [
+        0.3,
+        4.74,
+        8.43,
+        12.05
+      ],
+      "audio": "assets/audio/listening/l2-192.mp3"
+    },
+    {
+      "id": "l2-193",
+      "level": 1,
+      "accent": "US",
+      "question": "The copier on this floor is jammed again.",
+      "options": [
+        "Coffee with milk, please.",
+        "I'll call the repair service.",
+        "I love strawberry jam."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Phản hồi tự nhiên trước vấn đề: sẽ gọi thợ sửa. (A) sai: 'coffee' gần âm 'copier'. (C) sai: 'jam' (mứt) – đồng âm với jammed (kẹt giấy).",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        4.94,
+        9.03,
+        12.77
+      ],
+      "audio": "assets/audio/listening/l2-193.mp3"
+    },
+    {
+      "id": "l2-194",
+      "level": 2,
+      "accent": "UK",
+      "question": "I'm thinking of signing up for the leadership course.",
+      "options": [
+        "Sign here, please.",
+        "Of course.",
+        "I heard it's really useful."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Phản hồi khuyến khích: nghe nói khóa học rất hữu ích. (A) sai: lặp gốc 'sign'. (B) sai: 'course' bị lặp trong 'of course' – bẫy âm giống.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        4.67,
+        8.46,
+        11.64
+      ],
+      "audio": "assets/audio/listening/l2-194.mp3"
+    },
+    {
+      "id": "l2-195",
+      "level": 2,
+      "accent": "AU",
+      "question": "The keynote speaker's flight has been delayed.",
+      "options": [
+        "Then we might need to change the program order.",
+        "Could you speak a little louder?",
+        "The notes are on my desk."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Phản ứng hợp lý: phải đổi thứ tự chương trình. (B) sai: 'speak' lặp gốc speaker. (C) sai: 'notes' lặp phần 'keynote'.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        4.89,
+        9.7,
+        13.68
+      ],
+      "audio": "assets/audio/listening/l2-195.mp3"
+    },
+    {
+      "id": "l2-196",
+      "level": 3,
+      "accent": "CA",
+      "question": "We've received a lot of complaints about the new website layout.",
+      "options": [
+        "He was laid off last year.",
+        "Maybe we should run a user survey.",
+        "Thanks for the compliment."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Đề xuất giải pháp: khảo sát người dùng. (A) sai: 'laid' gần âm 'layout'. (C) sai: 'compliment' (lời khen) gần âm 'complaint' – bẫy âm giống, nghĩa ngược.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        5.97,
+        10.21,
+        14.88
+      ],
+      "audio": "assets/audio/listening/l2-196.mp3"
+    },
+    {
+      "id": "l2-197",
+      "level": 3,
+      "accent": "US",
+      "question": "Ms. Fernandez won't be able to attend the budget review.",
+      "options": [
+        "Can someone else present her figures?",
+        "She won the sales award.",
+        "It's a budget hotel."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Đáp bằng câu hỏi: ai trình bày số liệu thay cô ấy? – phản ứng tự nhiên. (B) sai: 'won' gần âm 'won't'. (C) sai: lặp 'budget' nghĩa giá rẻ.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        5.75,
+        10.3,
+        14.38
+      ],
+      "audio": "assets/audio/listening/l2-197.mp3"
+    },
+    {
+      "id": "l2-198",
+      "level": 1,
+      "accent": "UK",
+      "question": "It's really cold in this office.",
+      "options": [
+        "She has a bad cold.",
+        "The office opens at eight.",
+        "I'll turn up the heat."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Phản ứng: sẽ tăng nhiệt độ sưởi. (A) sai: 'cold' (cảm lạnh) – đồng âm khác nghĩa. (B) sai: lặp office.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        3.83,
+        7.69,
+        11.9
+      ],
+      "audio": "assets/audio/listening/l2-198.mp3"
+    },
+    {
+      "id": "l2-199",
+      "level": 2,
+      "accent": "AU",
+      "question": "The shipment from Osaka arrived damaged.",
+      "options": [
+        "Let's file a claim with the carrier.",
+        "Ships leave every hour.",
+        "Please arrive by noon."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Giải pháp: khiếu nại hãng vận chuyển. (B) sai: 'ships' lặp gốc shipment. (C) sai: lặp gốc arrive.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        5.54,
+        9.75,
+        13.54
+      ],
+      "audio": "assets/audio/listening/l2-199.mp3"
+    },
+    {
+      "id": "l2-200",
+      "level": 3,
+      "accent": "CA",
+      "question": "I think the presentation ran a little long.",
+      "options": [
+        "It's a long run.",
+        "Some people did look at their watches.",
+        "The present is already wrapped."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Đồng ý gián tiếp: vài người đã nhìn đồng hồ → bài kéo dài thật. (A) sai: lặp 'run' và 'long'. (C) sai: 'present' (món quà) gần âm presentation.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        4.89,
+        8.43,
+        13.06
+      ],
+      "audio": "assets/audio/listening/l2-200.mp3"
+    },
+    {
+      "id": "l2-201",
+      "level": 1,
+      "accent": "US",
+      "question": "The new coffee machine is much faster.",
+      "options": [
+        "Machine wash only.",
+        "I don't eat fast food.",
+        "And the coffee tastes better, too."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Đồng tình và bổ sung ý. (A) sai: lặp machine (nhãn giặt máy). (B) sai: 'fast' lặp gốc faster.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        4.79,
+        8.55,
+        12.67
+      ],
+      "audio": "assets/audio/listening/l2-201.mp3"
+    },
+    {
+      "id": "l2-202",
+      "level": 3,
+      "accent": "UK",
+      "question": "Our quarterly sales target seems unrealistic.",
+      "options": [
+        "The store has a big sale.",
+        "It looks very real.",
+        "We could ask management to revise it."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Đề xuất: đề nghị ban lãnh đạo điều chỉnh chỉ tiêu. (A) sai: 'sale' gần 'sales'. (B) sai: 'real' lặp một phần 'unrealistic'.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        4.94,
+        8.98,
+        12.82
+      ],
+      "audio": "assets/audio/listening/l2-202.mp3"
+    },
+    {
+      "id": "l2-203",
+      "level": 2,
+      "accent": "AU",
+      "question": "I left my laptop charger at home.",
+      "options": [
+        "You can borrow mine.",
+        "He charged me twenty dollars.",
+        "Turn left at the corner."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Đề nghị cho mượn – phản ứng tự nhiên. (B) sai: 'charged' (tính tiền) – lặp gốc charger khác nghĩa. (C) sai: 'left' (bên trái) – lặp từ khác nghĩa.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        4.74,
+        8.41,
+        12.72
+      ],
+      "audio": "assets/audio/listening/l2-203.mp3"
+    },
+    {
+      "id": "l2-204",
+      "level": 2,
+      "accent": "CA",
+      "question": "The client wants the brochure in three languages.",
+      "options": [
+        "It's a three-page brochure.",
+        "The language lab is upstairs.",
+        "Then we'll need to hire a translator."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Hệ quả hợp lý: cần thuê người dịch. (A) sai: lặp three và brochure. (B) sai: lặp language.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        5.44,
+        8.98,
+        12.96
+      ],
+      "audio": "assets/audio/listening/l2-204.mp3"
+    },
+    {
+      "id": "l2-205",
+      "level": 1,
+      "accent": "US",
+      "question": "This elevator is really slow.",
+      "options": [
+        "Let's take the stairs.",
+        "Slow down, please.",
+        "The elevation is very high."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Đề xuất đi thang bộ. (B) sai: lặp slow. (C) sai: 'elevation' gần âm 'elevator'.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        4.38,
+        7.81,
+        11.86
+      ],
+      "audio": "assets/audio/listening/l2-205.mp3"
+    },
+    {
+      "id": "l2-206",
+      "level": 2,
+      "accent": "UK",
+      "question": "We're running low on business cards.",
+      "options": [
+        "I placed an order yesterday.",
+        "I bought new running shoes.",
+        "Business is booming."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Gián tiếp: đã đặt hàng hôm qua → sắp có. (B) sai: lặp 'running' nghĩa chạy bộ. (C) sai: lặp business.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        4.29,
+        8.53,
+        12.96
+      ],
+      "audio": "assets/audio/listening/l2-206.mp3"
+    },
+    {
+      "id": "l2-207",
+      "level": 3,
+      "accent": "AU",
+      "question": "Who'll be covering the front desk while Amy's on leave?",
+      "options": [
+        "I'll have to check with Ms. Lee.",
+        "She's leaving at five.",
+        "Cover it with plastic."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Gián tiếp: phải hỏi lại Ms. Lee → chưa biết. Dạng đáp án 800+ hay gặp. (B) sai: 'leaving' gần 'leave' (nghỉ phép). (C) sai: lặp 'cover' với nghĩa che phủ.",
+      "type": "indirect",
+      "audio_marks": [
+        0.3,
+        5.39,
+        9.51,
+        13.39
+      ],
+      "audio": "assets/audio/listening/l2-207.mp3"
+    },
+    {
+      "id": "l2-208",
+      "level": 3,
+      "accent": "CA",
+      "question": "When's the new branch manager starting?",
+      "options": [
+        "Hasn't that been announced yet?",
+        "There's a tree branch on the road.",
+        "Start the meeting without me."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Trả lời bằng câu hỏi: tưởng đã công bố rồi → người nói cũng không rõ. (B) sai: 'branch' (cành cây) – đồng âm khác nghĩa với branch (chi nhánh). (C) sai: lặp start.",
+      "type": "indirect",
+      "audio_marks": [
+        0.3,
+        4.62,
+        8.58,
+        12.36
+      ],
+      "audio": "assets/audio/listening/l2-208.mp3"
+    },
+    {
+      "id": "l2-209",
+      "level": 3,
+      "accent": "US",
+      "question": "Is the design team finished with the mock-ups?",
+      "options": [
+        "Jason would know—he's been working with them.",
+        "Finish your lunch first.",
+        "It's a fine design."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Gián tiếp: chuyển sang người biết (Jason). (B) sai: lặp finish. (C) sai: 'fine' gần âm 'finished'; lặp design.",
+      "type": "indirect",
+      "audio_marks": [
+        0.3,
+        4.82,
+        9.34,
+        13.08
+      ],
+      "audio": "assets/audio/listening/l2-209.mp3"
+    },
+    {
+      "id": "l2-210",
+      "level": 2,
+      "accent": "UK",
+      "question": "Where can I find the client's contact details?",
+      "options": [
+        "Don't you have access to the database?",
+        "I wear contact lenses.",
+        "Please explain in more detail."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Trả lời bằng câu hỏi: gợi ý thông tin có trong cơ sở dữ liệu. (B) sai: lặp 'contact' nghĩa kính áp tròng. (C) sai: lặp gốc 'detail'.",
+      "type": "indirect",
+      "audio_marks": [
+        0.3,
+        4.58,
+        9.37,
+        13.54
+      ],
+      "audio": "assets/audio/listening/l2-210.mp3"
+    },
+    {
+      "id": "l2-211",
+      "level": 3,
+      "accent": "AU",
+      "question": "How many tables should we reserve for the awards dinner?",
+      "options": [
+        "I have a reserved seat.",
+        "The table is by the window.",
+        "We're still waiting for people to RSVP."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Gián tiếp: còn chờ khách xác nhận tham dự → chưa biết số lượng. (A) sai: lặp gốc reserve. (B) sai: lặp table.",
+      "type": "indirect",
+      "audio_marks": [
+        0.3,
+        5.51,
+        9.39,
+        13.44
+      ],
+      "audio": "assets/audio/listening/l2-211.mp3"
+    },
+    {
+      "id": "l2-212",
+      "level": 3,
+      "accent": "CA",
+      "question": "Did the auditors find any problems with our accounts?",
+      "options": [
+        "I found my keys.",
+        "Their final report isn't due until next week.",
+        "I have two bank accounts."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Gián tiếp: tuần sau mới có báo cáo → chưa biết. (A) sai: lặp 'find' (found). (C) sai: lặp accounts (tài khoản ngân hàng).",
+      "type": "indirect",
+      "audio_marks": [
+        0.3,
+        5.39,
+        9.27,
+        14.69
+      ],
+      "audio": "assets/audio/listening/l2-212.mp3"
+    },
+    {
+      "id": "l2-213",
+      "level": 2,
+      "accent": "US",
+      "question": "Which caterer did we use for last year's party?",
+      "options": [
+        "Rachel organized that one, so ask her.",
+        "Use the side door.",
+        "It was a great party."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Gián tiếp: Rachel tổ chức năm ngoái, hãy hỏi cô ấy. (B) sai: lặp use. (C) sai: lặp party, không trả lời Which.",
+      "type": "indirect",
+      "audio_marks": [
+        0.3,
+        5.22,
+        10.64,
+        14.42
+      ],
+      "audio": "assets/audio/listening/l2-213.mp3"
+    },
+    {
+      "id": "l2-214",
+      "level": 3,
+      "accent": "UK",
+      "question": "Why did the shipping costs go up this quarter?",
+      "options": [
+        "Ships come in on Mondays.",
+        "A quarter of the staff.",
+        "Finance is preparing an explanation for the board."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Gián tiếp: phòng tài chính đang soạn giải trình → chưa có câu trả lời ngay. (A) sai: 'ships' lặp gốc shipping. (B) sai: lặp 'quarter' nghĩa một phần tư.",
+      "type": "indirect",
+      "audio_marks": [
+        0.3,
+        5.1,
+        9.03,
+        12.98
+      ],
+      "audio": "assets/audio/listening/l2-214.mp3"
+    },
+    {
+      "id": "l2-215",
+      "level": 3,
+      "accent": "AU",
+      "question": "Are we still going ahead with the outdoor event?",
+      "options": [
+        "Go straight ahead.",
+        "Have you seen the weather forecast?",
+        "The event was a big success."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Trả lời bằng câu hỏi: ám chỉ thời tiết xấu → có thể hủy. (A) sai: lặp 'ahead' nghĩa đi thẳng. (C) sai: lặp event, sai thì.",
+      "type": "indirect",
+      "audio_marks": [
+        0.3,
+        5.13,
+        8.74,
+        12.98
+      ],
+      "audio": "assets/audio/listening/l2-215.mp3"
+    },
+    {
+      "id": "l2-216",
+      "level": 2,
+      "accent": "CA",
+      "question": "What time does the director's flight land?",
+      "options": [
+        "Land prices are rising.",
+        "It's a direct flight.",
+        "His assistant has the itinerary."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Gián tiếp: trợ lý có lịch trình → hỏi trợ lý. (A) sai: lặp 'land' (đất đai). (B) sai: 'direct' gần âm 'director'; lặp flight.",
+      "type": "indirect",
+      "audio_marks": [
+        0.3,
+        4.84,
+        8.89,
+        12.79
+      ],
+      "audio": "assets/audio/listening/l2-216.mp3"
+    },
+    {
+      "id": "l2-217",
+      "level": 3,
+      "accent": "US",
+      "question": "Could you finish the inventory report by Thursday?",
+      "options": [
+        "I report to Mr. Shah.",
+        "It's a Finnish company.",
+        "That depends on when the warehouse sends the numbers."
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án (C): Trả lời có điều kiện: phụ thuộc kho gửi số liệu khi nào. (A) sai: lặp 'report' (động từ: báo cáo cho cấp trên). (B) sai: 'Finnish' đồng âm với 'finish'.",
+      "type": "indirect",
+      "audio_marks": [
+        0.3,
+        5.15,
+        9.32,
+        13.1
+      ],
+      "audio": "assets/audio/listening/l2-217.mp3"
+    },
+    {
+      "id": "l2-218",
+      "level": 3,
+      "accent": "UK",
+      "question": "How was the turnout at yesterday's workshop?",
+      "options": [
+        "Turn it off, please.",
+        "I was stuck in a meeting, unfortunately.",
+        "The workshop is on Fifth Avenue."
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án (B): Gián tiếp: tôi bị kẹt họp → không biết số người dự. (A) sai: 'turn off' gần âm 'turnout'. (C) sai: lặp workshop, trả lời Where.",
+      "type": "indirect",
+      "audio_marks": [
+        0.3,
+        4.48,
+        8.31,
+        13.44
+      ],
+      "audio": "assets/audio/listening/l2-218.mp3"
+    },
+    {
+      "id": "l2-219",
+      "level": 2,
+      "accent": "AU",
+      "question": "Has anyone called about the apartment listing?",
+      "options": [
+        "I haven't checked the voicemail yet.",
+        "It lists all the apartments.",
+        "Call me later."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Gián tiếp: chưa nghe hộp thư thoại → chưa biết. (B) sai: lặp gốc list và apartment. (C) sai: lặp call.",
+      "type": "indirect",
+      "audio_marks": [
+        0.3,
+        5.22,
+        9.51,
+        13.58
+      ],
+      "audio": "assets/audio/listening/l2-219.mp3"
+    },
+    {
+      "id": "l2-220",
+      "level": 3,
+      "accent": "CA",
+      "question": "Should I send the invoice to the client now?",
+      "options": [
+        "Wait until Mr. Tran approves the final amount.",
+        "Voices carry in this room.",
+        "The client sent flowers."
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án (A): Gián tiếp: chờ ông Tran duyệt số tiền → chưa gửi. (B) sai: 'voices' gần âm 'invoice'. (C) sai: lặp client và send (sent).",
+      "type": "indirect",
+      "audio_marks": [
+        0.3,
+        4.91,
+        9.78,
+        13.8
+      ],
+      "audio": "assets/audio/listening/l2-220.mp3"
+    }
+  ]
+}

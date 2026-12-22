@@ -12,8 +12,13 @@
       "example": "The company placed an advertisement in the local newspaper.",
       "example_vi": "Công ty đã đăng một quảng cáo trên báo địa phương.",
       "family": "advertise (v), advertising (n), advertiser (n)",
-      "collocations": ["place an advertisement", "job advertisement"],
-      "note_vi": "advertisement (đếm được, một mẩu QC) vs advertising (không đếm được, ngành/hoạt động QC). Anh-Mỹ đọc /ˌædvərˈtaɪzmənt/."
+      "collocations": [
+        "place an advertisement",
+        "job advertisement"
+      ],
+      "note_vi": "advertisement (đếm được, một mẩu QC) vs advertising (không đếm được, ngành/hoạt động QC). Anh-Mỹ đọc /ˌædvərˈtaɪzmənt/.",
+      "audio": "assets/audio/vocab/v13/advertisement.mp3",
+      "example_audio": "assets/audio/vocab/v13/advertisement-ex.mp3"
     },
     {
       "word": "campaign",
@@ -22,8 +27,13 @@
       "meaning_vi": "chiến dịch",
       "example": "The new advertising campaign targets young professionals.",
       "example_vi": "Chiến dịch quảng cáo mới nhắm đến người trẻ đi làm.",
-      "collocations": ["advertising campaign", "launch a campaign"],
-      "note_vi": "Chữ g câm: /kæmˈpeɪn/."
+      "collocations": [
+        "advertising campaign",
+        "launch a campaign"
+      ],
+      "note_vi": "Chữ g câm: /kæmˈpeɪn/.",
+      "audio": "assets/audio/vocab/v13/campaign.mp3",
+      "example_audio": "assets/audio/vocab/v13/campaign-ex.mp3"
     },
     {
       "word": "target",
@@ -33,8 +43,14 @@
       "example": "The product is targeted at busy parents.",
       "example_vi": "Sản phẩm này hướng đến các bậc cha mẹ bận rộn.",
       "family": "target (n)",
-      "collocations": ["target audience", "sales target", "be targeted at"],
-      "note_vi": "be targeted AT/TOWARD sb. target (n) = mục tiêu (meet the sales target)."
+      "collocations": [
+        "target audience",
+        "sales target",
+        "be targeted at"
+      ],
+      "note_vi": "be targeted AT/TOWARD sb. target (n) = mục tiêu (meet the sales target).",
+      "audio": "assets/audio/vocab/v13/target.mp3",
+      "example_audio": "assets/audio/vocab/v13/target-ex.mp3"
     },
     {
       "word": "consumer",
@@ -44,8 +60,13 @@
       "example": "Consumers are spending more money online.",
       "example_vi": "Người tiêu dùng đang chi tiêu nhiều hơn trực tuyến.",
       "family": "consume (v), consumption (n)",
-      "collocations": ["consumer demand", "energy consumption"],
-      "note_vi": "Danh từ consumption (không phải 'consumation')."
+      "collocations": [
+        "consumer demand",
+        "energy consumption"
+      ],
+      "note_vi": "Danh từ consumption (không phải 'consumation').",
+      "audio": "assets/audio/vocab/v13/consumer.mp3",
+      "example_audio": "assets/audio/vocab/v13/consumer-ex.mp3"
     },
     {
       "word": "survey",
@@ -55,8 +76,14 @@
       "example": "According to a recent survey, most customers prefer online shopping.",
       "example_vi": "Theo một khảo sát gần đây, hầu hết khách hàng thích mua sắm trực tuyến.",
       "family": "survey (v) /sərˈveɪ/",
-      "collocations": ["conduct a survey", "customer survey", "complete a survey"],
-      "note_vi": "Danh từ trọng âm đầu, động từ có thể trọng âm sau. 'conduct a survey' = tiến hành khảo sát."
+      "collocations": [
+        "conduct a survey",
+        "customer survey",
+        "complete a survey"
+      ],
+      "note_vi": "Danh từ trọng âm đầu, động từ có thể trọng âm sau. 'conduct a survey' = tiến hành khảo sát.",
+      "audio": "assets/audio/vocab/v13/survey.mp3",
+      "example_audio": "assets/audio/vocab/v13/survey-ex.mp3"
     },
     {
       "word": "market research",
@@ -66,8 +93,13 @@
       "example": "Market research shows strong demand for electric bikes.",
       "example_vi": "Nghiên cứu thị trường cho thấy nhu cầu cao về xe đạp điện.",
       "family": "researcher (n)",
-      "collocations": ["conduct market research", "market research firm"],
-      "note_vi": "research không đếm được: không nói 'a research' hay 'researches'."
+      "collocations": [
+        "conduct market research",
+        "market research firm"
+      ],
+      "note_vi": "research không đếm được: không nói 'a research' hay 'researches'.",
+      "audio": "assets/audio/vocab/v13/market-research.mp3",
+      "example_audio": "assets/audio/vocab/v13/market-research-ex.mp3"
     },
     {
       "word": "brochure",
@@ -76,7 +108,12 @@
       "meaning_vi": "tờ quảng cáo, sách giới thiệu",
       "example": "Please take a brochure for more details about our services.",
       "example_vi": "Vui lòng lấy một tờ giới thiệu để biết thêm chi tiết về dịch vụ.",
-      "collocations": ["travel brochure", "product brochure"]
+      "collocations": [
+        "travel brochure",
+        "product brochure"
+      ],
+      "audio": "assets/audio/vocab/v13/brochure.mp3",
+      "example_audio": "assets/audio/vocab/v13/brochure-ex.mp3"
     },
     {
       "word": "launch",
@@ -86,7 +123,12 @@
       "example": "The company will launch its new smartphone in October.",
       "example_vi": "Công ty sẽ ra mắt điện thoại thông minh mới vào tháng Mười.",
       "family": "launch (n)",
-      "collocations": ["product launch", "launch a campaign"]
+      "collocations": [
+        "product launch",
+        "launch a campaign"
+      ],
+      "audio": "assets/audio/vocab/v13/launch.mp3",
+      "example_audio": "assets/audio/vocab/v13/launch-ex.mp3"
     },
     {
       "word": "publicity",
@@ -96,7 +138,12 @@
       "example": "The charity event generated a lot of positive publicity.",
       "example_vi": "Sự kiện từ thiện đã tạo ra nhiều sự chú ý tích cực.",
       "family": "publicize (v), public (adj)",
-      "collocations": ["positive publicity", "publicity campaign"]
+      "collocations": [
+        "positive publicity",
+        "publicity campaign"
+      ],
+      "audio": "assets/audio/vocab/v13/publicity.mp3",
+      "example_audio": "assets/audio/vocab/v13/publicity-ex.mp3"
     },
     {
       "word": "endorse",
@@ -106,7 +153,12 @@
       "example": "A famous athlete endorses the company's running shoes.",
       "example_vi": "Một vận động viên nổi tiếng quảng bá giày chạy của công ty.",
       "family": "endorsement (n)",
-      "collocations": ["celebrity endorsement", "endorse a product"]
+      "collocations": [
+        "celebrity endorsement",
+        "endorse a product"
+      ],
+      "audio": "assets/audio/vocab/v13/endorse.mp3",
+      "example_audio": "assets/audio/vocab/v13/endorse-ex.mp3"
     },
     {
       "word": "competitor",
@@ -116,8 +168,14 @@
       "example": "Our prices are lower than those of our competitors.",
       "example_vi": "Giá của chúng tôi thấp hơn giá của các đối thủ.",
       "family": "compete (v), competition (n), competitive (adj), competitively (adv)",
-      "collocations": ["main competitor", "competitive price", "competitively priced"],
-      "note_vi": "Word family rất hay ra Part 5: competitive (adj, cạnh tranh), competition (n, sự cạnh tranh / cuộc thi), compete WITH sb FOR sth."
+      "collocations": [
+        "main competitor",
+        "competitive price",
+        "competitively priced"
+      ],
+      "note_vi": "Word family rất hay ra Part 5: competitive (adj, cạnh tranh), competition (n, sự cạnh tranh / cuộc thi), compete WITH sb FOR sth.",
+      "audio": "assets/audio/vocab/v13/competitor.mp3",
+      "example_audio": "assets/audio/vocab/v13/competitor-ex.mp3"
     },
     {
       "word": "strategy",
@@ -127,7 +185,12 @@
       "example": "We need a new marketing strategy to attract younger buyers.",
       "example_vi": "Chúng ta cần chiến lược marketing mới để thu hút người mua trẻ.",
       "family": "strategic (adj), strategically (adv)",
-      "collocations": ["marketing strategy", "strategically located"]
+      "collocations": [
+        "marketing strategy",
+        "strategically located"
+      ],
+      "audio": "assets/audio/vocab/v13/strategy.mp3",
+      "example_audio": "assets/audio/vocab/v13/strategy-ex.mp3"
     },
     {
       "word": "demand",
@@ -137,8 +200,14 @@
       "example": "Demand for organic food has grown rapidly.",
       "example_vi": "Nhu cầu về thực phẩm hữu cơ đã tăng nhanh.",
       "family": "demand (v), demanding (adj)",
-      "collocations": ["demand for", "in high demand", "supply and demand"],
-      "note_vi": "demand FOR sth. 'in high demand' = được săn đón. demanding = khắt khe, đòi hỏi cao."
+      "collocations": [
+        "demand for",
+        "in high demand",
+        "supply and demand"
+      ],
+      "note_vi": "demand FOR sth. 'in high demand' = được săn đón. demanding = khắt khe, đòi hỏi cao.",
+      "audio": "assets/audio/vocab/v13/demand.mp3",
+      "example_audio": "assets/audio/vocab/v13/demand-ex.mp3"
     },
     {
       "word": "trend",
@@ -148,7 +217,12 @@
       "example": "The report analyzes current trends in consumer spending.",
       "example_vi": "Báo cáo phân tích các xu hướng hiện tại trong chi tiêu tiêu dùng.",
       "family": "trendy (adj)",
-      "collocations": ["market trends", "follow a trend"]
+      "collocations": [
+        "market trends",
+        "follow a trend"
+      ],
+      "audio": "assets/audio/vocab/v13/trend.mp3",
+      "example_audio": "assets/audio/vocab/v13/trend-ex.mp3"
     },
     {
       "word": "promotional",
@@ -158,8 +232,13 @@
       "example": "Promotional materials will be distributed at the trade show.",
       "example_vi": "Tài liệu quảng bá sẽ được phát tại triển lãm thương mại.",
       "family": "promote (v), promotion (n)",
-      "collocations": ["promotional materials", "promotional offer"],
-      "note_vi": "Part 5: '------- materials' → tính từ promotional đứng trước danh từ."
+      "collocations": [
+        "promotional materials",
+        "promotional offer"
+      ],
+      "note_vi": "Part 5: '------- materials' → tính từ promotional đứng trước danh từ.",
+      "audio": "assets/audio/vocab/v13/promotional.mp3",
+      "example_audio": "assets/audio/vocab/v13/promotional-ex.mp3"
     },
     {
       "word": "sponsor",
@@ -169,7 +248,12 @@
       "example": "The bank is sponsoring the city marathon this year.",
       "example_vi": "Ngân hàng tài trợ cho cuộc thi marathon thành phố năm nay.",
       "family": "sponsor (n), sponsorship (n)",
-      "collocations": ["corporate sponsor", "sponsored by"]
+      "collocations": [
+        "corporate sponsor",
+        "sponsored by"
+      ],
+      "audio": "assets/audio/vocab/v13/sponsor.mp3",
+      "example_audio": "assets/audio/vocab/v13/sponsor-ex.mp3"
     },
     {
       "word": "attract",
@@ -179,8 +263,13 @@
       "example": "The sale attracted hundreds of shoppers.",
       "example_vi": "Đợt giảm giá đã thu hút hàng trăm người mua sắm.",
       "family": "attraction (n), attractive (adj), attractively (adv)",
-      "collocations": ["attract customers", "tourist attraction"],
-      "note_vi": "attraction = điểm thu hút (tourist attraction); attractive = hấp dẫn."
+      "collocations": [
+        "attract customers",
+        "tourist attraction"
+      ],
+      "note_vi": "attraction = điểm thu hút (tourist attraction); attractive = hấp dẫn.",
+      "audio": "assets/audio/vocab/v13/attract.mp3",
+      "example_audio": "assets/audio/vocab/v13/attract-ex.mp3"
     },
     {
       "word": "reputation",
@@ -190,8 +279,13 @@
       "example": "The firm has a reputation for excellent customer service.",
       "example_vi": "Công ty nổi tiếng về dịch vụ khách hàng xuất sắc.",
       "family": "reputable (adj), reputed (adj)",
-      "collocations": ["a reputation for", "build a reputation"],
-      "note_vi": "reputation FOR sth. reputable = có uy tín (a reputable company)."
+      "collocations": [
+        "a reputation for",
+        "build a reputation"
+      ],
+      "note_vi": "reputation FOR sth. reputable = có uy tín (a reputable company).",
+      "audio": "assets/audio/vocab/v13/reputation.mp3",
+      "example_audio": "assets/audio/vocab/v13/reputation-ex.mp3"
     },
     {
       "word": "commercial",
@@ -201,8 +295,13 @@
       "example": "The commercial will air during the championship game.",
       "example_vi": "Đoạn quảng cáo sẽ được phát trong trận chung kết.",
       "family": "commercial (adj), commerce (n), commercially (adv)",
-      "collocations": ["TV commercial", "commercial building"],
-      "note_vi": "commercial (adj) = thương mại (commercial district)."
+      "collocations": [
+        "TV commercial",
+        "commercial building"
+      ],
+      "note_vi": "commercial (adj) = thương mại (commercial district).",
+      "audio": "assets/audio/vocab/v13/commercial.mp3",
+      "example_audio": "assets/audio/vocab/v13/commercial-ex.mp3"
     },
     {
       "word": "slogan",
@@ -211,7 +310,12 @@
       "meaning_vi": "khẩu hiệu",
       "example": "The team came up with a catchy new slogan.",
       "example_vi": "Nhóm đã nghĩ ra một khẩu hiệu mới dễ nhớ.",
-      "collocations": ["catchy slogan", "advertising slogan"]
+      "collocations": [
+        "catchy slogan",
+        "advertising slogan"
+      ],
+      "audio": "assets/audio/vocab/v13/slogan.mp3",
+      "example_audio": "assets/audio/vocab/v13/slogan-ex.mp3"
     },
     {
       "word": "audience",
@@ -220,8 +324,13 @@
       "meaning_vi": "khán giả, đối tượng",
       "example": "The ad was designed to reach a wider audience.",
       "example_vi": "Quảng cáo được thiết kế để tiếp cận đối tượng rộng hơn.",
-      "collocations": ["target audience", "wide audience"],
-      "note_vi": "Danh từ tập hợp: 'a large audience' (không nói 'many audiences' để chỉ nhiều người)."
+      "collocations": [
+        "target audience",
+        "wide audience"
+      ],
+      "note_vi": "Danh từ tập hợp: 'a large audience' (không nói 'many audiences' để chỉ nhiều người).",
+      "audio": "assets/audio/vocab/v13/audience.mp3",
+      "example_audio": "assets/audio/vocab/v13/audience-ex.mp3"
     },
     {
       "word": "feature",
@@ -231,8 +340,13 @@
       "example": "The new model has several innovative features.",
       "example_vi": "Mẫu mới có một số tính năng đổi mới.",
       "family": "feature (v)",
-      "collocations": ["key features", "be featured in"],
-      "note_vi": "Động từ feature = giới thiệu nổi bật / có (The magazine features an interview with...)."
+      "collocations": [
+        "key features",
+        "be featured in"
+      ],
+      "note_vi": "Động từ feature = giới thiệu nổi bật / có (The magazine features an interview with...).",
+      "audio": "assets/audio/vocab/v13/feature.mp3",
+      "example_audio": "assets/audio/vocab/v13/feature-ex.mp3"
     },
     {
       "word": "appeal",
@@ -242,8 +356,13 @@
       "example": "The design appeals to customers of all ages.",
       "example_vi": "Thiết kế hấp dẫn khách hàng mọi lứa tuổi.",
       "family": "appeal (n), appealing (adj)",
-      "collocations": ["appeal to", "broad appeal"],
-      "note_vi": "appeal TO sb (bắt buộc có TO)."
+      "collocations": [
+        "appeal to",
+        "broad appeal"
+      ],
+      "note_vi": "appeal TO sb (bắt buộc có TO).",
+      "audio": "assets/audio/vocab/v13/appeal.mp3",
+      "example_audio": "assets/audio/vocab/v13/appeal-ex.mp3"
     },
     {
       "word": "analyze",
@@ -253,8 +372,13 @@
       "example": "Our team analyzed the results of the customer survey.",
       "example_vi": "Nhóm của chúng tôi đã phân tích kết quả khảo sát khách hàng.",
       "family": "analysis (n), analyst (n), analytical (adj)",
-      "collocations": ["analyze data", "market analyst"],
-      "note_vi": "analysis (n, số nhiều analyses) vs analyst (người phân tích)."
+      "collocations": [
+        "analyze data",
+        "market analyst"
+      ],
+      "note_vi": "analysis (n, số nhiều analyses) vs analyst (người phân tích).",
+      "audio": "assets/audio/vocab/v13/analyze.mp3",
+      "example_audio": "assets/audio/vocab/v13/analyze-ex.mp3"
     },
     {
       "word": "persuade",
@@ -264,7 +388,12 @@
       "example": "The ad aims to persuade viewers to try the product.",
       "example_vi": "Quảng cáo nhằm thuyết phục người xem dùng thử sản phẩm.",
       "family": "persuasion (n), persuasive (adj)",
-      "collocations": ["persuade sb to do", "persuasive argument"]
+      "collocations": [
+        "persuade sb to do",
+        "persuasive argument"
+      ],
+      "audio": "assets/audio/vocab/v13/persuade.mp3",
+      "example_audio": "assets/audio/vocab/v13/persuade-ex.mp3"
     },
     {
       "word": "exposure",
@@ -274,7 +403,12 @@
       "example": "Sponsoring the festival gave our brand great exposure.",
       "example_vi": "Tài trợ lễ hội đã giúp thương hiệu chúng tôi được biết đến rộng rãi.",
       "family": "expose (v)",
-      "collocations": ["media exposure", "gain exposure"]
+      "collocations": [
+        "media exposure",
+        "gain exposure"
+      ],
+      "audio": "assets/audio/vocab/v13/exposure.mp3",
+      "example_audio": "assets/audio/vocab/v13/exposure-ex.mp3"
     },
     {
       "word": "testimonial",
@@ -283,7 +417,11 @@
       "meaning_vi": "lời chứng thực (của khách hàng)",
       "example": "Our Web site features testimonials from satisfied clients.",
       "example_vi": "Trang web của chúng tôi có lời chứng thực từ các khách hàng hài lòng.",
-      "collocations": ["customer testimonial"]
+      "collocations": [
+        "customer testimonial"
+      ],
+      "audio": "assets/audio/vocab/v13/testimonial.mp3",
+      "example_audio": "assets/audio/vocab/v13/testimonial-ex.mp3"
     },
     {
       "word": "flyer",
@@ -292,8 +430,13 @@
       "meaning_vi": "tờ rơi",
       "example": "We handed out flyers to promote the grand opening.",
       "example_vi": "Chúng tôi phát tờ rơi để quảng bá lễ khai trương.",
-      "collocations": ["distribute flyers", "post a flyer"],
-      "note_vi": "Cũng viết flier. Đồng nghĩa: leaflet."
+      "collocations": [
+        "distribute flyers",
+        "post a flyer"
+      ],
+      "note_vi": "Cũng viết flier. Đồng nghĩa: leaflet.",
+      "audio": "assets/audio/vocab/v13/flyer.mp3",
+      "example_audio": "assets/audio/vocab/v13/flyer-ex.mp3"
     },
     {
       "word": "innovative",
@@ -303,7 +446,12 @@
       "example": "The company is known for its innovative designs.",
       "example_vi": "Công ty nổi tiếng với những thiết kế sáng tạo.",
       "family": "innovate (v), innovation (n)",
-      "collocations": ["innovative product", "technological innovation"]
+      "collocations": [
+        "innovative product",
+        "technological innovation"
+      ],
+      "audio": "assets/audio/vocab/v13/innovative.mp3",
+      "example_audio": "assets/audio/vocab/v13/innovative-ex.mp3"
     },
     {
       "word": "boost",
@@ -313,8 +461,13 @@
       "example": "The holiday promotion helped boost sales by 30 percent.",
       "example_vi": "Chương trình khuyến mãi dịp lễ đã giúp tăng doanh số 30 phần trăm.",
       "family": "boost (n)",
-      "collocations": ["boost sales", "a boost in"],
-      "note_vi": "Đồng nghĩa paraphrase: increase, raise, improve."
+      "collocations": [
+        "boost sales",
+        "a boost in"
+      ],
+      "note_vi": "Đồng nghĩa paraphrase: increase, raise, improve.",
+      "audio": "assets/audio/vocab/v13/boost.mp3",
+      "example_audio": "assets/audio/vocab/v13/boost-ex.mp3"
     }
   ]
 }

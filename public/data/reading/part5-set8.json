@@ -1,0 +1,307 @@
+{
+  "part": 5,
+  "set": 8,
+  "title": "Set 8 – Grammar traps (tense, voice, agreement, conjunctions)",
+  "items": [
+    {
+      "id": "r5-211",
+      "level": 2,
+      "q": "Ms. Bauer ------- the accounting department since she joined the company in 2019.",
+      "options": ["manages", "managed", "has managed", "will manage"],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "Tín hiệu 'since + mốc thời gian quá khứ' → hiện tại hoàn thành 'has managed' (hành động bắt đầu trong quá khứ, kéo dài đến nay). Bẫy: 'managed' (quá khứ đơn) vì thấy 'joined... 2019', nhưng mệnh đề chính với 'since' dùng hiện tại hoàn thành.",
+      "translation_vi": "Cô Bauer đã quản lý phòng kế toán kể từ khi gia nhập công ty vào năm 2019."
+    },
+    {
+      "id": "r5-212",
+      "level": 2,
+      "q": "The annual shareholders' meeting ------- next Thursday at the Grand Plaza Hotel.",
+      "options": ["held", "will be held", "has held", "holding"],
+      "answer": 1,
+      "category": "passive",
+      "explain_vi": "Chủ ngữ 'meeting' không tự tổ chức → bị động; tín hiệu 'next Thursday' → tương lai: 'will be held'. 'held' (quá khứ chủ động hoặc V3 thiếu be), 'has held' là chủ động, 'holding' không phải động từ chính.",
+      "translation_vi": "Cuộc họp cổ đông thường niên sẽ được tổ chức vào thứ Năm tới tại khách sạn Grand Plaza."
+    },
+    {
+      "id": "r5-213",
+      "level": 2,
+      "q": "A list of recommended suppliers ------- attached to this e-mail.",
+      "options": ["is", "are", "were", "be"],
+      "answer": 0,
+      "category": "subject-verb",
+      "explain_vi": "Chủ ngữ thật là 'A list' (số ít); cụm 'of recommended suppliers' chỉ bổ nghĩa → động từ số ít 'is'. Bẫy: danh từ số nhiều 'suppliers' đứng sát chỗ trống khiến chọn 'are'.",
+      "translation_vi": "Danh sách các nhà cung cấp được đề xuất được đính kèm trong e-mail này."
+    },
+    {
+      "id": "r5-214",
+      "level": 2,
+      "q": "------- the training session ran over time, the participants stayed until the end.",
+      "options": ["Despite", "Because of", "However", "Although"],
+      "answer": 3,
+      "category": "conjunction",
+      "explain_vi": "Sau chỗ trống là mệnh đề (S + V: 'the training session ran') → cần liên từ: 'Although' (mặc dù) chỉ sự tương phản. 'Despite/Because of' là giới từ, theo sau là danh từ; 'However' là trạng từ nối, không nối hai mệnh đề bằng dấu phẩy.",
+      "translation_vi": "Mặc dù buổi đào tạo kéo dài quá giờ, những người tham gia vẫn ở lại đến cuối."
+    },
+    {
+      "id": "r5-215",
+      "level": 3,
+      "q": "By the end of next year, Ridgeway Bank ------- more than fifty new branches across the country.",
+      "options": ["opens", "opened", "has been opening", "will have opened"],
+      "answer": 3,
+      "category": "verb-tense",
+      "explain_vi": "Tín hiệu 'By the end of next year' (by + mốc tương lai) → tương lai hoàn thành 'will have opened' (sẽ đã hoàn thành trước mốc đó). 'has been opening' là hiện tại hoàn thành tiếp diễn, không hợp mốc tương lai.",
+      "translation_vi": "Đến cuối năm sau, Ngân hàng Ridgeway sẽ đã mở hơn năm mươi chi nhánh mới trên khắp cả nước."
+    },
+    {
+      "id": "r5-216",
+      "level": 2,
+      "q": "The new software ------- by the IT team before it is installed on all computers.",
+      "options": ["tests", "is testing", "will be tested", "will test"],
+      "answer": 2,
+      "category": "passive",
+      "explain_vi": "Có 'by the IT team' và chủ ngữ là vật ('software') → bị động. Mệnh đề 'before it is installed' (hiện tại đơn thay cho tương lai trong mệnh đề thời gian) → mệnh đề chính dùng tương lai: 'will be tested'.",
+      "translation_vi": "Phần mềm mới sẽ được nhóm CNTT kiểm tra trước khi được cài đặt trên tất cả máy tính."
+    },
+    {
+      "id": "r5-217",
+      "level": 3,
+      "q": "Neither the regional managers nor the director ------- willing to approve the extra spending.",
+      "options": ["was", "were", "have been", "are"],
+      "answer": 0,
+      "category": "subject-verb",
+      "explain_vi": "Với 'Neither A nor B' (cũng như 'Either A or B', 'Not only A but also B'), động từ chia theo B — danh từ gần nhất. B = 'the director' (số ít) → 'was'. Bẫy: thấy 'managers' số nhiều đứng đầu nên chọn 'were'.",
+      "translation_vi": "Cả các quản lý khu vực lẫn giám đốc đều không sẵn lòng phê duyệt khoản chi thêm."
+    },
+    {
+      "id": "r5-218",
+      "level": 2,
+      "q": "The client called while Mr. Ozawa ------- a presentation to the board.",
+      "options": ["gives", "has given", "was giving", "will give"],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "Một hành động đang diễn ra (quá khứ tiếp diễn) thì hành động khác xen vào (quá khứ đơn 'called'). Tín hiệu 'while' → 'was giving'. Các thì hiện tại/tương lai không khớp với 'called'.",
+      "translation_vi": "Khách hàng gọi điện trong lúc ông Ozawa đang thuyết trình trước hội đồng quản trị."
+    },
+    {
+      "id": "r5-219",
+      "level": 3,
+      "q": "------- the order is placed before noon, it will be delivered the same day.",
+      "options": ["Unless", "Even though", "Whereas", "Provided that"],
+      "answer": 3,
+      "category": "conjunction",
+      "explain_vi": "'Provided that' = miễn là, với điều kiện là (≈ if). Bẫy: 'Unless' = nếu không → 'nếu không đặt trước trưa thì sẽ giao trong ngày' vô lý. 'Even though' (mặc dù) và 'Whereas' (trong khi, đối lập) sai logic.",
+      "translation_vi": "Miễn là đơn hàng được đặt trước buổi trưa, hàng sẽ được giao ngay trong ngày."
+    },
+    {
+      "id": "r5-220",
+      "level": 2,
+      "q": "Each of the proposals submitted by the design team ------- a detailed cost estimate.",
+      "options": ["include", "includes", "including", "have included"],
+      "answer": 1,
+      "category": "subject-verb",
+      "explain_vi": "'Each of + N số nhiều' → động từ số ít: 'includes'. Bẫy: cụm dài 'the proposals submitted by the design team' chen giữa làm tưởng chủ ngữ số nhiều. 'including' không phải động từ chính.",
+      "translation_vi": "Mỗi đề xuất do nhóm thiết kế nộp đều bao gồm một bản dự toán chi phí chi tiết."
+    },
+    {
+      "id": "r5-221",
+      "level": 2,
+      "q": "The meeting was canceled ------- the CEO's sudden illness.",
+      "options": ["although", "since", "because", "because of"],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "Sau chỗ trống là cụm danh từ 'the CEO's sudden illness' (không có động từ) → cần giới từ: 'because of'. 'because/since/although' là liên từ, phải theo sau bởi mệnh đề S + V.",
+      "translation_vi": "Cuộc họp bị hủy vì CEO đột ngột bị ốm."
+    },
+    {
+      "id": "r5-222",
+      "level": 3,
+      "q": "The renovation project, which ------- in March, is now expected to finish two months behind schedule.",
+      "options": ["began", "begins", "has begun", "is beginning"],
+      "answer": 0,
+      "category": "verb-tense",
+      "explain_vi": "'in March' là mốc thời gian xác định trong quá khứ → quá khứ đơn 'began'. Bẫy: 'has begun' — hiện tại hoàn thành không đi với mốc thời gian cụ thể như 'in March', 'last year', 'yesterday'.",
+      "translation_vi": "Dự án cải tạo, vốn bắt đầu vào tháng Ba, hiện dự kiến sẽ hoàn thành chậm hai tháng so với kế hoạch."
+    },
+    {
+      "id": "r5-223",
+      "level": 2,
+      "q": "Applicants ------- by e-mail if they have been selected for an interview.",
+      "options": ["notify", "will notify", "will be notified", "notifying"],
+      "answer": 2,
+      "category": "passive",
+      "explain_vi": "'Applicants' là người được thông báo (không tự thông báo) và động từ 'notify' cần tân ngữ nhưng sau chỗ trống không có → bị động 'will be notified'. 'will notify' là chủ động, thiếu tân ngữ.",
+      "translation_vi": "Các ứng viên sẽ được thông báo qua e-mail nếu được chọn vào vòng phỏng vấn."
+    },
+    {
+      "id": "r5-224",
+      "level": 3,
+      "q": "A number of employees ------- requested flexible working hours.",
+      "options": ["has", "have", "is", "was"],
+      "answer": 1,
+      "category": "subject-verb",
+      "explain_vi": "'A number of + N số nhiều' (= nhiều) → động từ số nhiều: 'have requested'. Phân biệt: 'The number of + N' (= con số) → động từ số ít. 'is/was' + requested sẽ là bị động, sai nghĩa vì có tân ngữ phía sau.",
+      "translation_vi": "Nhiều nhân viên đã yêu cầu giờ làm việc linh hoạt."
+    },
+    {
+      "id": "r5-225",
+      "level": 3,
+      "q": "If Mr. Lee ------- the report earlier, we could have discussed it at today's meeting.",
+      "options": ["submits", "submitted", "had submitted", "would submit"],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "Mệnh đề chính 'could have discussed' (modal + have + V3) → câu điều kiện loại 3 (trái với quá khứ), mệnh đề if dùng quá khứ hoàn thành 'had submitted'. 'submitted' là của loại 2; 'would' không dùng trong mệnh đề if.",
+      "translation_vi": "Nếu ông Lee nộp báo cáo sớm hơn, chúng ta đã có thể thảo luận về nó trong cuộc họp hôm nay."
+    },
+    {
+      "id": "r5-226",
+      "level": 2,
+      "q": "The shipment ------- yet, so the warehouse staff cannot begin unpacking.",
+      "options": ["has not arrived", "did not arrive", "does not arrive", "was not arrived"],
+      "answer": 0,
+      "category": "verb-tense",
+      "explain_vi": "Tín hiệu 'yet' ở câu phủ định → hiện tại hoàn thành 'has not arrived'. Bẫy: 'was not arrived' sai vì 'arrive' là nội động từ, không có dạng bị động.",
+      "translation_vi": "Lô hàng vẫn chưa đến, vì vậy nhân viên kho chưa thể bắt đầu dỡ hàng."
+    },
+    {
+      "id": "r5-227",
+      "level": 3,
+      "q": "Ms. Novak will review the budget ------- she returns from the conference in Seoul.",
+      "options": ["during", "as soon as", "in case of", "until then"],
+      "answer": 1,
+      "category": "conjunction",
+      "explain_vi": "Sau chỗ trống là mệnh đề 'she returns' → cần liên từ thời gian: 'as soon as' (ngay khi). 'during' và 'in case of' là giới từ (+ danh từ); 'until then' là cụm trạng từ, không nối mệnh đề. Lưu ý: sau liên từ thời gian dùng hiện tại đơn cho tương lai.",
+      "translation_vi": "Cô Novak sẽ xem xét ngân sách ngay khi cô ấy trở về từ hội nghị ở Seoul."
+    },
+    {
+      "id": "r5-228",
+      "level": 2,
+      "q": "The equipment ------- regularly, so it rarely breaks down.",
+      "options": ["maintains", "is maintained", "maintaining", "has maintained"],
+      "answer": 1,
+      "category": "passive",
+      "explain_vi": "Thiết bị được bảo trì (không tự bảo trì) và sau chỗ trống không có tân ngữ → bị động 'is maintained'; 'regularly' + 'rarely breaks down' → thói quen, hiện tại đơn. 'maintains/has maintained' là chủ động.",
+      "translation_vi": "Thiết bị được bảo trì thường xuyên, vì vậy hiếm khi bị hỏng."
+    },
+    {
+      "id": "r5-229",
+      "level": 2,
+      "q": "Ms. Tran has worked at Holloway Consulting ------- 2018.",
+      "options": ["for", "from", "during", "since"],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "Hiện tại hoàn thành + mốc thời gian (2018) → 'since'. 'for' đi với khoảng thời gian (for five years); 'from' cần 'to/until' đi kèm; 'during' + giai đoạn (during the summer).",
+      "translation_vi": "Cô Trần đã làm việc tại Holloway Consulting từ năm 2018."
+    },
+    {
+      "id": "r5-230",
+      "level": 3,
+      "q": "Not only ------- the new model faster, but it also consumes less power.",
+      "options": ["is", "it is", "does", "has"],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "'Not only' đứng đầu câu → đảo ngữ: trợ động từ/be + S. Câu gốc 'the new model is faster' → 'Not only is the new model faster'. 'it is' không đảo; 'does/has' không đi với tính từ 'faster'.",
+      "translation_vi": "Mẫu máy mới không chỉ nhanh hơn mà còn tiêu thụ ít điện năng hơn."
+    },
+    {
+      "id": "r5-231",
+      "level": 3,
+      "q": "The quarterly report, along with the auditor's comments, ------- sent to the board yesterday.",
+      "options": ["was", "were", "is", "are"],
+      "answer": 0,
+      "category": "subject-verb",
+      "explain_vi": "Các cụm 'along with / together with / as well as / in addition to' không làm thay đổi chủ ngữ → chủ ngữ là 'The quarterly report' (số ít); 'yesterday' → quá khứ: 'was'. Bẫy: 'comments' số nhiều đứng gần khiến chọn 'were'.",
+      "translation_vi": "Báo cáo quý, cùng với nhận xét của kiểm toán viên, đã được gửi cho hội đồng quản trị hôm qua."
+    },
+    {
+      "id": "r5-232",
+      "level": 2,
+      "q": "Please complete the online survey ------- you leave the training center today.",
+      "options": ["until", "since", "before", "so that"],
+      "answer": 2,
+      "category": "conjunction",
+      "explain_vi": "Logic: hoàn thành khảo sát TRƯỚC KHI rời đi → 'before'. 'until' dùng với hành động kéo dài (wait until), 'since' (kể từ khi/bởi vì) và 'so that' (để mà) sai nghĩa.",
+      "translation_vi": "Vui lòng hoàn thành bản khảo sát trực tuyến trước khi bạn rời trung tâm đào tạo hôm nay."
+    },
+    {
+      "id": "r5-233",
+      "level": 3,
+      "q": "The contract ------- by both parties last Friday, so the project can now move forward.",
+      "options": ["signed", "was signed", "has signed", "had been signing"],
+      "answer": 1,
+      "category": "passive",
+      "explain_vi": "Hợp đồng được ký (có 'by both parties') → bị động; 'last Friday' → quá khứ đơn: 'was signed'. Bẫy: 'signed' (chủ động quá khứ) vì thấy 'last Friday', nhưng hợp đồng không tự ký.",
+      "translation_vi": "Hợp đồng đã được hai bên ký vào thứ Sáu tuần trước, vì vậy dự án giờ có thể tiếp tục."
+    },
+    {
+      "id": "r5-234",
+      "level": 3,
+      "q": "Sales have been strong this quarter; -------, the company remains cautious about the next one.",
+      "options": ["therefore", "nevertheless", "otherwise", "moreover"],
+      "answer": 1,
+      "category": "conjunction",
+      "explain_vi": "Cấu trúc '; ___ ,' cần trạng từ nối. Hai vế tương phản (doanh số tốt ↔ vẫn thận trọng) → 'nevertheless' (tuy nhiên). 'therefore' (vì vậy) chỉ kết quả, 'moreover' (hơn nữa) bổ sung, 'otherwise' (nếu không thì) sai logic.",
+      "translation_vi": "Doanh số quý này khả quan; tuy nhiên, công ty vẫn thận trọng về quý tiếp theo."
+    },
+    {
+      "id": "r5-235",
+      "level": 2,
+      "q": "Every printer and copier in the building ------- inspected once a month.",
+      "options": ["is", "are", "were being", "have been"],
+      "answer": 0,
+      "category": "subject-verb",
+      "explain_vi": "'Every/Each + N số ít (and N số ít)' → động từ số ít: 'is'. Bẫy: thấy 'and' nối hai danh từ nên tưởng chủ ngữ số nhiều. 'once a month' → hiện tại đơn (thói quen).",
+      "translation_vi": "Mỗi máy in và máy photocopy trong tòa nhà đều được kiểm tra mỗi tháng một lần."
+    },
+    {
+      "id": "r5-236",
+      "level": 3,
+      "q": "Mr. Castillo ------- for the firm for fifteen years when he was promoted to partner.",
+      "options": ["works", "has worked", "had worked", "will have worked"],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "Hành động kéo dài đến một thời điểm trong quá khứ ('when he was promoted') → quá khứ hoàn thành 'had worked'. Bẫy: 'has worked' (thấy 'for fifteen years'), nhưng mốc tham chiếu là quá khứ chứ không phải hiện tại.",
+      "translation_vi": "Ông Castillo đã làm việc cho công ty được mười lăm năm khi ông được thăng chức lên làm đối tác."
+    },
+    {
+      "id": "r5-237",
+      "level": 3,
+      "q": "------- arriving at the airport, Ms. Jensen called the client to confirm the meeting time.",
+      "options": ["As soon as", "During", "Since then", "Upon"],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "'Upon/On + V-ing' = ngay khi làm gì. Bẫy: 'As soon as' đúng nghĩa nhưng là liên từ, phải theo sau bởi mệnh đề (As soon as she arrived). 'During' + danh từ chỉ khoảng thời gian, không + V-ing chỉ hành động tức thời; 'Since then' là trạng từ.",
+      "translation_vi": "Ngay khi đến sân bay, cô Jensen đã gọi cho khách hàng để xác nhận giờ họp."
+    },
+    {
+      "id": "r5-238",
+      "level": 2,
+      "q": "The marketing report should be finished by Friday, ------- we can present it at Monday's meeting.",
+      "options": ["but", "yet", "so", "or"],
+      "answer": 2,
+      "category": "conjunction",
+      "explain_vi": "Vế sau là kết quả/mục đích của vế trước (xong trước thứ Sáu → có thể trình bày thứ Hai) → 'so'. 'but/yet' chỉ tương phản, 'or' chỉ lựa chọn.",
+      "translation_vi": "Báo cáo tiếp thị nên được hoàn thành trước thứ Sáu để chúng ta có thể trình bày tại cuộc họp thứ Hai."
+    },
+    {
+      "id": "r5-239",
+      "level": 2,
+      "q": "Currently, our engineers ------- a more energy-efficient version of the air conditioner.",
+      "options": ["develop", "are developing", "developed", "have been developed"],
+      "answer": 1,
+      "category": "verb-tense",
+      "explain_vi": "Tín hiệu 'Currently' (hiện tại, đang) → hiện tại tiếp diễn 'are developing'. 'have been developed' là bị động, sai vì có tân ngữ 'a more energy-efficient version'.",
+      "translation_vi": "Hiện tại, các kỹ sư của chúng tôi đang phát triển một phiên bản máy điều hòa tiết kiệm năng lượng hơn."
+    },
+    {
+      "id": "r5-240",
+      "level": 3,
+      "q": "Hotel guests ------- to vacate their rooms by 11 A.M. on the day of departure.",
+      "options": ["require", "requiring", "have required", "are required"],
+      "answer": 3,
+      "category": "passive",
+      "explain_vi": "Cấu trúc 'be required to V' = được yêu cầu làm gì. Khách là người bị yêu cầu, và sau chỗ trống là 'to V' chứ không có tân ngữ chỉ người → bị động 'are required'. 'require' chủ động sẽ cần 'require sb to V'.",
+      "translation_vi": "Khách lưu trú được yêu cầu trả phòng trước 11 giờ sáng vào ngày khởi hành."
+    }
+  ]
+}

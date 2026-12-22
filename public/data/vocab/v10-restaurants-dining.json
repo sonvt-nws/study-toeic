@@ -12,8 +12,12 @@
       "example": "We ordered soup and salad as appetizers.",
       "example_vi": "Chúng tôi gọi súp và salad làm món khai vị.",
       "family": "appetite (n)",
-      "collocations": ["order an appetizer"],
-      "note_vi": "appetite = sự thèm ăn (khác appetizer). Anh-Anh: starter."
+      "collocations": [
+        "order an appetizer"
+      ],
+      "note_vi": "appetite = sự thèm ăn (khác appetizer). Anh-Anh: starter.",
+      "audio": "assets/audio/vocab/v10/appetizer.mp3",
+      "example_audio": "assets/audio/vocab/v10/appetizer-ex.mp3"
     },
     {
       "word": "entrée",
@@ -22,8 +26,12 @@
       "meaning_vi": "món chính",
       "example": "All entrées are served with rice or potatoes.",
       "example_vi": "Tất cả món chính được phục vụ kèm cơm hoặc khoai tây.",
-      "collocations": ["main entrée"],
-      "note_vi": "Ở Mỹ entrée = món chính (main course). Cũng viết entree."
+      "collocations": [
+        "main entrée"
+      ],
+      "note_vi": "Ở Mỹ entrée = món chính (main course). Cũng viết entree.",
+      "audio": "assets/audio/vocab/v10/entrée.mp3",
+      "example_audio": "assets/audio/vocab/v10/entrée-ex.mp3"
     },
     {
       "word": "beverage",
@@ -32,8 +40,13 @@
       "meaning_vi": "đồ uống",
       "example": "Hot and cold beverages are served in the lobby.",
       "example_vi": "Đồ uống nóng và lạnh được phục vụ ở sảnh.",
-      "collocations": ["food and beverages", "beverage menu"],
-      "note_vi": "Từ trang trọng của drink, rất hay gặp trong thông báo, thực đơn."
+      "collocations": [
+        "food and beverages",
+        "beverage menu"
+      ],
+      "note_vi": "Từ trang trọng của drink, rất hay gặp trong thông báo, thực đơn.",
+      "audio": "assets/audio/vocab/v10/beverage.mp3",
+      "example_audio": "assets/audio/vocab/v10/beverage-ex.mp3"
     },
     {
       "word": "cuisine",
@@ -42,7 +55,12 @@
       "meaning_vi": "ẩm thực",
       "example": "The restaurant specializes in Italian cuisine.",
       "example_vi": "Nhà hàng chuyên về ẩm thực Ý.",
-      "collocations": ["local cuisine", "Thai cuisine"]
+      "collocations": [
+        "local cuisine",
+        "Thai cuisine"
+      ],
+      "audio": "assets/audio/vocab/v10/cuisine.mp3",
+      "example_audio": "assets/audio/vocab/v10/cuisine-ex.mp3"
     },
     {
       "word": "chef",
@@ -51,8 +69,13 @@
       "meaning_vi": "đầu bếp",
       "example": "The head chef created a new seasonal menu.",
       "example_vi": "Bếp trưởng đã tạo ra thực đơn theo mùa mới.",
-      "collocations": ["head chef", "pastry chef"],
-      "note_vi": "Đọc /ʃef/ (âm 'sh'), không phải 'chép'."
+      "collocations": [
+        "head chef",
+        "pastry chef"
+      ],
+      "note_vi": "Đọc /ʃef/ (âm 'sh'), không phải 'chép'.",
+      "audio": "assets/audio/vocab/v10/chef.mp3",
+      "example_audio": "assets/audio/vocab/v10/chef-ex.mp3"
     },
     {
       "word": "cater",
@@ -62,8 +85,13 @@
       "example": "Bellini's will cater the company's holiday party.",
       "example_vi": "Nhà hàng Bellini's sẽ cung cấp đồ ăn cho tiệc lễ của công ty.",
       "family": "catering (n), caterer (n)",
-      "collocations": ["catering service", "cater to"],
-      "note_vi": "cater TO sb = đáp ứng nhu cầu ai (cater to business travelers)."
+      "collocations": [
+        "catering service",
+        "cater to"
+      ],
+      "note_vi": "cater TO sb = đáp ứng nhu cầu ai (cater to business travelers).",
+      "audio": "assets/audio/vocab/v10/cater.mp3",
+      "example_audio": "assets/audio/vocab/v10/cater-ex.mp3"
     },
     {
       "word": "dessert",
@@ -72,8 +100,12 @@
       "meaning_vi": "món tráng miệng",
       "example": "Would you like to see the dessert menu?",
       "example_vi": "Bạn có muốn xem thực đơn tráng miệng không?",
-      "collocations": ["dessert menu"],
-      "note_vi": "dessert (2 s, trọng âm sau) ≠ desert /ˈdezərt/ (sa mạc)."
+      "collocations": [
+        "dessert menu"
+      ],
+      "note_vi": "dessert (2 s, trọng âm sau) ≠ desert /ˈdezərt/ (sa mạc).",
+      "audio": "assets/audio/vocab/v10/dessert.mp3",
+      "example_audio": "assets/audio/vocab/v10/dessert-ex.mp3"
     },
     {
       "word": "ingredient",
@@ -82,7 +114,12 @@
       "meaning_vi": "nguyên liệu, thành phần",
       "example": "We use only fresh, local ingredients.",
       "example_vi": "Chúng tôi chỉ dùng nguyên liệu tươi tại địa phương.",
-      "collocations": ["fresh ingredients", "key ingredient"]
+      "collocations": [
+        "fresh ingredients",
+        "key ingredient"
+      ],
+      "audio": "assets/audio/vocab/v10/ingredient.mp3",
+      "example_audio": "assets/audio/vocab/v10/ingredient-ex.mp3"
     },
     {
       "word": "recipe",
@@ -91,8 +128,12 @@
       "meaning_vi": "công thức nấu ăn",
       "example": "This soup is made from a family recipe.",
       "example_vi": "Món súp này được làm từ công thức gia truyền.",
-      "collocations": ["recipe for"],
-      "note_vi": "Đọc /ˈresəpi/ (3 âm tiết). Đừng nhầm với receipt (hóa đơn)."
+      "collocations": [
+        "recipe for"
+      ],
+      "note_vi": "Đọc /ˈresəpi/ (3 âm tiết). Đừng nhầm với receipt (hóa đơn).",
+      "audio": "assets/audio/vocab/v10/recipe.mp3",
+      "example_audio": "assets/audio/vocab/v10/recipe-ex.mp3"
     },
     {
       "word": "dine",
@@ -102,8 +143,13 @@
       "example": "Guests can dine on the outdoor patio.",
       "example_vi": "Khách có thể dùng bữa ở hiên ngoài trời.",
       "family": "dining (n), diner (n)",
-      "collocations": ["dine out", "dining area"],
-      "note_vi": "'dining room/area' = phòng/khu vực ăn uống."
+      "collocations": [
+        "dine out",
+        "dining area"
+      ],
+      "note_vi": "'dining room/area' = phòng/khu vực ăn uống.",
+      "audio": "assets/audio/vocab/v10/dine.mp3",
+      "example_audio": "assets/audio/vocab/v10/dine-ex.mp3"
     },
     {
       "word": "diner",
@@ -113,8 +159,12 @@
       "example": "The restaurant can seat up to 80 diners.",
       "example_vi": "Nhà hàng có thể phục vụ tới 80 thực khách.",
       "family": "dine (v)",
-      "collocations": ["local diner"],
-      "note_vi": "Đừng nhầm với dinner (bữa tối)."
+      "collocations": [
+        "local diner"
+      ],
+      "note_vi": "Đừng nhầm với dinner (bữa tối).",
+      "audio": "assets/audio/vocab/v10/diner.mp3",
+      "example_audio": "assets/audio/vocab/v10/diner-ex.mp3"
     },
     {
       "word": "patron",
@@ -124,8 +174,13 @@
       "example": "Patrons are asked not to smoke in the dining area.",
       "example_vi": "Khách hàng được yêu cầu không hút thuốc trong khu vực ăn uống.",
       "family": "patronage (n), patronize (v)",
-      "collocations": ["restaurant patrons", "library patrons"],
-      "note_vi": "Từ trang trọng cho customer (nhà hàng, thư viện, rạp hát)."
+      "collocations": [
+        "restaurant patrons",
+        "library patrons"
+      ],
+      "note_vi": "Từ trang trọng cho customer (nhà hàng, thư viện, rạp hát).",
+      "audio": "assets/audio/vocab/v10/patron.mp3",
+      "example_audio": "assets/audio/vocab/v10/patron-ex.mp3"
     },
     {
       "word": "specialty",
@@ -135,8 +190,13 @@
       "example": "Grilled salmon is the chef's specialty.",
       "example_vi": "Cá hồi nướng là món đặc biệt của bếp trưởng.",
       "family": "special (adj), specialize (v)",
-      "collocations": ["house specialty", "specialize in"],
-      "note_vi": "specialize IN sth."
+      "collocations": [
+        "house specialty",
+        "specialize in"
+      ],
+      "note_vi": "specialize IN sth.",
+      "audio": "assets/audio/vocab/v10/specialty.mp3",
+      "example_audio": "assets/audio/vocab/v10/specialty-ex.mp3"
     },
     {
       "word": "vegetarian",
@@ -146,7 +206,12 @@
       "example": "Do you have any vegetarian options?",
       "example_vi": "Bạn có món chay nào không?",
       "family": "vegetarian (n), vegetable (n)",
-      "collocations": ["vegetarian dish", "vegetarian option"]
+      "collocations": [
+        "vegetarian dish",
+        "vegetarian option"
+      ],
+      "audio": "assets/audio/vocab/v10/vegetarian.mp3",
+      "example_audio": "assets/audio/vocab/v10/vegetarian-ex.mp3"
     },
     {
       "word": "order",
@@ -156,8 +221,14 @@
       "example": "Are you ready to order?",
       "example_vi": "Quý khách đã sẵn sàng gọi món chưa?",
       "family": "order (n)",
-      "collocations": ["take an order", "place an order", "out of order"],
-      "note_vi": "'out of order' = bị hỏng; 'in order to' = để. 'take sb's order' = ghi món."
+      "collocations": [
+        "take an order",
+        "place an order",
+        "out of order"
+      ],
+      "note_vi": "'out of order' = bị hỏng; 'in order to' = để. 'take sb's order' = ghi món.",
+      "audio": "assets/audio/vocab/v10/order.mp3",
+      "example_audio": "assets/audio/vocab/v10/order-ex.mp3"
     },
     {
       "word": "check",
@@ -166,8 +237,13 @@
       "meaning_vi": "hóa đơn (nhà hàng)",
       "example": "Could we have the check, please?",
       "example_vi": "Cho chúng tôi xin hóa đơn được không?",
-      "collocations": ["split the check", "pick up the check"],
-      "note_vi": "Anh-Mỹ: check; Anh-Anh: bill. 'pick up the check' = trả tiền (bao)."
+      "collocations": [
+        "split the check",
+        "pick up the check"
+      ],
+      "note_vi": "Anh-Mỹ: check; Anh-Anh: bill. 'pick up the check' = trả tiền (bao).",
+      "audio": "assets/audio/vocab/v10/check.mp3",
+      "example_audio": "assets/audio/vocab/v10/check-ex.mp3"
     },
     {
       "word": "tip",
@@ -177,7 +253,12 @@
       "example": "A 15 percent tip is customary in this country.",
       "example_vi": "Tiền boa 15 phần trăm là thông lệ ở nước này.",
       "family": "tip (v)",
-      "collocations": ["leave a tip", "useful tips"]
+      "collocations": [
+        "leave a tip",
+        "useful tips"
+      ],
+      "audio": "assets/audio/vocab/v10/tip.mp3",
+      "example_audio": "assets/audio/vocab/v10/tip-ex.mp3"
     },
     {
       "word": "gratuity",
@@ -186,8 +267,12 @@
       "meaning_vi": "tiền boa (trang trọng)",
       "example": "An 18 percent gratuity is added for groups of six or more.",
       "example_vi": "Tiền boa 18 phần trăm được tính thêm cho nhóm từ sáu người.",
-      "collocations": ["gratuity included"],
-      "note_vi": "Paraphrase của tip trong Part 7."
+      "collocations": [
+        "gratuity included"
+      ],
+      "note_vi": "Paraphrase của tip trong Part 7.",
+      "audio": "assets/audio/vocab/v10/gratuity.mp3",
+      "example_audio": "assets/audio/vocab/v10/gratuity-ex.mp3"
     },
     {
       "word": "party",
@@ -196,8 +281,13 @@
       "meaning_vi": "nhóm khách; bên (trong hợp đồng); bữa tiệc",
       "example": "We have a table for a party of four at 7 p.m.",
       "example_vi": "Chúng tôi có bàn cho nhóm bốn người lúc 7 giờ tối.",
-      "collocations": ["a party of four", "both parties"],
-      "note_vi": "Nhà hàng: 'a party of 6' = nhóm 6 người. Hợp đồng: 'both parties' = cả hai bên."
+      "collocations": [
+        "a party of four",
+        "both parties"
+      ],
+      "note_vi": "Nhà hàng: 'a party of 6' = nhóm 6 người. Hợp đồng: 'both parties' = cả hai bên.",
+      "audio": "assets/audio/vocab/v10/party.mp3",
+      "example_audio": "assets/audio/vocab/v10/party-ex.mp3"
     },
     {
       "word": "seat",
@@ -207,8 +297,13 @@
       "example": "The hostess will seat you in a few minutes.",
       "example_vi": "Nhân viên đón khách sẽ xếp chỗ cho bạn trong vài phút.",
       "family": "seat (n), seating (n)",
-      "collocations": ["be seated", "seating capacity"],
-      "note_vi": "'Please be seated' = mời ngồi. seat là ngoại động từ: seat sb (không nói 'seat down')."
+      "collocations": [
+        "be seated",
+        "seating capacity"
+      ],
+      "note_vi": "'Please be seated' = mời ngồi. seat là ngoại động từ: seat sb (không nói 'seat down').",
+      "audio": "assets/audio/vocab/v10/seat.mp3",
+      "example_audio": "assets/audio/vocab/v10/seat-ex.mp3"
     },
     {
       "word": "booth",
@@ -217,8 +312,13 @@
       "meaning_vi": "ghế dài có vách (nhà hàng); gian hàng (hội chợ)",
       "example": "Could we have a booth by the window?",
       "example_vi": "Cho chúng tôi một bàn ghế dài cạnh cửa sổ được không?",
-      "collocations": ["window booth", "trade show booth"],
-      "note_vi": "Ở hội chợ thương mại, booth = gian hàng trưng bày."
+      "collocations": [
+        "window booth",
+        "trade show booth"
+      ],
+      "note_vi": "Ở hội chợ thương mại, booth = gian hàng trưng bày.",
+      "audio": "assets/audio/vocab/v10/booth.mp3",
+      "example_audio": "assets/audio/vocab/v10/booth-ex.mp3"
     },
     {
       "word": "buffet",
@@ -227,8 +327,13 @@
       "meaning_vi": "tiệc tự chọn",
       "example": "A breakfast buffet is served from 6 to 10 a.m.",
       "example_vi": "Bữa sáng tự chọn phục vụ từ 6 đến 10 giờ sáng.",
-      "collocations": ["breakfast buffet", "all-you-can-eat buffet"],
-      "note_vi": "Đọc /bəˈfeɪ/, t câm."
+      "collocations": [
+        "breakfast buffet",
+        "all-you-can-eat buffet"
+      ],
+      "note_vi": "Đọc /bəˈfeɪ/, t câm.",
+      "audio": "assets/audio/vocab/v10/buffet.mp3",
+      "example_audio": "assets/audio/vocab/v10/buffet-ex.mp3"
     },
     {
       "word": "takeout",
@@ -238,8 +343,13 @@
       "example": "We ordered takeout for the late meeting.",
       "example_vi": "Chúng tôi gọi đồ ăn mang đi cho buổi họp muộn.",
       "family": "take out (phrv)",
-      "collocations": ["takeout order", "for here or to go"],
-      "note_vi": "Anh-Anh: takeaway."
+      "collocations": [
+        "takeout order",
+        "for here or to go"
+      ],
+      "note_vi": "Anh-Anh: takeaway.",
+      "audio": "assets/audio/vocab/v10/takeout.mp3",
+      "example_audio": "assets/audio/vocab/v10/takeout-ex.mp3"
     },
     {
       "word": "flavor",
@@ -249,7 +359,12 @@
       "example": "The new snack comes in three flavors.",
       "example_vi": "Món ăn vặt mới có ba hương vị.",
       "family": "flavorful (adj)",
-      "collocations": ["rich flavor", "artificial flavors"]
+      "collocations": [
+        "rich flavor",
+        "artificial flavors"
+      ],
+      "audio": "assets/audio/vocab/v10/flavor.mp3",
+      "example_audio": "assets/audio/vocab/v10/flavor-ex.mp3"
     },
     {
       "word": "refreshments",
@@ -259,8 +374,12 @@
       "example": "Light refreshments will be served after the lecture.",
       "example_vi": "Đồ ăn nhẹ và nước uống sẽ được phục vụ sau bài giảng.",
       "family": "refresh (v), refreshing (adj)",
-      "collocations": ["light refreshments"],
-      "note_vi": "Luôn dùng số nhiều với nghĩa này; rất hay gặp trong thông báo sự kiện."
+      "collocations": [
+        "light refreshments"
+      ],
+      "note_vi": "Luôn dùng số nhiều với nghĩa này; rất hay gặp trong thông báo sự kiện.",
+      "audio": "assets/audio/vocab/v10/refreshments.mp3",
+      "example_audio": "assets/audio/vocab/v10/refreshments-ex.mp3"
     },
     {
       "word": "culinary",
@@ -269,7 +388,12 @@
       "meaning_vi": "thuộc ẩm thực, nấu nướng",
       "example": "She graduated from a well-known culinary school.",
       "example_vi": "Cô ấy tốt nghiệp từ một trường dạy nấu ăn nổi tiếng.",
-      "collocations": ["culinary school", "culinary skills"]
+      "collocations": [
+        "culinary school",
+        "culinary skills"
+      ],
+      "audio": "assets/audio/vocab/v10/culinary.mp3",
+      "example_audio": "assets/audio/vocab/v10/culinary-ex.mp3"
     },
     {
       "word": "allergy",
@@ -279,8 +403,13 @@
       "example": "Please let your server know about any food allergies.",
       "example_vi": "Vui lòng cho nhân viên phục vụ biết nếu bạn bị dị ứng thực phẩm.",
       "family": "allergic (adj)",
-      "collocations": ["food allergy", "allergic to"],
-      "note_vi": "allergic TO sth."
+      "collocations": [
+        "food allergy",
+        "allergic to"
+      ],
+      "note_vi": "allergic TO sth.",
+      "audio": "assets/audio/vocab/v10/allergy.mp3",
+      "example_audio": "assets/audio/vocab/v10/allergy-ex.mp3"
     },
     {
       "word": "portion",
@@ -289,8 +418,13 @@
       "meaning_vi": "khẩu phần; phần",
       "example": "The portions at this restaurant are very generous.",
       "example_vi": "Khẩu phần ở nhà hàng này rất nhiều.",
-      "collocations": ["generous portions", "a portion of"],
-      "note_vi": "'a portion of the profits' = một phần lợi nhuận."
+      "collocations": [
+        "generous portions",
+        "a portion of"
+      ],
+      "note_vi": "'a portion of the profits' = một phần lợi nhuận.",
+      "audio": "assets/audio/vocab/v10/portion.mp3",
+      "example_audio": "assets/audio/vocab/v10/portion-ex.mp3"
     },
     {
       "word": "utensil",
@@ -299,8 +433,12 @@
       "meaning_vi": "dụng cụ (ăn uống, nấu bếp)",
       "example": "Plastic utensils are available next to the napkins.",
       "example_vi": "Dụng cụ ăn bằng nhựa có sẵn cạnh khăn giấy.",
-      "collocations": ["kitchen utensils"],
-      "note_vi": "Part 1: 'Utensils have been laid out on the table.'"
+      "collocations": [
+        "kitchen utensils"
+      ],
+      "note_vi": "Part 1: 'Utensils have been laid out on the table.'",
+      "audio": "assets/audio/vocab/v10/utensil.mp3",
+      "example_audio": "assets/audio/vocab/v10/utensil-ex.mp3"
     },
     {
       "word": "host",
@@ -310,8 +448,13 @@
       "example": "The firm will host a dinner for its top clients.",
       "example_vi": "Công ty sẽ tổ chức một bữa tối cho các khách hàng hàng đầu.",
       "family": "host (n), hostess (n)",
-      "collocations": ["host an event", "host a dinner"],
-      "note_vi": "host (n) ở nhà hàng = người đón và xếp chỗ khách."
+      "collocations": [
+        "host an event",
+        "host a dinner"
+      ],
+      "note_vi": "host (n) ở nhà hàng = người đón và xếp chỗ khách.",
+      "audio": "assets/audio/vocab/v10/host.mp3",
+      "example_audio": "assets/audio/vocab/v10/host-ex.mp3"
     }
   ]
 }

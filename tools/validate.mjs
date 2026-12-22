@@ -28,12 +28,17 @@ function mcq(f, label, q, n) {
 function img(f, p) {
   if (p && !existsSync(join(PUB, p))) err(f, `ảnh không tồn tại: ${p}`)
 }
+function audioRefs(f, obj) {
+  // mọi trường *audio* trỏ tới file phải tồn tại
+  JSON.stringify(obj, (k, v) => { if (typeof v === 'string' && /audio$/.test(k) && v && !existsSync(join(PUB, v))) err(f, `audio không tồn tại: ${v}`); return v })
+}
 const files = (d) => (existsSync(join(DATA, d)) ? readdirSync(join(DATA, d)).filter((x) => x.endsWith('.json')) : [])
 
 const words = new Map()
 for (const f of files('vocab')) {
   const j = read('vocab/' + f); if (!j) continue
   uniq(f, j.id)
+  audioRefs(f, j)
   j.words?.forEach((w, i) => {
     for (const k of ['word', 'meaning_vi', 'example']) if (!w[k]) err(f, `từ #${i} thiếu ${k}`)
     const key = w.word?.toLowerCase()
@@ -49,6 +54,7 @@ for (const f of files('grammar')) {
 }
 for (const f of files('listening')) {
   const j = read('listening/' + f); if (!j) continue
+  audioRefs(f, j)
   j.items.forEach((it) => {
     uniq(f, it.id)
     if (j.part <= 2) { mcq(f, it.id, it, j.part === 1 ? 4 : 3); if (j.part === 1) img(f, it.image) }
@@ -72,8 +78,14 @@ for (const f of files('reading')) {
 for (const d of ['speaking', 'writing']) {
   for (const f of files(d)) {
     const j = read(`${d}/${f}`); if (!j) continue
+    audioRefs(f, j)
     j.items.forEach((it) => { uniq(f, it.id); img(f, it.image) })
   }
+}
+for (const f of files('listening-real')) {
+  const j = read('listening-real/' + f); if (!j) continue
+  audioRefs(f, j)
+  j.items.forEach((it) => { uniq(f, it.id); it.questions?.forEach((q, k) => mcq(f, `${it.id} Q${k + 1}`, q, 4)) })
 }
 const strat = existsSync(join(DATA, 'strategies.json')) ? read('strategies.json') : null
 if (!strat) warn.push('chưa có strategies.json')

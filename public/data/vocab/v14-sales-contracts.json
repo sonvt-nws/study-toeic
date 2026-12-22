@@ -12,8 +12,14 @@
       "example": "Both parties signed the contract on Monday.",
       "example_vi": "Cả hai bên đã ký hợp đồng vào thứ Hai.",
       "family": "contract (v) /kənˈtrækt/, contractor (n), contractual (adj)",
-      "collocations": ["sign a contract", "renew a contract", "under contract"],
-      "note_vi": "contractor = nhà thầu. 'award a contract to' = trao hợp đồng cho."
+      "collocations": [
+        "sign a contract",
+        "renew a contract",
+        "under contract"
+      ],
+      "note_vi": "contractor = nhà thầu. 'award a contract to' = trao hợp đồng cho.",
+      "audio": "assets/audio/vocab/v14/contract.mp3",
+      "example_audio": "assets/audio/vocab/v14/contract-ex.mp3"
     },
     {
       "word": "negotiate",
@@ -23,8 +29,14 @@
       "example": "We negotiated a lower price with the supplier.",
       "example_vi": "Chúng tôi đã thương lượng được giá thấp hơn với nhà cung cấp.",
       "family": "negotiation (n), negotiator (n), negotiable (adj)",
-      "collocations": ["negotiate a deal", "under negotiation", "salary is negotiable"],
-      "note_vi": "negotiate WITH sb. 'negotiable' = có thể thương lượng (hay gặp trong tin tuyển dụng)."
+      "collocations": [
+        "negotiate a deal",
+        "under negotiation",
+        "salary is negotiable"
+      ],
+      "note_vi": "negotiate WITH sb. 'negotiable' = có thể thương lượng (hay gặp trong tin tuyển dụng).",
+      "audio": "assets/audio/vocab/v14/negotiate.mp3",
+      "example_audio": "assets/audio/vocab/v14/negotiate-ex.mp3"
     },
     {
       "word": "terms",
@@ -33,8 +45,14 @@
       "meaning_vi": "điều khoản",
       "example": "Please read the terms and conditions carefully.",
       "example_vi": "Vui lòng đọc kỹ các điều khoản và điều kiện.",
-      "collocations": ["terms and conditions", "payment terms", "in terms of"],
-      "note_vi": "Nghĩa điều khoản luôn số nhiều. 'in terms of' = xét về mặt."
+      "collocations": [
+        "terms and conditions",
+        "payment terms",
+        "in terms of"
+      ],
+      "note_vi": "Nghĩa điều khoản luôn số nhiều. 'in terms of' = xét về mặt.",
+      "audio": "assets/audio/vocab/v14/terms.mp3",
+      "example_audio": "assets/audio/vocab/v14/terms-ex.mp3"
     },
     {
       "word": "clause",
@@ -43,7 +61,12 @@
       "meaning_vi": "điều khoản (cụ thể trong hợp đồng)",
       "example": "The contract includes a clause about late delivery.",
       "example_vi": "Hợp đồng có một điều khoản về giao hàng trễ.",
-      "collocations": ["cancellation clause", "add a clause"]
+      "collocations": [
+        "cancellation clause",
+        "add a clause"
+      ],
+      "audio": "assets/audio/vocab/v14/clause.mp3",
+      "example_audio": "assets/audio/vocab/v14/clause-ex.mp3"
     },
     {
       "word": "renew",
@@ -53,8 +76,13 @@
       "example": "We decided to renew our contract for another year.",
       "example_vi": "Chúng tôi quyết định gia hạn hợp đồng thêm một năm.",
       "family": "renewal (n), renewable (adj)",
-      "collocations": ["renew a subscription", "contract renewal"],
-      "note_vi": "Danh từ renewal (-al). renewable energy = năng lượng tái tạo."
+      "collocations": [
+        "renew a subscription",
+        "contract renewal"
+      ],
+      "note_vi": "Danh từ renewal (-al). renewable energy = năng lượng tái tạo.",
+      "audio": "assets/audio/vocab/v14/renew.mp3",
+      "example_audio": "assets/audio/vocab/v14/renew-ex.mp3"
     },
     {
       "word": "signature",
@@ -64,8 +92,13 @@
       "example": "The form requires your signature at the bottom.",
       "example_vi": "Mẫu đơn yêu cầu chữ ký của bạn ở cuối trang.",
       "family": "sign (v)",
-      "collocations": ["require a signature", "signature line"],
-      "note_vi": "sign (v) → signature (n), không có 'signation'."
+      "collocations": [
+        "require a signature",
+        "signature line"
+      ],
+      "note_vi": "sign (v) → signature (n), không có 'signation'.",
+      "audio": "assets/audio/vocab/v14/signature.mp3",
+      "example_audio": "assets/audio/vocab/v14/signature-ex.mp3"
     },
     {
       "word": "obligation",
@@ -75,8 +108,13 @@
       "example": "There is no obligation to buy after the free trial.",
       "example_vi": "Không có nghĩa vụ phải mua sau thời gian dùng thử miễn phí.",
       "family": "oblige (v), obligated (adj), obligatory (adj)",
-      "collocations": ["no obligation", "contractual obligation"],
-      "note_vi": "'be obligated to do' = có nghĩa vụ làm. 'free, no obligation' hay gặp trong quảng cáo."
+      "collocations": [
+        "no obligation",
+        "contractual obligation"
+      ],
+      "note_vi": "'be obligated to do' = có nghĩa vụ làm. 'free, no obligation' hay gặp trong quảng cáo.",
+      "audio": "assets/audio/vocab/v14/obligation.mp3",
+      "example_audio": "assets/audio/vocab/v14/obligation-ex.mp3"
     },
     {
       "word": "binding",
@@ -86,7 +124,12 @@
       "example": "Once signed, the agreement is legally binding.",
       "example_vi": "Một khi đã ký, thỏa thuận có tính ràng buộc pháp lý.",
       "family": "bind (v)",
-      "collocations": ["legally binding", "binding agreement"]
+      "collocations": [
+        "legally binding",
+        "binding agreement"
+      ],
+      "audio": "assets/audio/vocab/v14/binding.mp3",
+      "example_audio": "assets/audio/vocab/v14/binding-ex.mp3"
     },
     {
       "word": "revise",
@@ -96,8 +139,13 @@
       "example": "The sales team revised its forecast for next year.",
       "example_vi": "Nhóm bán hàng đã điều chỉnh dự báo cho năm tới.",
       "family": "revision (n), revised (adj)",
-      "collocations": ["revised version", "make revisions"],
-      "note_vi": "'the revised schedule/budget' rất hay gặp. Phân biệt revise (sửa) và review (xem lại)."
+      "collocations": [
+        "revised version",
+        "make revisions"
+      ],
+      "note_vi": "'the revised schedule/budget' rất hay gặp. Phân biệt revise (sửa) và review (xem lại).",
+      "audio": "assets/audio/vocab/v14/revise.mp3",
+      "example_audio": "assets/audio/vocab/v14/revise-ex.mp3"
     },
     {
       "word": "quote",
@@ -107,8 +155,13 @@
       "example": "Could you send us a quote for 500 units?",
       "example_vi": "Bạn có thể gửi chúng tôi báo giá cho 500 sản phẩm không?",
       "family": "quote (v), quotation (n)",
-      "collocations": ["price quote", "request a quote"],
-      "note_vi": "quote (v) = báo giá / trích dẫn. quotation = bảng báo giá (trang trọng) hoặc câu trích dẫn."
+      "collocations": [
+        "price quote",
+        "request a quote"
+      ],
+      "note_vi": "quote (v) = báo giá / trích dẫn. quotation = bảng báo giá (trang trọng) hoặc câu trích dẫn.",
+      "audio": "assets/audio/vocab/v14/quote.mp3",
+      "example_audio": "assets/audio/vocab/v14/quote-ex.mp3"
     },
     {
       "word": "client",
@@ -118,8 +171,13 @@
       "example": "Ms. Allen is meeting a client this afternoon.",
       "example_vi": "Cô Allen sẽ gặp khách hàng chiều nay.",
       "family": "clientele (n)",
-      "collocations": ["potential client", "client base"],
-      "note_vi": "client dùng cho dịch vụ (luật, tư vấn, ngân hàng); customer cho mua hàng. clientele = tập khách hàng."
+      "collocations": [
+        "potential client",
+        "client base"
+      ],
+      "note_vi": "client dùng cho dịch vụ (luật, tư vấn, ngân hàng); customer cho mua hàng. clientele = tập khách hàng.",
+      "audio": "assets/audio/vocab/v14/client.mp3",
+      "example_audio": "assets/audio/vocab/v14/client-ex.mp3"
     },
     {
       "word": "supplier",
@@ -129,8 +187,13 @@
       "example": "We are looking for a new supplier of packaging materials.",
       "example_vi": "Chúng tôi đang tìm nhà cung cấp vật liệu đóng gói mới.",
       "family": "supply (v, n)",
-      "collocations": ["main supplier", "supply sb with sth"],
-      "note_vi": "supply sb WITH sth / supply sth TO sb (giống provide)."
+      "collocations": [
+        "main supplier",
+        "supply sb with sth"
+      ],
+      "note_vi": "supply sb WITH sth / supply sth TO sb (giống provide).",
+      "audio": "assets/audio/vocab/v14/supplier.mp3",
+      "example_audio": "assets/audio/vocab/v14/supplier-ex.mp3"
     },
     {
       "word": "bid",
@@ -140,7 +203,13 @@
       "example": "Three companies submitted bids for the construction project.",
       "example_vi": "Ba công ty đã nộp hồ sơ thầu cho dự án xây dựng.",
       "family": "bid (v), bidder (n)",
-      "collocations": ["submit a bid", "winning bid", "bid for"]
+      "collocations": [
+        "submit a bid",
+        "winning bid",
+        "bid for"
+      ],
+      "audio": "assets/audio/vocab/v14/bid.mp3",
+      "example_audio": "assets/audio/vocab/v14/bid-ex.mp3"
     },
     {
       "word": "deal",
@@ -150,8 +219,14 @@
       "example": "The two companies finally closed the deal.",
       "example_vi": "Hai công ty cuối cùng đã chốt thỏa thuận.",
       "family": "deal (v), dealer (n), dealership (n)",
-      "collocations": ["close a deal", "deal with", "a great deal of"],
-      "note_vi": "'deal with' = giải quyết/xử lý. 'a great deal of + N không đếm được' = rất nhiều."
+      "collocations": [
+        "close a deal",
+        "deal with",
+        "a great deal of"
+      ],
+      "note_vi": "'deal with' = giải quyết/xử lý. 'a great deal of + N không đếm được' = rất nhiều.",
+      "audio": "assets/audio/vocab/v14/deal.mp3",
+      "example_audio": "assets/audio/vocab/v14/deal-ex.mp3"
     },
     {
       "word": "commission",
@@ -161,8 +236,13 @@
       "example": "Sales staff earn a 5 percent commission on each sale.",
       "example_vi": "Nhân viên bán hàng nhận 5 phần trăm hoa hồng mỗi đơn hàng.",
       "family": "commission (v)",
-      "collocations": ["on commission", "earn a commission"],
-      "note_vi": "commission (v) = đặt làm (commission an artist to paint...)."
+      "collocations": [
+        "on commission",
+        "earn a commission"
+      ],
+      "note_vi": "commission (v) = đặt làm (commission an artist to paint...).",
+      "audio": "assets/audio/vocab/v14/commission.mp3",
+      "example_audio": "assets/audio/vocab/v14/commission-ex.mp3"
     },
     {
       "word": "sales representative",
@@ -172,8 +252,13 @@
       "example": "A sales representative will contact you within 24 hours.",
       "example_vi": "Một đại diện bán hàng sẽ liên hệ với bạn trong vòng 24 giờ.",
       "family": "represent (v), representation (n)",
-      "collocations": ["customer service representative", "sales rep"],
-      "note_vi": "representative là danh từ (người đại diện) dù có đuôi -ive. Viết tắt: rep."
+      "collocations": [
+        "customer service representative",
+        "sales rep"
+      ],
+      "note_vi": "representative là danh từ (người đại diện) dù có đuôi -ive. Viết tắt: rep.",
+      "audio": "assets/audio/vocab/v14/sales-representative.mp3",
+      "example_audio": "assets/audio/vocab/v14/sales-representative-ex.mp3"
     },
     {
       "word": "prospective",
@@ -183,8 +268,13 @@
       "example": "We are meeting with prospective clients next week.",
       "example_vi": "Chúng tôi sẽ gặp các khách hàng tiềm năng vào tuần tới.",
       "family": "prospect (n)",
-      "collocations": ["prospective buyer", "prospective employee"],
-      "note_vi": "Đồng nghĩa: potential. Đừng nhầm với perspective (góc nhìn)."
+      "collocations": [
+        "prospective buyer",
+        "prospective employee"
+      ],
+      "note_vi": "Đồng nghĩa: potential. Đừng nhầm với perspective (góc nhìn).",
+      "audio": "assets/audio/vocab/v14/prospective.mp3",
+      "example_audio": "assets/audio/vocab/v14/prospective-ex.mp3"
     },
     {
       "word": "terminate",
@@ -194,7 +284,12 @@
       "example": "Either party may terminate the agreement with 30 days' notice.",
       "example_vi": "Mỗi bên có thể chấm dứt thỏa thuận với thông báo trước 30 ngày.",
       "family": "termination (n)",
-      "collocations": ["terminate a contract", "early termination"]
+      "collocations": [
+        "terminate a contract",
+        "early termination"
+      ],
+      "audio": "assets/audio/vocab/v14/terminate.mp3",
+      "example_audio": "assets/audio/vocab/v14/terminate-ex.mp3"
     },
     {
       "word": "comply",
@@ -204,8 +299,13 @@
       "example": "All products must comply with safety regulations.",
       "example_vi": "Tất cả sản phẩm phải tuân thủ quy định an toàn.",
       "family": "compliance (n), compliant (adj)",
-      "collocations": ["comply with", "in compliance with"],
-      "note_vi": "comply WITH (bắt buộc có WITH). Đồng nghĩa: adhere to, abide by, follow."
+      "collocations": [
+        "comply with",
+        "in compliance with"
+      ],
+      "note_vi": "comply WITH (bắt buộc có WITH). Đồng nghĩa: adhere to, abide by, follow.",
+      "audio": "assets/audio/vocab/v14/comply.mp3",
+      "example_audio": "assets/audio/vocab/v14/comply-ex.mp3"
     },
     {
       "word": "specify",
@@ -215,8 +315,13 @@
       "example": "Please specify the size and color when ordering.",
       "example_vi": "Vui lòng ghi rõ kích cỡ và màu sắc khi đặt hàng.",
       "family": "specific (adj), specifically (adv), specification (n)",
-      "collocations": ["unless otherwise specified", "technical specifications"],
-      "note_vi": "'specifications' (specs) = thông số kỹ thuật."
+      "collocations": [
+        "unless otherwise specified",
+        "technical specifications"
+      ],
+      "note_vi": "'specifications' (specs) = thông số kỹ thuật.",
+      "audio": "assets/audio/vocab/v14/specify.mp3",
+      "example_audio": "assets/audio/vocab/v14/specify-ex.mp3"
     },
     {
       "word": "consent",
@@ -226,8 +331,13 @@
       "example": "No changes can be made without the client's written consent.",
       "example_vi": "Không được thay đổi gì nếu không có sự đồng ý bằng văn bản của khách hàng.",
       "family": "consent (v)",
-      "collocations": ["written consent", "consent to"],
-      "note_vi": "consent TO sth. Đừng nhầm với consensus (đồng thuận tập thể)."
+      "collocations": [
+        "written consent",
+        "consent to"
+      ],
+      "note_vi": "consent TO sth. Đừng nhầm với consensus (đồng thuận tập thể).",
+      "audio": "assets/audio/vocab/v14/consent.mp3",
+      "example_audio": "assets/audio/vocab/v14/consent-ex.mp3"
     },
     {
       "word": "breach",
@@ -237,7 +347,12 @@
       "example": "Late delivery would be a breach of contract.",
       "example_vi": "Giao hàng trễ sẽ là hành vi vi phạm hợp đồng.",
       "family": "breach (v)",
-      "collocations": ["breach of contract", "security breach"]
+      "collocations": [
+        "breach of contract",
+        "security breach"
+      ],
+      "audio": "assets/audio/vocab/v14/breach.mp3",
+      "example_audio": "assets/audio/vocab/v14/breach-ex.mp3"
     },
     {
       "word": "amendment",
@@ -247,7 +362,12 @@
       "example": "Both sides agreed to an amendment to the contract.",
       "example_vi": "Hai bên đã đồng ý sửa đổi hợp đồng.",
       "family": "amend (v)",
-      "collocations": ["amendment to", "make an amendment"]
+      "collocations": [
+        "amendment to",
+        "make an amendment"
+      ],
+      "audio": "assets/audio/vocab/v14/amendment.mp3",
+      "example_audio": "assets/audio/vocab/v14/amendment-ex.mp3"
     },
     {
       "word": "valid",
@@ -257,8 +377,13 @@
       "example": "This offer is valid until the end of the month.",
       "example_vi": "Ưu đãi này có hiệu lực đến cuối tháng.",
       "family": "validity (n), validate (v), invalid (adj)",
-      "collocations": ["valid for", "valid ID"],
-      "note_vi": "Paraphrase Part 7: 'The coupon expires on...' ↔ 'valid until...'."
+      "collocations": [
+        "valid for",
+        "valid ID"
+      ],
+      "note_vi": "Paraphrase Part 7: 'The coupon expires on...' ↔ 'valid until...'.",
+      "audio": "assets/audio/vocab/v14/valid.mp3",
+      "example_audio": "assets/audio/vocab/v14/valid-ex.mp3"
     },
     {
       "word": "follow up",
@@ -268,8 +393,13 @@
       "example": "I'll follow up with the client after the meeting.",
       "example_vi": "Tôi sẽ liên hệ lại với khách hàng sau cuộc họp.",
       "family": "follow-up (n, adj)",
-      "collocations": ["follow up on", "follow-up call"],
-      "note_vi": "Động từ tách rời 'follow up'; danh từ/tính từ có gạch nối 'follow-up'."
+      "collocations": [
+        "follow up on",
+        "follow-up call"
+      ],
+      "note_vi": "Động từ tách rời 'follow up'; danh từ/tính từ có gạch nối 'follow-up'.",
+      "audio": "assets/audio/vocab/v14/follow-up.mp3",
+      "example_audio": "assets/audio/vocab/v14/follow-up-ex.mp3"
     },
     {
       "word": "on behalf of",
@@ -278,7 +408,12 @@
       "meaning_vi": "thay mặt cho",
       "example": "On behalf of the company, I would like to thank you.",
       "example_vi": "Thay mặt công ty, tôi xin cảm ơn quý vị.",
-      "collocations": ["on behalf of the team", "on sb's behalf"]
+      "collocations": [
+        "on behalf of the team",
+        "on sb's behalf"
+      ],
+      "audio": "assets/audio/vocab/v14/on-behalf-of.mp3",
+      "example_audio": "assets/audio/vocab/v14/on-behalf-of-ex.mp3"
     },
     {
       "word": "satisfaction",
@@ -288,8 +423,13 @@
       "example": "Customer satisfaction is our top priority.",
       "example_vi": "Sự hài lòng của khách hàng là ưu tiên hàng đầu của chúng tôi.",
       "family": "satisfy (v), satisfied (adj), satisfactory (adj), satisfying (adj)",
-      "collocations": ["customer satisfaction", "satisfaction guaranteed"],
-      "note_vi": "satisfied WITH (người cảm thấy hài lòng) vs satisfactory (đạt yêu cầu — dùng cho vật/kết quả)."
+      "collocations": [
+        "customer satisfaction",
+        "satisfaction guaranteed"
+      ],
+      "note_vi": "satisfied WITH (người cảm thấy hài lòng) vs satisfactory (đạt yêu cầu — dùng cho vật/kết quả).",
+      "audio": "assets/audio/vocab/v14/satisfaction.mp3",
+      "example_audio": "assets/audio/vocab/v14/satisfaction-ex.mp3"
     },
     {
       "word": "guarantee",
@@ -299,7 +439,12 @@
       "example": "We guarantee delivery within three business days.",
       "example_vi": "Chúng tôi cam kết giao hàng trong vòng ba ngày làm việc.",
       "family": "guarantee (n), guaranteed (adj)",
-      "collocations": ["money-back guarantee", "guaranteed delivery"]
+      "collocations": [
+        "money-back guarantee",
+        "guaranteed delivery"
+      ],
+      "audio": "assets/audio/vocab/v14/guarantee.mp3",
+      "example_audio": "assets/audio/vocab/v14/guarantee-ex.mp3"
     },
     {
       "word": "in bulk",
@@ -309,8 +454,13 @@
       "example": "Customers who buy in bulk receive a special discount.",
       "example_vi": "Khách mua số lượng lớn được giảm giá đặc biệt.",
       "family": "bulk (n, adj), bulky (adj)",
-      "collocations": ["bulk order", "buy in bulk"],
-      "note_vi": "bulky = cồng kềnh (bulky items)."
+      "collocations": [
+        "bulk order",
+        "buy in bulk"
+      ],
+      "note_vi": "bulky = cồng kềnh (bulky items).",
+      "audio": "assets/audio/vocab/v14/in-bulk.mp3",
+      "example_audio": "assets/audio/vocab/v14/in-bulk-ex.mp3"
     },
     {
       "word": "dispute",
@@ -320,7 +470,12 @@
       "example": "The two firms settled their dispute out of court.",
       "example_vi": "Hai công ty đã giải quyết tranh chấp ngoài tòa án.",
       "family": "dispute (v)",
-      "collocations": ["settle a dispute", "contract dispute"]
+      "collocations": [
+        "settle a dispute",
+        "contract dispute"
+      ],
+      "audio": "assets/audio/vocab/v14/dispute.mp3",
+      "example_audio": "assets/audio/vocab/v14/dispute-ex.mp3"
     }
   ]
 }
