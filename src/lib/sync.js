@@ -1,32 +1,32 @@
 /**
- * Đồng bộ tiến độ nhiều thiết bị qua GitHub Gist (bí mật) — không cần server/database.
- * Token (chỉ quyền "gist") lưu trong localStorage của trình duyệt này, không gửi đi đâu khác ngoài api.github.com.
+ * Đồng bộ tiến độ học nhiều thiết bị qua API riêng trên Vercel (thư mục sync-api/, lưu vào Vercel Blob
+ * private + mã hoá). Chỉ đồng bộ tiến độ học. Địa chỉ API và khoá lưu trong localStorage của trình duyệt này
+ * và chỉ gửi tới đúng API đó.
  */
 import { getState, replaceState, subscribe } from './store'
 
-const CFG = 'toeic900.sync.v1'
-const FILE = 'toeic900-progress.json'
-const API = 'https://api.github.com'
+const CFG = 'toeic900.sync.v2'
+const PUSH_DELAY = 5 * 60 * 1000 // gom thay đổi 5 phút/lần (gói Blob miễn phí: 2.000 lượt ghi/tháng)
+const PULL_MIN_GAP = 60 * 1000 // tải về tối đa 1 lần/phút khi chuyển qua lại tab
 
 export const getCfg = () => { try { return JSON.parse(localStorage.getItem(CFG)) || {} } catch { return {} } }
-const setCfg = (c) => { localStorage.setItem(CFG, JSON.stringify(c)); cfgListeners.forEach((l) => l(c)) }
 const cfgListeners = new Set()
+const setCfg = (c) => { localStorage.setItem(CFG, JSON.stringify(c)); cfgListeners.forEach((l) => l(c)) }
 export const onCfg = (l) => { cfgListeners.add(l); return () => cfgListeners.delete(l) }
+export const connected = (cfg = getCfg()) => !!(cfg.url && cfg.secret)
+const endpoint = (cfg) => cfg.url + '/api/progress'
+const headers = (cfg) => ({ Authorization: `Bearer ${cfg.secret}`, 'Content-Type': 'application/json' })
 
-async function gh(path, token, opts = {}) {
+async function api(cfg, method, body) {
   let r
   try {
-    r = await fetch(API + path, {
-      ...opts,
-      headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json', ...(opts.headers || {}) },
-    })
+    r = await fetch(endpoint(cfg), { method, headers: headers(cfg), body: body === undefined ? undefined : JSON.stringify(body) })
   } catch {
-    throw new Error('Không kết nối được GitHub (mất mạng?). Tiến độ vẫn lưu trên máy, sẽ đồng bộ lại khi có mạng.')
+    throw new Error('Không kết nối được API (mất mạng, sai địa chỉ, hoặc trang này chưa có trong ALLOWED_ORIGINS). Tiến độ vẫn lưu trên máy.')
   }
-  if (r.status === 401) throw new Error('Token không hợp lệ hoặc đã hết hạn.')
-  if (r.status === 404) throw new Error('Không tìm thấy gist — token có quyền "gist" chưa?')
-  if (!r.ok) throw new Error(`GitHub API lỗi ${r.status}`)
-  return r.json()
+  const j = await r.json().catch(() => ({}))
+  if (!r.ok) throw new Error(j.error || `Máy chủ lỗi ${r.status}`)
+  return j
 }
 
 /* ---------- Gộp hai bản tiến độ: không mất dữ liệu của máy nào ---------- */
@@ -53,43 +53,21 @@ export function merge(local, remote) {
   }
 }
 
-async function findOrCreateGist(token) {
-  for (let page = 1; page <= 5; page++) {
-    const list = await gh(`/gists?per_page=100&page=${page}`, token)
-    const g = list.find((x) => x.files && x.files[FILE])
-    if (g) return g.id
-    if (list.length < 100) break
-  }
-  const g = await gh('/gists', token, {
-    method: 'POST',
-    body: JSON.stringify({ public: false, description: 'TOEIC 900+ — tiến độ học (tự động)', files: { [FILE]: { content: JSON.stringify(getState()) } } }),
-  })
-  return g.id
-}
-
-async function pull({ token, gistId }) {
-  const g = await gh(`/gists/${gistId}`, token)
-  const f = g.files?.[FILE]
-  if (!f) return null
-  const text = f.truncated ? await (await fetch(f.raw_url)).text() : f.content
-  return JSON.parse(text)
-}
-
-async function push({ token, gistId }, data = getState()) {
-  await gh(`/gists/${gistId}`, token, { method: 'PATCH', body: JSON.stringify({ files: { [FILE]: { content: JSON.stringify(data) } } }) })
-}
-
 let busy = false
 let ready = false
+let lastPull = 0
 export async function syncNow() {
   const cfg = getCfg()
-  if (!cfg.token || !cfg.gistId || busy) return
+  if (!connected(cfg) || busy) return
   busy = true
   setCfg({ ...cfg, status: 'syncing', error: null })
   try {
-    const merged = merge(getState(), await pull(cfg))
+    lastPull = Date.now()
+    const { data } = await api(cfg, 'GET')
+    const merged = merge(getState(), data)
     replaceState(merged)
-    await push(cfg, merged)
+    // chỉ ghi khi bản gộp khác bản trên server (tiết kiệm lượt ghi)
+    if (!data || JSON.stringify(merged) !== JSON.stringify(data)) await api(cfg, 'PUT', merged)
     ready = true
     setCfg({ ...getCfg(), status: 'ok', last: Date.now(), error: null })
   } catch (e) {
@@ -99,11 +77,12 @@ export async function syncNow() {
   }
 }
 
-export async function connect(token) {
-  token = token.trim()
-  const user = await gh('/user', token)
-  const gistId = await findOrCreateGist(token)
-  setCfg({ token, gistId, login: user.login })
+export async function connect(url, secret) {
+  url = url.trim().replace(/\/+$/, '')
+  if (!/^https:\/\/|^http:\/\/localhost/.test(url)) throw new Error('Địa chỉ phải bắt đầu bằng https://')
+  const cfg = { url, secret: secret.trim() }
+  await api(cfg, 'GET') // kiểm tra địa chỉ + khoá
+  setCfg({ ...cfg, host: new URL(url).host })
   await syncNow()
 }
 
@@ -113,29 +92,41 @@ export function disconnect() {
   cfgListeners.forEach((l) => l({}))
 }
 
-/** Gọi 1 lần khi mở app: kéo về + gộp, rồi tự đẩy lên sau mỗi thay đổi (gom 10 giây). */
+/** Ghi đè bản trên server bằng bản hiện tại (dùng sau khi xoá tiến độ). */
+export async function overwriteRemote() {
+  const cfg = getCfg()
+  if (connected(cfg)) await api(cfg, 'PUT', getState())
+}
+
+/** Gọi 1 lần khi mở app: tải về + gộp, rồi tự lưu lên sau thay đổi, khi rời trang, và tải lại khi quay lại. */
 let started = false
 export function startAutoSync() {
   if (started) return
   started = true
-  let timer
+  localStorage.removeItem('toeic900.sync.v1') // cấu hình GitHub Gist cũ (không còn dùng)
+  let timer = null
+  const pushNow = () => {
+    clearTimeout(timer); timer = null
+    return api(getCfg(), 'PUT', getState())
+      .then(() => setCfg({ ...getCfg(), status: 'ok', last: Date.now(), error: null }))
+      .catch((e) => setCfg({ ...getCfg(), status: 'error', error: e.message }))
+  }
   subscribe(() => {
-    if (!ready || !getCfg().token) return
-    clearTimeout(timer)
-    timer = setTimeout(() => push(getCfg()).then(() => setCfg({ ...getCfg(), status: 'ok', last: Date.now() })).catch((e) => setCfg({ ...getCfg(), status: 'error', error: e.message })), 10000)
+    if (busy || !ready || !connected() || timer) return
+    timer = setTimeout(pushNow, PUSH_DELAY)
   })
   document.addEventListener('visibilitychange', () => {
     const cfg = getCfg()
-    if (document.visibilityState === 'hidden' && ready && cfg.token) {
-      clearTimeout(timer)
-      fetch(`${API}/gists/${cfg.gistId}`, { method: 'PATCH', keepalive: true, headers: { Authorization: `Bearer ${cfg.token}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ files: { [FILE]: { content: JSON.stringify(getState()) } } }) }).catch(() => {})
-    } else if (document.visibilityState === 'visible') syncNow()
+    if (!connected(cfg)) return
+    if (document.visibilityState === 'hidden') {
+      if (!ready || !timer) return // không có thay đổi chưa lưu
+      clearTimeout(timer); timer = null
+      const body = JSON.stringify(getState())
+      // keepalive giúp request chạy tiếp khi đóng tab, nhưng chỉ cho body < 64 KB
+      fetch(endpoint(cfg), { method: 'PUT', headers: headers(cfg), body, keepalive: body.length < 60000 }).catch(() => {})
+    } else if (Date.now() - lastPull > PULL_MIN_GAP) {
+      syncNow()
+    }
   })
   syncNow()
-}
-
-/** Ghi đè bản trên cloud bằng bản hiện tại (dùng sau khi xóa tiến độ). */
-export async function overwriteRemote() {
-  const cfg = getCfg()
-  if (cfg.token && cfg.gistId) await push(cfg)
 }
