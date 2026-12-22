@@ -1,0 +1,410 @@
+{
+  "id": "v32",
+  "title": "Insurance & Claims",
+  "title_vi": "Bảo hiểm & yêu cầu bồi thường",
+  "level": 2,
+  "words": [
+    {
+      "word": "insurance",
+      "ipa": "/ɪnˈʃʊrəns/",
+      "pos": "n",
+      "meaning_vi": "bảo hiểm",
+      "example": "The company provides health insurance for all full-time employees.",
+      "example_vi": "Công ty cung cấp bảo hiểm y tế cho mọi nhân viên toàn thời gian.",
+      "family": "insure (v), insurer (n)",
+      "collocations": [
+        "health insurance",
+        "insurance policy",
+        "take out insurance"
+      ],
+      "note_vi": "insurance AGAINST rủi ro; insurance ON tài sản.",
+      "audio": "assets/audio/vocab/v32/insurance.mp3",
+      "example_audio": "assets/audio/vocab/v32/insurance-ex.mp3"
+    },
+    {
+      "word": "premium",
+      "ipa": "/ˈpriːmiəm/",
+      "pos": "n",
+      "meaning_vi": "phí bảo hiểm",
+      "example": "Our annual premium increased by eight percent this year.",
+      "example_vi": "Phí bảo hiểm hằng năm của chúng tôi tăng tám phần trăm năm nay.",
+      "collocations": [
+        "insurance premium",
+        "pay a premium"
+      ],
+      "note_vi": "Dạng adj: premium = cao cấp (premium service).",
+      "audio": "assets/audio/vocab/v32/premium.mp3",
+      "example_audio": "assets/audio/vocab/v32/premium-ex.mp3"
+    },
+    {
+      "word": "coverage",
+      "ipa": "/ˈkʌvərɪdʒ/",
+      "pos": "n",
+      "meaning_vi": "phạm vi bảo hiểm",
+      "example": "The policy offers full coverage for water damage.",
+      "example_vi": "Hợp đồng bảo hiểm chi trả toàn bộ thiệt hại do nước.",
+      "family": "cover (v)",
+      "collocations": [
+        "insurance coverage",
+        "full coverage",
+        "extend coverage"
+      ],
+      "note_vi": "Nghĩa khác: sự đưa tin (media coverage).",
+      "audio": "assets/audio/vocab/v32/coverage.mp3",
+      "example_audio": "assets/audio/vocab/v32/coverage-ex.mp3"
+    },
+    {
+      "word": "policyholder",
+      "ipa": "/ˈpɑːləsihoʊldər/",
+      "pos": "n",
+      "meaning_vi": "người có hợp đồng bảo hiểm",
+      "example": "Policyholders can now file claims through our mobile app.",
+      "example_vi": "Khách hàng có hợp đồng bảo hiểm giờ có thể nộp yêu cầu qua ứng dụng di động.",
+      "audio": "assets/audio/vocab/v32/policyholder.mp3",
+      "example_audio": "assets/audio/vocab/v32/policyholder-ex.mp3"
+    },
+    {
+      "word": "claim",
+      "ipa": "/kleɪm/",
+      "pos": "n",
+      "meaning_vi": "yêu cầu bồi thường",
+      "example": "Please submit your claim within 30 days of the incident.",
+      "example_vi": "Vui lòng nộp yêu cầu bồi thường trong vòng 30 ngày kể từ sự cố.",
+      "collocations": [
+        "file a claim",
+        "process a claim",
+        "claim form"
+      ],
+      "note_vi": "Động từ claim = khẳng định; claim baggage = nhận hành lý.",
+      "audio": "assets/audio/vocab/v32/claim.mp3",
+      "example_audio": "assets/audio/vocab/v32/claim-ex.mp3"
+    },
+    {
+      "word": "claimant",
+      "ipa": "/ˈkleɪmənt/",
+      "pos": "n",
+      "meaning_vi": "người yêu cầu bồi thường",
+      "example": "The claimant must provide photographs of the damaged items.",
+      "example_vi": "Người yêu cầu bồi thường phải cung cấp ảnh các món đồ bị hư hỏng.",
+      "family": "claim (n/v)",
+      "audio": "assets/audio/vocab/v32/claimant.mp3",
+      "example_audio": "assets/audio/vocab/v32/claimant-ex.mp3"
+    },
+    {
+      "word": "insurer",
+      "ipa": "/ɪnˈʃʊrər/",
+      "pos": "n",
+      "meaning_vi": "công ty bảo hiểm",
+      "example": "Contact your insurer immediately after any accident.",
+      "example_vi": "Hãy liên hệ công ty bảo hiểm ngay sau bất kỳ tai nạn nào.",
+      "family": "insure (v), insurance (n)",
+      "note_vi": "insurer (bên bảo hiểm) vs the insured (người được bảo hiểm).",
+      "audio": "assets/audio/vocab/v32/insurer.mp3",
+      "example_audio": "assets/audio/vocab/v32/insurer-ex.mp3"
+    },
+    {
+      "word": "beneficiary",
+      "ipa": "/ˌbenɪˈfɪʃieri/",
+      "pos": "n",
+      "meaning_vi": "người thụ hưởng",
+      "example": "Employees may name up to three beneficiaries on their life insurance.",
+      "example_vi": "Nhân viên có thể chỉ định tối đa ba người thụ hưởng trong bảo hiểm nhân thọ.",
+      "family": "benefit (n/v)",
+      "collocations": [
+        "name a beneficiary",
+        "primary beneficiary"
+      ],
+      "audio": "assets/audio/vocab/v32/beneficiary.mp3",
+      "example_audio": "assets/audio/vocab/v32/beneficiary-ex.mp3"
+    },
+    {
+      "word": "adjuster",
+      "ipa": "/əˈdʒʌstər/",
+      "pos": "n",
+      "meaning_vi": "nhân viên giám định bồi thường",
+      "example": "An adjuster will visit the warehouse to inspect the damage.",
+      "example_vi": "Một nhân viên giám định sẽ đến nhà kho để kiểm tra thiệt hại.",
+      "family": "adjust (v)",
+      "collocations": [
+        "claims adjuster",
+        "insurance adjuster"
+      ],
+      "audio": "assets/audio/vocab/v32/adjuster.mp3",
+      "example_audio": "assets/audio/vocab/v32/adjuster-ex.mp3"
+    },
+    {
+      "word": "underwriter",
+      "ipa": "/ˈʌndərraɪtər/",
+      "pos": "n",
+      "meaning_vi": "người thẩm định rủi ro bảo hiểm",
+      "example": "The underwriter reviewed the application before approving the policy.",
+      "example_vi": "Chuyên viên thẩm định đã xem xét hồ sơ trước khi duyệt hợp đồng.",
+      "family": "underwrite (v)",
+      "audio": "assets/audio/vocab/v32/underwriter.mp3",
+      "example_audio": "assets/audio/vocab/v32/underwriter-ex.mp3"
+    },
+    {
+      "word": "copayment",
+      "ipa": "/koʊˈpeɪmənt/",
+      "pos": "n",
+      "meaning_vi": "khoản đồng chi trả",
+      "example": "There is a $20 copayment for each visit to a specialist.",
+      "example_vi": "Có khoản đồng chi trả 20 đô la cho mỗi lần khám chuyên khoa.",
+      "note_vi": "Viết tắt thường gặp: copay.",
+      "audio": "assets/audio/vocab/v32/copayment.mp3",
+      "example_audio": "assets/audio/vocab/v32/copayment-ex.mp3"
+    },
+    {
+      "word": "exclusion",
+      "ipa": "/ɪkˈskluːʒn/",
+      "pos": "n",
+      "meaning_vi": "điều khoản loại trừ",
+      "example": "Read the list of exclusions carefully before you sign.",
+      "example_vi": "Hãy đọc kỹ danh sách điều khoản loại trừ trước khi ký.",
+      "family": "exclude (v), exclusive (adj)",
+      "collocations": [
+        "policy exclusion"
+      ],
+      "audio": "assets/audio/vocab/v32/exclusion.mp3",
+      "example_audio": "assets/audio/vocab/v32/exclusion-ex.mp3"
+    },
+    {
+      "word": "damage",
+      "ipa": "/ˈdæmɪdʒ/",
+      "pos": "n",
+      "meaning_vi": "thiệt hại, hư hỏng",
+      "example": "The storm caused significant damage to the roof.",
+      "example_vi": "Cơn bão gây thiệt hại đáng kể cho mái nhà.",
+      "family": "damaged (adj)",
+      "collocations": [
+        "cause damage",
+        "water damage",
+        "damage to"
+      ],
+      "note_vi": "damage (thiệt hại) không đếm được; damages (số nhiều) = tiền bồi thường thiệt hại.",
+      "audio": "assets/audio/vocab/v32/damage.mp3",
+      "example_audio": "assets/audio/vocab/v32/damage-ex.mp3"
+    },
+    {
+      "word": "incident report",
+      "ipa": "/ˈɪnsɪdənt rɪˈpɔːrt/",
+      "pos": "n",
+      "meaning_vi": "biên bản sự cố",
+      "example": "Please fill out an incident report before leaving the site.",
+      "example_vi": "Vui lòng điền biên bản sự cố trước khi rời công trường.",
+      "collocations": [
+        "file an incident report"
+      ],
+      "audio": "assets/audio/vocab/v32/incident-report.mp3",
+      "example_audio": "assets/audio/vocab/v32/incident-report-ex.mp3"
+    },
+    {
+      "word": "negligence",
+      "ipa": "/ˈneɡlɪdʒəns/",
+      "pos": "n",
+      "meaning_vi": "sự cẩu thả, sơ suất",
+      "example": "The claim was rejected because the loss resulted from negligence.",
+      "example_vi": "Yêu cầu bị từ chối vì tổn thất là do sơ suất.",
+      "family": "negligent (adj), neglect (v)",
+      "collocations": [
+        "gross negligence"
+      ],
+      "note_vi": "negligent (cẩu thả) ≠ negligible (không đáng kể).",
+      "audio": "assets/audio/vocab/v32/negligence.mp3",
+      "example_audio": "assets/audio/vocab/v32/negligence-ex.mp3"
+    },
+    {
+      "word": "fraudulent",
+      "ipa": "/ˈfrɔːdʒələnt/",
+      "pos": "adj",
+      "meaning_vi": "gian lận",
+      "example": "Fraudulent claims will be reported to the authorities.",
+      "example_vi": "Các yêu cầu gian lận sẽ bị báo cáo cho nhà chức trách.",
+      "family": "fraud (n)",
+      "collocations": [
+        "fraudulent claim",
+        "fraudulent activity"
+      ],
+      "audio": "assets/audio/vocab/v32/fraudulent.mp3",
+      "example_audio": "assets/audio/vocab/v32/fraudulent-ex.mp3"
+    },
+    {
+      "word": "payout",
+      "ipa": "/ˈpeɪaʊt/",
+      "pos": "n",
+      "meaning_vi": "khoản chi trả",
+      "example": "The insurance payout covered the cost of replacing the equipment.",
+      "example_vi": "Khoản chi trả bảo hiểm đã bù đắp chi phí thay thế thiết bị.",
+      "family": "pay out (phrv)",
+      "collocations": [
+        "insurance payout",
+        "receive a payout"
+      ],
+      "audio": "assets/audio/vocab/v32/payout.mp3",
+      "example_audio": "assets/audio/vocab/v32/payout-ex.mp3"
+    },
+    {
+      "word": "lapse",
+      "ipa": "/læps/",
+      "pos": "v",
+      "meaning_vi": "hết hiệu lực (do không gia hạn)",
+      "example": "Your policy will lapse if the premium is not paid by June 1.",
+      "example_vi": "Hợp đồng sẽ hết hiệu lực nếu phí không được đóng trước ngày 1/6.",
+      "collocations": [
+        "allow a policy to lapse"
+      ],
+      "note_vi": "Danh từ: a lapse in coverage = khoảng thời gian gián đoạn bảo hiểm.",
+      "audio": "assets/audio/vocab/v32/lapse.mp3",
+      "example_audio": "assets/audio/vocab/v32/lapse-ex.mp3"
+    },
+    {
+      "word": "proof of purchase",
+      "ipa": "/ˌpruːf əv ˈpɜːrtʃəs/",
+      "pos": "n",
+      "meaning_vi": "bằng chứng mua hàng",
+      "example": "Keep the receipt as proof of purchase in case you need to file a claim.",
+      "example_vi": "Hãy giữ hóa đơn làm bằng chứng mua hàng phòng khi cần yêu cầu bồi thường.",
+      "audio": "assets/audio/vocab/v32/proof-of-purchase.mp3",
+      "example_audio": "assets/audio/vocab/v32/proof-of-purchase-ex.mp3"
+    },
+    {
+      "word": "theft",
+      "ipa": "/θeft/",
+      "pos": "n",
+      "meaning_vi": "vụ trộm, sự trộm cắp",
+      "example": "The policy covers loss due to fire and theft.",
+      "example_vi": "Hợp đồng chi trả tổn thất do hỏa hoạn và trộm cắp.",
+      "family": "thief (n)",
+      "collocations": [
+        "report a theft",
+        "theft protection"
+      ],
+      "audio": "assets/audio/vocab/v32/theft.mp3",
+      "example_audio": "assets/audio/vocab/v32/theft-ex.mp3"
+    },
+    {
+      "word": "vandalism",
+      "ipa": "/ˈvændəlɪzəm/",
+      "pos": "n",
+      "meaning_vi": "hành vi phá hoại",
+      "example": "The parking garage installed cameras to prevent vandalism.",
+      "example_vi": "Bãi đỗ xe đã lắp camera để ngăn chặn hành vi phá hoại.",
+      "family": "vandal (n), vandalize (v)",
+      "audio": "assets/audio/vocab/v32/vandalism.mp3",
+      "example_audio": "assets/audio/vocab/v32/vandalism-ex.mp3"
+    },
+    {
+      "word": "natural disaster",
+      "ipa": "/ˌnætʃrəl dɪˈzæstər/",
+      "pos": "n",
+      "meaning_vi": "thiên tai",
+      "example": "Some policies do not cover damage caused by natural disasters.",
+      "example_vi": "Một số hợp đồng không chi trả thiệt hại do thiên tai.",
+      "audio": "assets/audio/vocab/v32/natural-disaster.mp3",
+      "example_audio": "assets/audio/vocab/v32/natural-disaster-ex.mp3"
+    },
+    {
+      "word": "assess",
+      "ipa": "/əˈses/",
+      "pos": "v",
+      "meaning_vi": "đánh giá, ước định",
+      "example": "An expert will assess the extent of the damage tomorrow.",
+      "example_vi": "Một chuyên gia sẽ đánh giá mức độ thiệt hại vào ngày mai.",
+      "family": "assessment (n)",
+      "collocations": [
+        "assess the damage",
+        "assess the risk"
+      ],
+      "audio": "assets/audio/vocab/v32/assess.mp3",
+      "example_audio": "assets/audio/vocab/v32/assess-ex.mp3"
+    },
+    {
+      "word": "substantiate",
+      "ipa": "/səbˈstænʃieɪt/",
+      "pos": "v",
+      "meaning_vi": "chứng minh, xác minh",
+      "example": "Claimants must substantiate their losses with receipts.",
+      "example_vi": "Người yêu cầu phải chứng minh tổn thất bằng hóa đơn.",
+      "family": "substantiation (n)",
+      "note_vi": "Từ trang trọng, đồng nghĩa: prove, support with evidence.",
+      "audio": "assets/audio/vocab/v32/substantiate.mp3",
+      "example_audio": "assets/audio/vocab/v32/substantiate-ex.mp3"
+    },
+    {
+      "word": "actuary",
+      "ipa": "/ˈæktʃueri/",
+      "pos": "n",
+      "meaning_vi": "chuyên gia tính toán bảo hiểm",
+      "example": "The actuary calculated the risk for each age group.",
+      "example_vi": "Chuyên gia định phí đã tính rủi ro cho từng nhóm tuổi.",
+      "family": "actuarial (adj)",
+      "audio": "assets/audio/vocab/v32/actuary.mp3",
+      "example_audio": "assets/audio/vocab/v32/actuary-ex.mp3"
+    },
+    {
+      "word": "annuity",
+      "ipa": "/əˈnuːəti/",
+      "pos": "n",
+      "meaning_vi": "niên kim (khoản chi trả định kỳ hằng năm)",
+      "example": "After retirement, she will receive a monthly annuity.",
+      "example_vi": "Sau khi nghỉ hưu, bà ấy sẽ nhận một khoản niên kim hằng tháng.",
+      "audio": "assets/audio/vocab/v32/annuity.mp3",
+      "example_audio": "assets/audio/vocab/v32/annuity-ex.mp3"
+    },
+    {
+      "word": "dependent",
+      "ipa": "/dɪˈpendənt/",
+      "pos": "n",
+      "meaning_vi": "người phụ thuộc",
+      "example": "Employees may add their spouse and dependents to the health plan.",
+      "example_vi": "Nhân viên có thể thêm vợ/chồng và người phụ thuộc vào gói bảo hiểm y tế.",
+      "family": "depend (v), dependence (n)",
+      "collocations": [
+        "eligible dependents"
+      ],
+      "note_vi": "Danh từ chỉ người: dependent (AmE) / dependant (BrE); adj: dependent on.",
+      "audio": "assets/audio/vocab/v32/dependent.mp3",
+      "example_audio": "assets/audio/vocab/v32/dependent-ex.mp3"
+    },
+    {
+      "word": "out-of-pocket",
+      "ipa": "/ˌaʊt əv ˈpɑːkɪt/",
+      "pos": "adj",
+      "meaning_vi": "tự chi trả (không được bảo hiểm thanh toán)",
+      "example": "The new plan reduces out-of-pocket expenses for prescriptions.",
+      "example_vi": "Gói mới giảm chi phí tự trả cho thuốc kê đơn.",
+      "collocations": [
+        "out-of-pocket expenses",
+        "out-of-pocket costs"
+      ],
+      "audio": "assets/audio/vocab/v32/out-of-pocket.mp3",
+      "example_audio": "assets/audio/vocab/v32/out-of-pocket-ex.mp3"
+    },
+    {
+      "word": "pre-existing condition",
+      "ipa": "/ˌpriː ɪɡˈzɪstɪŋ kənˈdɪʃn/",
+      "pos": "n",
+      "meaning_vi": "bệnh có sẵn (trước khi mua bảo hiểm)",
+      "example": "The plan covers pre-existing conditions after a six-month waiting period.",
+      "example_vi": "Gói bảo hiểm chi trả bệnh có sẵn sau thời gian chờ sáu tháng.",
+      "audio": "assets/audio/vocab/v32/pre-existing-condition.mp3",
+      "example_audio": "assets/audio/vocab/v32/pre-existing-condition-ex.mp3"
+    },
+    {
+      "word": "deny",
+      "ipa": "/dɪˈnaɪ/",
+      "pos": "v",
+      "meaning_vi": "từ chối (yêu cầu); phủ nhận",
+      "example": "The insurer denied the claim due to missing documents.",
+      "example_vi": "Công ty bảo hiểm đã từ chối yêu cầu vì thiếu giấy tờ.",
+      "family": "denial (n)",
+      "collocations": [
+        "deny a claim",
+        "deny access"
+      ],
+      "note_vi": "deny + V-ing: He denied making the error.",
+      "audio": "assets/audio/vocab/v32/deny.mp3",
+      "example_audio": "assets/audio/vocab/v32/deny-ex.mp3"
+    }
+  ]
+}

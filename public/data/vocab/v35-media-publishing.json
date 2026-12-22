@@ -1,0 +1,428 @@
+{
+  "id": "v35",
+  "title": "Media & Publishing",
+  "title_vi": "Truyền thông & xuất bản",
+  "level": 2,
+  "words": [
+    {
+      "word": "publisher",
+      "ipa": "/ˈpʌblɪʃər/",
+      "pos": "n",
+      "meaning_vi": "nhà xuất bản",
+      "example": "The publisher has agreed to release the book next spring.",
+      "example_vi": "Nhà xuất bản đã đồng ý phát hành cuốn sách vào mùa xuân tới.",
+      "family": "publish (v), publication (n)",
+      "audio": "assets/audio/vocab/v35/publisher.mp3",
+      "example_audio": "assets/audio/vocab/v35/publisher-ex.mp3"
+    },
+    {
+      "word": "edition",
+      "ipa": "/ɪˈdɪʃn/",
+      "pos": "n",
+      "meaning_vi": "ấn bản, số (báo)",
+      "example": "The revised edition includes three new chapters.",
+      "example_vi": "Ấn bản sửa đổi có thêm ba chương mới.",
+      "collocations": [
+        "first edition",
+        "latest edition",
+        "limited edition"
+      ],
+      "note_vi": "edition (ấn bản) ≠ addition (sự thêm vào).",
+      "audio": "assets/audio/vocab/v35/edition.mp3",
+      "example_audio": "assets/audio/vocab/v35/edition-ex.mp3"
+    },
+    {
+      "word": "editorial",
+      "ipa": "/ˌedɪˈtɔːriəl/",
+      "pos": "adj",
+      "meaning_vi": "(thuộc) biên tập",
+      "example": "She joined the magazine's editorial team last year.",
+      "example_vi": "Cô ấy gia nhập ban biên tập của tạp chí năm ngoái.",
+      "family": "edit (v), editor (n)",
+      "collocations": [
+        "editorial staff",
+        "editorial department"
+      ],
+      "note_vi": "Danh từ editorial = bài xã luận.",
+      "audio": "assets/audio/vocab/v35/editorial.mp3",
+      "example_audio": "assets/audio/vocab/v35/editorial-ex.mp3"
+    },
+    {
+      "word": "manuscript",
+      "ipa": "/ˈmænjuskrɪpt/",
+      "pos": "n",
+      "meaning_vi": "bản thảo",
+      "example": "Authors should submit their manuscripts by e-mail.",
+      "example_vi": "Tác giả nên nộp bản thảo qua email.",
+      "collocations": [
+        "submit a manuscript",
+        "final manuscript"
+      ],
+      "audio": "assets/audio/vocab/v35/manuscript.mp3",
+      "example_audio": "assets/audio/vocab/v35/manuscript-ex.mp3"
+    },
+    {
+      "word": "proofread",
+      "ipa": "/ˈpruːfriːd/",
+      "pos": "v",
+      "meaning_vi": "đọc soát lỗi",
+      "example": "Please proofread the brochure carefully before it goes to print.",
+      "example_vi": "Vui lòng đọc soát kỹ tờ quảng cáo trước khi đem in.",
+      "family": "proofreader (n)",
+      "note_vi": "Quá khứ: proofread (không đổi chữ, đọc /ˈpruːfred/).",
+      "audio": "assets/audio/vocab/v35/proofread.mp3",
+      "example_audio": "assets/audio/vocab/v35/proofread-ex.mp3"
+    },
+    {
+      "word": "circulation",
+      "ipa": "/ˌsɜːrkjəˈleɪʃn/",
+      "pos": "n",
+      "meaning_vi": "số lượng phát hành",
+      "example": "The newspaper has a daily circulation of 200,000 copies.",
+      "example_vi": "Tờ báo có số lượng phát hành 200.000 bản mỗi ngày.",
+      "family": "circulate (v)",
+      "collocations": [
+        "daily circulation",
+        "in circulation"
+      ],
+      "note_vi": "circulate a memo = chuyền/phát thông báo.",
+      "audio": "assets/audio/vocab/v35/circulation.mp3",
+      "example_audio": "assets/audio/vocab/v35/circulation-ex.mp3"
+    },
+    {
+      "word": "subscription",
+      "ipa": "/səbˈskrɪpʃn/",
+      "pos": "n",
+      "meaning_vi": "sự đặt mua dài hạn",
+      "example": "Your subscription will be renewed automatically each year.",
+      "example_vi": "Gói đặt mua của bạn sẽ được tự động gia hạn mỗi năm.",
+      "family": "subscribe (v), subscriber (n)",
+      "collocations": [
+        "annual subscription",
+        "renew a subscription",
+        "cancel a subscription"
+      ],
+      "note_vi": "subscribe TO a magazine.",
+      "audio": "assets/audio/vocab/v35/subscription.mp3",
+      "example_audio": "assets/audio/vocab/v35/subscription-ex.mp3"
+    },
+    {
+      "word": "periodical",
+      "ipa": "/ˌpɪriˈɑːdɪkl/",
+      "pos": "n",
+      "meaning_vi": "ấn phẩm định kỳ (tạp chí)",
+      "example": "The library subscribes to more than 300 periodicals.",
+      "example_vi": "Thư viện đặt mua hơn 300 ấn phẩm định kỳ.",
+      "family": "period (n), periodically (adv)",
+      "audio": "assets/audio/vocab/v35/periodical.mp3",
+      "example_audio": "assets/audio/vocab/v35/periodical-ex.mp3"
+    },
+    {
+      "word": "article",
+      "ipa": "/ˈɑːrtɪkl/",
+      "pos": "n",
+      "meaning_vi": "bài báo",
+      "example": "The article about our company appeared in Monday's edition.",
+      "example_vi": "Bài báo về công ty chúng ta xuất hiện trong số báo thứ Hai.",
+      "collocations": [
+        "write an article",
+        "feature article"
+      ],
+      "note_vi": "Part 7 thường hỏi: 'What is the purpose of the article?'",
+      "audio": "assets/audio/vocab/v35/article.mp3",
+      "example_audio": "assets/audio/vocab/v35/article-ex.mp3"
+    },
+    {
+      "word": "columnist",
+      "ipa": "/ˈkɑːləmnɪst/",
+      "pos": "n",
+      "meaning_vi": "người viết chuyên mục",
+      "example": "The columnist writes a weekly piece on small-business finance.",
+      "example_vi": "Người phụ trách chuyên mục viết một bài hằng tuần về tài chính doanh nghiệp nhỏ.",
+      "family": "column (n)",
+      "collocations": [
+        "guest columnist"
+      ],
+      "audio": "assets/audio/vocab/v35/columnist.mp3",
+      "example_audio": "assets/audio/vocab/v35/columnist-ex.mp3"
+    },
+    {
+      "word": "journalist",
+      "ipa": "/ˈdʒɜːrnəlɪst/",
+      "pos": "n",
+      "meaning_vi": "nhà báo",
+      "example": "Several journalists attended the product launch.",
+      "example_vi": "Nhiều nhà báo đã tham dự buổi ra mắt sản phẩm.",
+      "family": "journalism (n)",
+      "audio": "assets/audio/vocab/v35/journalist.mp3",
+      "example_audio": "assets/audio/vocab/v35/journalist-ex.mp3"
+    },
+    {
+      "word": "byline",
+      "ipa": "/ˈbaɪlaɪn/",
+      "pos": "n",
+      "meaning_vi": "dòng ghi tên tác giả bài báo",
+      "example": "Her byline appears regularly in the business section.",
+      "example_vi": "Tên của cô ấy thường xuất hiện trên các bài trong mục kinh doanh.",
+      "audio": "assets/audio/vocab/v35/byline.mp3",
+      "example_audio": "assets/audio/vocab/v35/byline-ex.mp3"
+    },
+    {
+      "word": "headline",
+      "ipa": "/ˈhedlaɪn/",
+      "pos": "n",
+      "meaning_vi": "tiêu đề (bài báo)",
+      "example": "The merger made headlines around the world.",
+      "example_vi": "Vụ sáp nhập đã lên trang nhất khắp thế giới.",
+      "collocations": [
+        "make headlines",
+        "front-page headline"
+      ],
+      "audio": "assets/audio/vocab/v35/headline.mp3",
+      "example_audio": "assets/audio/vocab/v35/headline-ex.mp3"
+    },
+    {
+      "word": "press release",
+      "ipa": "/ˈpres rɪliːs/",
+      "pos": "n",
+      "meaning_vi": "thông cáo báo chí",
+      "example": "The company issued a press release announcing its new CEO.",
+      "example_vi": "Công ty đã phát hành thông cáo báo chí công bố CEO mới.",
+      "collocations": [
+        "issue a press release"
+      ],
+      "audio": "assets/audio/vocab/v35/press-release.mp3",
+      "example_audio": "assets/audio/vocab/v35/press-release-ex.mp3"
+    },
+    {
+      "word": "broadcast",
+      "ipa": "/ˈbrɔːdkæst/",
+      "pos": "v",
+      "meaning_vi": "phát sóng",
+      "example": "The interview will be broadcast live on Channel 5.",
+      "example_vi": "Cuộc phỏng vấn sẽ được phát sóng trực tiếp trên Kênh 5.",
+      "family": "broadcaster (n)",
+      "collocations": [
+        "broadcast live"
+      ],
+      "note_vi": "Quá khứ/phân từ: broadcast (giữ nguyên).",
+      "audio": "assets/audio/vocab/v35/broadcast.mp3",
+      "example_audio": "assets/audio/vocab/v35/broadcast-ex.mp3"
+    },
+    {
+      "word": "issue",
+      "ipa": "/ˈɪʃuː/",
+      "pos": "n",
+      "meaning_vi": "số (tạp chí)",
+      "example": "The interview will appear in the March issue of the magazine.",
+      "example_vi": "Bài phỏng vấn sẽ xuất hiện trong số tháng Ba của tạp chí.",
+      "collocations": [
+        "current issue",
+        "back issue",
+        "latest issue"
+      ],
+      "note_vi": "Nghĩa khác: vấn đề; động từ issue = phát hành, ban hành.",
+      "audio": "assets/audio/vocab/v35/issue.mp3",
+      "example_audio": "assets/audio/vocab/v35/issue-ex.mp3"
+    },
+    {
+      "word": "print run",
+      "ipa": "/ˈprɪnt rʌn/",
+      "pos": "n",
+      "meaning_vi": "số lượng in (một đợt)",
+      "example": "The first print run of 10,000 copies sold out in a week.",
+      "example_vi": "Đợt in đầu 10.000 bản đã bán hết trong một tuần.",
+      "audio": "assets/audio/vocab/v35/print-run.mp3",
+      "example_audio": "assets/audio/vocab/v35/print-run-ex.mp3"
+    },
+    {
+      "word": "layout",
+      "ipa": "/ˈleɪaʊt/",
+      "pos": "n",
+      "meaning_vi": "bố cục, cách trình bày",
+      "example": "The designer changed the layout of the front page.",
+      "example_vi": "Nhà thiết kế đã thay đổi bố cục trang nhất.",
+      "family": "lay out (phrv)",
+      "collocations": [
+        "page layout",
+        "office layout"
+      ],
+      "audio": "assets/audio/vocab/v35/layout.mp3",
+      "example_audio": "assets/audio/vocab/v35/layout-ex.mp3"
+    },
+    {
+      "word": "excerpt",
+      "ipa": "/ˈeksɜːrpt/",
+      "pos": "n",
+      "meaning_vi": "đoạn trích",
+      "example": "An excerpt from the novel was printed in Sunday's paper.",
+      "example_vi": "Một đoạn trích của cuốn tiểu thuyết được in trên báo Chủ nhật.",
+      "collocations": [
+        "an excerpt from"
+      ],
+      "audio": "assets/audio/vocab/v35/excerpt.mp3",
+      "example_audio": "assets/audio/vocab/v35/excerpt-ex.mp3"
+    },
+    {
+      "word": "publication",
+      "ipa": "/ˌpʌblɪˈkeɪʃn/",
+      "pos": "n",
+      "meaning_vi": "sự xuất bản; ấn phẩm",
+      "example": "The report is scheduled for publication in early May.",
+      "example_vi": "Bản báo cáo dự kiến được xuất bản vào đầu tháng Năm.",
+      "family": "publish (v), publisher (n)",
+      "collocations": [
+        "date of publication",
+        "trade publication"
+      ],
+      "audio": "assets/audio/vocab/v35/publication.mp3",
+      "example_audio": "assets/audio/vocab/v35/publication-ex.mp3"
+    },
+    {
+      "word": "contributor",
+      "ipa": "/kənˈtrɪbjətər/",
+      "pos": "n",
+      "meaning_vi": "cộng tác viên, người đóng góp bài",
+      "example": "The magazine is looking for contributors with expertise in travel.",
+      "example_vi": "Tạp chí đang tìm cộng tác viên có chuyên môn về du lịch.",
+      "family": "contribute (v), contribution (n)",
+      "collocations": [
+        "regular contributor"
+      ],
+      "note_vi": "contribute TO something.",
+      "audio": "assets/audio/vocab/v35/contributor.mp3",
+      "example_audio": "assets/audio/vocab/v35/contributor-ex.mp3"
+    },
+    {
+      "word": "critic",
+      "ipa": "/ˈkrɪtɪk/",
+      "pos": "n",
+      "meaning_vi": "nhà phê bình",
+      "example": "Film critics praised the director's latest work.",
+      "example_vi": "Các nhà phê bình điện ảnh khen ngợi tác phẩm mới nhất của đạo diễn.",
+      "family": "criticize (v), critical (adj), criticism (n)",
+      "collocations": [
+        "food critic",
+        "film critic"
+      ],
+      "note_vi": "Part 5: critic (người) vs criticism (lời phê bình).",
+      "audio": "assets/audio/vocab/v35/critic.mp3",
+      "example_audio": "assets/audio/vocab/v35/critic-ex.mp3"
+    },
+    {
+      "word": "acclaimed",
+      "ipa": "/əˈkleɪmd/",
+      "pos": "adj",
+      "meaning_vi": "được hoan nghênh, ca ngợi",
+      "example": "The critically acclaimed author will sign books at our store on Friday.",
+      "example_vi": "Tác giả được giới phê bình ca ngợi sẽ ký tặng sách tại cửa hàng vào thứ Sáu.",
+      "family": "acclaim (n/v)",
+      "collocations": [
+        "critically acclaimed",
+        "widely acclaimed"
+      ],
+      "audio": "assets/audio/vocab/v35/acclaimed.mp3",
+      "example_audio": "assets/audio/vocab/v35/acclaimed-ex.mp3"
+    },
+    {
+      "word": "bestseller",
+      "ipa": "/ˌbestˈselər/",
+      "pos": "n",
+      "meaning_vi": "sách bán chạy nhất",
+      "example": "Her first cookbook became an international bestseller.",
+      "example_vi": "Cuốn sách nấu ăn đầu tiên của bà ấy trở thành sách bán chạy quốc tế.",
+      "family": "best-selling (adj)",
+      "collocations": [
+        "bestseller list"
+      ],
+      "audio": "assets/audio/vocab/v35/bestseller.mp3",
+      "example_audio": "assets/audio/vocab/v35/bestseller-ex.mp3"
+    },
+    {
+      "word": "paperback",
+      "ipa": "/ˈpeɪpərbæk/",
+      "pos": "n",
+      "meaning_vi": "sách bìa mềm",
+      "example": "The paperback will be available in stores next month.",
+      "example_vi": "Bản bìa mềm sẽ có tại các cửa hàng vào tháng tới.",
+      "collocations": [
+        "in paperback"
+      ],
+      "note_vi": "Đối lập: hardcover (bìa cứng).",
+      "audio": "assets/audio/vocab/v35/paperback.mp3",
+      "example_audio": "assets/audio/vocab/v35/paperback-ex.mp3"
+    },
+    {
+      "word": "royalty",
+      "ipa": "/ˈrɔɪəlti/",
+      "pos": "n",
+      "meaning_vi": "tiền bản quyền",
+      "example": "Authors receive a royalty of ten percent on each copy sold.",
+      "example_vi": "Tác giả nhận tiền bản quyền 10% trên mỗi bản bán ra.",
+      "collocations": [
+        "royalty payments",
+        "pay royalties"
+      ],
+      "note_vi": "Thường dùng số nhiều: royalties.",
+      "audio": "assets/audio/vocab/v35/royalty.mp3",
+      "example_audio": "assets/audio/vocab/v35/royalty-ex.mp3"
+    },
+    {
+      "word": "podcast",
+      "ipa": "/ˈpɑːdkæst/",
+      "pos": "n",
+      "meaning_vi": "chương trình podcast",
+      "example": "Our CEO was interviewed on a popular business podcast.",
+      "example_vi": "CEO của chúng ta được phỏng vấn trên một podcast kinh doanh nổi tiếng.",
+      "collocations": [
+        "host a podcast",
+        "podcast episode"
+      ],
+      "audio": "assets/audio/vocab/v35/podcast.mp3",
+      "example_audio": "assets/audio/vocab/v35/podcast-ex.mp3"
+    },
+    {
+      "word": "anchor",
+      "ipa": "/ˈæŋkər/",
+      "pos": "n",
+      "meaning_vi": "người dẫn bản tin",
+      "example": "The news anchor introduced the report on rising fuel prices.",
+      "example_vi": "Người dẫn bản tin giới thiệu phóng sự về giá nhiên liệu tăng.",
+      "collocations": [
+        "news anchor"
+      ],
+      "note_vi": "Động từ anchor = neo, làm trụ cột: anchor store (cửa hàng chủ lực).",
+      "audio": "assets/audio/vocab/v35/anchor.mp3",
+      "example_audio": "assets/audio/vocab/v35/anchor-ex.mp3"
+    },
+    {
+      "word": "footage",
+      "ipa": "/ˈfʊtɪdʒ/",
+      "pos": "n",
+      "meaning_vi": "đoạn phim (cảnh quay)",
+      "example": "The documentary includes rare footage of the factory in the 1950s.",
+      "example_vi": "Phim tài liệu có những cảnh quay hiếm về nhà máy những năm 1950.",
+      "collocations": [
+        "video footage",
+        "security footage"
+      ],
+      "note_vi": "Không đếm được.",
+      "audio": "assets/audio/vocab/v35/footage.mp3",
+      "example_audio": "assets/audio/vocab/v35/footage-ex.mp3"
+    },
+    {
+      "word": "typo",
+      "ipa": "/ˈtaɪpoʊ/",
+      "pos": "n",
+      "meaning_vi": "lỗi đánh máy",
+      "example": "The brochure was reprinted because of a typo in the phone number.",
+      "example_vi": "Tờ quảng cáo phải in lại vì lỗi đánh máy ở số điện thoại.",
+      "collocations": [
+        "correct a typo"
+      ],
+      "note_vi": "Viết đầy đủ: typographical error.",
+      "audio": "assets/audio/vocab/v35/typo.mp3",
+      "example_audio": "assets/audio/vocab/v35/typo-ex.mp3"
+    }
+  ]
+}

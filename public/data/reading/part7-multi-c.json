@@ -1,0 +1,1284 @@
+{
+  "part": 7,
+  "title": "Multiple Passages (Set C)",
+  "title_vi": "Đọc hiểu – nhiều đoạn (Bộ C)",
+  "directions_vi": "Mỗi bộ gồm 2 hoặc 3 văn bản liên quan đến nhau, đi kèm 5 câu hỏi. Chọn đáp án đúng nhất (A, B, C hoặc D). Mỗi bộ có ít nhất 2 câu 'liên kết' (cross-reference) cần ghép thông tin từ nhiều văn bản – ví dụ ngày trong email + lịch trong thông báo, hoặc số lượng + đơn giá để tính tổng. Xác định câu hỏi nhắc tới văn bản nào, rồi tìm thông tin bổ sung ở văn bản còn lại.",
+  "items": [
+    {
+      "id": "r7m-115",
+      "level": 2,
+      "doc_type": "advertisement",
+      "passages": [
+        {
+          "title": "Advertisement — Verdant Office Plant Rentals",
+          "text": "Bring nature into your workplace with Verdant Office Plant Rentals!\n\nWe supply, install, and care for healthy indoor plants so you don't have to. Every plan includes free delivery, decorative pots, and replacement of any plant that does not stay healthy.\n\nMonthly plans:\n• Starter — up to 10 plants, care visit every 2 weeks: $90\n• Business — up to 25 plants, weekly care visit: $180\n• Corporate — up to 60 plants, weekly care visit: $350\n\nSign a one-year agreement and receive your first month free. Not sure which plants suit your space? Our designers offer a free on-site consultation. Call 555-0174 or e-mail hello@verdantplants.com."
+        },
+        {
+          "title": "E-mail — To: hello@verdantplants.com / From: Imogen Clarke / Date: February 3 / Subject: Plant rental inquiry",
+          "text": "Hello,\n\nI am the office manager at Talbot Insurance. We recently moved into a new office with large windows, and our staff would like some greenery to brighten the space.\n\nWe have room for around 20 plants across the reception area and two open work areas. Because the office receives strong afternoon sunlight, we would need plants that can handle a lot of light. We would like the plants to be looked after once a week.\n\nWe are prepared to commit to a full year. Could one of your designers visit next week to look at the space? Any weekday afternoon would work for us.\n\nBest regards,\nImogen Clarke"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is included in all of Verdant's plans?",
+          "options": [
+            "Daily care visits",
+            "A free second month",
+            "Plants for outdoor areas",
+            "Replacement of unhealthy plants"
+          ],
+          "answer": 3,
+          "explain_vi": "Quảng cáo: 'Every plan includes free delivery, decorative pots, and replacement of any plant that does not stay healthy.'",
+          "type": "detail"
+        },
+        {
+          "q": "Why did Ms. Clarke write the e-mail?",
+          "options": [
+            "To complain about a delivery",
+            "To arrange plants for a new office",
+            "To cancel a rental agreement",
+            "To apply for a design position"
+          ],
+          "answer": 1,
+          "explain_vi": "'We recently moved into a new office... our staff would like some greenery' và hỏi về việc thuê cây.",
+          "type": "main-idea"
+        },
+        {
+          "q": "Which plan will Talbot Insurance most likely choose?",
+          "options": [
+            "Business",
+            "Starter",
+            "Corporate",
+            "None of the plans"
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Email – khoảng 20 cây, chăm sóc mỗi tuần. Quảng cáo – gói Business: 'up to 25 plants, weekly care visit'. Gói Starter chỉ tối đa 10 cây.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What benefit will Talbot Insurance most likely receive?",
+          "options": [
+            "One month of service at no cost",
+            "A discount on decorative pots",
+            "Free plants for the reception area",
+            "A second consultation"
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Email – 'We are prepared to commit to a full year.' Quảng cáo – 'Sign a one-year agreement and receive your first month free.'",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is indicated about Ms. Clarke's office?",
+          "options": [
+            "It is located on the top floor.",
+            "It gets a lot of sunlight.",
+            "It has a single work area.",
+            "It will be renovated next week."
+          ],
+          "answer": 1,
+          "explain_vi": "Email: 'the office receives strong afternoon sunlight'. Văn phòng có khu lễ tân và 'two open work areas'.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Quảng cáo Verdant: cho thuê và chăm sóc cây văn phòng; mọi gói đều giao miễn phí, chậu trang trí, thay cây yếu. Gói Starter (tối đa 10 cây, 2 tuần/lần) 90 đô; Business (25 cây, hằng tuần) 180 đô; Corporate (60 cây, hằng tuần) 350 đô. Ký 1 năm được miễn phí tháng đầu; tư vấn tại chỗ miễn phí. Email của Imogen Clarke (Talbot Insurance): văn phòng mới cửa sổ lớn, cần khoảng 20 cây chịu nắng mạnh buổi chiều, chăm hằng tuần, sẵn sàng ký 1 năm; mời nhà thiết kế đến xem vào chiều ngày thường tuần sau."
+    },
+    {
+      "id": "r7m-116",
+      "level": 2,
+      "doc_type": "schedule",
+      "passages": [
+        {
+          "title": "Shuttle Schedule — Harborview Hotel to Riverside Convention Center (Global Packaging Expo, May 6–8)",
+          "text": "Free shuttle service for Expo attendees\n\nDeparts Harborview Hotel (front entrance):\n7:30 A.M. / 8:00 A.M. / 8:30 A.M. / 9:00 A.M. / 10:00 A.M.\n\nDeparts Convention Center (Gate C):\n4:00 P.M. / 5:00 P.M. / 5:30 P.M. / 6:00 P.M. / 7:00 P.M.\n\nThe trip takes approximately 20 minutes.\nOn May 8, the last shuttle from the Convention Center departs at 5:00 P.M., as the Expo closes early.\nAttendees must show their Expo badge when boarding."
+        },
+        {
+          "title": "E-mail — To: Shuttle Services, Harborview Hotel / From: Raj Malhotra / Date: May 4 / Subject: Shuttle question",
+          "text": "Hello,\n\nI will be staying at the Harborview Hotel from May 5 to May 9 while attending the Global Packaging Expo. I am giving a presentation at 9:00 A.M. on May 7, and the organizers have asked speakers to arrive at least 30 minutes before their session begins.\n\nOn May 8, I have a dinner meeting with a client near the hotel at 6:30 P.M. and would like to return from the Convention Center as late as possible beforehand.\n\nAlso, my badge will not be ready until I pick it up at the Convention Center on May 6. Will I be able to ride the shuttle that first morning without it?\n\nThank you,\nRaj Malhotra"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is indicated about the shuttle service?",
+          "options": [
+            "It runs every 15 minutes.",
+            "It stops at several hotels.",
+            "It operates all day.",
+            "It is free for Expo attendees."
+          ],
+          "answer": 3,
+          "explain_vi": "Lịch: 'Free shuttle service for Expo attendees'.",
+          "type": "detail"
+        },
+        {
+          "q": "What is the latest shuttle Mr. Malhotra can take on May 7 to arrive on time?",
+          "options": [
+            "7:30 A.M.",
+            "8:30 A.M.",
+            "9:00 A.M.",
+            "8:00 A.M."
+          ],
+          "answer": 3,
+          "explain_vi": "Liên kết: Email – thuyết trình lúc 9h00, phải có mặt trước ít nhất 30 phút (tức trước 8h30). Lịch – chuyến đi mất khoảng 20 phút; chuyến 8h00 đến khoảng 8h20, kịp giờ. Chuyến 8h30 đến khoảng 8h50 là quá muộn, nên 8h00 là chuyến muộn nhất.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What shuttle will Mr. Malhotra most likely take back to the hotel on May 8?",
+          "options": [
+            "4:00 P.M.",
+            "5:30 P.M.",
+            "5:00 P.M.",
+            "6:00 P.M."
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Email – muốn về muộn nhất có thể trước bữa tối 18h30. Lịch – ngày 8/5 chuyến cuối từ trung tâm hội nghị là 17h00 vì Expo đóng cửa sớm.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What concern does Mr. Malhotra mention?",
+          "options": [
+            "His hotel reservation is incorrect.",
+            "His presentation has been canceled.",
+            "He cannot find Gate C.",
+            "He does not yet have his badge."
+          ],
+          "answer": 3,
+          "explain_vi": "Email: 'my badge will not be ready until I pick it up at the Convention Center on May 6. Will I be able to ride the shuttle that first morning without it?'",
+          "type": "detail"
+        },
+        {
+          "q": "Why might Mr. Malhotra have a problem on the morning of May 6?",
+          "options": [
+            "The shuttle does not run that day.",
+            "The first shuttle leaves at 10:00 A.M.",
+            "Riders must show a badge to board.",
+            "The hotel entrance will be closed."
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Lịch – 'Attendees must show their Expo badge when boarding.' Email – ông chỉ nhận thẻ tại trung tâm hội nghị ngày 6/5, nên sáng hôm đó chưa có thẻ.",
+          "type": "cross-reference"
+        }
+      ],
+      "translation_vi": "Lịch xe đưa đón miễn phí từ khách sạn Harborview đến Trung tâm Hội nghị Riverside (Hội chợ Bao bì Toàn cầu 6–8/5): đi lúc 7h30, 8h, 8h30, 9h, 10h; về lúc 16h, 17h, 17h30, 18h, 19h; khoảng 20 phút/chuyến; ngày 8/5 chuyến về cuối lúc 17h; phải xuất trình thẻ Expo. Email của Raj Malhotra: thuyết trình 9h ngày 7/5, cần đến trước 30 phút; ngày 8/5 có bữa tối 18h30 gần khách sạn, muốn về muộn nhất có thể; thẻ chỉ nhận được tại trung tâm ngày 6/5 – hỏi có được đi xe sáng hôm đó không."
+    },
+    {
+      "id": "r7m-117",
+      "level": 2,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "Notice to Residents — Oakhurst Gardens Apartments",
+          "text": "Bathroom Renovation Program\n\nOver the next three months, all bathrooms in Oakhurst Gardens will be renovated with new tiles, fixtures, and water-saving showers. Work will be carried out building by building:\n\n• Building 1: March 3–March 21\n• Building 2: March 24–April 11\n• Building 3: April 14–May 2\n\nEach apartment's bathroom will be unavailable for three working days. Residents will be notified of their exact dates at least one week in advance. During this period, residents may use the shower facilities in the fitness center, which will be open 24 hours.\n\nResidents who are unable to be at home to let workers in may leave a key with the management office."
+        },
+        {
+          "title": "E-mail — To: Oakhurst Gardens Management / From: Felix Andersson / Date: March 28 / Subject: Renovation dates",
+          "text": "Dear Management,\n\nI received notice yesterday that the bathroom in my apartment, 2C, will be renovated from April 7 to April 9. Unfortunately, I will be away on a business trip during those days.\n\nI would prefer not to leave my key with the office, as I have a cat who may get out if the door is left open. Would it be possible to reschedule my apartment for the following week instead? I will be home all of that week.\n\nThank you for your understanding.\n\nFelix Andersson"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the purpose of the notice?",
+          "options": [
+            "To announce the opening of a fitness center",
+            "To inform residents about upcoming repairs",
+            "To request feedback on new showers",
+            "To explain changes to the rent"
+          ],
+          "answer": 1,
+          "explain_vi": "Thông báo: 'all bathrooms in Oakhurst Gardens will be renovated with new tiles, fixtures, and water-saving showers'.",
+          "type": "main-idea"
+        },
+        {
+          "q": "In which building does Mr. Andersson most likely live?",
+          "options": [
+            "Building 2",
+            "Building 1",
+            "Building 3",
+            "The management building"
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Email – căn 2C được sửa từ 7–9/4. Thông báo – Building 2 được sửa từ 24/3 đến 11/4.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why is Mr. Andersson's request likely to be difficult?",
+          "options": [
+            "The fitness center will be closed that week.",
+            "Workers do not work on weekdays.",
+            "The following week is scheduled for a different building.",
+            "He did not give one week's notice."
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Email – xin dời sang tuần sau (từ 14/4). Thông báo – tòa 2 xong ngày 11/4, từ 14/4 là lượt của Building 3.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why does Mr. Andersson not want to leave his key with the office?",
+          "options": [
+            "He has lost his spare key.",
+            "He is worried his pet might escape.",
+            "He does not trust the workers.",
+            "The office is closed on weekends."
+          ],
+          "answer": 1,
+          "explain_vi": "Email: 'I have a cat who may get out if the door is left open.'",
+          "type": "detail"
+        },
+        {
+          "q": "What will residents be able to do while their bathroom is unavailable?",
+          "options": [
+            "Stay in a guest apartment",
+            "Shower at the fitness center",
+            "Receive a rent discount",
+            "Use a neighbor's bathroom"
+          ],
+          "answer": 1,
+          "explain_vi": "Thông báo: 'residents may use the shower facilities in the fitness center, which will be open 24 hours.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Thông báo chung cư Oakhurst Gardens: cải tạo phòng tắm trong 3 tháng (tòa 1: 3–21/3; tòa 2: 24/3–11/4; tòa 3: 14/4–2/5). Mỗi căn mất phòng tắm 3 ngày làm việc, được báo trước ít nhất 1 tuần; có thể tắm ở phòng gym mở 24/24; vắng nhà thì gửi chìa khóa ở văn phòng. Email của Felix Andersson (căn 2C, lịch 7–9/4): đi công tác những ngày đó, không muốn gửi chìa vì sợ mèo chạy ra, xin dời sang tuần sau."
+    },
+    {
+      "id": "r7m-118",
+      "level": 2,
+      "doc_type": "invoice",
+      "passages": [
+        {
+          "title": "INVOICE — Copper Pot Catering",
+          "text": "Copper Pot Catering\nInvoice #CP-2290 — Date: June 16\nClient: Marlowe & Finch Consulting\nEvent: Staff appreciation lunch, June 13\n\nItem | Quantity | Unit price | Amount\nGrilled chicken platter | 40 | $14.00 | $560.00\nVegetable lasagna | 15 | $12.00 | $180.00\nFruit dessert cups | 55 | $4.00 | $220.00\nBeverage station | 1 | $150.00 | $150.00\nService staff (3 hours) | 2 | $90.00 | $180.00\n\nSubtotal: $1,290.00\nTotal due by July 16: $1,290.00\n\nThank you for your business!"
+        },
+        {
+          "title": "E-mail — To: accounts@copperpotcatering.com / From: Lydia Chen, Marlowe & Finch Consulting / Date: June 18 / Subject: Invoice #CP-2290",
+          "text": "Hello,\n\nThank you for catering our staff lunch last Friday. The food was excellent, and many employees asked where it came from.\n\nI have reviewed the invoice, and I believe there is an error. Our final order, which I confirmed by phone on June 10, was for 45 chicken platters and 10 vegetable lasagnas, for a total of 55 guests. The invoice appears to reflect our original order instead.\n\nAlso, as agreed with your manager, Mr. Rossi, the beverage station was to be provided free of charge because we had booked three events with you this year.\n\nCould you please send a corrected invoice? We will process payment as soon as we receive it.\n\nBest regards,\nLydia Chen"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Ms. Chen say about the food?",
+          "options": [
+            "It arrived late.",
+            "It was very good.",
+            "It was not enough for the guests.",
+            "It was too expensive."
+          ],
+          "answer": 1,
+          "explain_vi": "Email: 'The food was excellent, and many employees asked where it came from.'",
+          "type": "detail"
+        },
+        {
+          "q": "What is the main reason Ms. Chen wrote the e-mail?",
+          "options": [
+            "To book another event",
+            "To praise Mr. Rossi",
+            "To request a corrected bill",
+            "To change a delivery address"
+          ],
+          "answer": 2,
+          "explain_vi": "Email: 'I believe there is an error... Could you please send a corrected invoice?'",
+          "type": "main-idea"
+        },
+        {
+          "q": "How much should the chicken platters cost on the corrected invoice?",
+          "options": [
+            "$560.00",
+            "$600.00",
+            "$630.00",
+            "$700.00"
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Email – đơn cuối cùng là 45 phần gà. Hóa đơn – đơn giá gà nướng 14 đô. 45 × 14 = 630 đô.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Which item on the invoice should most likely be removed?",
+          "options": [
+            "Beverage station",
+            "Fruit dessert cups",
+            "Service staff",
+            "Vegetable lasagna"
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Email – 'the beverage station was to be provided free of charge'. Hóa đơn – có dòng 'Beverage station ... $150.00' cần bỏ.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is suggested about Marlowe & Finch Consulting?",
+          "options": [
+            "It has 40 employees.",
+            "It paid the invoice in advance.",
+            "It ordered the lunch on June 13.",
+            "It has hired Copper Pot more than once this year."
+          ],
+          "answer": 3,
+          "explain_vi": "Email: 'because we had booked three events with you this year' → đã thuê Copper Pot nhiều lần. Đơn hàng được xác nhận ngày 10/6, còn 13/6 là ngày tổ chức.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Hóa đơn Copper Pot Catering (16/6) cho Marlowe & Finch: tiệc trưa nhân viên 13/6 – 40 phần gà (14 đô), 15 lasagna rau (12 đô), 55 cốc tráng miệng (4 đô), quầy đồ uống 150 đô, 2 nhân viên phục vụ 3 giờ (90 đô) – tổng 1.290 đô, hạn 16/7. Email của Lydia Chen: đồ ăn tuyệt vời nhưng hóa đơn sai – đơn cuối xác nhận ngày 10/6 là 45 phần gà và 10 lasagna (55 khách); quầy đồ uống được miễn phí theo thỏa thuận với ông Rossi vì đã đặt 3 sự kiện trong năm. Đề nghị gửi hóa đơn sửa."
+    },
+    {
+      "id": "r7m-119",
+      "level": 2,
+      "doc_type": "web-page",
+      "passages": [
+        {
+          "title": "www.cloudnextsummit.com/tickets — CloudNext Summit Ticket Options",
+          "text": "CloudNext Summit — October 21–23, Bayfront Exhibition Hall\n\nExpo Pass — $150\nAccess to the exhibition floor and keynote speeches on all three days.\n\nConference Pass — $520\nEverything in the Expo Pass, plus all technical sessions and lunch each day.\n\nAll-Access Pass — $790\nEverything in the Conference Pass, plus hands-on workshops, the October 22 evening reception, and recordings of all sessions.\n\nGroup discount: Organizations registering five or more people for the same pass type receive 15% off each ticket.\nStudents with a valid ID may purchase an Expo Pass for $40."
+        },
+        {
+          "title": "E-mail — To: registration@cloudnextsummit.com / From: Benedikt Sauer / Date: September 2 / Subject: Registration question",
+          "text": "Hello,\n\nI am planning to register six engineers from my company, Valtek Systems, for the CloudNext Summit. Most of them are mainly interested in the technical sessions, but two of them would like to attend the hands-on workshops on server security.\n\nI would also like to confirm whether the evening reception on October 22 is open to everyone or only to certain pass holders. Our team leader is particularly keen to attend, as it would be a good chance to meet potential partners.\n\nFinally, one of our interns is a university student. Is there a special rate for him?\n\nRegards,\nBenedikt Sauer"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is included in every type of pass?",
+          "options": [
+            "Lunch each day",
+            "Hands-on workshops",
+            "Keynote speeches",
+            "Session recordings"
+          ],
+          "answer": 2,
+          "explain_vi": "Trang web: Expo Pass gồm 'keynote speeches on all three days', và các gói cao hơn gồm 'Everything in the Expo Pass' → mọi gói đều có bài phát biểu chính.",
+          "type": "detail"
+        },
+        {
+          "q": "Which pass would the two engineers interested in workshops need?",
+          "options": [
+            "Conference Pass",
+            "Expo Pass",
+            "Student Pass",
+            "All-Access Pass"
+          ],
+          "answer": 3,
+          "explain_vi": "Liên kết: Email – hai kỹ sư muốn dự 'hands-on workshops'. Trang web – chỉ All-Access Pass có 'hands-on workshops'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is indicated about the evening reception?",
+          "options": [
+            "It is open to all attendees.",
+            "It takes place on October 21.",
+            "It requires a separate ticket.",
+            "It is only for All-Access Pass holders."
+          ],
+          "answer": 3,
+          "explain_vi": "Trang web: All-Access Pass gồm 'the October 22 evening reception' – các gói khác không có. Ông Sauer hỏi điều này trong email.",
+          "type": "detail"
+        },
+        {
+          "q": "Why most likely will Valtek Systems NOT receive the group discount on Conference Passes?",
+          "options": [
+            "Fewer than five people will buy that pass.",
+            "The deadline for discounts has passed.",
+            "Discounts apply only to students.",
+            "Valtek is not a registered partner."
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Email – 6 kỹ sư, trong đó 2 người cần gói All-Access → chỉ còn 4 người mua Conference Pass. Trang web – giảm giá nhóm cần 'five or more people for the same pass type'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "How much would the intern most likely pay for an Expo Pass?",
+          "options": [
+            "$150",
+            "$127.50",
+            "$0",
+            "$40"
+          ],
+          "answer": 3,
+          "explain_vi": "Liên kết: Email – thực tập sinh là sinh viên đại học. Trang web – 'Students with a valid ID may purchase an Expo Pass for $40.'",
+          "type": "cross-reference"
+        }
+      ],
+      "translation_vi": "Trang web hội nghị CloudNext (21–23/10): Expo Pass 150 đô (khu triển lãm, phát biểu chính); Conference Pass 520 đô (thêm phiên kỹ thuật, bữa trưa); All-Access 790 đô (thêm hội thảo thực hành, tiệc tối 22/10, bản ghi). Nhóm từ 5 người cùng loại vé giảm 15%; sinh viên mua Expo Pass 40 đô. Email của Benedikt Sauer (Valtek Systems): đăng ký 6 kỹ sư, phần lớn quan tâm phiên kỹ thuật, 2 người muốn dự hội thảo bảo mật máy chủ; hỏi tiệc tối 22/10 có mở cho mọi người không (trưởng nhóm muốn dự); thực tập sinh là sinh viên – có giá ưu đãi không."
+    },
+    {
+      "id": "r7m-120",
+      "level": 3,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Ashford Courier — City News",
+          "text": "ASHFORD (July 9) — Parking in downtown Ashford will cost more starting September 1. The city council voted 6–3 on Tuesday to raise street parking rates from $1.50 to $2.50 per hour in the central business district. Meters will also operate until 8:00 P.M. instead of 6:00 P.M.\n\nCouncil member Teresa Abernathy, who proposed the change, said the higher rates would encourage drivers to use the city's two public garages, which are often half empty. \"Street spaces are almost always full, which makes it hard for shoppers to find a place to stop,\" she said.\n\nRevenue from the increase will be used to extend the hours of the downtown bus loop, which currently stops running at 7:00 P.M. Rates in the public garages will remain at $8 per day.\n\nNot everyone supports the plan. The Ashford Merchants Association has argued that higher rates could keep customers away from downtown shops and restaurants."
+        },
+        {
+          "title": "Letter to the Editor — Ashford Courier, July 15",
+          "text": "To the Editor:\n\nI read with concern your July 9 article about the new parking rates. I have owned Pellham's Bookshop on Market Street for nineteen years, and I am a member of the group that spoke out against the change.\n\nMany of my customers are older residents who visit in the evening after dinner. Under the new rules, they will now have to pay for parking at a time when it used to be free. The public garages are a ten-minute walk from my shop, which is too far for some of them.\n\nIf the council wants people to leave their cars at home, the bus loop extension is a good idea. However, I hope the council will consider offering the first 30 minutes of street parking free, as other towns have done.\n\nGeorge Pellham\nAshford"
+        }
+      ],
+      "questions": [
+        {
+          "q": "According to the article, why did Ms. Abernathy propose the change?",
+          "options": [
+            "To pay for new parking meters",
+            "To reduce traffic on Market Street",
+            "To raise money for the merchants association",
+            "To encourage drivers to use parking garages"
+          ],
+          "answer": 3,
+          "explain_vi": "Bài báo: 'the higher rates would encourage drivers to use the city's two public garages, which are often half empty.'",
+          "type": "detail"
+        },
+        {
+          "q": "What will the additional revenue be used for?",
+          "options": [
+            "Building a new garage",
+            "Repairing downtown streets",
+            "Lowering garage rates",
+            "Extending bus service hours"
+          ],
+          "answer": 3,
+          "explain_vi": "Bài báo: 'Revenue from the increase will be used to extend the hours of the downtown bus loop'.",
+          "type": "detail"
+        },
+        {
+          "q": "What group does Mr. Pellham most likely belong to?",
+          "options": [
+            "The city council",
+            "The Ashford Merchants Association",
+            "The downtown bus committee",
+            "A residents' parking club"
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: Thư – ông là chủ hiệu sách và 'a member of the group that spoke out against the change'. Bài báo – nhóm phản đối là 'The Ashford Merchants Association'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why is Mr. Pellham concerned about his evening customers?",
+          "options": [
+            "The bus loop will stop running earlier.",
+            "They will have to pay to park after 6:00 P.M.",
+            "The garages will close at 8:00 P.M.",
+            "His shop will have shorter hours."
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: Bài báo – đồng hồ đỗ xe hoạt động đến 20h thay vì 18h. Thư – khách lớn tuổi đến buổi tối 'will now have to pay for parking at a time when it used to be free'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What does Mr. Pellham suggest?",
+          "options": [
+            "Canceling the bus loop extension",
+            "Building a garage on Market Street",
+            "Lowering the garage rate below $8",
+            "Making a short period of parking free"
+          ],
+          "answer": 3,
+          "explain_vi": "Thư: 'I hope the council will consider offering the first 30 minutes of street parking free'.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Bài báo: Từ 1/9 giá đỗ xe trên phố trung tâm Ashford tăng từ 1,5 lên 2,5 đô/giờ, đồng hồ hoạt động đến 20h thay vì 18h (hội đồng bỏ phiếu 6–3). Bà Teresa Abernathy đề xuất để khuyến khích dùng hai bãi đỗ công cộng thường trống một nửa. Tiền thu thêm dùng kéo dài giờ chạy tuyến xe buýt vòng trung tâm (hiện dừng lúc 19h); giá bãi đỗ vẫn 8 đô/ngày. Hiệp hội Thương nhân Ashford phản đối. Thư bạn đọc của George Pellham (chủ hiệu sách 19 năm, thành viên nhóm phản đối): khách lớn tuổi đến buổi tối sẽ phải trả tiền, bãi đỗ cách 10 phút đi bộ là quá xa; ủng hộ kéo dài xe buýt nhưng đề nghị miễn phí 30 phút đầu."
+    },
+    {
+      "id": "r7m-121",
+      "level": 2,
+      "doc_type": "advertisement",
+      "passages": [
+        {
+          "title": "Job Posting — Warehouse Shift Supervisor, Corliss Supply Co.",
+          "text": "Corliss Supply Co., a leading distributor of building materials, is seeking a Warehouse Shift Supervisor for its new Eastbrook facility, opening in April.\n\nResponsibilities:\n• Supervise a team of 15–20 warehouse associates\n• Ensure orders are picked, packed, and shipped accurately\n• Train new staff on safety procedures\n\nRequirements:\n• At least three years of warehouse experience, including one year in a supervisory role\n• Valid forklift certification\n• Ability to work the evening shift (2:00 P.M.–10:30 P.M.)\n\nPreferred: Experience with inventory management software.\n\nApplications, including a résumé and a list of two references, should be sent to jobs@corlisssupply.com by March 7."
+        },
+        {
+          "title": "E-mail — To: jobs@corlisssupply.com / From: Marisol Vega / Date: March 4 / Subject: Application — Warehouse Shift Supervisor",
+          "text": "Dear Hiring Manager,\n\nI am writing to apply for the Warehouse Shift Supervisor position at your Eastbrook facility. For the past five years, I have worked at Danbury Hardware's regional distribution center, where I was promoted to team leader eighteen months ago. In that role, I manage a group of twelve associates.\n\nI hold a current forklift certification and have trained more than 30 new employees on workplace safety. While I have not used inventory software extensively, I am a quick learner and would be glad to complete any necessary training.\n\nI currently work the morning shift, but I would be happy to change my schedule for this position. My résumé and references are attached.\n\nSincerely,\nMarisol Vega"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is indicated about the Eastbrook facility?",
+          "options": [
+            "It sells hardware to the public.",
+            "It employs more than 50 supervisors.",
+            "It operates only in the morning.",
+            "It has not opened yet."
+          ],
+          "answer": 3,
+          "explain_vi": "Tin tuyển dụng: 'its new Eastbrook facility, opening in April.' → cơ sở chưa mở cửa.",
+          "type": "detail"
+        },
+        {
+          "q": "Which requirement does Ms. Vega clearly meet through her current role?",
+          "options": [
+            "Experience with inventory software",
+            "Supervisory experience of at least one year",
+            "Experience managing 20 associates",
+            "Availability for the morning shift only"
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: Tin tuyển dụng – cần 'one year in a supervisory role'. Email – bà được thăng chức trưởng nhóm 'eighteen months ago' (18 tháng). Bà chưa dùng nhiều phần mềm tồn kho.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What preferred qualification does Ms. Vega lack?",
+          "options": [
+            "A forklift certification",
+            "Experience training staff",
+            "Five years of warehouse work",
+            "Experience with inventory management software"
+          ],
+          "answer": 3,
+          "explain_vi": "Liên kết: Tin tuyển dụng – ưu tiên 'Experience with inventory management software'. Email – 'I have not used inventory software extensively'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What does Ms. Vega say she is willing to do?",
+          "options": [
+            "Relocate to another city",
+            "Accept a lower salary",
+            "Work a different shift",
+            "Start before April"
+          ],
+          "answer": 2,
+          "explain_vi": "Email: 'I currently work the morning shift, but I would be happy to change my schedule for this position.' – vị trí yêu cầu ca tối.",
+          "type": "detail"
+        },
+        {
+          "q": "What is suggested about Ms. Vega's application?",
+          "options": [
+            "It does not include references.",
+            "It was sent to the wrong address.",
+            "It was submitted before the deadline.",
+            "It is for a position at Danbury Hardware."
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Tin tuyển dụng – hạn nộp 7/3. Email – gửi ngày 4/3 và 'My résumé and references are attached.'",
+          "type": "cross-reference"
+        }
+      ],
+      "translation_vi": "Tin tuyển Giám sát ca kho của Corliss Supply cho cơ sở mới Eastbrook (mở tháng 4): quản lý 15–20 nhân viên, đảm bảo đơn hàng chính xác, đào tạo an toàn. Yêu cầu: 3 năm kinh nghiệm kho (1 năm giám sát), chứng chỉ xe nâng, làm ca tối 14h–22h30; ưu tiên biết phần mềm quản lý tồn kho. Nộp hồ sơ và 2 người tham chiếu trước 7/3. Email của Marisol Vega (4/3): 5 năm tại trung tâm phân phối Danbury Hardware, làm trưởng nhóm 18 tháng (12 người), có chứng chỉ xe nâng, đã đào tạo hơn 30 người; chưa dùng nhiều phần mềm tồn kho nhưng học nhanh; đang làm ca sáng nhưng sẵn sàng đổi ca."
+    },
+    {
+      "id": "r7m-122",
+      "level": 2,
+      "doc_type": "review",
+      "passages": [
+        {
+          "title": "Product Page — ElevaDesk Pro Standing Desk",
+          "text": "ElevaDesk Pro Standing Desk — $549\n\n• Electric height adjustment from 65 cm to 125 cm\n• Four memory buttons to save your favorite heights\n• Desktop sizes: 120 × 60 cm or 150 × 75 cm (+$60)\n• Colors: white, black, walnut (+$40 for walnut)\n• Supports up to 100 kg\n• Built-in cable tray\n\nFree delivery. Assembly takes about 30 minutes; professional assembly available for $79. All desks come with a 5-year warranty on the frame and motor. Not satisfied? Return within 30 days for a full refund."
+        },
+        {
+          "title": "Customer Review — Posted by D. Okafor, April 14",
+          "text": "★★★★☆\n\nI ordered the larger desktop in walnut, and it looks great in my home office. Being able to switch between sitting and standing has really helped my back, and the memory buttons are very handy since my partner and I share the desk.\n\nThe motor is quiet and smooth. I have two monitors and a laptop on it, and it feels completely stable even at full height.\n\nMy one complaint is the assembly. I decided to do it myself to save money, but it took me nearly two hours rather than the 30 minutes advertised, mostly because the instructions were unclear. Next time, I would pay for the service. Still, I'm very happy with the desk overall."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is NOT mentioned as a feature of the ElevaDesk Pro?",
+          "options": [
+            "Built-in drawers",
+            "Memory buttons",
+            "A cable tray",
+            "Electric height adjustment"
+          ],
+          "answer": 0,
+          "explain_vi": "Trang sản phẩm liệt kê điều chỉnh độ cao bằng điện, 4 nút nhớ, khay đi dây; không nhắc đến ngăn kéo.",
+          "type": "not-true"
+        },
+        {
+          "q": "How much did Mr. Okafor most likely pay for his desk?",
+          "options": [
+            "$649",
+            "$549",
+            "$589",
+            "$728"
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Đánh giá – chọn mặt bàn lớn màu óc chó và tự lắp. Trang sản phẩm – 549 đô + 60 đô (cỡ 150 × 75) + 40 đô (walnut) = 649 đô; không trả 79 đô phí lắp.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why does Mr. Okafor find the memory buttons useful?",
+          "options": [
+            "Two people use the desk.",
+            "He often moves the desk.",
+            "He has back problems.",
+            "The desk is in an office building."
+          ],
+          "answer": 0,
+          "explain_vi": "Đánh giá: 'the memory buttons are very handy since my partner and I share the desk.'",
+          "type": "detail"
+        },
+        {
+          "q": "What does Mr. Okafor suggest about the assembly time stated on the product page?",
+          "options": [
+            "It was much shorter than his experience.",
+            "It included delivery time.",
+            "It was accurate.",
+            "It referred to professional assembly only."
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Trang sản phẩm – 'Assembly takes about 30 minutes'. Đánh giá – 'it took me nearly two hours rather than the 30 minutes advertised'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What would Mr. Okafor do differently next time?",
+          "options": [
+            "Choose a smaller desktop",
+            "Buy a white desk",
+            "Pay for professional assembly",
+            "Return the desk within 30 days"
+          ],
+          "answer": 2,
+          "explain_vi": "Đánh giá: 'Next time, I would pay for the service.' – dịch vụ lắp ráp chuyên nghiệp (79 đô theo trang sản phẩm).",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Trang sản phẩm bàn đứng ElevaDesk Pro (549 đô): nâng hạ điện 65–125 cm, 4 nút nhớ, mặt bàn 120×60 hoặc 150×75 (+60 đô), màu trắng/đen/óc chó (+40 đô), chịu 100 kg, khay đi dây. Giao miễn phí, tự lắp khoảng 30 phút hoặc thuê lắp 79 đô; bảo hành 5 năm khung và động cơ; trả hàng trong 30 ngày. Đánh giá của D. Okafor (4 sao): mua mặt lớn màu óc chó, đẹp, đỡ đau lưng, nút nhớ tiện vì dùng chung với bạn đời; động cơ êm, chắc chắn với 2 màn hình. Điểm trừ: tự lắp mất gần 2 tiếng vì hướng dẫn khó hiểu; lần sau sẽ thuê lắp."
+    },
+    {
+      "id": "r7m-123",
+      "level": 2,
+      "doc_type": "memo",
+      "passages": [
+        {
+          "title": "MEMO — To: All Staff, Brennan & Hale Accountants / From: Nadia Petrov, IT Manager / Date: August 1 / Re: Laptop replacement program",
+          "text": "This year, we will replace all laptops that are more than four years old. To request a new laptop, please complete the Equipment Request Form on the intranet by August 22.\n\nStaff may choose from two models:\n• Standard model — recommended for most staff\n• Performance model — available only to employees who regularly work with large data files, such as members of the audit and data analysis teams. Requests for this model must be approved by a department head.\n\nNew laptops will be distributed during the week of September 8. Before you hand in your old laptop, please save all files to the shared network drive. Old laptops will be wiped and donated to local schools."
+        },
+        {
+          "title": "Equipment Request Form — Brennan & Hale Accountants",
+          "text": "Name: Owen Takahashi\nDepartment: Data Analysis\nDate submitted: August 19\nCurrent laptop purchased: March, four and a half years ago\n\nModel requested: ☐ Standard ☒ Performance\nReason for request: I build financial models for clients that involve very large spreadsheets. My current laptop often freezes when I run calculations.\n\nApproval (department head): Signed — Ruth Calloway\n\nAdditional comments: I will be on vacation from September 8 to 12. Could my new laptop be left with Ms. Calloway?"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the purpose of the memo?",
+          "options": [
+            "To announce new IT staff",
+            "To introduce a data analysis team",
+            "To explain how to obtain a new laptop",
+            "To request donations for schools"
+          ],
+          "answer": 2,
+          "explain_vi": "Bản ghi nhớ: 'we will replace all laptops that are more than four years old. To request a new laptop, please complete the Equipment Request Form'.",
+          "type": "main-idea"
+        },
+        {
+          "q": "Why is Mr. Takahashi eligible for a new laptop?",
+          "options": [
+            "His laptop is more than four years old.",
+            "He recently joined the company.",
+            "His laptop was damaged.",
+            "He works for the IT department."
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Bản ghi nhớ – thay máy 'more than four years old'. Mẫu đơn – máy hiện tại mua 'four and a half years ago'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Who most likely is Ruth Calloway?",
+          "options": [
+            "The IT manager",
+            "A member of the audit team",
+            "A school representative",
+            "The head of the Data Analysis department"
+          ],
+          "answer": 3,
+          "explain_vi": "Liên kết: Bản ghi nhớ – mẫu Performance phải được 'approved by a department head'. Mẫu đơn – mục 'Approval (department head): Signed — Ruth Calloway', ông Takahashi thuộc Data Analysis.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is indicated about Mr. Takahashi's request?",
+          "options": [
+            "It is for the Standard model.",
+            "It was submitted before the deadline.",
+            "It was rejected.",
+            "It was submitted by Ms. Petrov."
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: Bản ghi nhớ – hạn 22/8. Mẫu đơn – 'Date submitted: August 19'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why does Mr. Takahashi ask for his laptop to be left with Ms. Calloway?",
+          "options": [
+            "He works in a different building.",
+            "He prefers not to visit the IT office.",
+            "He wants her to check the laptop first.",
+            "He will be away when laptops are distributed."
+          ],
+          "answer": 3,
+          "explain_vi": "Mẫu đơn: 'I will be on vacation from September 8 to 12' – trùng tuần phát máy 'during the week of September 8' trong bản ghi nhớ.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Bản ghi nhớ của quản lý IT Brennan & Hale: thay mọi laptop trên 4 năm tuổi; đăng ký qua mẫu trên mạng nội bộ trước 22/8. Có mẫu Standard và Performance (chỉ cho người làm việc với tệp dữ liệu lớn như kiểm toán, phân tích dữ liệu; cần trưởng bộ phận duyệt). Phát máy tuần 8/9; lưu tệp lên ổ mạng chung trước khi nộp máy cũ (máy cũ được xóa dữ liệu và tặng trường học). Mẫu đơn của Owen Takahashi (Phân tích dữ liệu, nộp 19/8): máy mua 4 năm rưỡi trước, xin mẫu Performance vì làm bảng tính rất lớn, trưởng bộ phận Ruth Calloway đã ký; nghỉ phép 8–12/9 nên nhờ để máy chỗ bà Calloway."
+    },
+    {
+      "id": "r7m-124",
+      "level": 2,
+      "doc_type": "advertisement",
+      "passages": [
+        {
+          "title": "Advertisement — Hartwell Movers",
+          "text": "Moving your office? Let Hartwell Movers handle it!\n\nWe specialize in office relocations within the Danforth metropolitan area. Our services include packing, furniture disassembly and reassembly, and secure transport of computers and files.\n\nRates:\n• Weekday moves: $120 per hour for a crew of three\n• Weekend moves: $150 per hour for a crew of three\n• Each additional crew member: $35 per hour\n\nAll moves include free moving boxes delivered one week in advance. Book at least three weeks ahead and receive 10% off your total bill!\n\nRequest a quote at quotes@hartwellmovers.com."
+        },
+        {
+          "title": "E-mail — To: quotes@hartwellmovers.com / From: Sunita Rao / Date: May 2 / Subject: Office move quote",
+          "text": "Hello,\n\nMy company, Lindqvist Design Studio, is moving from 40 Pier Street to a larger space at 215 Granite Avenue. We have 14 employees, and we would like to move on Saturday, May 31, so that our work is not interrupted.\n\nWe have about 20 desks, a large conference table, and several filing cabinets, as well as computers and printers. Because of the amount of furniture, I think we would need a crew of four.\n\nCould you send me an estimate? I'd also like to know whether you can move a piano. We have one in our reception area.\n\nThank you,\nSunita Rao"
+        },
+        {
+          "title": "E-mail — To: Sunita Rao / From: Glen Harper, Hartwell Movers / Date: May 5 / Subject: RE: Office move quote",
+          "text": "Dear Ms. Rao,\n\nThank you for contacting Hartwell Movers. Based on the details you provided, we estimate that your move will take about six hours with a crew of four. Since you are booking well in advance, the discount will be applied to your final bill.\n\nUnfortunately, we do not move pianos, as they require specialized equipment. I recommend Keystone Piano Transport, which we work with regularly.\n\nYour boxes will be delivered to 40 Pier Street on May 24. If you would like to confirm the booking, please reply to this e-mail by May 9.\n\nBest regards,\nGlen Harper"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is indicated about Hartwell Movers?",
+          "options": [
+            "It moves homes as well as offices.",
+            "It provides boxes free of charge.",
+            "It operates nationwide.",
+            "It charges less on weekends."
+          ],
+          "answer": 1,
+          "explain_vi": "Quảng cáo: 'All moves include free moving boxes delivered one week in advance.' Giá cuối tuần cao hơn (150 đô/giờ).",
+          "type": "detail"
+        },
+        {
+          "q": "What hourly rate will Lindqvist Design Studio most likely be charged before the discount?",
+          "options": [
+            "$150",
+            "$185",
+            "$155",
+            "$120"
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: Email 1 – chuyển vào thứ Bảy, cần đội 4 người. Quảng cáo – cuối tuần 150 đô/giờ cho đội 3 người + 35 đô/giờ cho mỗi người thêm = 185 đô/giờ.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why will Lindqvist Design Studio receive a discount?",
+          "options": [
+            "It has 14 employees.",
+            "It is moving within the same city.",
+            "It is booking more than three weeks before the move.",
+            "It is a returning customer."
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Quảng cáo – 'Book at least three weeks ahead and receive 10% off'. Email 1 gửi ngày 2/5 cho ngày chuyển 31/5 (hơn 3 tuần); Email 2 xác nhận 'Since you are booking well in advance, the discount will be applied'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What does Mr. Harper recommend?",
+          "options": [
+            "Moving on a weekday instead",
+            "Hiring a crew of three",
+            "Using another company for the piano",
+            "Packing the computers separately"
+          ],
+          "answer": 2,
+          "explain_vi": "Email 2: 'we do not move pianos... I recommend Keystone Piano Transport'.",
+          "type": "detail"
+        },
+        {
+          "q": "What is suggested about the boxes being delivered on May 24?",
+          "options": [
+            "They will arrive one week before the move.",
+            "They will be delivered to Granite Avenue.",
+            "They must be paid for separately.",
+            "They will arrive after the move."
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Quảng cáo – thùng giao 'one week in advance'. Email 2 – giao ngày 24/5, đúng một tuần trước ngày chuyển 31/5 (Email 1), tới địa chỉ cũ 40 Pier Street.",
+          "type": "cross-reference"
+        }
+      ],
+      "translation_vi": "Quảng cáo Hartwell Movers – chuyển văn phòng trong vùng Danforth: ngày thường 120 đô/giờ (đội 3 người), cuối tuần 150 đô/giờ, thêm mỗi người 35 đô/giờ; tặng thùng giao trước 1 tuần; đặt trước 3 tuần giảm 10%. Email của Sunita Rao (Lindqvist Design Studio, 2/5): chuyển từ 40 Pier Street sang 215 Granite Avenue vào thứ Bảy 31/5, khoảng 20 bàn, bàn họp lớn, tủ hồ sơ, máy tính – cần đội 4 người; hỏi có chuyển đàn piano không. Trả lời của Glen Harper (5/5): ước tính 6 giờ với 4 người, được giảm giá vì đặt sớm; không chuyển piano, giới thiệu Keystone Piano Transport; giao thùng ngày 24/5; xác nhận trước 9/5."
+    },
+    {
+      "id": "r7m-125",
+      "level": 2,
+      "doc_type": "web-page",
+      "passages": [
+        {
+          "title": "www.quayside-inn.com/rates — Quayside Inn Room Rates",
+          "text": "Quayside Inn — Nightly Rates (April–June)\n\nGarden Room (1 queen bed): $129 Sun–Thu / $159 Fri–Sat\nHarbor View Room (1 king bed, balcony): $169 Sun–Thu / $199 Fri–Sat\nFamily Suite (2 queen beds, kitchenette): $219 Sun–Thu / $249 Fri–Sat\n\nAll rates include breakfast and Wi-Fi.\nStay three nights or more and receive a free dinner for two at our Anchor Grill restaurant.\nFree cancellation up to 48 hours before arrival.\nParking: $15 per night."
+        },
+        {
+          "title": "E-mail — To: reservations@quayside-inn.com / From: Carla Mendes / Date: April 20 / Subject: Booking request",
+          "text": "Hello,\n\nI would like to book a Harbor View Room for my husband and me from Thursday, May 15, to Sunday, May 18 (checking out on Sunday morning). We are celebrating our anniversary, so a room with a balcony is important to us.\n\nWe will be arriving by train, so we will not need parking. Could you also let me know whether the restaurant can accommodate a guest with a nut allergy?\n\nThank you,\nCarla Mendes"
+        },
+        {
+          "title": "Text-message chain",
+          "text": "Carla Mendes (May 14, 6:10 P.M.): Hi Paulo, I just got a message from the Quayside Inn. Our room is ready for tomorrow, and the chef can prepare a nut-free menu for our free dinner.\nPaulo Mendes (6:12 P.M.): Great! Which night should we use it?\nCarla Mendes (6:13 P.M.): How about Saturday? It's our actual anniversary.\nPaulo Mendes (6:15 P.M.): Perfect. By the way, my sister offered to drive us there. Should we accept?\nCarla Mendes (6:16 P.M.): Only if she doesn't mind dropping us off. I don't want to pay for parking for three nights."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is included in all room rates?",
+          "options": [
+            "Parking",
+            "Dinner",
+            "Airport transfer",
+            "Breakfast"
+          ],
+          "answer": 3,
+          "explain_vi": "Trang web: 'All rates include breakfast and Wi-Fi.' Bãi đỗ tính 15 đô/đêm.",
+          "type": "detail"
+        },
+        {
+          "q": "How much will the Mendes' room cost for the stay, excluding any extra fees?",
+          "options": [
+            "$507",
+            "$597",
+            "$567",
+            "$537"
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Email – phòng Harbor View, nhận thứ Năm 15/5, trả thứ Chủ nhật 18/5 → các đêm thứ Năm, thứ Sáu, thứ Bảy. Trang web – 169 đô (thứ Năm) + 199 đô × 2 (thứ Sáu, thứ Bảy) = 567 đô.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why are the Mendeses eligible for a free dinner?",
+          "options": [
+            "They are celebrating an anniversary.",
+            "They booked a Harbor View Room.",
+            "They are staying three nights.",
+            "They are arriving by train."
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Trang web – 'Stay three nights or more and receive a free dinner for two'. Email – ở từ 15/5 đến sáng 18/5 = 3 đêm. Tin nhắn nhắc tới 'our free dinner'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is suggested about the guest with a nut allergy?",
+          "options": [
+            "It is Paulo Mendes' sister.",
+            "It is one of the Mendeses.",
+            "It is a member of the hotel staff.",
+            "It is a guest at another table."
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: Email – bà Mendes hỏi nhà hàng có phục vụ được khách dị ứng hạt không. Tin nhắn – 'the chef can prepare a nut-free menu for our free dinner' (bữa tối của hai vợ chồng) → người dị ứng là một trong hai người.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What does Ms. Mendes imply about the sister's offer?",
+          "options": [
+            "She would prefer to take a taxi.",
+            "She thinks the sister should stay for dinner.",
+            "She wants to change their arrival date.",
+            "She does not want to leave a car at the hotel."
+          ],
+          "answer": 3,
+          "explain_vi": "Tin nhắn: 'Only if she doesn't mind dropping us off. I don't want to pay for parking for three nights.' → không muốn để xe ở khách sạn (bãi đỗ 15 đô/đêm theo trang web).",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Trang web giá phòng Quayside Inn (tháng 4–6): Garden 129/159 đô (CN–thứ Năm/thứ Sáu–thứ Bảy), Harbor View (giường king, ban công) 169/199 đô, Family Suite 219/249 đô; gồm bữa sáng và Wi-Fi; ở từ 3 đêm tặng bữa tối cho 2 người ở nhà hàng Anchor Grill; hủy miễn phí trước 48 giờ; đỗ xe 15 đô/đêm. Email của Carla Mendes: đặt phòng Harbor View từ thứ Năm 15/5 đến sáng Chủ nhật 18/5 mừng kỷ niệm cưới, đi tàu nên không cần chỗ đỗ, hỏi nhà hàng phục vụ khách dị ứng hạt không. Tin nhắn: khách sạn xác nhận phòng và thực đơn không hạt cho bữa tối miễn phí; chọn tối thứ Bảy (đúng ngày kỷ niệm); em gái Paulo đề nghị chở – Carla đồng ý nếu chỉ đưa đến rồi về, vì không muốn trả tiền đỗ xe 3 đêm."
+    },
+    {
+      "id": "r7m-126",
+      "level": 3,
+      "doc_type": "schedule",
+      "passages": [
+        {
+          "title": "Brookhaven Film Festival — Saturday Screenings, Palisade Cinema",
+          "text": "Brookhaven Film Festival — Saturday, September 20\n\nScreen 1\n11:00 A.M. — \"The Salt Road\" (documentary, 95 min)\n2:00 P.M. — \"Paper Lanterns\" (drama, 110 min) — followed by Q&A with director Mei Lin Zhou\n6:30 P.M. — \"North of Quiet\" (thriller, 120 min)\n\nScreen 2\n12:00 P.M. — \"Small Wings\" (animated, 80 min) — family-friendly\n4:45 P.M. — \"Harvest Hands\" (documentary, 70 min)\n7:00 P.M. — \"The Last Lighthouse\" (drama, 105 min) — followed by Q&A with lead actor Tomas Brandvold\n\nTickets: $12 per screening. Festival pass (all weekend screenings): $60."
+        },
+        {
+          "title": "E-mail — To: Jonah Whitley / From: Beatriz Coelho / Date: September 15 / Subject: Film festival on Saturday",
+          "text": "Hi Jonah,\n\nAre you still interested in going to the film festival on Saturday? I'd love to see the film followed by the director's Q&A — I've read a lot about her work. I'd also like to see one of the documentaries, but I have a dentist appointment until 1:00, so it will have to be the later one.\n\nI'm planning to buy single tickets rather than a pass, since I can only go on Saturday. Let me know which films you'd like to see, and I'll get our tickets online.\n\nBeatriz"
+        },
+        {
+          "title": "Online Review — Posted by B. Coelho, September 21",
+          "text": "★★★★★ \"Paper Lanterns\"\n\nI saw this film yesterday at the Brookhaven Film Festival, and it was the highlight of my day. The story of three sisters reopening their family's tea shop was moving without being sentimental, and the photography was beautiful.\n\nThe discussion afterward was a real bonus. The director explained that most of the scenes were filmed in her grandmother's hometown, and that several local residents appear in the film. I only wish the session had been longer — there were many more questions from the audience.\n\nThe documentary I saw afterward was also good, but this was the one that stayed with me."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which film is suitable for children?",
+          "options": [
+            "\"Small Wings\"",
+            "\"North of Quiet\"",
+            "\"The Salt Road\"",
+            "\"The Last Lighthouse\""
+          ],
+          "answer": 0,
+          "explain_vi": "Lịch chiếu: '\"Small Wings\" (animated, 80 min) — family-friendly'.",
+          "type": "detail"
+        },
+        {
+          "q": "Which documentary did Ms. Coelho most likely see?",
+          "options": [
+            "\"The Salt Road\"",
+            "\"Small Wings\"",
+            "\"Harvest Hands\"",
+            "\"North of Quiet\""
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Email – có lịch nha sĩ đến 13h nên phải xem phim tài liệu suất muộn. Lịch chiếu – hai phim tài liệu: 'The Salt Road' lúc 11h và 'Harvest Hands' lúc 16h45. Đánh giá – 'The documentary I saw afterward' (sau 'Paper Lanterns').",
+          "type": "cross-reference"
+        },
+        {
+          "q": "How much did Ms. Coelho most likely spend on her own tickets?",
+          "options": [
+            "$12",
+            "$24",
+            "$36",
+            "$60"
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: Email – mua vé lẻ, không mua vé cả đợt. Đánh giá – xem 'Paper Lanterns' và một phim tài liệu = 2 suất. Lịch chiếu – 12 đô/suất → 24 đô.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Who most likely spoke about filming in her grandmother's hometown?",
+          "options": [
+            "Beatriz Coelho",
+            "Tomas Brandvold",
+            "One of the local residents",
+            "Mei Lin Zhou"
+          ],
+          "answer": 3,
+          "explain_vi": "Liên kết: Đánh giá – 'The director explained that most of the scenes were filmed in her grandmother's hometown'. Lịch chiếu – 'Paper Lanterns' có Q&A với đạo diễn Mei Lin Zhou.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What does Ms. Coelho say she would have liked?",
+          "options": [
+            "A longer discussion session",
+            "More screenings of the film",
+            "A cheaper ticket price",
+            "Better seats in the cinema"
+          ],
+          "answer": 0,
+          "explain_vi": "Đánh giá: 'I only wish the session had been longer — there were many more questions from the audience.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Lịch chiếu Liên hoan phim Brookhaven, thứ Bảy 20/9: Phòng 1 – 'The Salt Road' (tài liệu) 11h, 'Paper Lanterns' (chính kịch) 14h kèm giao lưu với đạo diễn Mei Lin Zhou, 'North of Quiet' 18h30; Phòng 2 – 'Small Wings' (hoạt hình, gia đình) 12h, 'Harvest Hands' (tài liệu) 16h45, 'The Last Lighthouse' 19h kèm giao lưu với diễn viên Tomas Brandvold. Vé 12 đô/suất, vé cả đợt 60 đô. Email của Beatriz: muốn xem phim có giao lưu với đạo diễn và một phim tài liệu suất muộn (khám răng đến 13h), mua vé lẻ. Đánh giá 5 sao 'Paper Lanterns': câu chuyện ba chị em mở lại tiệm trà, quay đẹp; đạo diễn kể quay ở quê bà nội, có người dân địa phương đóng; tiếc buổi giao lưu ngắn; phim tài liệu xem sau cũng hay."
+    },
+    {
+      "id": "r7m-127",
+      "level": 2,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "Call for Speakers — Westfield Small Business Expo",
+          "text": "The Westfield Small Business Expo will take place on November 8 at the Westfield Civic Center. We are now inviting proposals for 30-minute talks on the following themes:\n\n• Marketing on a small budget\n• Hiring and keeping good employees\n• Financing and managing growth\n\nSpeakers must own or manage a business located in Westfield County. Proposals should include a short summary of the talk (no more than 200 words) and a brief biography of the speaker.\n\nPlease submit proposals to Gwen Albright at expo@westfieldchamber.org by September 19. Selected speakers will be notified by October 3 and will receive free exhibition space at the Expo."
+        },
+        {
+          "title": "E-mail — To: expo@westfieldchamber.org / From: Rafael Ortega / Date: September 12 / Subject: Speaker proposal",
+          "text": "Dear Ms. Albright,\n\nI would like to propose a talk for this year's Expo. I am the owner of Ortega Print & Design, a graphic design studio in Lindell, which is in Westfield County. Over the past six years, my business has grown from a one-person operation to a team of nine, largely through low-cost social media campaigns.\n\nMy talk, \"Big Results from Small Ads,\" would share practical tips that other business owners can use immediately. A summary and my biography are attached.\n\nI should mention that I will be traveling on the morning of November 8 and will not arrive in Westfield until noon.\n\nBest regards,\nRafael Ortega"
+        },
+        {
+          "title": "E-mail — To: Rafael Ortega / From: Gwen Albright / Date: October 1 / Subject: RE: Speaker proposal",
+          "text": "Dear Mr. Ortega,\n\nThank you for your proposal. I am pleased to tell you that our committee has selected your talk for the Expo. We received many proposals on your theme this year, but yours stood out because of its practical focus.\n\nTaking your travel plans into account, we have scheduled your talk for 2:30 P.M. in Room B. Please plan to arrive at least 30 minutes early to test your slides.\n\nYour free exhibition table will be located in the main hall. If you would like to display any printed materials there, please let me know by October 24 so that we can arrange enough space.\n\nBest regards,\nGwen Albright"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is a requirement for speakers at the Expo?",
+          "options": [
+            "Their business must be in Westfield County.",
+            "They must have spoken at a previous Expo.",
+            "They must pay a registration fee.",
+            "They must bring printed materials."
+          ],
+          "answer": 0,
+          "explain_vi": "Thông báo: 'Speakers must own or manage a business located in Westfield County.'",
+          "type": "detail"
+        },
+        {
+          "q": "Which theme does Mr. Ortega's talk most likely address?",
+          "options": [
+            "Hiring and keeping good employees",
+            "Financing and managing growth",
+            "Marketing on a small budget",
+            "Designing a company logo"
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Email 1 – bài nói 'Big Results from Small Ads', doanh nghiệp tăng trưởng nhờ 'low-cost social media campaigns'. Thông báo – chủ đề 'Marketing on a small budget'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why was Mr. Ortega's talk scheduled in the afternoon?",
+          "options": [
+            "Room B is busy in the morning.",
+            "He will not arrive until midday.",
+            "Popular talks are held later in the day.",
+            "He asked to speak last."
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: Email 1 – 'I will be traveling on the morning of November 8 and will not arrive in Westfield until noon.' Email 2 – 'Taking your travel plans into account, we have scheduled your talk for 2:30 P.M.'",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is true about Mr. Ortega's proposal?",
+          "options": [
+            "It was submitted before the deadline.",
+            "It was more than 200 words long.",
+            "It was the only one on its theme.",
+            "It was sent after October 3."
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Thông báo – hạn nộp 19/9. Email 1 – gửi ngày 12/9. Email 2 cho biết có nhiều đề xuất cùng chủ đề ('many proposals on your theme').",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What does Ms. Albright ask Mr. Ortega to do by October 24?",
+          "options": [
+            "Send his presentation slides",
+            "Tell her whether he will display printed materials",
+            "Confirm his travel plans",
+            "Pay for his exhibition table"
+          ],
+          "answer": 1,
+          "explain_vi": "Email 2: 'If you would like to display any printed materials there, please let me know by October 24'. Bàn triển lãm là miễn phí.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Thông báo mời diễn giả Hội chợ Doanh nghiệp nhỏ Westfield (8/11, Trung tâm Civic): bài nói 30 phút về marketing ngân sách nhỏ, tuyển và giữ nhân viên, tài chính và tăng trưởng; diễn giả phải sở hữu/quản lý doanh nghiệp tại quận Westfield; gửi tóm tắt ≤200 từ và tiểu sử cho Gwen Albright trước 19/9; báo kết quả trước 3/10, được bàn triển lãm miễn phí. Email của Rafael Ortega (12/9): chủ studio thiết kế ở Lindell, từ 1 lên 9 người nhờ quảng cáo mạng xã hội chi phí thấp; đề xuất bài 'Big Results from Small Ads'; sáng 8/11 đi đường, trưa mới tới. Trả lời (1/10): được chọn vì tính thực tiễn; xếp lịch 14h30 phòng B, đến sớm 30 phút thử slide; bàn triển lãm ở sảnh chính, báo trước 24/10 nếu muốn trưng bày tài liệu in."
+    },
+    {
+      "id": "r7m-128",
+      "level": 2,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Kensal Gazette — Arts",
+          "text": "KENSAL (March 2) — The Kensal Maritime Museum will open a major new exhibition, \"Ships of the Northern Trade,\" on April 5. The exhibition features more than 40 ship models, original navigation instruments, and letters written by sailors in the 1800s.\n\nThe centerpiece is a fully restored fishing boat, the Margaret Rose, which was discovered buried in sand near Kensal Harbor in 2019. Restoration took nearly four years.\n\nCurator Lionel Vance said the museum hopes to attract more school groups with the exhibition. \"We have created a hands-on area where children can try tying sailors' knots and using a compass,\" he said.\n\nThe exhibition will run until October 31. Entry to the exhibition is included in regular museum admission."
+        },
+        {
+          "title": "www.kensalmaritime.org/visit — Admission",
+          "text": "Kensal Maritime Museum — Admission\n\nAdults: $16\nSeniors (65+): $12\nStudents (with ID): $10\nChildren under 12: Free\n\nGroups of 15 or more: $2 off each ticket. Group visits must be booked at least two weeks in advance.\nSchool groups (ages 5–18): $6 per student; one teacher admitted free for every ten students.\n\nOpening hours: Tuesday–Sunday, 10:00 A.M.–5:00 P.M. Closed Mondays.\nGuided tours of special exhibitions are available for groups for an additional $40 per group."
+        },
+        {
+          "title": "E-mail — To: groups@kensalmaritime.org / From: Hannah Oduya, Fairmont Secondary School / Date: April 7 / Subject: School group visit",
+          "text": "Hello,\n\nI would like to book a visit to the \"Ships of the Northern Trade\" exhibition for my history class. There will be 30 students, aged 14 and 15, and four teachers, including me.\n\nWe would like to visit on Monday, April 28, if possible, as that is the only day our school bus is available that week. We would also like to request a guided tour, since the students will be writing a report on the exhibition afterward.\n\nPlease let me know the total cost and how to pay.\n\nThank you,\nHannah Oduya"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the main attraction of the new exhibition?",
+          "options": [
+            "A collection of letters",
+            "A display of compasses",
+            "A restored fishing boat",
+            "A model of Kensal Harbor"
+          ],
+          "answer": 2,
+          "explain_vi": "Bài báo: 'The centerpiece is a fully restored fishing boat, the Margaret Rose'. 'centerpiece' = điểm nhấn chính.",
+          "type": "detail"
+        },
+        {
+          "q": "What is indicated about the exhibition in the article?",
+          "options": [
+            "It will close in April.",
+            "It was designed by students.",
+            "It does not require a separate ticket.",
+            "It opened in 2019."
+          ],
+          "answer": 2,
+          "explain_vi": "Bài báo: 'Entry to the exhibition is included in regular museum admission.' Triển lãm kéo dài đến 31/10.",
+          "type": "detail"
+        },
+        {
+          "q": "What problem is there with Ms. Oduya's request?",
+          "options": [
+            "Her group is too large for a guided tour.",
+            "She did not book two weeks in advance.",
+            "The museum is closed on the day she wants to visit.",
+            "The exhibition will have ended by then."
+          ],
+          "answer": 2,
+          "explain_vi": "Liên kết: Email – muốn đến vào thứ Hai 28/4. Trang web – 'Closed Mondays.' Email gửi 7/4 nên vẫn đủ trước hai tuần.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "How many teachers in Ms. Oduya's group would most likely have to pay admission?",
+          "options": [
+            "None",
+            "Two",
+            "Four",
+            "One"
+          ],
+          "answer": 3,
+          "explain_vi": "Liên kết: Email – 30 học sinh và 4 giáo viên. Trang web – 'one teacher admitted free for every ten students' → 3 giáo viên miễn phí, 1 người phải trả.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What will the students most likely enjoy, according to the article?",
+          "options": [
+            "Trying activities in a hands-on area",
+            "Meeting the curator",
+            "Sailing on a fishing boat",
+            "Watching a film about sailors"
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Bài báo – 'a hands-on area where children can try tying sailors' knots and using a compass' nhằm thu hút đoàn học sinh. Email – đây là đoàn học sinh 14–15 tuổi đến xem triển lãm này.",
+          "type": "cross-reference"
+        }
+      ],
+      "translation_vi": "Bài báo: Bảo tàng Hàng hải Kensal mở triển lãm 'Ships of the Northern Trade' từ 5/4 đến 31/10 – hơn 40 mô hình tàu, dụng cụ hàng hải, thư của thủy thủ thế kỷ 19; điểm nhấn là thuyền đánh cá Margaret Rose tìm thấy năm 2019, phục chế gần 4 năm. Có khu trải nghiệm cho trẻ thắt nút dây, dùng la bàn; vé triển lãm đã gồm trong vé bảo tàng. Trang web giá vé: người lớn 16 đô, cao tuổi 12, sinh viên 10, dưới 12 tuổi miễn phí; đoàn từ 15 người giảm 2 đô/vé, đặt trước 2 tuần; đoàn trường 6 đô/học sinh, cứ 10 học sinh miễn phí 1 giáo viên; mở thứ Ba–Chủ nhật, đóng cửa thứ Hai; tour hướng dẫn thêm 40 đô/đoàn. Email của cô Hannah Oduya (7/4): đặt cho 30 học sinh 14–15 tuổi và 4 giáo viên vào thứ Hai 28/4 (ngày duy nhất có xe buýt), xin tour hướng dẫn, hỏi tổng chi phí."
+    },
+    {
+      "id": "r7m-129",
+      "level": 2,
+      "doc_type": "invoice",
+      "passages": [
+        {
+          "title": "INVOICE — Ridgeline Auto Care",
+          "text": "Ridgeline Auto Care\n88 Foundry Road, Clarksville\n\nCustomer: Jerome Whitfield\nVehicle: 2019 Kestrel Sedan\nDate of service: October 14\nInvoice #RA-7741\n\nOil change ........................................ $65.00\nBrake pad replacement (front) ............ $240.00\nTire rotation ...................................... $40.00\nAir filter replacement ........................ $35.00\n\nTotal: $380.00 — Paid by credit card\n\nAll repairs are guaranteed for 6 months or 10,000 km, whichever comes first."
+        },
+        {
+          "title": "E-mail — To: service@ridgelineauto.com / From: Jerome Whitfield / Date: October 20 / Subject: Invoice #RA-7741",
+          "text": "To whom it may concern,\n\nI brought my car in on October 14 for an oil change and to have the front brakes checked, as they were making a squealing noise. When I picked up the car, I was surprised to see that I had also been charged for an air filter replacement, which I did not request and was not told about.\n\nIn addition, the squealing noise returned yesterday, less than a week after the brake pads were replaced. I have driven only about 300 km since then.\n\nI would like a refund for the air filter and would appreciate it if someone could look at the brakes again as soon as possible.\n\nJerome Whitfield"
+        },
+        {
+          "title": "E-mail — To: Jerome Whitfield / From: Alison Grady, Service Manager, Ridgeline Auto Care / Date: October 21 / Subject: RE: Invoice #RA-7741",
+          "text": "Dear Mr. Whitfield,\n\nThank you for contacting us, and I apologize for the trouble. I spoke with the mechanic who worked on your car. He replaced the air filter because it was very dirty, but he should have asked for your approval first. We will refund that charge to your credit card today.\n\nAs for the brakes, the repair is fully covered, so there will be no charge for an inspection or any further work. We have an opening this Thursday at 8:00 A.M. If that time does not suit you, please call me directly at 555-0128.\n\nAs a gesture of goodwill, your next oil change will also be free.\n\nSincerely,\nAlison Grady"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How much will Mr. Whitfield most likely be refunded?",
+          "options": [
+            "$35.00",
+            "$40.00",
+            "$65.00",
+            "$240.00"
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Email 1 – yêu cầu hoàn tiền thay lọc gió. Hóa đơn – 'Air filter replacement ... $35.00'. Email 2 – 'We will refund that charge'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Which charge on the invoice is NOT discussed in either e-mail?",
+          "options": [
+            "Tire rotation",
+            "Oil change",
+            "Air filter replacement",
+            "Brake pad replacement"
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Hóa đơn có 4 khoản. Email 1 nhắc thay dầu (\"for an oil change\"), phanh và lọc gió; Email 2 nhắc lọc gió, phanh và \"your next oil change\". Chỉ \"Tire rotation ... $40.00\" không được nhắc tới trong email nào.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why will the brake work be done at no charge?",
+          "options": [
+            "The mechanic made a billing error.",
+            "The repair is still under guarantee.",
+            "Mr. Whitfield is a regular customer.",
+            "The brake pads were defective."
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: Hóa đơn – bảo hành '6 months or 10,000 km'. Email 1 – mới chạy khoảng 300 km, chưa đầy một tuần. Email 2 – 'the repair is fully covered'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "According to Ms. Grady, why was the air filter replaced?",
+          "options": [
+            "Mr. Whitfield asked for it by phone.",
+            "It is required with every oil change.",
+            "It was in poor condition.",
+            "It was damaged during the brake repair."
+          ],
+          "answer": 2,
+          "explain_vi": "Email 2: 'He replaced the air filter because it was very dirty, but he should have asked for your approval first.'",
+          "type": "detail"
+        },
+        {
+          "q": "What does Ms. Grady offer Mr. Whitfield?",
+          "options": [
+            "A free oil change in the future",
+            "A discount on new tires",
+            "A replacement vehicle",
+            "A full refund of the invoice"
+          ],
+          "answer": 0,
+          "explain_vi": "Email 2: 'As a gesture of goodwill, your next oil change will also be free.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Hóa đơn Ridgeline Auto Care (14/10) cho Jerome Whitfield: thay dầu 65 đô, thay má phanh trước 240 đô, đảo lốp 40 đô, thay lọc gió 35 đô – tổng 380 đô (thẻ tín dụng); bảo hành 6 tháng hoặc 10.000 km. Email của ông Whitfield: mang xe đi thay dầu và kiểm tra phanh kêu rít, bất ngờ bị tính tiền lọc gió không yêu cầu; phanh lại kêu sau chưa đầy 1 tuần (khoảng 300 km); đề nghị hoàn tiền lọc gió và kiểm tra lại phanh. Trả lời của quản lý dịch vụ Alison Grady: thợ thay lọc gió vì quá bẩn nhưng lẽ ra phải hỏi – hoàn tiền hôm nay; sửa phanh được bảo hành miễn phí, hẹn 8h thứ Năm; tặng lần thay dầu tới miễn phí."
+    },
+    {
+      "id": "r7m-130",
+      "level": 2,
+      "doc_type": "form",
+      "passages": [
+        {
+          "title": "Maintenance Request Form — Cedar Point Residences",
+          "text": "Maintenance Request Form — Cedar Point Residences\n\nResident name: Priya Venkataraman\nUnit: 7F\nDate submitted: Monday, January 12\nPhone: 555-0191\n\nType of problem: ☐ Plumbing ☒ Heating ☐ Electrical ☐ Appliance ☐ Other\n\nDescription: The radiator in the bedroom is not producing any heat. The other radiators in the apartment are working normally.\n\nPermission to enter when resident is not home: ☒ Yes ☐ No\n\nPreferred time: Weekday mornings\n\nNote: Non-emergency requests are normally handled within three business days. For emergencies (no heat in the entire unit, flooding, gas smell), call 555-0100 at any time."
+        },
+        {
+          "title": "E-mail — To: Priya Venkataraman / From: Cedar Point Maintenance Office / Date: January 13 / Subject: Your maintenance request",
+          "text": "Dear Ms. Venkataraman,\n\nThank you for submitting your maintenance request. A technician, Samuel Price, has been scheduled to visit your unit on Wednesday, January 14, between 9:00 and 11:00 A.M.\n\nAs you have given permission for us to enter, you do not need to be home. Mr. Price will leave a note describing the work he has completed.\n\nIf a replacement part needs to be ordered, a second visit may be necessary. We will contact you to arrange a time if this is the case.\n\nCedar Point Maintenance Office"
+        },
+        {
+          "title": "Text-message chain",
+          "text": "Priya Venkataraman (Jan. 14, 12:40 P.M.): Hi Daniel, I just got home for lunch. There's a note from the technician on the kitchen counter.\nDaniel Venkataraman (12:42 P.M.): Is the heater fixed?\nPriya Venkataraman (12:43 P.M.): Not yet. He says the valve is broken and he's ordered a new one. It should arrive by Friday.\nDaniel Venkataraman (12:45 P.M.): So another cold night or two in the bedroom?\nPriya Venkataraman (12:46 P.M.): He left us a portable heater to use until then. It's already working."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What problem did Ms. Venkataraman report?",
+          "options": [
+            "There was no heat in the entire apartment.",
+            "A radiator was not working.",
+            "A pipe was leaking.",
+            "An appliance was making noise."
+          ],
+          "answer": 1,
+          "explain_vi": "Mẫu đơn: 'The radiator in the bedroom is not producing any heat. The other radiators in the apartment are working normally.'",
+          "type": "detail"
+        },
+        {
+          "q": "Why was the request not treated as an emergency?",
+          "options": [
+            "It was submitted on a weekday.",
+            "Ms. Venkataraman did not call the office.",
+            "The technician was not available.",
+            "Only one room was affected."
+          ],
+          "answer": 3,
+          "explain_vi": "Liên kết: Mẫu đơn – trường hợp khẩn cấp là 'no heat in the entire unit'; sự cố chỉ ở phòng ngủ, các lò sưởi khác vẫn chạy bình thường.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is indicated about the technician's visit?",
+          "options": [
+            "It took place within the normal time frame.",
+            "It was scheduled for an afternoon.",
+            "Ms. Venkataraman was at home during it.",
+            "It was the technician's second visit."
+          ],
+          "answer": 0,
+          "explain_vi": "Liên kết: Mẫu đơn – nộp thứ Hai 12/1, yêu cầu thường được xử lý 'within three business days'. Email – kỹ thuật viên đến thứ Tư 14/1, 9h–11h. Tin nhắn – bà về nhà lúc trưa mới thấy ghi chú.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What will most likely happen next?",
+          "options": [
+            "Ms. Venkataraman will buy a new valve.",
+            "The office will arrange a second visit.",
+            "Mr. Price will remove the radiator.",
+            "The residents will move to another unit."
+          ],
+          "answer": 1,
+          "explain_vi": "Liên kết: Email – 'If a replacement part needs to be ordered, a second visit may be necessary. We will contact you to arrange a time'. Tin nhắn – 'the valve is broken and he's ordered a new one.'",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Where did Mr. Price most likely leave his note?",
+          "options": [
+            "In the bedroom",
+            "In the kitchen",
+            "At the front desk",
+            "On the apartment door"
+          ],
+          "answer": 1,
+          "explain_vi": "Tin nhắn: 'There's a note from the technician on the kitchen counter.' Email đã báo trước ông 'will leave a note describing the work'.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Mẫu yêu cầu bảo trì Cedar Point: Priya Venkataraman (căn 7F, nộp thứ Hai 12/1) báo lò sưởi phòng ngủ không chạy, các lò khác bình thường; cho phép vào khi vắng nhà; muốn sáng ngày thường. Yêu cầu thường xử lý trong 3 ngày làm việc; khẩn cấp (mất sưởi toàn căn, ngập, mùi gas) gọi 555-0100. Email văn phòng bảo trì: kỹ thuật viên Samuel Price đến thứ Tư 14/1, 9h–11h, sẽ để lại ghi chú; nếu cần đặt linh kiện sẽ hẹn lần hai. Tin nhắn: Priya về ăn trưa thấy ghi chú trên quầy bếp – van hỏng, đã đặt van mới, thứ Sáu tới; tạm thời có máy sưởi di động."
+    }
+  ]
+}

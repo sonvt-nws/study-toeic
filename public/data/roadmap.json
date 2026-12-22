@@ -2863,6 +2863,10 @@
           "title_vi": "Full test LR",
           "tasks": [
             {
+              "type": "vocab",
+              "ref": "v31"
+            },
+            {
               "type": "test",
               "ref": "full-lr",
               "label_vi": "Full test LR 200 câu (bấm giờ 120 phút)"
@@ -2873,6 +2877,10 @@
           "day": 72,
           "title_vi": "Chữa đề & luyện phần yếu",
           "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v32"
+            },
             {
               "type": "review",
               "label_vi": "Chữa đề: đọc lại giải thích mọi câu sai, ghi từ mới"
@@ -2888,6 +2896,10 @@
           "day": 73,
           "title_vi": "Chữa đề & luyện phần yếu",
           "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v33"
+            },
             {
               "type": "listening",
               "ref": "3",
@@ -2910,6 +2922,10 @@
           "title_vi": "Chữa đề & luyện phần yếu",
           "tasks": [
             {
+              "type": "vocab",
+              "ref": "v34"
+            },
+            {
               "type": "reading",
               "ref": "7m",
               "count": 3
@@ -2926,6 +2942,10 @@
           "title_vi": "Thi thử SW",
           "tasks": [
             {
+              "type": "vocab",
+              "ref": "v35"
+            },
+            {
               "type": "test",
               "ref": "sw",
               "label_vi": "Thi thử Speaking & Writing đầy đủ"
@@ -2936,6 +2956,10 @@
           "day": 76,
           "title_vi": "Chữa đề & luyện phần yếu",
           "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v36"
+            },
             {
               "type": "test",
               "ref": "mini-lr",
@@ -2972,6 +2996,10 @@
           "title_vi": "Full test LR",
           "tasks": [
             {
+              "type": "vocab",
+              "ref": "v37"
+            },
+            {
               "type": "test",
               "ref": "full-lr",
               "label_vi": "Full test LR 200 câu (bấm giờ 120 phút)"
@@ -2982,6 +3010,10 @@
           "day": 79,
           "title_vi": "Chữa đề & luyện phần yếu",
           "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v38"
+            },
             {
               "type": "review",
               "label_vi": "Chữa đề: đọc lại giải thích mọi câu sai, ghi từ mới"
@@ -2997,6 +3029,10 @@
           "day": 80,
           "title_vi": "Chữa đề & luyện phần yếu",
           "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v39"
+            },
             {
               "type": "listening",
               "ref": "3",
@@ -3018,6 +3054,10 @@
           "day": 81,
           "title_vi": "Chữa đề & luyện phần yếu",
           "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v40"
+            },
             {
               "type": "reading",
               "ref": "7m",

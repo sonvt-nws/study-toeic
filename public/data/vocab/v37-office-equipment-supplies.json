@@ -1,0 +1,392 @@
+{
+  "id": "v37",
+  "title": "Office Equipment & Supplies",
+  "title_vi": "Thiết bị & đồ dùng văn phòng",
+  "level": 1,
+  "words": [
+    {
+      "word": "printer",
+      "ipa": "/ˈprɪntər/",
+      "pos": "n",
+      "meaning_vi": "máy in",
+      "example": "The printer on the second floor is out of paper.",
+      "example_vi": "Máy in ở tầng hai hết giấy.",
+      "family": "print (v)",
+      "collocations": [
+        "color printer",
+        "laser printer"
+      ],
+      "audio": "assets/audio/vocab/v37/printer.mp3",
+      "example_audio": "assets/audio/vocab/v37/printer-ex.mp3"
+    },
+    {
+      "word": "toner cartridge",
+      "ipa": "/ˈtoʊnər ˌkɑːrtrɪdʒ/",
+      "pos": "n",
+      "meaning_vi": "hộp mực in (laser)",
+      "example": "Please replace the toner cartridge when the warning light comes on.",
+      "example_vi": "Vui lòng thay hộp mực khi đèn báo sáng lên.",
+      "collocations": [
+        "replace a toner cartridge"
+      ],
+      "audio": "assets/audio/vocab/v37/toner-cartridge.mp3",
+      "example_audio": "assets/audio/vocab/v37/toner-cartridge-ex.mp3"
+    },
+    {
+      "word": "ink",
+      "ipa": "/ɪŋk/",
+      "pos": "n",
+      "meaning_vi": "mực",
+      "example": "The printer is running low on black ink.",
+      "example_vi": "Máy in sắp hết mực đen.",
+      "collocations": [
+        "ink cartridge",
+        "run low on ink"
+      ],
+      "audio": "assets/audio/vocab/v37/ink.mp3",
+      "example_audio": "assets/audio/vocab/v37/ink-ex.mp3"
+    },
+    {
+      "word": "scanner",
+      "ipa": "/ˈskænər/",
+      "pos": "n",
+      "meaning_vi": "máy quét",
+      "example": "Use the scanner to make digital copies of the signed contracts.",
+      "example_vi": "Dùng máy quét để tạo bản số của các hợp đồng đã ký.",
+      "family": "scan (v)",
+      "audio": "assets/audio/vocab/v37/scanner.mp3",
+      "example_audio": "assets/audio/vocab/v37/scanner-ex.mp3"
+    },
+    {
+      "word": "shredder",
+      "ipa": "/ˈʃredər/",
+      "pos": "n",
+      "meaning_vi": "máy hủy tài liệu",
+      "example": "Confidential documents must be put through the shredder.",
+      "example_vi": "Tài liệu mật phải được cho vào máy hủy.",
+      "family": "shred (v)",
+      "collocations": [
+        "paper shredder"
+      ],
+      "audio": "assets/audio/vocab/v37/shredder.mp3",
+      "example_audio": "assets/audio/vocab/v37/shredder-ex.mp3"
+    },
+    {
+      "word": "laminator",
+      "ipa": "/ˈlæmɪneɪtər/",
+      "pos": "n",
+      "meaning_vi": "máy ép plastic",
+      "example": "We used the laminator to protect the safety signs.",
+      "example_vi": "Chúng tôi dùng máy ép plastic để bảo vệ các biển báo an toàn.",
+      "family": "laminate (v)",
+      "audio": "assets/audio/vocab/v37/laminator.mp3",
+      "example_audio": "assets/audio/vocab/v37/laminator-ex.mp3"
+    },
+    {
+      "word": "stapler",
+      "ipa": "/ˈsteɪplər/",
+      "pos": "n",
+      "meaning_vi": "cái dập ghim",
+      "example": "Could you pass me the stapler, please?",
+      "example_vi": "Bạn đưa giúp tôi cái dập ghim được không?",
+      "family": "staple (n/v)",
+      "note_vi": "staple (n) = ghim bấm; staple (v) = bấm ghim.",
+      "audio": "assets/audio/vocab/v37/stapler.mp3",
+      "example_audio": "assets/audio/vocab/v37/stapler-ex.mp3"
+    },
+    {
+      "word": "paper clip",
+      "ipa": "/ˈpeɪpər klɪp/",
+      "pos": "n",
+      "meaning_vi": "kẹp giấy",
+      "example": "Attach the receipts to the form with a paper clip.",
+      "example_vi": "Kẹp các hóa đơn vào mẫu đơn bằng kẹp giấy.",
+      "audio": "assets/audio/vocab/v37/paper-clip.mp3",
+      "example_audio": "assets/audio/vocab/v37/paper-clip-ex.mp3"
+    },
+    {
+      "word": "binder",
+      "ipa": "/ˈbaɪndər/",
+      "pos": "n",
+      "meaning_vi": "bìa còng, bìa kẹp hồ sơ",
+      "example": "All training materials are kept in a blue binder.",
+      "example_vi": "Tất cả tài liệu đào tạo được để trong bìa còng màu xanh.",
+      "family": "bind (v)",
+      "collocations": [
+        "three-ring binder"
+      ],
+      "audio": "assets/audio/vocab/v37/binder.mp3",
+      "example_audio": "assets/audio/vocab/v37/binder-ex.mp3"
+    },
+    {
+      "word": "envelope",
+      "ipa": "/ˈenvəloʊp/",
+      "pos": "n",
+      "meaning_vi": "phong bì",
+      "example": "Please enclose a self-addressed envelope with your application.",
+      "example_vi": "Vui lòng gửi kèm một phong bì ghi sẵn địa chỉ người nhận cùng đơn.",
+      "collocations": [
+        "sealed envelope",
+        "self-addressed envelope"
+      ],
+      "audio": "assets/audio/vocab/v37/envelope.mp3",
+      "example_audio": "assets/audio/vocab/v37/envelope-ex.mp3"
+    },
+    {
+      "word": "sticky note",
+      "ipa": "/ˈstɪki noʊt/",
+      "pos": "n",
+      "meaning_vi": "giấy nhớ (giấy dán)",
+      "example": "She left a sticky note on my monitor with the client's number.",
+      "example_vi": "Cô ấy dán một tờ giấy nhớ lên màn hình của tôi với số điện thoại khách hàng.",
+      "audio": "assets/audio/vocab/v37/sticky-note.mp3",
+      "example_audio": "assets/audio/vocab/v37/sticky-note-ex.mp3"
+    },
+    {
+      "word": "notepad",
+      "ipa": "/ˈnoʊtpæd/",
+      "pos": "n",
+      "meaning_vi": "sổ ghi chép (xé được)",
+      "example": "Each conference room has notepads and pens for attendees.",
+      "example_vi": "Mỗi phòng họp đều có sổ ghi chép và bút cho người dự.",
+      "audio": "assets/audio/vocab/v37/notepad.mp3",
+      "example_audio": "assets/audio/vocab/v37/notepad-ex.mp3"
+    },
+    {
+      "word": "highlighter",
+      "ipa": "/ˈhaɪlaɪtər/",
+      "pos": "n",
+      "meaning_vi": "bút đánh dấu (dạ quang)",
+      "example": "He marked the key figures in the report with a highlighter.",
+      "example_vi": "Anh ấy đánh dấu các số liệu chính trong báo cáo bằng bút dạ quang.",
+      "family": "highlight (v)",
+      "note_vi": "highlight (v) = làm nổi bật, nhấn mạnh.",
+      "audio": "assets/audio/vocab/v37/highlighter.mp3",
+      "example_audio": "assets/audio/vocab/v37/highlighter-ex.mp3"
+    },
+    {
+      "word": "whiteboard",
+      "ipa": "/ˈwaɪtbɔːrd/",
+      "pos": "n",
+      "meaning_vi": "bảng trắng",
+      "example": "The manager wrote the weekly goals on the whiteboard.",
+      "example_vi": "Quản lý viết mục tiêu tuần lên bảng trắng.",
+      "collocations": [
+        "whiteboard marker"
+      ],
+      "audio": "assets/audio/vocab/v37/whiteboard.mp3",
+      "example_audio": "assets/audio/vocab/v37/whiteboard-ex.mp3"
+    },
+    {
+      "word": "bulletin board",
+      "ipa": "/ˈbʊlətɪn bɔːrd/",
+      "pos": "n",
+      "meaning_vi": "bảng thông báo",
+      "example": "The holiday schedule is posted on the bulletin board.",
+      "example_vi": "Lịch nghỉ lễ được dán trên bảng thông báo.",
+      "collocations": [
+        "post on the bulletin board"
+      ],
+      "note_vi": "Hay xuất hiện trong Part 1 và Part 3.",
+      "audio": "assets/audio/vocab/v37/bulletin-board.mp3",
+      "example_audio": "assets/audio/vocab/v37/bulletin-board-ex.mp3"
+    },
+    {
+      "word": "swivel chair",
+      "ipa": "/ˈswɪvl tʃer/",
+      "pos": "n",
+      "meaning_vi": "ghế xoay",
+      "example": "Each desk comes with an adjustable swivel chair.",
+      "example_vi": "Mỗi bàn làm việc đi kèm một chiếc ghế xoay có thể điều chỉnh.",
+      "audio": "assets/audio/vocab/v37/swivel-chair.mp3",
+      "example_audio": "assets/audio/vocab/v37/swivel-chair-ex.mp3"
+    },
+    {
+      "word": "monitor",
+      "ipa": "/ˈmɑːnɪtər/",
+      "pos": "n",
+      "meaning_vi": "màn hình máy tính",
+      "example": "Each workstation has two monitors.",
+      "example_vi": "Mỗi chỗ làm việc có hai màn hình.",
+      "collocations": [
+        "computer monitor",
+        "dual monitors"
+      ],
+      "note_vi": "Động từ monitor = giám sát, theo dõi (monitor progress).",
+      "audio": "assets/audio/vocab/v37/monitor.mp3",
+      "example_audio": "assets/audio/vocab/v37/monitor-ex.mp3"
+    },
+    {
+      "word": "keyboard",
+      "ipa": "/ˈkiːbɔːrd/",
+      "pos": "n",
+      "meaning_vi": "bàn phím",
+      "example": "A man is typing on a keyboard.",
+      "example_vi": "Một người đàn ông đang gõ bàn phím.",
+      "collocations": [
+        "wireless keyboard"
+      ],
+      "note_vi": "Câu mẫu kinh điển trong Part 1.",
+      "audio": "assets/audio/vocab/v37/keyboard.mp3",
+      "example_audio": "assets/audio/vocab/v37/keyboard-ex.mp3"
+    },
+    {
+      "word": "laptop",
+      "ipa": "/ˈlæptɑːp/",
+      "pos": "n",
+      "meaning_vi": "máy tính xách tay",
+      "example": "All sales representatives are issued a company laptop.",
+      "example_vi": "Mỗi nhân viên kinh doanh được cấp một máy tính xách tay của công ty.",
+      "collocations": [
+        "company laptop"
+      ],
+      "audio": "assets/audio/vocab/v37/laptop.mp3",
+      "example_audio": "assets/audio/vocab/v37/laptop-ex.mp3"
+    },
+    {
+      "word": "power cord",
+      "ipa": "/ˈpaʊər kɔːrd/",
+      "pos": "n",
+      "meaning_vi": "dây nguồn",
+      "example": "Check that the power cord is plugged in securely.",
+      "example_vi": "Kiểm tra xem dây nguồn đã được cắm chắc chưa.",
+      "collocations": [
+        "unplug the power cord"
+      ],
+      "audio": "assets/audio/vocab/v37/power-cord.mp3",
+      "example_audio": "assets/audio/vocab/v37/power-cord-ex.mp3"
+    },
+    {
+      "word": "cable",
+      "ipa": "/ˈkeɪbl/",
+      "pos": "n",
+      "meaning_vi": "dây cáp",
+      "example": "We need a longer cable to connect the projector.",
+      "example_vi": "Chúng ta cần một dây cáp dài hơn để kết nối máy chiếu.",
+      "collocations": [
+        "network cable",
+        "cable management"
+      ],
+      "audio": "assets/audio/vocab/v37/cable.mp3",
+      "example_audio": "assets/audio/vocab/v37/cable-ex.mp3"
+    },
+    {
+      "word": "paper jam",
+      "ipa": "/ˈpeɪpər dʒæm/",
+      "pos": "n",
+      "meaning_vi": "kẹt giấy",
+      "example": "There is a paper jam in the copier again.",
+      "example_vi": "Máy photo lại bị kẹt giấy.",
+      "family": "jam (v)",
+      "collocations": [
+        "clear a paper jam"
+      ],
+      "audio": "assets/audio/vocab/v37/paper-jam.mp3",
+      "example_audio": "assets/audio/vocab/v37/paper-jam-ex.mp3"
+    },
+    {
+      "word": "letterhead",
+      "ipa": "/ˈletərhed/",
+      "pos": "n",
+      "meaning_vi": "giấy tiêu đề (có logo, địa chỉ công ty)",
+      "example": "Official letters must be printed on company letterhead.",
+      "example_vi": "Thư chính thức phải được in trên giấy tiêu đề của công ty.",
+      "collocations": [
+        "company letterhead"
+      ],
+      "audio": "assets/audio/vocab/v37/letterhead.mp3",
+      "example_audio": "assets/audio/vocab/v37/letterhead-ex.mp3"
+    },
+    {
+      "word": "label",
+      "ipa": "/ˈleɪbl/",
+      "pos": "n",
+      "meaning_vi": "nhãn",
+      "example": "Put a label on each box so we know what is inside.",
+      "example_vi": "Dán nhãn lên mỗi hộp để chúng ta biết bên trong có gì.",
+      "family": "label (v)",
+      "collocations": [
+        "shipping label",
+        "label maker"
+      ],
+      "note_vi": "Động từ: label something clearly.",
+      "audio": "assets/audio/vocab/v37/label.mp3",
+      "example_audio": "assets/audio/vocab/v37/label-ex.mp3"
+    },
+    {
+      "word": "tape dispenser",
+      "ipa": "/ˈteɪp dɪˌspensər/",
+      "pos": "n",
+      "meaning_vi": "đồ cắt băng dính",
+      "example": "The tape dispenser is next to the printer.",
+      "example_vi": "Đồ cắt băng dính ở cạnh máy in.",
+      "family": "dispense (v)",
+      "audio": "assets/audio/vocab/v37/tape-dispenser.mp3",
+      "example_audio": "assets/audio/vocab/v37/tape-dispenser-ex.mp3"
+    },
+    {
+      "word": "fax machine",
+      "ipa": "/ˈfæks məˌʃiːn/",
+      "pos": "n",
+      "meaning_vi": "máy fax",
+      "example": "The signed form can be sent by e-mail or fax machine.",
+      "example_vi": "Mẫu đơn đã ký có thể gửi qua email hoặc máy fax.",
+      "family": "fax (n/v)",
+      "audio": "assets/audio/vocab/v37/fax-machine.mp3",
+      "example_audio": "assets/audio/vocab/v37/fax-machine-ex.mp3"
+    },
+    {
+      "word": "drawer",
+      "ipa": "/drɔːr/",
+      "pos": "n",
+      "meaning_vi": "ngăn kéo",
+      "example": "Extra pens are in the top drawer of my desk.",
+      "example_vi": "Bút dự phòng ở ngăn kéo trên cùng bàn tôi.",
+      "collocations": [
+        "top drawer",
+        "desk drawer"
+      ],
+      "note_vi": "Phát âm một âm tiết /drɔːr/.",
+      "audio": "assets/audio/vocab/v37/drawer.mp3",
+      "example_audio": "assets/audio/vocab/v37/drawer-ex.mp3"
+    },
+    {
+      "word": "out of order",
+      "ipa": "/ˌaʊt əv ˈɔːrdər/",
+      "pos": "phr",
+      "meaning_vi": "bị hỏng, không hoạt động",
+      "example": "The vending machine on the third floor is out of order.",
+      "example_vi": "Máy bán hàng tự động ở tầng ba đang bị hỏng.",
+      "note_vi": "Đồng nghĩa: not working, broken. Hay gặp ở Part 2/3.",
+      "audio": "assets/audio/vocab/v37/out-of-order.mp3",
+      "example_audio": "assets/audio/vocab/v37/out-of-order-ex.mp3"
+    },
+    {
+      "word": "refill",
+      "ipa": "/ˌriːˈfɪl/",
+      "pos": "v",
+      "meaning_vi": "đổ đầy lại, nạp lại",
+      "example": "Could you refill the paper tray in the copier?",
+      "example_vi": "Bạn có thể nạp lại giấy vào khay máy photo không?",
+      "family": "refill (n) /ˈriːfɪl/",
+      "collocations": [
+        "refill the paper tray"
+      ],
+      "audio": "assets/audio/vocab/v37/refill.mp3",
+      "example_audio": "assets/audio/vocab/v37/refill-ex.mp3"
+    },
+    {
+      "word": "ream",
+      "ipa": "/riːm/",
+      "pos": "n",
+      "meaning_vi": "ram giấy (500 tờ)",
+      "example": "Please order ten reams of printer paper.",
+      "example_vi": "Vui lòng đặt mười ram giấy in.",
+      "collocations": [
+        "a ream of paper"
+      ],
+      "audio": "assets/audio/vocab/v37/ream.mp3",
+      "example_audio": "assets/audio/vocab/v37/ream-ex.mp3"
+    }
+  ]
+}

@@ -20,7 +20,7 @@ const WEEK_TITLES = [
 ]
 
 // Phân bổ ngữ pháp: 24 bài trong 48 ngày học của tuần 1–8 (mỗi bài 2 ngày: học + làm bài tập).
-// Từ vựng: 30 chủ đề trong 60 ngày học của tuần 1–10 (mỗi chủ đề 2 ngày: học mới + ôn/quiz).
+// Từ vựng: 30 chủ đề trong 60 ngày học của tuần 1–10 (mỗi chủ đề 2 ngày: học mới + ôn/quiz), rồi v31–v40 mỗi ngày 1 chủ đề.
 function lrTasks(week) {
   if (week <= 2) return [
     { type: 'listening', ref: '1', count: 6 },
@@ -69,6 +69,7 @@ let studyDay = 0 // đếm ngày học (không tính ngày ôn tập Chủ nhậ
 for (let w = 1; w <= 12; w++) {
   const phase = w <= 3 ? 1 : w <= 7 ? 2 : w <= 10 ? 3 : 4
   const days = []
+  globalThis.advVocab ??= 0
   for (let d = 1; d <= 7; d++) {
     const tasks = []
     let title
@@ -84,6 +85,8 @@ for (let w = 1; w <= 12; w++) {
         7: [{ type: 'review', label_vi: 'Ôn flashcard đến hạn + xem lại "Cấu trúc & mẹo"' }],
       }[d]
       tasks.push(...plan)
+      // tuần 11–12: mỗi ngày (trừ ngày nghỉ) học 1 chủ đề từ vựng nâng cao v31–v40
+      if (d !== 7 && globalThis.advVocab < 10) tasks.unshift({ type: 'vocab', ref: V(31 + globalThis.advVocab++) })
       title = d === 1 ? 'Full test LR' : d === 5 ? 'Thi thử SW' : d === 7 ? 'Nghỉ nhẹ & ôn' : 'Chữa đề & luyện phần yếu'
     } else if (d === 7) {
       tasks.push({ type: 'review', label_vi: 'Ôn tất cả flashcard đến hạn' })

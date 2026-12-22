@@ -1,0 +1,457 @@
+{
+  "part": 5,
+  "set": 13,
+  "title": "Set 13 – Business vocabulary (finance, HR, logistics)",
+  "items": [
+    {
+      "id": "r5-361",
+      "level": 1,
+      "q": "Employees who work on public holidays are paid an additional ------- of fifty dollars per day.",
+      "options": [
+        "appliance",
+        "assurance",
+        "allowance",
+        "attendance"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'allowance' = phụ cấp, khoản trợ cấp (tín hiệu 'are paid ... fifty dollars per day'). Bẫy: 'attendance' = sự có mặt (cũng liên quan đi làm) nhưng không phải khoản tiền; 'appliance' = thiết bị gia dụng; 'assurance' = sự cam đoan.",
+      "translation_vi": "Nhân viên làm việc vào ngày lễ được trả thêm khoản phụ cấp năm mươi đô la mỗi ngày."
+    },
+    {
+      "id": "r5-362",
+      "level": 1,
+      "q": "The accounting department will ------- your travel expenses within two weeks of receiving the receipts.",
+      "options": [
+        "reimburse",
+        "refuse",
+        "remind",
+        "resign"
+      ],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'reimburse expenses' = hoàn trả chi phí; tín hiệu 'travel expenses' và 'receipts'. Bẫy: 'refuse' = từ chối (trái tinh thần câu); 'remind' cần tân ngữ người; 'resign' = từ chức.",
+      "translation_vi": "Phòng kế toán sẽ hoàn trả chi phí đi lại của bạn trong vòng hai tuần sau khi nhận được hóa đơn."
+    },
+    {
+      "id": "r5-363",
+      "level": 1,
+      "q": "All new ------- must attend a two-day orientation session before starting work.",
+      "options": [
+        "hiring",
+        "hired",
+        "hire",
+        "hires"
+      ],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "'new hires' (danh từ số nhiều) = nhân viên mới tuyển; sau tính từ 'new' và có 'All' → cần danh từ số nhiều. Bẫy: 'hiring' là danh từ chỉ hoạt động tuyển dụng, không làm chủ ngữ 'must attend'.",
+      "translation_vi": "Tất cả nhân viên mới phải tham dự buổi định hướng kéo dài hai ngày trước khi bắt đầu làm việc."
+    },
+    {
+      "id": "r5-364",
+      "level": 1,
+      "q": "Customers can ------- the status of their packages online using the tracking number.",
+      "options": [
+        "check",
+        "pay",
+        "leave",
+        "spend"
+      ],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'check the status' = kiểm tra tình trạng; tín hiệu 'tracking number'. Bẫy: 'pay' và 'spend' liên quan tiền bạc, không đi với 'status'; 'leave' = rời đi/để lại.",
+      "translation_vi": "Khách hàng có thể kiểm tra tình trạng bưu kiện trực tuyến bằng mã vận đơn."
+    },
+    {
+      "id": "r5-365",
+      "level": 1,
+      "q": "Transferred employees receive a relocation ------- that covers moving costs and temporary housing.",
+      "options": [
+        "packing",
+        "package",
+        "parcel",
+        "pack"
+      ],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "Collocation 'relocation package' = gói hỗ trợ chuyển nơi làm việc (tương tự 'benefits package'). Bẫy: 'parcel' = bưu kiện (nghĩa đen về hàng hóa, dễ bị gợi bởi 'moving'); 'packing' = việc đóng gói.",
+      "translation_vi": "Nhân viên được điều chuyển nhận gói hỗ trợ chuyển nơi ở, bao gồm chi phí chuyển nhà và chỗ ở tạm thời."
+    },
+    {
+      "id": "r5-366",
+      "level": 1,
+      "q": "Please make sure that all invoices are paid before the ------- date.",
+      "options": [
+        "owed",
+        "due",
+        "late",
+        "early"
+      ],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'due date' = ngày đến hạn. Bẫy: 'owed' (nợ) đúng chủ đề nhưng không tạo collocation với 'date'; 'late' mâu thuẫn với 'before'.",
+      "translation_vi": "Vui lòng đảm bảo tất cả hóa đơn được thanh toán trước ngày đến hạn."
+    },
+    {
+      "id": "r5-367",
+      "level": 1,
+      "q": "The warehouse is running low on ------- , so we need to place a new order with the supplier.",
+      "options": [
+        "invention",
+        "investment",
+        "invitation",
+        "inventory"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'inventory' = hàng tồn kho; tín hiệu 'warehouse', 'running low', 'new order with the supplier'. Bẫy: 'investment' cũng là từ kinh doanh nhưng là vốn đầu tư; 'invention' = phát minh.",
+      "translation_vi": "Kho hàng sắp hết hàng tồn, vì vậy chúng tôi cần đặt đơn mới với nhà cung cấp."
+    },
+    {
+      "id": "r5-368",
+      "level": 1,
+      "q": "Mr. Okafor was ------- to regional manager after five years with the firm.",
+      "options": [
+        "promised",
+        "produced",
+        "promoted",
+        "proposed"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'be promoted to + chức vụ' = được thăng chức. Bẫy: 'proposed' = được đề xuất (không đi với 'to + chức vụ' theo nghĩa thăng tiến); 'promised' = được hứa.",
+      "translation_vi": "Ông Okafor được thăng chức lên quản lý khu vực sau năm năm làm việc tại công ty."
+    },
+    {
+      "id": "r5-369",
+      "level": 2,
+      "q": "The firm reported a significant ------- in revenue after launching its online store.",
+      "options": [
+        "incline",
+        "increase",
+        "income",
+        "instance"
+      ],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'an increase in revenue' = sự tăng doanh thu. Bẫy: 'income' (thu nhập) cùng chủ đề tài chính nhưng 'income in revenue' vô nghĩa; 'incline' = độ dốc/xu hướng; 'instance' = trường hợp.",
+      "translation_vi": "Công ty báo cáo doanh thu tăng đáng kể sau khi ra mắt cửa hàng trực tuyến."
+    },
+    {
+      "id": "r5-370",
+      "level": 2,
+      "q": "Due to a scheduling conflict, the delivery of the furniture has been ------- until next Monday.",
+      "options": [
+        "defined",
+        "defeated",
+        "delegated",
+        "deferred"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'defer' = hoãn lại; tín hiệu 'scheduling conflict' và 'until next Monday'. Bẫy: 'delegated' = được ủy quyền (cho người), không dùng cho lịch giao hàng; 'defined' = định nghĩa.",
+      "translation_vi": "Do trùng lịch, việc giao đồ nội thất đã bị hoãn đến thứ Hai tuần sau."
+    },
+    {
+      "id": "r5-371",
+      "level": 2,
+      "q": "The human resources director is responsible for ------- disputes between staff members.",
+      "options": [
+        "resolving",
+        "revolving",
+        "reserving",
+        "retaining"
+      ],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'resolve disputes' = giải quyết tranh chấp. Bẫy: 'retaining' (giữ chân nhân viên) cũng thuộc HR nhưng không đi với 'disputes'; 'revolving' = xoay vòng; 'reserving' = đặt trước.",
+      "translation_vi": "Giám đốc nhân sự chịu trách nhiệm giải quyết tranh chấp giữa các nhân viên."
+    },
+    {
+      "id": "r5-372",
+      "level": 2,
+      "q": "Our shipping costs have risen because of higher fuel prices and new import -------.",
+      "options": [
+        "tributes",
+        "tariffs",
+        "tickets",
+        "tenants"
+      ],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'import tariffs' = thuế nhập khẩu; tín hiệu 'shipping costs', 'import'. Bẫy: 'tickets' = vé; 'tenants' = người thuê nhà; 'tributes' = sự tưởng nhớ/cống nạp.",
+      "translation_vi": "Chi phí vận chuyển của chúng tôi tăng do giá nhiên liệu cao hơn và thuế nhập khẩu mới."
+    },
+    {
+      "id": "r5-373",
+      "level": 2,
+      "q": "Ms. Bauer has accepted a ------- position at the Tokyo office while a permanent manager is recruited.",
+      "options": [
+        "temporary",
+        "contemporary",
+        "momentary",
+        "voluntary"
+      ],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'temporary position' = vị trí tạm thời, đối lập 'permanent'. Bẫy: 'contemporary' = đương đại; 'momentary' = chốc lát (quá ngắn, không dùng cho công việc); 'voluntary' = tự nguyện.",
+      "translation_vi": "Cô Bauer đã nhận một vị trí tạm thời ở văn phòng Tokyo trong khi công ty tuyển quản lý chính thức."
+    },
+    {
+      "id": "r5-374",
+      "level": 2,
+      "q": "The bank requires two forms of identification to ------- a new savings account.",
+      "options": [
+        "start up",
+        "turn on",
+        "open",
+        "break"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "Collocation 'open an account' = mở tài khoản. Bẫy: 'start up' dùng cho doanh nghiệp/máy móc; 'turn on' = bật (thiết bị); 'break' không đi với 'account'.",
+      "translation_vi": "Ngân hàng yêu cầu hai loại giấy tờ tùy thân để mở tài khoản tiết kiệm mới."
+    },
+    {
+      "id": "r5-375",
+      "level": 2,
+      "q": "All outgoing parcels must be weighed and labeled before they are ------- to the courier.",
+      "options": [
+        "handed over",
+        "handed out",
+        "taken off",
+        "put off"
+      ],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'hand over to' = bàn giao cho (người vận chuyển). Bẫy: 'hand out' = phát (tài liệu cho nhiều người); 'put off' = hoãn; 'take off' = cất cánh/cởi ra.",
+      "translation_vi": "Mọi bưu kiện gửi đi phải được cân và dán nhãn trước khi bàn giao cho đơn vị chuyển phát."
+    },
+    {
+      "id": "r5-376",
+      "level": 2,
+      "q": "The company's annual ------- statement shows that operating expenses fell by eight percent.",
+      "options": [
+        "financed",
+        "finance",
+        "financially",
+        "financial"
+      ],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Collocation 'financial statement' = báo cáo tài chính; cần tính từ trước danh từ 'statement'. Bẫy: 'finance' có thể làm danh từ ghép (finance department) nhưng cụm chuẩn là 'financial statement'; 'financed' = được tài trợ.",
+      "translation_vi": "Báo cáo tài chính hằng năm của công ty cho thấy chi phí hoạt động giảm tám phần trăm."
+    },
+    {
+      "id": "r5-377",
+      "level": 2,
+      "q": "Candidates are asked to provide the names of two professional ------- with their application.",
+      "options": [
+        "referrals",
+        "preferences",
+        "inferences",
+        "references"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'references' = người tham chiếu/người giới thiệu cho hồ sơ xin việc. Bẫy: 'referrals' = sự giới thiệu (khách hàng/bệnh nhân) chứ không phải người xác nhận năng lực; 'preferences' = sở thích.",
+      "translation_vi": "Ứng viên được yêu cầu cung cấp tên của hai người tham chiếu chuyên môn kèm theo hồ sơ."
+    },
+    {
+      "id": "r5-378",
+      "level": 2,
+      "q": "The logistics manager found a way to ------- delivery routes and reduce fuel consumption.",
+      "options": [
+        "outline",
+        "underline",
+        "streamline",
+        "deadline"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'streamline' = tinh gọn, tối ưu hóa (quy trình/tuyến đường); tín hiệu 'reduce fuel consumption'. Bẫy: 'outline' = phác thảo; 'underline' = gạch chân/nhấn mạnh; 'deadline' là danh từ.",
+      "translation_vi": "Quản lý hậu cần đã tìm ra cách tối ưu hóa tuyến giao hàng và giảm tiêu thụ nhiên liệu."
+    },
+    {
+      "id": "r5-379",
+      "level": 2,
+      "q": "Investors were pleased that the company's quarterly ------- exceeded expectations.",
+      "options": [
+        "earnings",
+        "earnest",
+        "earning power",
+        "earners"
+      ],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'quarterly earnings' = lợi nhuận/thu nhập hằng quý. Bẫy: 'earners' = người kiếm tiền; 'earnest' = nghiêm túc (tính từ); 'earning power' = khả năng sinh lời, không 'vượt kỳ vọng' theo quý.",
+      "translation_vi": "Các nhà đầu tư hài lòng vì lợi nhuận quý của công ty vượt kỳ vọng."
+    },
+    {
+      "id": "r5-380",
+      "level": 2,
+      "q": "Staff members who wish to take extended leave must obtain ------- from their supervisor.",
+      "options": [
+        "authority",
+        "author",
+        "authenticity",
+        "authorization"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'obtain authorization' = xin được sự cho phép. Bẫy: 'authority' = quyền hạn/cơ quan chức năng (người có quyền), không phải sự cho phép cụ thể; 'authenticity' = tính xác thực.",
+      "translation_vi": "Nhân viên muốn nghỉ phép dài ngày phải được cấp trên cho phép."
+    },
+    {
+      "id": "r5-381",
+      "level": 3,
+      "q": "The auditors found several ------- between the reported figures and the actual bank balances.",
+      "options": [
+        "discrepancies",
+        "disciplines",
+        "dispositions",
+        "distinctions"
+      ],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'discrepancy between A and B' = sự chênh lệch, không khớp (thuật ngữ kiểm toán). Bẫy: 'distinctions' = sự phân biệt (trung tính, không mang nghĩa sai lệch); 'disciplines' = kỷ luật/ngành học.",
+      "translation_vi": "Các kiểm toán viên phát hiện một số chênh lệch giữa số liệu báo cáo và số dư ngân hàng thực tế."
+    },
+    {
+      "id": "r5-382",
+      "level": 3,
+      "q": "To remain competitive, the firm must ------- its supply chain against sudden disruptions.",
+      "options": [
+        "safeguard",
+        "safekeep",
+        "undergo",
+        "overcome"
+      ],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'safeguard A against B' = bảo vệ A khỏi B. Tín hiệu 'against sudden disruptions'. Bẫy: 'overcome' = vượt qua (khó khăn) nhưng không đi với cấu trúc 'against'; 'undergo' = trải qua.",
+      "translation_vi": "Để duy trì sức cạnh tranh, công ty phải bảo vệ chuỗi cung ứng trước những gián đoạn đột ngột."
+    },
+    {
+      "id": "r5-383",
+      "level": 3,
+      "q": "Under the new policy, employees with outstanding performance reviews are ------- for an annual bonus.",
+      "options": [
+        "legible",
+        "capable",
+        "eligible",
+        "available"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'be eligible for' = đủ điều kiện nhận. Bẫy: 'capable' đi với 'of'; 'available for' = sẵn có/rảnh; 'legible' = dễ đọc (chữ viết).",
+      "translation_vi": "Theo chính sách mới, nhân viên có đánh giá hiệu suất xuất sắc đủ điều kiện nhận thưởng hằng năm."
+    },
+    {
+      "id": "r5-384",
+      "level": 3,
+      "q": "The retailer has ------- its distribution network to include three new warehouses in the south.",
+      "options": [
+        "expended",
+        "expanded",
+        "expired",
+        "exported"
+      ],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'expand a network' = mở rộng mạng lưới; tín hiệu 'to include three new warehouses'. Bẫy: 'expended' (đã tiêu tốn) có cách viết gần giống; 'expired' = hết hạn; 'exported' = xuất khẩu.",
+      "translation_vi": "Nhà bán lẻ đã mở rộng mạng lưới phân phối với ba kho hàng mới ở phía nam."
+    },
+    {
+      "id": "r5-385",
+      "level": 3,
+      "q": "The loan agreement stipulates that the outstanding ------- must be repaid within five years.",
+      "options": [
+        "principle",
+        "premium",
+        "principal",
+        "privilege"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'principal' (danh từ tài chính) = tiền gốc của khoản vay. Bẫy: 'principle' = nguyên tắc (phát âm giống); 'premium' = phí bảo hiểm/tiền thưởng.",
+      "translation_vi": "Hợp đồng vay quy định số tiền gốc còn nợ phải được hoàn trả trong vòng năm năm."
+    },
+    {
+      "id": "r5-386",
+      "level": 3,
+      "q": "Due to the high ------- rate in the call center, management introduced a mentoring program for new staff.",
+      "options": [
+        "takeover",
+        "overtime",
+        "outlet",
+        "turnover"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'turnover rate' = tỷ lệ nghỉ việc; tín hiệu 'mentoring program for new staff' (biện pháp giữ chân). Bẫy: 'takeover' = sự thâu tóm công ty; 'overtime' = làm thêm giờ; 'outlet' = cửa hàng/lối thoát.",
+      "translation_vi": "Do tỷ lệ nghỉ việc cao ở tổng đài, ban quản lý đã triển khai chương trình kèm cặp cho nhân viên mới."
+    },
+    {
+      "id": "r5-387",
+      "level": 3,
+      "q": "Goods damaged in transit will be replaced at no cost, provided that the claim is filed ------- 48 hours.",
+      "options": [
+        "until",
+        "prior",
+        "throughout",
+        "within"
+      ],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "'within + khoảng thời gian' = trong vòng; quy định khiếu nại hàng hư hỏng khi vận chuyển. Bẫy: 'throughout' = suốt (cả khoảng), không diễn đạt hạn chót; 'until' cần mốc thời điểm, không đi với khoảng '48 hours'; 'prior' phải đi với 'to'.",
+      "translation_vi": "Hàng hóa hư hỏng trong quá trình vận chuyển sẽ được thay thế miễn phí, miễn là khiếu nại được nộp trong vòng 48 giờ."
+    },
+    {
+      "id": "r5-388",
+      "level": 3,
+      "q": "The board voted to ------- a portion of the annual profits to employee training programs.",
+      "options": [
+        "alleviate",
+        "allocate",
+        "allege",
+        "allure"
+      ],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'allocate A to B' = phân bổ (ngân sách, lợi nhuận) cho. Bẫy: 'alleviate' = giảm nhẹ (đau, khó khăn); 'allege' = cáo buộc; 'allure' = quyến rũ.",
+      "translation_vi": "Hội đồng đã bỏ phiếu phân bổ một phần lợi nhuận hằng năm cho các chương trình đào tạo nhân viên."
+    },
+    {
+      "id": "r5-389",
+      "level": 3,
+      "q": "Because the goods were shipped late, the buyer is entitled to a partial ------- of the purchase price.",
+      "options": [
+        "refusal",
+        "reform",
+        "refund",
+        "refill"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'a refund of the purchase price' = khoản hoàn tiền; tín hiệu 'entitled to' (có quyền được hưởng) và 'shipped late'. Bẫy: 'refusal' = sự từ chối; 'refill' = sự nạp lại; 'reform' = cải cách.",
+      "translation_vi": "Vì hàng được giao trễ, người mua có quyền được hoàn lại một phần giá mua."
+    },
+    {
+      "id": "r5-390",
+      "level": 3,
+      "q": "The company intends to ------- its overseas operations into a single regional headquarters.",
+      "options": [
+        "conserve",
+        "consolidate",
+        "constitute",
+        "console"
+      ],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'consolidate A into B' = hợp nhất, gộp lại. Tín hiệu 'into a single'. Bẫy: 'constitute' = cấu thành (không đi với 'into'); 'conserve' = bảo tồn; 'console' = an ủi.",
+      "translation_vi": "Công ty dự định hợp nhất các hoạt động ở nước ngoài thành một trụ sở khu vực duy nhất."
+    }
+  ]
+}

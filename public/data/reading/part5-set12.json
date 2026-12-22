@@ -1,0 +1,457 @@
+{
+  "part": 5,
+  "set": 12,
+  "title": "Set 12 – Pronouns, relative clauses, comparisons",
+  "items": [
+    {
+      "id": "r5-331",
+      "level": 1,
+      "q": "Mr. Grant asked his assistant to send the documents to ------- before noon.",
+      "options": [
+        "him",
+        "he",
+        "his",
+        "himself"
+      ],
+      "answer": 0,
+      "category": "pronoun",
+      "explain_vi": "Sau giới từ 'to' cần đại từ tân ngữ → 'him'. Bẫy: 'himself' (phản thân) chỉ dùng khi chủ ngữ và tân ngữ là cùng một người trong cùng mệnh đề — ở đây chủ ngữ của 'send' là trợ lý, nên không dùng 'himself'.",
+      "translation_vi": "Ông Grant yêu cầu trợ lý gửi tài liệu cho ông trước buổi trưa."
+    },
+    {
+      "id": "r5-332",
+      "level": 1,
+      "q": "The interns completed the inventory check by ------- without any assistance.",
+      "options": [
+        "themselves",
+        "them",
+        "their",
+        "they"
+      ],
+      "answer": 0,
+      "category": "pronoun",
+      "explain_vi": "Cụm 'by + đại từ phản thân' = tự mình, một mình; tín hiệu 'without any assistance'. Bẫy: 'by them' nghĩa là 'bởi họ' (người khác), không nhấn mạnh việc tự làm.",
+      "translation_vi": "Các thực tập sinh đã tự mình hoàn thành việc kiểm kê mà không cần trợ giúp."
+    },
+    {
+      "id": "r5-333",
+      "level": 1,
+      "q": "The technician ------- repaired the copier left his business card on the desk.",
+      "options": [
+        "which",
+        "whose",
+        "whom",
+        "who"
+      ],
+      "answer": 3,
+      "category": "relative",
+      "explain_vi": "Tiền ngữ chỉ người (technician) và chỗ trống làm chủ ngữ cho 'repaired' → 'who'. Bẫy: 'whom' là tân ngữ, không đứng trước động từ; 'which' dùng cho vật; 'whose' cần danh từ theo sau.",
+      "translation_vi": "Người kỹ thuật viên đã sửa máy photocopy để lại danh thiếp trên bàn."
+    },
+    {
+      "id": "r5-334",
+      "level": 1,
+      "q": "The upgraded website receives ------- daily visits than the old one did.",
+      "options": [
+        "most",
+        "much",
+        "many",
+        "more"
+      ],
+      "answer": 3,
+      "category": "comparison",
+      "explain_vi": "Tín hiệu 'than' → so sánh hơn 'more + danh từ số nhiều'. Bẫy: 'many' đúng với danh từ đếm được nhưng không dùng với 'than'; 'most' là so sánh nhất; 'much' dùng cho danh từ không đếm được.",
+      "translation_vi": "Trang web nâng cấp nhận được nhiều lượt truy cập mỗi ngày hơn trang cũ."
+    },
+    {
+      "id": "r5-335",
+      "level": 1,
+      "q": "Please return the visitor badge to the receptionist when you have finished using -------.",
+      "options": [
+        "it",
+        "them",
+        "its",
+        "itself"
+      ],
+      "answer": 0,
+      "category": "pronoun",
+      "explain_vi": "Thay cho danh từ số ít 'the visitor badge' làm tân ngữ của 'using' → 'it'. Bẫy: 'them' số nhiều; 'its' là tính từ sở hữu cần danh từ theo sau.",
+      "translation_vi": "Vui lòng trả thẻ khách cho lễ tân khi bạn đã dùng xong."
+    },
+    {
+      "id": "r5-336",
+      "level": 1,
+      "q": "The Riverside branch is the ------- of our three locations, with only eight employees.",
+      "options": [
+        "smaller",
+        "smallest",
+        "small",
+        "most small"
+      ],
+      "answer": 1,
+      "category": "comparison",
+      "explain_vi": "'the + ... + of our three locations' → so sánh nhất (từ 3 đối tượng trở lên). Tính từ ngắn 'small' → 'smallest'. Bẫy: 'smaller' chỉ so sánh hai đối tượng; 'most small' sai vì tính từ một âm tiết thêm -est.",
+      "translation_vi": "Chi nhánh Riverside là nhỏ nhất trong ba địa điểm của chúng tôi, chỉ có tám nhân viên."
+    },
+    {
+      "id": "r5-337",
+      "level": 1,
+      "q": "The report ------- you requested is attached to this e-mail.",
+      "options": [
+        "who",
+        "that",
+        "what",
+        "where"
+      ],
+      "answer": 1,
+      "category": "relative",
+      "explain_vi": "Tiền ngữ là vật (report), làm tân ngữ của 'requested' → 'that' (hoặc which). Bẫy: 'what' không đi sau danh từ (what = the thing that); 'who' dùng cho người; 'where' chỉ nơi chốn.",
+      "translation_vi": "Bản báo cáo mà bạn yêu cầu được đính kèm trong e-mail này."
+    },
+    {
+      "id": "r5-338",
+      "level": 1,
+      "q": "Ms. Ito and ------- colleagues will present the findings at the board meeting.",
+      "options": [
+        "she",
+        "hers",
+        "herself",
+        "her"
+      ],
+      "answer": 3,
+      "category": "pronoun",
+      "explain_vi": "Trước danh từ 'colleagues' cần tính từ sở hữu 'her'. Bẫy: 'hers' là đại từ sở hữu đứng một mình (= her colleagues), không đặt trước danh từ.",
+      "translation_vi": "Cô Ito và các đồng nghiệp của cô sẽ trình bày kết quả tại cuộc họp hội đồng."
+    },
+    {
+      "id": "r5-339",
+      "level": 2,
+      "q": "Applicants ------- résumés are incomplete will not be considered for the position.",
+      "options": [
+        "who",
+        "whose",
+        "whom",
+        "which"
+      ],
+      "answer": 1,
+      "category": "relative",
+      "explain_vi": "Sau chỗ trống là danh từ 'résumés' thuộc về 'applicants' → đại từ quan hệ sở hữu 'whose'. Bẫy: 'who' sẽ khiến mệnh đề thừa danh từ và thiếu nghĩa sở hữu.",
+      "translation_vi": "Những ứng viên có hồ sơ chưa đầy đủ sẽ không được xem xét cho vị trí này."
+    },
+    {
+      "id": "r5-340",
+      "level": 2,
+      "q": "The new model consumes ------- energy than the previous version, which lowers operating costs.",
+      "options": [
+        "fewer",
+        "little",
+        "least",
+        "less"
+      ],
+      "answer": 3,
+      "category": "comparison",
+      "explain_vi": "'energy' là danh từ không đếm được + 'than' → 'less'. Bẫy: 'fewer' chỉ dùng với danh từ đếm được số nhiều; 'least' là so sánh nhất.",
+      "translation_vi": "Mẫu mới tiêu thụ ít năng lượng hơn phiên bản trước, giúp giảm chi phí vận hành."
+    },
+    {
+      "id": "r5-341",
+      "level": 2,
+      "q": "Our prices are lower than ------- of our main competitors.",
+      "options": [
+        "that",
+        "those",
+        "them",
+        "these ones"
+      ],
+      "answer": 1,
+      "category": "pronoun",
+      "explain_vi": "So sánh phải cùng loại: 'prices' (số nhiều) so với 'prices of competitors' → thay bằng 'those'. Bẫy: 'that' thay cho danh từ số ít; 'them' không có 'of' bổ nghĩa theo sau.",
+      "translation_vi": "Giá của chúng tôi thấp hơn giá của các đối thủ cạnh tranh chính."
+    },
+    {
+      "id": "r5-342",
+      "level": 2,
+      "q": "The city of Lyon, ------- the company opened its first overseas office, is famous for its cuisine.",
+      "options": [
+        "which",
+        "where",
+        "when",
+        "that"
+      ],
+      "answer": 1,
+      "category": "relative",
+      "explain_vi": "Tiền ngữ là nơi chốn và mệnh đề sau đã đủ thành phần (the company opened its first office) → trạng từ quan hệ 'where'. Bẫy: 'which' cần mệnh đề thiếu chủ ngữ/tân ngữ; 'that' không dùng sau dấu phẩy.",
+      "translation_vi": "Thành phố Lyon, nơi công ty mở văn phòng đầu tiên ở nước ngoài, nổi tiếng về ẩm thực."
+    },
+    {
+      "id": "r5-343",
+      "level": 2,
+      "q": "Online sales grew ------- than expected during the holiday season.",
+      "options": [
+        "fastest",
+        "more fast",
+        "fastly",
+        "faster"
+      ],
+      "answer": 3,
+      "category": "comparison",
+      "explain_vi": "Tín hiệu 'than' → so sánh hơn. 'fast' vừa là tính từ vừa là trạng từ, so sánh hơn là 'faster'. Bẫy: 'fastly' không tồn tại; 'more fast' sai vì từ một âm tiết.",
+      "translation_vi": "Doanh số trực tuyến tăng nhanh hơn dự kiến trong mùa lễ."
+    },
+    {
+      "id": "r5-344",
+      "level": 2,
+      "q": "Each of the department heads must submit ------- budget proposal by the end of the month.",
+      "options": [
+        "their own selves",
+        "his or her",
+        "its",
+        "them"
+      ],
+      "answer": 1,
+      "category": "pronoun",
+      "explain_vi": "'Each of + danh từ số nhiều' → chủ ngữ số ít, chỉ người → tính từ sở hữu 'his or her'. Bẫy: 'its' dùng cho vật; 'them' là tân ngữ, không đứng trước danh từ.",
+      "translation_vi": "Mỗi trưởng phòng phải nộp đề xuất ngân sách của mình trước cuối tháng."
+    },
+    {
+      "id": "r5-345",
+      "level": 2,
+      "q": "Mr. Svensson, ------- the committee selected as chairperson, has twenty years of experience.",
+      "options": [
+        "whom",
+        "whose",
+        "which",
+        "what"
+      ],
+      "answer": 0,
+      "category": "relative",
+      "explain_vi": "Tiền ngữ chỉ người, chỗ trống làm tân ngữ của 'selected' (the committee selected him) → 'whom'. Bẫy: 'whose' cần danh từ theo sau; 'which' cho vật; 'what' không có tiền ngữ.",
+      "translation_vi": "Ông Svensson, người được ủy ban chọn làm chủ tịch, có hai mươi năm kinh nghiệm."
+    },
+    {
+      "id": "r5-346",
+      "level": 2,
+      "q": "The second training session was not ------- useful as the first one.",
+      "options": [
+        "so much",
+        "more",
+        "as",
+        "than"
+      ],
+      "answer": 2,
+      "category": "comparison",
+      "explain_vi": "Cấu trúc so sánh bằng phủ định 'not as + adj + as'. Tín hiệu: 'as' sau 'useful'. Bẫy: 'more' cần 'than'; 'than' không đứng trước tính từ.",
+      "translation_vi": "Buổi đào tạo thứ hai không hữu ích bằng buổi đầu tiên."
+    },
+    {
+      "id": "r5-347",
+      "level": 2,
+      "q": "Although the two proposals are similar, ------- focuses on cost reduction while the other emphasizes growth.",
+      "options": [
+        "another",
+        "other",
+        "ones",
+        "one"
+      ],
+      "answer": 3,
+      "category": "pronoun",
+      "explain_vi": "Cặp 'one ... the other' khi nói về hai đối tượng. Tín hiệu: 'the other' phía sau và động từ số ít 'focuses'. Bẫy: 'another' dùng khi còn nhiều đối tượng; 'other' không đứng một mình làm chủ ngữ số ít.",
+      "translation_vi": "Dù hai đề xuất tương tự nhau, một cái tập trung vào cắt giảm chi phí còn cái kia nhấn mạnh tăng trưởng."
+    },
+    {
+      "id": "r5-348",
+      "level": 2,
+      "q": "The ------- you register for the conference, the lower the fee will be.",
+      "options": [
+        "earlier",
+        "earliest",
+        "early",
+        "more early"
+      ],
+      "answer": 0,
+      "category": "comparison",
+      "explain_vi": "Cấu trúc 'the + so sánh hơn ..., the + so sánh hơn' (càng... càng). Tín hiệu: 'the lower'. Bẫy: 'earliest' là so sánh nhất; 'early' (2 âm tiết đuôi -y) → 'earlier', không dùng 'more early'.",
+      "translation_vi": "Bạn đăng ký hội nghị càng sớm thì lệ phí càng thấp."
+    },
+    {
+      "id": "r5-349",
+      "level": 2,
+      "q": "Ms. Rahman finished the audit ------- than any other member of her team.",
+      "options": [
+        "more quickly",
+        "most quickly",
+        "quicker than",
+        "quickest"
+      ],
+      "answer": 0,
+      "category": "comparison",
+      "explain_vi": "Tín hiệu 'than any other' → so sánh hơn; bổ nghĩa cho động từ 'finished' nên dùng trạng từ 'more quickly'. Bẫy: 'most quickly' là so sánh nhất, không đi với 'than'; 'quicker than' thừa 'than'.",
+      "translation_vi": "Cô Rahman hoàn thành cuộc kiểm toán nhanh hơn bất kỳ thành viên nào khác trong nhóm."
+    },
+    {
+      "id": "r5-350",
+      "level": 2,
+      "q": "The month ------- the store recorded its highest sales was December.",
+      "options": [
+        "which",
+        "where",
+        "in which",
+        "what"
+      ],
+      "answer": 2,
+      "category": "relative",
+      "explain_vi": "Tiền ngữ chỉ thời gian, mệnh đề sau đã đủ thành phần → 'in which' (= when). Bẫy: 'which' đứng một mình cần mệnh đề thiếu thành phần; 'where' chỉ nơi chốn.",
+      "translation_vi": "Tháng mà cửa hàng ghi nhận doanh số cao nhất là tháng Mười Hai."
+    },
+    {
+      "id": "r5-351",
+      "level": 2,
+      "q": "Mr. Diaz prefers to review the contracts ------- rather than delegate the task to an assistant.",
+      "options": [
+        "himself",
+        "him",
+        "his",
+        "he"
+      ],
+      "answer": 0,
+      "category": "pronoun",
+      "explain_vi": "Đại từ phản thân dùng để nhấn mạnh 'tự ông ấy', đặt sau tân ngữ; tín hiệu 'rather than delegate'. Bẫy: 'him' sẽ thành tân ngữ thừa vì 'review' đã có tân ngữ 'the contracts'.",
+      "translation_vi": "Ông Diaz thích tự mình xem xét các hợp đồng hơn là giao việc cho trợ lý."
+    },
+    {
+      "id": "r5-352",
+      "level": 3,
+      "q": "The supplier provided a list of products, most of ------- are manufactured locally.",
+      "options": [
+        "them",
+        "that",
+        "which",
+        "those"
+      ],
+      "answer": 2,
+      "category": "relative",
+      "explain_vi": "Lượng từ + of + đại từ quan hệ (most of which) để nối mệnh đề sau dấu phẩy. Bẫy: 'most of them' tạo hai mệnh đề độc lập chỉ nối bằng dấu phẩy (lỗi câu); 'that' không đứng sau giới từ.",
+      "translation_vi": "Nhà cung cấp đưa ra danh sách sản phẩm, phần lớn trong số đó được sản xuất trong nước."
+    },
+    {
+      "id": "r5-353",
+      "level": 3,
+      "q": "The renovated lobby is considerably ------- than the original design had suggested.",
+      "options": [
+        "most spacious",
+        "more spacious",
+        "spacious",
+        "spaciously"
+      ],
+      "answer": 1,
+      "category": "comparison",
+      "explain_vi": "Tín hiệu 'than' và trạng từ nhấn mạnh so sánh hơn 'considerably' → 'more spacious'. Bẫy: 'spacious' đúng loại từ nhưng thiếu dạng so sánh; 'most' là so sánh nhất.",
+      "translation_vi": "Sảnh sau khi cải tạo rộng rãi hơn đáng kể so với thiết kế ban đầu."
+    },
+    {
+      "id": "r5-354",
+      "level": 3,
+      "q": "Neither of the candidates has submitted ------- portfolio yet.",
+      "options": [
+        "his or her",
+        "their selves",
+        "theirs",
+        "themselves"
+      ],
+      "answer": 0,
+      "category": "pronoun",
+      "explain_vi": "'Neither of + danh từ số nhiều' làm chủ ngữ → động từ số ít 'has', và tính từ sở hữu số ít 'his or her'. Bẫy: 'theirs' và 'themselves' không đứng trước danh từ.",
+      "translation_vi": "Cả hai ứng viên đều chưa nộp hồ sơ năng lực của mình."
+    },
+    {
+      "id": "r5-355",
+      "level": 3,
+      "q": "------- wishes to attend the leadership seminar should contact the HR office by Friday.",
+      "options": [
+        "Anyone",
+        "Who",
+        "Whoever",
+        "Whomever"
+      ],
+      "answer": 2,
+      "category": "relative",
+      "explain_vi": "Chỗ trống làm chủ ngữ cho cả 'wishes' và 'should contact' → đại từ quan hệ phức 'Whoever' (= anyone who). Bẫy: 'Anyone' cần 'who' theo sau; 'Whomever' là dạng tân ngữ; 'Who' không làm chủ ngữ mệnh đề danh từ kiểu này.",
+      "translation_vi": "Bất kỳ ai muốn tham dự hội thảo lãnh đạo nên liên hệ phòng nhân sự trước thứ Sáu."
+    },
+    {
+      "id": "r5-356",
+      "level": 3,
+      "q": "Of all the applicants, Ms. Kowalski demonstrated the ------- understanding of financial regulations.",
+      "options": [
+        "more thorough",
+        "thoroughly",
+        "most thorough",
+        "thoroughest"
+      ],
+      "answer": 2,
+      "category": "comparison",
+      "explain_vi": "'Of all the applicants' + 'the' → so sánh nhất 'the most thorough'. Bẫy: 'more thorough' là so sánh hơn; 'thoroughest' không chuẩn vì 'thorough' dùng most.",
+      "translation_vi": "Trong tất cả các ứng viên, cô Kowalski thể hiện sự hiểu biết thấu đáo nhất về quy định tài chính."
+    },
+    {
+      "id": "r5-357",
+      "level": 3,
+      "q": "The two firms agreed to share ------- research facilities to reduce development costs.",
+      "options": [
+        "one another",
+        "each other's",
+        "themselves",
+        "the other"
+      ],
+      "answer": 1,
+      "category": "pronoun",
+      "explain_vi": "Trước danh từ 'research facilities' cần dạng sở hữu 'each other's' (của nhau). Bẫy: 'one another' không có sở hữu cách nên không đứng trước danh từ; 'themselves' là phản thân.",
+      "translation_vi": "Hai công ty đồng ý dùng chung cơ sở nghiên cứu của nhau để giảm chi phí phát triển."
+    },
+    {
+      "id": "r5-358",
+      "level": 3,
+      "q": "The consultant recommended ------- the company invest in employee training first.",
+      "options": [
+        "what",
+        "which",
+        "that",
+        "whose"
+      ],
+      "answer": 2,
+      "category": "relative",
+      "explain_vi": "Sau 'recommend' dùng mệnh đề 'that + S + V nguyên mẫu' (giả định: the company invest). Bẫy: 'what' cần mệnh đề thiếu thành phần; 'which' cần tiền ngữ.",
+      "translation_vi": "Chuyên gia tư vấn khuyến nghị công ty nên đầu tư vào đào tạo nhân viên trước tiên."
+    },
+    {
+      "id": "r5-359",
+      "level": 3,
+      "q": "The quarterly profits were nearly ------- as high as analysts had predicted.",
+      "options": [
+        "double",
+        "two times more",
+        "twofold more",
+        "twice"
+      ],
+      "answer": 3,
+      "category": "comparison",
+      "explain_vi": "Cấu trúc bội số 'twice as + adj + as' (gấp đôi). Bẫy: 'double' thường dùng 'double the + N'; 'two times more' không đi với 'as ... as'.",
+      "translation_vi": "Lợi nhuận quý cao gần gấp đôi so với dự đoán của các nhà phân tích."
+    },
+    {
+      "id": "r5-360",
+      "level": 3,
+      "q": "The board members discussed the proposal, after ------- they voted to postpone the decision.",
+      "options": [
+        "that",
+        "what",
+        "which",
+        "it"
+      ],
+      "answer": 2,
+      "category": "relative",
+      "explain_vi": "Giới từ 'after' + đại từ quan hệ 'which' thay cho cả mệnh đề trước (sau việc thảo luận). Bẫy: 'that' không bao giờ đứng sau giới từ; 'it' tạo hai mệnh đề độc lập chỉ nối bằng dấu phẩy.",
+      "translation_vi": "Các thành viên hội đồng đã thảo luận đề xuất, sau đó họ bỏ phiếu hoãn quyết định."
+    }
+  ]
+}

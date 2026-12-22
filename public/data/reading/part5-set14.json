@@ -1,0 +1,457 @@
+{
+  "part": 5,
+  "set": 14,
+  "title": "Set 14 – Mixed real-test C",
+  "items": [
+    {
+      "id": "r5-391",
+      "level": 1,
+      "q": "The revised dress code will take ------- once the board has signed off on it.",
+      "options": [
+        "effective",
+        "effect",
+        "effectively",
+        "affect"
+      ],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "Cụm cố định 'take effect' = có hiệu lực; sau động từ 'take' cần danh từ. Bẫy: 'affect' là động từ (ảnh hưởng), dễ nhầm với 'effect'; 'effective' là tính từ.",
+      "translation_vi": "Quy định trang phục sửa đổi sẽ có hiệu lực khi hội đồng phê duyệt."
+    },
+    {
+      "id": "r5-392",
+      "level": 1,
+      "q": "The sales team ------- its monthly target every month since January.",
+      "options": [
+        "meets",
+        "met",
+        "has met",
+        "is meeting"
+      ],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "Tín hiệu 'since January' → hiện tại hoàn thành 'has met'. Bẫy: 'met' (quá khứ đơn) không đi với 'since'; 'meets' chỉ thói quen chung.",
+      "translation_vi": "Nhóm bán hàng đã đạt chỉ tiêu hằng tháng kể từ tháng Một."
+    },
+    {
+      "id": "r5-393",
+      "level": 1,
+      "q": "The schedule of upcoming training sessions ------- posted on the staff intranet.",
+      "options": [
+        "are",
+        "be",
+        "being",
+        "is"
+      ],
+      "answer": 3,
+      "category": "subject-verb",
+      "explain_vi": "Chủ ngữ chính là 'The schedule' (số ít), 'of upcoming training sessions' chỉ là cụm bổ nghĩa → 'is'. Bẫy: 'are' bị hút bởi danh từ số nhiều 'sessions' đứng gần động từ.",
+      "translation_vi": "Lịch các buổi đào tạo sắp tới được đăng trên mạng nội bộ của nhân viên."
+    },
+    {
+      "id": "r5-394",
+      "level": 1,
+      "q": "The revised floor plan ------- to the contractor two days ago.",
+      "options": [
+        "sent",
+        "was sent",
+        "has sent",
+        "sends"
+      ],
+      "answer": 1,
+      "category": "passive",
+      "explain_vi": "Chủ ngữ 'floor plan' không tự gửi được → bị động; 'two days ago' → quá khứ: 'was sent'. Bẫy: 'sent' (chủ động quá khứ) cần tân ngữ, mà 'to the contractor' không phải tân ngữ trực tiếp; 'has sent' không đi với 'ago'.",
+      "translation_vi": "Bản sơ đồ mặt bằng sửa đổi đã được gửi cho nhà thầu hai ngày trước."
+    },
+    {
+      "id": "r5-395",
+      "level": 1,
+      "q": "The technician ------- explained how to operate the new scanner.",
+      "options": [
+        "patiently",
+        "patient",
+        "patience",
+        "patients"
+      ],
+      "answer": 0,
+      "category": "adverb",
+      "explain_vi": "Giữa chủ ngữ và động từ 'explained' cần trạng từ bổ nghĩa cho động từ → 'patiently'. Bẫy: 'patient' (tính từ, cũng là danh từ 'bệnh nhân') không bổ nghĩa cho động từ.",
+      "translation_vi": "Kỹ thuật viên đã kiên nhẫn giải thích cách vận hành máy quét mới."
+    },
+    {
+      "id": "r5-396",
+      "level": 1,
+      "q": "Ms. Chen decided ------- the job offer from the consulting firm.",
+      "options": [
+        "accepting",
+        "to accept",
+        "accept",
+        "accepted"
+      ],
+      "answer": 1,
+      "category": "gerund-infinitive",
+      "explain_vi": "'decide + to V' → 'to accept'. Bẫy: 'accepting' sai vì 'decide' không đi với V-ing.",
+      "translation_vi": "Cô Chen quyết định nhận lời mời làm việc từ công ty tư vấn."
+    },
+    {
+      "id": "r5-397",
+      "level": 1,
+      "q": "Very ------- tickets remain for the gala dinner, so early booking is advised.",
+      "options": [
+        "little",
+        "much",
+        "a little",
+        "few"
+      ],
+      "answer": 3,
+      "category": "quantifier",
+      "explain_vi": "'tickets' là danh từ đếm được số nhiều → 'few' (rất ít); tín hiệu 'so early booking is advised'. Bẫy: 'little' và 'a little' dùng cho danh từ không đếm được; 'much' cũng vậy.",
+      "translation_vi": "Còn rất ít vé cho bữa tiệc gala, vì vậy nên đặt sớm."
+    },
+    {
+      "id": "r5-398",
+      "level": 1,
+      "q": "Before your first appointment, please ------- the patient questionnaire online.",
+      "options": [
+        "fill up",
+        "take up",
+        "write off",
+        "fill out"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'fill out a questionnaire/form' = điền vào bảng câu hỏi/mẫu đơn. Bẫy: 'fill up' = đổ đầy (bình xăng, cốc); 'take up' = bắt đầu (sở thích)/chiếm (không gian); 'write off' = xóa sổ (nợ).",
+      "translation_vi": "Trước buổi hẹn đầu tiên, vui lòng điền bảng câu hỏi dành cho bệnh nhân trực tuyến."
+    },
+    {
+      "id": "r5-399",
+      "level": 2,
+      "q": "Our customer service representatives are trained to respond ------- to all inquiries.",
+      "options": [
+        "promptly",
+        "prompt",
+        "prompted",
+        "promptness"
+      ],
+      "answer": 0,
+      "category": "word-form",
+      "explain_vi": "'respond' là nội động từ, theo sau cần trạng từ → 'promptly' (nhanh chóng). Bẫy: 'prompt' là tính từ/động từ, không bổ nghĩa cho động từ.",
+      "translation_vi": "Nhân viên dịch vụ khách hàng được đào tạo để phản hồi nhanh chóng mọi yêu cầu."
+    },
+    {
+      "id": "r5-400",
+      "level": 2,
+      "q": "By the time the auditors arrive, the finance team ------- all the necessary documents.",
+      "options": [
+        "has prepared",
+        "prepared",
+        "will have prepared",
+        "had prepared"
+      ],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "'By the time + hiện tại đơn (arrive)' → tương lai hoàn thành 'will have prepared'. Bẫy: 'had prepared' đi với 'By the time + quá khứ đơn'; 'has prepared' không thể hiện mốc tương lai.",
+      "translation_vi": "Trước khi kiểm toán viên đến, nhóm tài chính sẽ đã chuẩn bị xong toàn bộ tài liệu cần thiết."
+    },
+    {
+      "id": "r5-401",
+      "level": 2,
+      "q": "Participants ------- to arrive at least fifteen minutes before the workshop begins.",
+      "options": [
+        "request",
+        "are requesting",
+        "requesting",
+        "are requested"
+      ],
+      "answer": 3,
+      "category": "passive",
+      "explain_vi": "Cấu trúc 'be requested to V' = được yêu cầu làm gì; chủ ngữ 'Participants' là người nhận yêu cầu → bị động. Bẫy: 'are requesting' là chủ động, nghĩa là họ yêu cầu người khác.",
+      "translation_vi": "Người tham gia được yêu cầu có mặt ít nhất mười lăm phút trước khi hội thảo bắt đầu."
+    },
+    {
+      "id": "r5-402",
+      "level": 2,
+      "q": "The hotel staff went out of their way to ------- the special requests of the delegation.",
+      "options": [
+        "accumulate",
+        "accompany",
+        "acquire",
+        "accommodate"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'accommodate requests' = đáp ứng yêu cầu. Bẫy: 'accompany' = đi cùng (người); 'accumulate' = tích lũy; 'acquire' = mua lại/đạt được.",
+      "translation_vi": "Nhân viên khách sạn đã nỗ lực hết mức để đáp ứng các yêu cầu đặc biệt của phái đoàn."
+    },
+    {
+      "id": "r5-403",
+      "level": 2,
+      "q": "The printer on the second floor is out of order, ------- please use the one in the lobby.",
+      "options": [
+        "because",
+        "so",
+        "although",
+        "unless"
+      ],
+      "answer": 1,
+      "category": "conjunction",
+      "explain_vi": "Mệnh đề sau là kết quả/hệ quả của mệnh đề trước (máy hỏng → dùng máy khác) → 'so'. Bẫy: 'because' đảo ngược quan hệ nhân quả.",
+      "translation_vi": "Máy in ở tầng hai bị hỏng, vì vậy vui lòng dùng máy ở sảnh."
+    },
+    {
+      "id": "r5-404",
+      "level": 2,
+      "q": "The success of the campaign was largely due to the ------- of the volunteers.",
+      "options": [
+        "dedicate",
+        "dedicated",
+        "dedicating",
+        "dedication"
+      ],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Sau 'the' và trước 'of' cần danh từ → 'dedication' (sự cống hiến). Bẫy: 'dedicated' là tính từ/quá khứ phân từ, không làm danh từ chính của cụm.",
+      "translation_vi": "Thành công của chiến dịch phần lớn là nhờ sự cống hiến của các tình nguyện viên."
+    },
+    {
+      "id": "r5-405",
+      "level": 2,
+      "q": "The manager suggested ------- the meeting to Thursday to accommodate the visiting clients.",
+      "options": [
+        "to move",
+        "move",
+        "moving",
+        "moved"
+      ],
+      "answer": 2,
+      "category": "gerund-infinitive",
+      "explain_vi": "'suggest + V-ing' → 'moving'. Bẫy: 'to move' sai vì 'suggest' không đi với 'to V' (lỗi phổ biến do ảnh hưởng tiếng Việt 'đề nghị để').",
+      "translation_vi": "Người quản lý đề xuất dời cuộc họp sang thứ Năm để phù hợp với lịch của khách hàng đến thăm."
+    },
+    {
+      "id": "r5-406",
+      "level": 2,
+      "q": "The renovation project was completed well ------- budget, saving the city thousands of dollars.",
+      "options": [
+        "below of",
+        "beneath",
+        "under",
+        "down"
+      ],
+      "answer": 2,
+      "category": "preposition",
+      "explain_vi": "Cụm 'under budget' = thấp hơn ngân sách (đối lập 'over budget'). Bẫy: 'beneath' mang nghĩa vị trí vật lý; 'below of' sai cấu trúc.",
+      "translation_vi": "Dự án cải tạo được hoàn thành thấp hơn nhiều so với ngân sách, giúp thành phố tiết kiệm hàng nghìn đô la."
+    },
+    {
+      "id": "r5-407",
+      "level": 2,
+      "q": "Neither the director nor the board members ------- informed of the budget shortfall in advance.",
+      "options": [
+        "was",
+        "is",
+        "has been",
+        "were"
+      ],
+      "answer": 3,
+      "category": "subject-verb",
+      "explain_vi": "Với 'neither ... nor', động từ chia theo chủ ngữ gần nhất 'the board members' (số nhiều) → 'were'. Bẫy: 'was' chia theo 'the director' — sai quy tắc chủ ngữ gần.",
+      "translation_vi": "Cả giám đốc lẫn các thành viên hội đồng đều không được thông báo trước về khoản thiếu hụt ngân sách."
+    },
+    {
+      "id": "r5-408",
+      "level": 2,
+      "q": "Our new office is ------- located near the subway station, making it easy for clients to visit.",
+      "options": [
+        "convenient",
+        "conveniently",
+        "convenience",
+        "conveniences"
+      ],
+      "answer": 1,
+      "category": "adverb",
+      "explain_vi": "Trước phân từ 'located' cần trạng từ → 'conveniently located' (ở vị trí thuận tiện). Bẫy: 'convenient' là tính từ, không bổ nghĩa cho phân từ.",
+      "translation_vi": "Văn phòng mới của chúng tôi nằm ở vị trí thuận tiện gần ga tàu điện ngầm, giúp khách hàng dễ dàng ghé thăm."
+    },
+    {
+      "id": "r5-409",
+      "level": 2,
+      "q": "The workshop is open to all employees ------- want to improve their presentation skills.",
+      "options": [
+        "which",
+        "whose",
+        "whom",
+        "who"
+      ],
+      "answer": 3,
+      "category": "relative",
+      "explain_vi": "Tiền ngữ chỉ người 'employees', chỗ trống làm chủ ngữ cho 'want' → 'who'. Bẫy: 'whom' là tân ngữ; 'which' cho vật.",
+      "translation_vi": "Hội thảo mở cho tất cả nhân viên muốn cải thiện kỹ năng thuyết trình."
+    },
+    {
+      "id": "r5-410",
+      "level": 2,
+      "q": "The updated tablet runs ------- faster than its predecessor.",
+      "options": [
+        "much",
+        "very",
+        "more",
+        "most"
+      ],
+      "answer": 0,
+      "category": "comparison",
+      "explain_vi": "Trước so sánh hơn 'faster' dùng trạng từ nhấn mạnh 'much'. Bẫy: 'very' không bổ nghĩa cho so sánh hơn; 'more faster' là lỗi so sánh kép.",
+      "translation_vi": "Chiếc máy tính bảng cập nhật chạy nhanh hơn nhiều so với phiên bản trước."
+    },
+    {
+      "id": "r5-411",
+      "level": 3,
+      "q": "The company issued a public apology and promised to ------- the problem as quickly as possible.",
+      "options": [
+        "rectify",
+        "ratify",
+        "notify",
+        "certify"
+      ],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'rectify a problem' = khắc phục, sửa chữa vấn đề. Bẫy: 'ratify' = phê chuẩn (hiệp ước) có cách viết gần giống; 'notify' cần tân ngữ người; 'certify' = chứng nhận.",
+      "translation_vi": "Công ty đã đưa ra lời xin lỗi công khai và hứa sẽ khắc phục vấn đề nhanh nhất có thể."
+    },
+    {
+      "id": "r5-412",
+      "level": 3,
+      "q": "The final decision on the merger is expected ------- by the end of the quarter.",
+      "options": [
+        "to announce",
+        "announcing",
+        "to be announced",
+        "being announced"
+      ],
+      "answer": 2,
+      "category": "passive",
+      "explain_vi": "'be expected to V'; quyết định 'được công bố' → bị động nguyên mẫu 'to be announced'. Tín hiệu 'by the end of the quarter' (không có tác nhân). Bẫy: 'to announce' chủ động, nghĩa là quyết định tự công bố.",
+      "translation_vi": "Quyết định cuối cùng về việc sáp nhập dự kiến sẽ được công bố vào cuối quý."
+    },
+    {
+      "id": "r5-413",
+      "level": 3,
+      "q": "The committee found the proposal ------- because it failed to address safety concerns.",
+      "options": [
+        "unacceptably",
+        "unaccepted",
+        "unacceptable",
+        "acceptance"
+      ],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Cấu trúc 'find + O + adj' (thấy cái gì như thế nào) → tính từ 'unacceptable'. Bẫy: 'unacceptably' là trạng từ; 'unaccepted' = chưa được chấp nhận (trạng thái), không diễn đạt đánh giá.",
+      "translation_vi": "Ủy ban thấy đề xuất không thể chấp nhận được vì nó không giải quyết các lo ngại về an toàn."
+    },
+    {
+      "id": "r5-414",
+      "level": 3,
+      "q": "If the shipment had been inspected properly, the defects ------- before delivery.",
+      "options": [
+        "would be detected",
+        "would have been detected",
+        "will be detected",
+        "had been detected"
+      ],
+      "answer": 1,
+      "category": "verb-tense",
+      "explain_vi": "Câu điều kiện loại 3 (If + had V3) → mệnh đề chính 'would have + V3'; khuyết điểm 'được phát hiện' → bị động 'would have been detected'. Bẫy: 'would be detected' là loại 2.",
+      "translation_vi": "Nếu lô hàng được kiểm tra đúng cách, các lỗi đã được phát hiện trước khi giao."
+    },
+    {
+      "id": "r5-415",
+      "level": 3,
+      "q": "Membership in the association has increased ------- since the annual fee was reduced.",
+      "options": [
+        "steady",
+        "steadiness",
+        "steadily",
+        "steadied"
+      ],
+      "answer": 2,
+      "category": "adverb",
+      "explain_vi": "Sau nội động từ 'has increased' cần trạng từ chỉ cách thức → 'steadily' (đều đặn). Bẫy: 'steady' là tính từ — dễ chọn vì đứng sau động từ, nhưng 'increase' không phải động từ nối (linking verb) như 'remain/become'.",
+      "translation_vi": "Số hội viên của hiệp hội đã tăng đều đặn kể từ khi phí thường niên được giảm."
+    },
+    {
+      "id": "r5-416",
+      "level": 3,
+      "q": "The architect's design was praised for its ------- use of natural light.",
+      "options": [
+        "innovative",
+        "innumerable",
+        "inactive",
+        "inaccurate"
+      ],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'innovative use of' = cách sử dụng sáng tạo; tín hiệu 'was praised for'. Bẫy: 'innumerable' = vô số (không bổ nghĩa cho 'use' theo nghĩa khen); 'inaccurate' mang nghĩa tiêu cực.",
+      "translation_vi": "Thiết kế của kiến trúc sư được khen ngợi vì cách sử dụng ánh sáng tự nhiên sáng tạo."
+    },
+    {
+      "id": "r5-417",
+      "level": 3,
+      "q": "------- you are traveling for business or pleasure, our app helps you find the best hotel deals.",
+      "options": [
+        "Whether",
+        "Either",
+        "If",
+        "Both"
+      ],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "'Whether A or B' = dù là A hay B. Tín hiệu 'or pleasure'. Bẫy: 'Either ... or' không dẫn mệnh đề trạng ngữ nhượng bộ; 'Both' đi với 'and'; 'If' không đi kèm 'or' theo nghĩa 'dù...hay'.",
+      "translation_vi": "Dù bạn đi công tác hay du lịch, ứng dụng của chúng tôi giúp bạn tìm ưu đãi khách sạn tốt nhất."
+    },
+    {
+      "id": "r5-418",
+      "level": 3,
+      "q": "------- of the applicants met the minimum requirements, so the position was re-advertised.",
+      "options": [
+        "No",
+        "Nothing",
+        "None",
+        "Neither one"
+      ],
+      "answer": 2,
+      "category": "quantifier",
+      "explain_vi": "'None of + danh từ' = không ai trong số; tín hiệu 'so the position was re-advertised'. Bẫy: 'No' phải đi trực tiếp với danh từ (No applicants), không đi với 'of'; 'Nothing' dùng cho vật; 'Neither' chỉ dùng cho hai người.",
+      "translation_vi": "Không ứng viên nào đáp ứng yêu cầu tối thiểu, vì vậy vị trí này được đăng tuyển lại."
+    },
+    {
+      "id": "r5-419",
+      "level": 3,
+      "q": "Mr. Abara's ------- knowledge of local regulations made him an invaluable member of the legal team.",
+      "options": [
+        "extensive",
+        "expensive",
+        "expansive",
+        "extended"
+      ],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'extensive knowledge' = kiến thức sâu rộng. Bẫy: 'expansive' = rộng lớn (không gian)/cởi mở; 'expensive' = đắt; 'extended' = kéo dài (thời gian).",
+      "translation_vi": "Kiến thức sâu rộng của ông Abara về quy định địa phương khiến ông trở thành thành viên vô giá của nhóm pháp lý."
+    },
+    {
+      "id": "r5-420",
+      "level": 3,
+      "q": "The fitness center is available to residents ------- charge from 6 A.M. to 10 P.M.",
+      "options": [
+        "out of",
+        "free of",
+        "apart from",
+        "in place of"
+      ],
+      "answer": 1,
+      "category": "preposition",
+      "explain_vi": "Cụm cố định 'free of charge' = miễn phí. Bẫy: 'out of' = hết/ra khỏi; 'apart from' = ngoài ra; 'in place of' = thay cho.",
+      "translation_vi": "Trung tâm thể hình mở cửa miễn phí cho cư dân từ 6 giờ sáng đến 10 giờ tối."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T04:08:58.018Z",
+  "generated": "2026-12-22T05:33:02.961Z",
   "vocab": [
     {
       "id": "v01",
@@ -240,6 +240,86 @@
       "title_vi": "Cụm từ cố định & cụm động từ",
       "level": 3,
       "count": 30
+    },
+    {
+      "id": "v31",
+      "file": "vocab/v31-real-estate-property.json",
+      "title": "Real Estate & Property",
+      "title_vi": "Bất động sản & nhà đất",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v32",
+      "file": "vocab/v32-insurance-claims.json",
+      "title": "Insurance & Claims",
+      "title_vi": "Bảo hiểm & yêu cầu bồi thường",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v33",
+      "file": "vocab/v33-research-development.json",
+      "title": "Research & Development",
+      "title_vi": "Nghiên cứu & phát triển",
+      "level": 3,
+      "count": 30
+    },
+    {
+      "id": "v34",
+      "file": "vocab/v34-environment-energy.json",
+      "title": "Environment & Energy",
+      "title_vi": "Môi trường & năng lượng",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v35",
+      "file": "vocab/v35-media-publishing.json",
+      "title": "Media & Publishing",
+      "title_vi": "Truyền thông & xuất bản",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v36",
+      "file": "vocab/v36-training-education.json",
+      "title": "Training & Education",
+      "title_vi": "Đào tạo & giáo dục",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v37",
+      "file": "vocab/v37-office-equipment-supplies.json",
+      "title": "Office Equipment & Supplies",
+      "title_vi": "Thiết bị & đồ dùng văn phòng",
+      "level": 1,
+      "count": 30
+    },
+    {
+      "id": "v38",
+      "file": "vocab/v38-negotiations-partnerships.json",
+      "title": "Negotiations & Partnerships",
+      "title_vi": "Đàm phán & hợp tác",
+      "level": 3,
+      "count": 30
+    },
+    {
+      "id": "v39",
+      "file": "vocab/v39-quality-control-safety.json",
+      "title": "Quality Control & Safety",
+      "title_vi": "Kiểm soát chất lượng & an toàn",
+      "level": 2,
+      "count": 30
+    },
+    {
+      "id": "v40",
+      "file": "vocab/v40-high-frequency-900-words.json",
+      "title": "High-Frequency 900+ Words",
+      "title_vi": "Từ vựng tần suất cao mục tiêu 900+",
+      "level": 3,
+      "count": 30
     }
   ],
   "grammar": [
@@ -464,6 +544,14 @@
     {
       "part": 1,
       "key": "1",
+      "file": "listening/part1-b.json",
+      "title": "Photographs",
+      "title_vi": "Mô tả tranh",
+      "count": 40
+    },
+    {
+      "part": 1,
+      "key": "1",
       "file": "listening/part1.json",
       "title": "Photographs",
       "title_vi": "Mô tả tranh",
@@ -476,6 +564,14 @@
       "title": "Question-Response (Set B)",
       "title_vi": "Hỏi – đáp (Bộ B)",
       "count": 120
+    },
+    {
+      "part": 2,
+      "key": "2",
+      "file": "listening/part2-c.json",
+      "title": "Question-Response (Set C)",
+      "title_vi": "Hỏi – đáp (Bộ C)",
+      "count": 100
     },
     {
       "part": 2,
@@ -496,6 +592,14 @@
     {
       "part": 3,
       "key": "3",
+      "file": "listening/part3-c.json",
+      "title": "Conversations (Set C)",
+      "title_vi": "Hội thoại (Bộ C)",
+      "count": 40
+    },
+    {
+      "part": 3,
+      "key": "3",
       "file": "listening/part3.json",
       "title": "Conversations",
       "title_vi": "Hội thoại",
@@ -508,6 +612,14 @@
       "title": "Talks (Set B)",
       "title_vi": "Bài nói ngắn (Bộ B)",
       "count": 24
+    },
+    {
+      "part": 4,
+      "key": "4",
+      "file": "listening/part4-c.json",
+      "title": "Talks (Set C)",
+      "title_vi": "Bài nói ngắn (Bộ C)",
+      "count": 30
     },
     {
       "part": 4,
@@ -610,11 +722,65 @@
       "questions": 30
     },
     {
+      "part": 5,
+      "key": "5",
+      "set": 11,
+      "file": "reading/part5-set11.json",
+      "title": "Set 11 – Prepositions & conjunctions",
+      "count": 30,
+      "questions": 30
+    },
+    {
+      "part": 5,
+      "key": "5",
+      "set": 12,
+      "file": "reading/part5-set12.json",
+      "title": "Set 12 – Pronouns, relative clauses, comparisons",
+      "count": 30,
+      "questions": 30
+    },
+    {
+      "part": 5,
+      "key": "5",
+      "set": 13,
+      "file": "reading/part5-set13.json",
+      "title": "Set 13 – Business vocabulary (finance, HR, logistics)",
+      "count": 30,
+      "questions": 30
+    },
+    {
+      "part": 5,
+      "key": "5",
+      "set": 14,
+      "file": "reading/part5-set14.json",
+      "title": "Set 14 – Mixed real-test C",
+      "count": 30,
+      "questions": 30
+    },
+    {
+      "part": 5,
+      "key": "5",
+      "set": 15,
+      "file": "reading/part5-set15.json",
+      "title": "Set 15 – Mixed real-test D (900+)",
+      "count": 30,
+      "questions": 30
+    },
+    {
       "part": 6,
       "key": "6",
       "file": "reading/part6-b.json",
       "title": "Text Completion (Set B)",
       "title_vi": "Điền vào đoạn văn (Bộ B)",
+      "count": 16,
+      "questions": 64
+    },
+    {
+      "part": 6,
+      "key": "6",
+      "file": "reading/part6-c.json",
+      "title": "Text Completion (Set C)",
+      "title_vi": "Điền vào đoạn văn (Bộ C)",
       "count": 16,
       "questions": 64
     },
@@ -639,6 +805,15 @@
     {
       "part": 7,
       "key": "7m",
+      "file": "reading/part7-multi-c.json",
+      "title": "Multiple Passages (Set C)",
+      "title_vi": "Đọc hiểu – nhiều đoạn (Bộ C)",
+      "count": 16,
+      "questions": 80
+    },
+    {
+      "part": 7,
+      "key": "7m",
       "file": "reading/part7-multi.json",
       "title": "Multiple Passages",
       "title_vi": "Đọc hiểu – nhiều đoạn",
@@ -653,6 +828,15 @@
       "title_vi": "Đọc hiểu – đoạn đơn (Bộ B)",
       "count": 24,
       "questions": 76
+    },
+    {
+      "part": 7,
+      "key": "7s",
+      "file": "reading/part7-single-c.json",
+      "title": "Single Passages (Set C)",
+      "title_vi": "Đọc hiểu – đoạn đơn (Bộ C)",
+      "count": 30,
+      "questions": 95
     },
     {
       "part": 7,

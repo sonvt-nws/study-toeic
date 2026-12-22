@@ -1,0 +1,427 @@
+{
+  "id": "v38",
+  "title": "Negotiations & Partnerships",
+  "title_vi": "Đàm phán & hợp tác",
+  "level": 3,
+  "words": [
+    {
+      "word": "compromise",
+      "ipa": "/ˈkɑːmprəmaɪz/",
+      "pos": "n",
+      "meaning_vi": "sự thỏa hiệp",
+      "example": "After hours of discussion, both sides reached a compromise.",
+      "example_vi": "Sau nhiều giờ thảo luận, hai bên đã đạt được thỏa hiệp.",
+      "family": "compromise (v)",
+      "collocations": [
+        "reach a compromise",
+        "make a compromise"
+      ],
+      "note_vi": "Động từ compromise còn nghĩa làm tổn hại: compromise quality/safety.",
+      "audio": "assets/audio/vocab/v38/compromise.mp3",
+      "example_audio": "assets/audio/vocab/v38/compromise-ex.mp3"
+    },
+    {
+      "word": "concession",
+      "ipa": "/kənˈseʃn/",
+      "pos": "n",
+      "meaning_vi": "sự nhượng bộ",
+      "example": "The supplier made several concessions on price and delivery.",
+      "example_vi": "Nhà cung cấp đã nhượng bộ nhiều điểm về giá và giao hàng.",
+      "family": "concede (v)",
+      "collocations": [
+        "make concessions"
+      ],
+      "note_vi": "Nghĩa khác: quầy bán đồ ăn (concession stand).",
+      "audio": "assets/audio/vocab/v38/concession.mp3",
+      "example_audio": "assets/audio/vocab/v38/concession-ex.mp3"
+    },
+    {
+      "word": "counteroffer",
+      "ipa": "/ˈkaʊntərɔːfər/",
+      "pos": "n",
+      "meaning_vi": "đề nghị đáp lại (hoàn giá)",
+      "example": "The buyer rejected our price and made a counteroffer.",
+      "example_vi": "Bên mua từ chối giá của chúng tôi và đưa ra đề nghị khác.",
+      "collocations": [
+        "make a counteroffer"
+      ],
+      "audio": "assets/audio/vocab/v38/counteroffer.mp3",
+      "example_audio": "assets/audio/vocab/v38/counteroffer-ex.mp3"
+    },
+    {
+      "word": "mutually beneficial",
+      "ipa": "/ˌmjuːtʃuəli ˌbenɪˈfɪʃl/",
+      "pos": "adj",
+      "meaning_vi": "cùng có lợi",
+      "example": "We hope to build a mutually beneficial relationship with your firm.",
+      "example_vi": "Chúng tôi hy vọng xây dựng mối quan hệ cùng có lợi với công ty quý vị.",
+      "family": "mutual (adj), benefit (n)",
+      "note_vi": "Cụm rất hay gặp trong thư hợp tác Part 6/7.",
+      "audio": "assets/audio/vocab/v38/mutually-beneficial.mp3",
+      "example_audio": "assets/audio/vocab/v38/mutually-beneficial-ex.mp3"
+    },
+    {
+      "word": "partnership",
+      "ipa": "/ˈpɑːrtnərʃɪp/",
+      "pos": "n",
+      "meaning_vi": "quan hệ đối tác",
+      "example": "The two companies announced a partnership to develop electric vehicles.",
+      "example_vi": "Hai công ty công bố quan hệ đối tác để phát triển xe điện.",
+      "family": "partner (n/v)",
+      "collocations": [
+        "form a partnership",
+        "strategic partnership",
+        "in partnership with"
+      ],
+      "note_vi": "partner WITH someone.",
+      "audio": "assets/audio/vocab/v38/partnership.mp3",
+      "example_audio": "assets/audio/vocab/v38/partnership-ex.mp3"
+    },
+    {
+      "word": "joint venture",
+      "ipa": "/ˌdʒɔɪnt ˈventʃər/",
+      "pos": "n",
+      "meaning_vi": "liên doanh",
+      "example": "The firm entered into a joint venture with a local manufacturer.",
+      "example_vi": "Công ty đã lập liên doanh với một nhà sản xuất địa phương.",
+      "collocations": [
+        "form a joint venture",
+        "enter into a joint venture"
+      ],
+      "audio": "assets/audio/vocab/v38/joint-venture.mp3",
+      "example_audio": "assets/audio/vocab/v38/joint-venture-ex.mp3"
+    },
+    {
+      "word": "collaborate",
+      "ipa": "/kəˈlæbəreɪt/",
+      "pos": "v",
+      "meaning_vi": "cộng tác, hợp tác",
+      "example": "Our design team collaborated with engineers from Japan.",
+      "example_vi": "Nhóm thiết kế của chúng tôi đã cộng tác với các kỹ sư từ Nhật Bản.",
+      "family": "collaboration (n), collaborative (adj)",
+      "collocations": [
+        "collaborate with",
+        "collaborate on"
+      ],
+      "note_vi": "collaborate WITH someone ON something.",
+      "audio": "assets/audio/vocab/v38/collaborate.mp3",
+      "example_audio": "assets/audio/vocab/v38/collaborate-ex.mp3"
+    },
+    {
+      "word": "memorandum of understanding",
+      "ipa": "/ˌmeməˈrændəm əv ˌʌndərˈstændɪŋ/",
+      "pos": "n",
+      "meaning_vi": "biên bản ghi nhớ",
+      "example": "The two universities signed a memorandum of understanding on joint research.",
+      "example_vi": "Hai trường đại học đã ký biên bản ghi nhớ về nghiên cứu chung.",
+      "note_vi": "Viết tắt: MOU.",
+      "audio": "assets/audio/vocab/v38/memorandum-of-understanding.mp3",
+      "example_audio": "assets/audio/vocab/v38/memorandum-of-understanding-ex.mp3"
+    },
+    {
+      "word": "letter of intent",
+      "ipa": "/ˌletər əv ɪnˈtent/",
+      "pos": "n",
+      "meaning_vi": "thư bày tỏ ý định",
+      "example": "The investor sent a letter of intent outlining the proposed terms.",
+      "example_vi": "Nhà đầu tư gửi thư bày tỏ ý định nêu các điều khoản đề xuất.",
+      "note_vi": "Viết tắt: LOI.",
+      "audio": "assets/audio/vocab/v38/letter-of-intent.mp3",
+      "example_audio": "assets/audio/vocab/v38/letter-of-intent-ex.mp3"
+    },
+    {
+      "word": "bargaining",
+      "ipa": "/ˈbɑːrɡənɪŋ/",
+      "pos": "n",
+      "meaning_vi": "sự mặc cả, thương lượng",
+      "example": "The union and management resumed bargaining on Tuesday.",
+      "example_vi": "Công đoàn và ban lãnh đạo tiếp tục thương lượng vào thứ Ba.",
+      "family": "bargain (v/n)",
+      "collocations": [
+        "collective bargaining",
+        "bargaining power"
+      ],
+      "audio": "assets/audio/vocab/v38/bargaining.mp3",
+      "example_audio": "assets/audio/vocab/v38/bargaining-ex.mp3"
+    },
+    {
+      "word": "impasse",
+      "ipa": "/ˈɪmpæs/",
+      "pos": "n",
+      "meaning_vi": "tình thế bế tắc",
+      "example": "Talks reached an impasse over the length of the contract.",
+      "example_vi": "Cuộc đàm phán rơi vào bế tắc về thời hạn hợp đồng.",
+      "collocations": [
+        "reach an impasse",
+        "break an impasse"
+      ],
+      "note_vi": "Đồng nghĩa: deadlock, stalemate.",
+      "audio": "assets/audio/vocab/v38/impasse.mp3",
+      "example_audio": "assets/audio/vocab/v38/impasse-ex.mp3"
+    },
+    {
+      "word": "mediator",
+      "ipa": "/ˈmiːdieɪtər/",
+      "pos": "n",
+      "meaning_vi": "người hòa giải, trung gian",
+      "example": "A mediator was brought in to help resolve the dispute.",
+      "example_vi": "Một người hòa giải đã được mời để giúp giải quyết tranh chấp.",
+      "family": "mediate (v), mediation (n)",
+      "audio": "assets/audio/vocab/v38/mediator.mp3",
+      "example_audio": "assets/audio/vocab/v38/mediator-ex.mp3"
+    },
+    {
+      "word": "counterpart",
+      "ipa": "/ˈkaʊntərpɑːrt/",
+      "pos": "n",
+      "meaning_vi": "người/bên tương ứng (ở phía bên kia)",
+      "example": "Ms. Tanaka met with her counterpart from the Seoul office.",
+      "example_vi": "Bà Tanaka đã gặp người cùng vị trí bên văn phòng Seoul.",
+      "collocations": [
+        "foreign counterpart"
+      ],
+      "audio": "assets/audio/vocab/v38/counterpart.mp3",
+      "example_audio": "assets/audio/vocab/v38/counterpart-ex.mp3"
+    },
+    {
+      "word": "term sheet",
+      "ipa": "/ˈtɜːrm ʃiːt/",
+      "pos": "n",
+      "meaning_vi": "bản tóm tắt điều khoản",
+      "example": "The investors presented a term sheet before drafting the full contract.",
+      "example_vi": "Các nhà đầu tư trình bản tóm tắt điều khoản trước khi soạn hợp đồng đầy đủ.",
+      "audio": "assets/audio/vocab/v38/term-sheet.mp3",
+      "example_audio": "assets/audio/vocab/v38/term-sheet-ex.mp3"
+    },
+    {
+      "word": "finalize",
+      "ipa": "/ˈfaɪnəlaɪz/",
+      "pos": "v",
+      "meaning_vi": "hoàn tất, chốt",
+      "example": "We expect to finalize the agreement by the end of the month.",
+      "example_vi": "Chúng tôi dự kiến chốt thỏa thuận vào cuối tháng.",
+      "family": "final (adj), finalization (n)",
+      "collocations": [
+        "finalize a deal",
+        "finalize details"
+      ],
+      "audio": "assets/audio/vocab/v38/finalize.mp3",
+      "example_audio": "assets/audio/vocab/v38/finalize-ex.mp3"
+    },
+    {
+      "word": "reciprocal",
+      "ipa": "/rɪˈsɪprəkl/",
+      "pos": "adj",
+      "meaning_vi": "có qua có lại, tương hỗ",
+      "example": "The two airlines signed a reciprocal agreement on frequent-flyer miles.",
+      "example_vi": "Hai hãng hàng không ký thỏa thuận tương hỗ về dặm bay thường xuyên.",
+      "family": "reciprocate (v)",
+      "collocations": [
+        "reciprocal agreement",
+        "reciprocal arrangement"
+      ],
+      "audio": "assets/audio/vocab/v38/reciprocal.mp3",
+      "example_audio": "assets/audio/vocab/v38/reciprocal-ex.mp3"
+    },
+    {
+      "word": "win-win",
+      "ipa": "/ˌwɪn ˈwɪn/",
+      "pos": "adj",
+      "meaning_vi": "đôi bên cùng thắng",
+      "example": "The new pricing plan is a win-win situation for both companies.",
+      "example_vi": "Kế hoạch giá mới là tình huống đôi bên cùng có lợi cho cả hai công ty.",
+      "collocations": [
+        "win-win situation",
+        "win-win solution"
+      ],
+      "audio": "assets/audio/vocab/v38/win-win.mp3",
+      "example_audio": "assets/audio/vocab/v38/win-win-ex.mp3"
+    },
+    {
+      "word": "agreeable",
+      "ipa": "/əˈɡriːəbl/",
+      "pos": "adj",
+      "meaning_vi": "sẵn lòng đồng ý; dễ chịu",
+      "example": "The client was agreeable to the revised schedule.",
+      "example_vi": "Khách hàng sẵn lòng chấp nhận lịch trình đã sửa.",
+      "family": "agree (v), agreement (n)",
+      "collocations": [
+        "agreeable to"
+      ],
+      "note_vi": "be agreeable TO something = sẵn sàng chấp nhận.",
+      "audio": "assets/audio/vocab/v38/agreeable.mp3",
+      "example_audio": "assets/audio/vocab/v38/agreeable-ex.mp3"
+    },
+    {
+      "word": "ratify",
+      "ipa": "/ˈrætɪfaɪ/",
+      "pos": "v",
+      "meaning_vi": "phê chuẩn",
+      "example": "The board of directors ratified the partnership agreement yesterday.",
+      "example_vi": "Hội đồng quản trị đã phê chuẩn thỏa thuận hợp tác hôm qua.",
+      "family": "ratification (n)",
+      "collocations": [
+        "ratify an agreement"
+      ],
+      "audio": "assets/audio/vocab/v38/ratify.mp3",
+      "example_audio": "assets/audio/vocab/v38/ratify-ex.mp3"
+    },
+    {
+      "word": "non-negotiable",
+      "ipa": "/ˌnɑːn nɪˈɡoʊʃiəbl/",
+      "pos": "adj",
+      "meaning_vi": "không thể thương lượng",
+      "example": "The delivery deadline is non-negotiable.",
+      "example_vi": "Hạn chót giao hàng là không thể thương lượng.",
+      "family": "negotiate (v)",
+      "audio": "assets/audio/vocab/v38/non-negotiable.mp3",
+      "example_audio": "assets/audio/vocab/v38/non-negotiable-ex.mp3"
+    },
+    {
+      "word": "affiliate",
+      "ipa": "/əˈfɪliət/",
+      "pos": "n",
+      "meaning_vi": "công ty liên kết, chi nhánh",
+      "example": "The bank has affiliates in more than twenty countries.",
+      "example_vi": "Ngân hàng có công ty liên kết tại hơn hai mươi quốc gia.",
+      "family": "affiliate (v) /əˈfɪlieɪt/, affiliation (n)",
+      "collocations": [
+        "affiliate company"
+      ],
+      "note_vi": "be affiliated WITH = có liên kết với.",
+      "audio": "assets/audio/vocab/v38/affiliate.mp3",
+      "example_audio": "assets/audio/vocab/v38/affiliate-ex.mp3"
+    },
+    {
+      "word": "formalize",
+      "ipa": "/ˈfɔːrməlaɪz/",
+      "pos": "v",
+      "meaning_vi": "chính thức hóa",
+      "example": "The companies will formalize their partnership at a signing ceremony.",
+      "example_vi": "Các công ty sẽ chính thức hóa quan hệ đối tác tại lễ ký kết.",
+      "family": "formal (adj), formally (adv)",
+      "collocations": [
+        "formalize an agreement"
+      ],
+      "audio": "assets/audio/vocab/v38/formalize.mp3",
+      "example_audio": "assets/audio/vocab/v38/formalize-ex.mp3"
+    },
+    {
+      "word": "objection",
+      "ipa": "/əbˈdʒekʃn/",
+      "pos": "n",
+      "meaning_vi": "sự phản đối",
+      "example": "The legal team raised no objection to the revised clause.",
+      "example_vi": "Nhóm pháp lý không phản đối điều khoản đã sửa.",
+      "family": "object (v)",
+      "collocations": [
+        "raise an objection",
+        "have no objection to"
+      ],
+      "note_vi": "object TO + V-ing / noun.",
+      "audio": "assets/audio/vocab/v38/objection.mp3",
+      "example_audio": "assets/audio/vocab/v38/objection-ex.mp3"
+    },
+    {
+      "word": "proposition",
+      "ipa": "/ˌprɑːpəˈzɪʃn/",
+      "pos": "n",
+      "meaning_vi": "đề xuất, đề nghị (kinh doanh)",
+      "example": "Expanding into Asia is an attractive proposition for the company.",
+      "example_vi": "Mở rộng sang châu Á là một đề xuất hấp dẫn đối với công ty.",
+      "family": "propose (v), proposal (n)",
+      "collocations": [
+        "value proposition",
+        "business proposition"
+      ],
+      "note_vi": "value proposition = giá trị cốt lõi mang lại cho khách hàng.",
+      "audio": "assets/audio/vocab/v38/proposition.mp3",
+      "example_audio": "assets/audio/vocab/v38/proposition-ex.mp3"
+    },
+    {
+      "word": "stake",
+      "ipa": "/steɪk/",
+      "pos": "n",
+      "meaning_vi": "cổ phần; quyền lợi",
+      "example": "The investment firm acquired a 20 percent stake in the startup.",
+      "example_vi": "Công ty đầu tư đã mua 20% cổ phần của công ty khởi nghiệp.",
+      "collocations": [
+        "acquire a stake",
+        "controlling stake",
+        "at stake"
+      ],
+      "note_vi": "at stake = đang bị đe dọa, đang được đặt cược.",
+      "audio": "assets/audio/vocab/v38/stake.mp3",
+      "example_audio": "assets/audio/vocab/v38/stake-ex.mp3"
+    },
+    {
+      "word": "dissolve",
+      "ipa": "/dɪˈzɑːlv/",
+      "pos": "v",
+      "meaning_vi": "giải thể, chấm dứt (hợp tác)",
+      "example": "The partners decided to dissolve the joint venture after five years.",
+      "example_vi": "Các bên quyết định giải thể liên doanh sau năm năm.",
+      "family": "dissolution (n)",
+      "collocations": [
+        "dissolve a partnership"
+      ],
+      "audio": "assets/audio/vocab/v38/dissolve.mp3",
+      "example_audio": "assets/audio/vocab/v38/dissolve-ex.mp3"
+    },
+    {
+      "word": "common ground",
+      "ipa": "/ˌkɑːmən ˈɡraʊnd/",
+      "pos": "n",
+      "meaning_vi": "điểm chung",
+      "example": "The negotiators worked hard to find common ground.",
+      "example_vi": "Các nhà đàm phán đã nỗ lực tìm ra điểm chung.",
+      "collocations": [
+        "find common ground"
+      ],
+      "audio": "assets/audio/vocab/v38/common-ground.mp3",
+      "example_audio": "assets/audio/vocab/v38/common-ground-ex.mp3"
+    },
+    {
+      "word": "trade-off",
+      "ipa": "/ˈtreɪd ɔːf/",
+      "pos": "n",
+      "meaning_vi": "sự đánh đổi",
+      "example": "There is always a trade-off between cost and speed.",
+      "example_vi": "Luôn có sự đánh đổi giữa chi phí và tốc độ.",
+      "family": "trade off (phrv)",
+      "collocations": [
+        "trade-off between A and B"
+      ],
+      "audio": "assets/audio/vocab/v38/trade-off.mp3",
+      "example_audio": "assets/audio/vocab/v38/trade-off-ex.mp3"
+    },
+    {
+      "word": "iron out",
+      "ipa": "/ˌaɪərn ˈaʊt/",
+      "pos": "phrv",
+      "meaning_vi": "giải quyết (vấn đề nhỏ, chi tiết)",
+      "example": "We still need to iron out a few details before signing.",
+      "example_vi": "Chúng ta vẫn cần giải quyết vài chi tiết trước khi ký.",
+      "collocations": [
+        "iron out the details",
+        "iron out differences"
+      ],
+      "audio": "assets/audio/vocab/v38/iron-out.mp3",
+      "example_audio": "assets/audio/vocab/v38/iron-out-ex.mp3"
+    },
+    {
+      "word": "hammer out",
+      "ipa": "/ˌhæmər ˈaʊt/",
+      "pos": "phrv",
+      "meaning_vi": "thảo ra (sau nhiều thương lượng)",
+      "example": "Lawyers spent all week hammering out the terms of the merger.",
+      "example_vi": "Các luật sư mất cả tuần để thảo ra các điều khoản sáp nhập.",
+      "collocations": [
+        "hammer out an agreement",
+        "hammer out a deal"
+      ],
+      "audio": "assets/audio/vocab/v38/hammer-out.mp3",
+      "example_audio": "assets/audio/vocab/v38/hammer-out-ex.mp3"
+    }
+  ]
+}

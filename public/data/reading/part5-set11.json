@@ -1,0 +1,457 @@
+{
+  "part": 5,
+  "set": 11,
+  "title": "Set 11 – Prepositions & conjunctions",
+  "items": [
+    {
+      "id": "r5-301",
+      "level": 1,
+      "q": "The shipment of printer cartridges is expected to arrive ------- Thursday afternoon.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "by means of"
+      ],
+      "answer": 2,
+      "category": "preposition",
+      "explain_vi": "Trước ngày/thứ cụ thể (kể cả 'Thursday afternoon') dùng 'on'. Bẫy: 'in' đi với 'the afternoon' chung chung, nhưng khi có thứ đứng trước thì phải dùng 'on'. 'at' dùng cho giờ; 'by means of' = bằng cách.",
+      "translation_vi": "Lô hàng hộp mực máy in dự kiến sẽ đến vào chiều thứ Năm."
+    },
+    {
+      "id": "r5-302",
+      "level": 1,
+      "q": "Visitors must sign in at the front desk ------- entering the laboratory.",
+      "options": [
+        "before",
+        "until",
+        "since",
+        "during"
+      ],
+      "answer": 0,
+      "category": "preposition",
+      "explain_vi": "'before + V-ing' = trước khi làm gì; hợp nghĩa với 'sign in' (đăng ký vào). Bẫy: 'during' + danh từ (during the visit), không đi với V-ing chỉ một hành động tức thời; 'until' = cho đến khi (kéo dài), 'since' cần mốc thời gian quá khứ và thì hoàn thành.",
+      "translation_vi": "Khách tham quan phải đăng ký tại quầy lễ tân trước khi vào phòng thí nghiệm."
+    },
+    {
+      "id": "r5-303",
+      "level": 1,
+      "q": "The café on Elm Street is small, ------- it is always crowded at lunchtime.",
+      "options": [
+        "but",
+        "or",
+        "so that",
+        "unless"
+      ],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Hai mệnh đề có ý tương phản (nhỏ – nhưng luôn đông) → 'but'. Bẫy: 'so that' chỉ mục đích, không hợp nghĩa; 'or' = hoặc; 'unless' = trừ khi.",
+      "translation_vi": "Quán cà phê trên phố Elm tuy nhỏ nhưng luôn đông khách vào giờ trưa."
+    },
+    {
+      "id": "r5-304",
+      "level": 1,
+      "q": "Ms. Park has worked in the marketing department ------- more than ten years.",
+      "options": [
+        "since",
+        "from",
+        "within",
+        "for"
+      ],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "'for + khoảng thời gian' (more than ten years) với thì hiện tại hoàn thành. Bẫy: 'since' cũng đi với hiện tại hoàn thành nhưng cần mốc thời gian (since 2015), không phải khoảng.",
+      "translation_vi": "Cô Park đã làm việc ở phòng marketing hơn mười năm."
+    },
+    {
+      "id": "r5-305",
+      "level": 1,
+      "q": "Please call the help desk ------- your computer does not start properly.",
+      "options": [
+        "although",
+        "whereas",
+        "if",
+        "so"
+      ],
+      "answer": 2,
+      "category": "conjunction",
+      "explain_vi": "Mệnh đề điều kiện: gọi bộ phận hỗ trợ NẾU máy không khởi động → 'if'. Bẫy: 'although' (mặc dù) và 'whereas' (trong khi đó) chỉ tương phản, không hợp nghĩa; 'so' chỉ kết quả.",
+      "translation_vi": "Vui lòng gọi bộ phận hỗ trợ nếu máy tính của bạn không khởi động bình thường."
+    },
+    {
+      "id": "r5-306",
+      "level": 1,
+      "q": "The conference room is located ------- the end of the hallway on the third floor.",
+      "options": [
+        "on",
+        "in",
+        "to",
+        "at"
+      ],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "Cụm cố định 'at the end of' = ở cuối (hành lang). Bẫy: 'in the end' là trạng ngữ nghĩa 'cuối cùng', không đi với 'of the hallway'; 'on' dùng cho bề mặt/tầng (on the third floor).",
+      "translation_vi": "Phòng hội nghị nằm ở cuối hành lang trên tầng ba."
+    },
+    {
+      "id": "r5-307",
+      "level": 1,
+      "q": "Mr. Haddad could not attend the workshop ------- he was on a business trip.",
+      "options": [
+        "so",
+        "but",
+        "therefore",
+        "because"
+      ],
+      "answer": 3,
+      "category": "conjunction",
+      "explain_vi": "Mệnh đề sau giải thích lý do → 'because' + mệnh đề. Bẫy: 'therefore' là trạng từ nối, không nối trực tiếp hai mệnh đề bằng dấu cách mà cần dấu chấm phẩy; 'so' chỉ kết quả (ngược chiều nhân quả).",
+      "translation_vi": "Ông Haddad không thể tham dự hội thảo vì ông đang đi công tác."
+    },
+    {
+      "id": "r5-308",
+      "level": 2,
+      "q": "------- the heavy rain, the ferry service operated on its regular schedule.",
+      "options": [
+        "Despite",
+        "Although",
+        "Because of",
+        "However"
+      ],
+      "answer": 0,
+      "category": "preposition",
+      "explain_vi": "Sau chỗ trống là cụm danh từ 'the heavy rain' và ý tương phản (mưa lớn – vẫn chạy đúng lịch) → giới từ 'Despite'. Bẫy: 'Although' cùng nghĩa nhưng là liên từ, cần mệnh đề; 'Because of' sai nghĩa; 'However' là trạng từ nối.",
+      "translation_vi": "Bất chấp mưa lớn, dịch vụ phà vẫn hoạt động theo lịch thường lệ."
+    },
+    {
+      "id": "r5-309",
+      "level": 2,
+      "q": "------- the budget was approved in March, construction did not begin until July.",
+      "options": [
+        "Despite",
+        "Due to",
+        "Unless",
+        "Although"
+      ],
+      "answer": 3,
+      "category": "conjunction",
+      "explain_vi": "Theo sau là mệnh đề đầy đủ (the budget was approved) + ý tương phản → liên từ 'Although'. Bẫy: 'Despite' và 'Due to' là giới từ, chỉ đi với danh từ/V-ing; 'Unless' = trừ khi.",
+      "translation_vi": "Mặc dù ngân sách được duyệt vào tháng Ba, việc xây dựng mãi đến tháng Bảy mới bắt đầu."
+    },
+    {
+      "id": "r5-310",
+      "level": 2,
+      "q": "All refund requests must be submitted ------- 30 days of the purchase date.",
+      "options": [
+        "between",
+        "within",
+        "along",
+        "among"
+      ],
+      "answer": 1,
+      "category": "preposition",
+      "explain_vi": "'within + khoảng thời gian + of' = trong vòng (30 ngày kể từ). Bẫy: 'between' cần hai mốc (between A and B); 'among' dùng cho nhóm ≥ 3 người/vật; 'along' = dọc theo.",
+      "translation_vi": "Mọi yêu cầu hoàn tiền phải được gửi trong vòng 30 ngày kể từ ngày mua."
+    },
+    {
+      "id": "r5-311",
+      "level": 2,
+      "q": "The new software is ------- easy to use but also compatible with older devices.",
+      "options": [
+        "not only",
+        "either",
+        "both",
+        "neither"
+      ],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Cặp tương liên 'not only ... but also'. Tín hiệu: 'but also' phía sau. Bẫy: 'both' đi với 'and', 'either' với 'or', 'neither' với 'nor'.",
+      "translation_vi": "Phần mềm mới không chỉ dễ sử dụng mà còn tương thích với các thiết bị cũ."
+    },
+    {
+      "id": "r5-312",
+      "level": 2,
+      "q": "The keynote speech has been postponed ------- further notice.",
+      "options": [
+        "until",
+        "by",
+        "since",
+        "for"
+      ],
+      "answer": 0,
+      "category": "preposition",
+      "explain_vi": "Cụm cố định 'until further notice' = cho đến khi có thông báo mới. Bẫy: 'by' chỉ hạn chót (trước/muộn nhất là), không dùng trong cụm này.",
+      "translation_vi": "Bài phát biểu chính đã bị hoãn cho đến khi có thông báo mới."
+    },
+    {
+      "id": "r5-313",
+      "level": 2,
+      "q": "Employees may choose to work from home on Fridays ------- their managers approve the arrangement.",
+      "options": [
+        "even though",
+        "provided that",
+        "so as to",
+        "in case of"
+      ],
+      "answer": 1,
+      "category": "conjunction",
+      "explain_vi": "'provided that' = với điều kiện là, theo sau là mệnh đề. Tín hiệu: 'may choose' phụ thuộc vào việc quản lý duyệt. Bẫy: 'in case of' là giới từ + danh từ; 'so as to' + V nguyên mẫu; 'even though' chỉ tương phản.",
+      "translation_vi": "Nhân viên có thể chọn làm việc tại nhà vào thứ Sáu với điều kiện quản lý chấp thuận."
+    },
+    {
+      "id": "r5-314",
+      "level": 2,
+      "q": "The hotel shuttle runs every twenty minutes ------- the airport and the city center.",
+      "options": [
+        "among",
+        "between",
+        "across",
+        "through"
+      ],
+      "answer": 1,
+      "category": "preposition",
+      "explain_vi": "'between A and B' – tín hiệu 'and' nối hai địa điểm. Bẫy: 'among' cho từ ba đối tượng trở lên; 'across' = băng qua.",
+      "translation_vi": "Xe đưa đón của khách sạn chạy mỗi hai mươi phút giữa sân bay và trung tâm thành phố."
+    },
+    {
+      "id": "r5-315",
+      "level": 2,
+      "q": "Please keep your receipt ------- you need to exchange the item later.",
+      "options": [
+        "in case",
+        "in case of",
+        "as though",
+        "so that"
+      ],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "'in case + mệnh đề' = phòng khi. Bẫy: 'in case of' là giới từ, chỉ đi với danh từ (in case of fire); 'so that' chỉ mục đích (để mà) không hợp nghĩa 'giữ hóa đơn phòng khi cần đổi'.",
+      "translation_vi": "Vui lòng giữ lại hóa đơn phòng khi bạn cần đổi sản phẩm sau này."
+    },
+    {
+      "id": "r5-316",
+      "level": 2,
+      "q": "------- the merger, the two companies will operate under a single brand name.",
+      "options": [
+        "Since",
+        "While",
+        "After that",
+        "Following"
+      ],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "'Following' (giới từ) = sau, theo sau + cụm danh từ 'the merger'. Bẫy: 'While' là liên từ cần mệnh đề; 'After that' là trạng ngữ, không đi với danh từ; 'Since' nghĩa thời gian cần thì hoàn thành.",
+      "translation_vi": "Sau khi sáp nhập, hai công ty sẽ hoạt động dưới một thương hiệu duy nhất."
+    },
+    {
+      "id": "r5-317",
+      "level": 2,
+      "q": "The marketing team will finalize the brochure ------- the photographs arrive from the studio.",
+      "options": [
+        "so that",
+        "as soon as",
+        "as if",
+        "in order that"
+      ],
+      "answer": 1,
+      "category": "conjunction",
+      "explain_vi": "'as soon as + hiện tại đơn' = ngay khi (mệnh đề thời gian, mệnh đề chính dùng 'will'). Bẫy: 'so that' và 'in order that' chỉ mục đích; 'as if' = như thể.",
+      "translation_vi": "Nhóm marketing sẽ hoàn thiện tờ quảng cáo ngay khi ảnh từ studio được gửi đến."
+    },
+    {
+      "id": "r5-318",
+      "level": 2,
+      "q": "Ms. Romero will be in charge of the project ------- Mr. Lee's absence.",
+      "options": [
+        "while",
+        "meanwhile",
+        "during",
+        "throughout that"
+      ],
+      "answer": 2,
+      "category": "preposition",
+      "explain_vi": "Sau chỗ trống là cụm danh từ 'Mr. Lee's absence' → giới từ 'during'. Bẫy: 'while' là liên từ, phải theo sau bởi mệnh đề (while Mr. Lee is away); 'meanwhile' là trạng từ.",
+      "translation_vi": "Cô Romero sẽ phụ trách dự án trong thời gian ông Lee vắng mặt."
+    },
+    {
+      "id": "r5-319",
+      "level": 2,
+      "q": "The factory will remain open over the holiday ------- the orders are completed on time.",
+      "options": [
+        "such that",
+        "so that",
+        "as well as",
+        "rather than"
+      ],
+      "answer": 1,
+      "category": "conjunction",
+      "explain_vi": "'so that + mệnh đề' = để (mục đích): mở cửa để đơn hàng kịp hoàn thành. Bẫy: 'as well as' và 'rather than' nối thành phần tương đương, không dẫn mệnh đề mục đích; 'such that' = đến mức mà (chỉ mức độ).",
+      "translation_vi": "Nhà máy sẽ tiếp tục mở cửa trong kỳ nghỉ để các đơn hàng được hoàn thành đúng hạn."
+    },
+    {
+      "id": "r5-320",
+      "level": 2,
+      "q": "Membership fees vary ------- the type of facilities you wish to use.",
+      "options": [
+        "in spite of",
+        "instead of",
+        "on behalf of",
+        "according to"
+      ],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "'vary according to' = thay đổi tùy theo. Bẫy: 'on behalf of' = thay mặt; 'instead of' = thay vì; 'in spite of' = mặc dù — không hợp nghĩa với 'vary'.",
+      "translation_vi": "Phí hội viên thay đổi tùy theo loại tiện ích bạn muốn sử dụng."
+    },
+    {
+      "id": "r5-321",
+      "level": 3,
+      "q": "------- the shipment arrives by Friday, we will have to postpone the product launch.",
+      "options": [
+        "Unless",
+        "Only if",
+        "Whether",
+        "As long as"
+      ],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "'Unless' = nếu không: nếu hàng KHÔNG đến trước thứ Sáu thì phải hoãn ra mắt. Bẫy: 'As long as' và 'Only if' mang nghĩa điều kiện khẳng định (miễn là hàng đến) → mâu thuẫn với việc phải hoãn; 'Whether' cần 'or (not)'.",
+      "translation_vi": "Nếu lô hàng không đến trước thứ Sáu, chúng tôi sẽ phải hoãn buổi ra mắt sản phẩm."
+    },
+    {
+      "id": "r5-322",
+      "level": 3,
+      "q": "The proposal was rejected ------- the grounds that it exceeded the allocated budget.",
+      "options": [
+        "for",
+        "on",
+        "under",
+        "with"
+      ],
+      "answer": 1,
+      "category": "preposition",
+      "explain_vi": "Cụm cố định 'on the grounds that' = với lý do là. Bẫy: 'for' cũng chỉ lý do (for the reason that) nhưng không đi với 'the grounds'.",
+      "translation_vi": "Đề xuất bị bác bỏ với lý do vượt quá ngân sách được phân bổ."
+    },
+    {
+      "id": "r5-323",
+      "level": 3,
+      "q": "The board has not decided ------- to expand into the Asian market this year or next year.",
+      "options": [
+        "if",
+        "either",
+        "whether",
+        "that"
+      ],
+      "answer": 2,
+      "category": "conjunction",
+      "explain_vi": "'whether ... or' và 'whether + to V' (decided whether to expand). Bẫy: 'if' có thể thay 'whether' trong câu hỏi gián tiếp nhưng KHÔNG đứng trước 'to V'; 'either' đi với 'or' nhưng không làm tân ngữ cho 'decided'.",
+      "translation_vi": "Hội đồng quản trị chưa quyết định có mở rộng sang thị trường châu Á trong năm nay hay năm sau."
+    },
+    {
+      "id": "r5-324",
+      "level": 3,
+      "q": "------- rising material costs, the furniture maker plans to raise its prices in the spring.",
+      "options": [
+        "As far as",
+        "Even if",
+        "So long as",
+        "In light of"
+      ],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "'In light of' (giới từ) = xét đến, vì + cụm danh từ 'rising material costs'. Bẫy: 'Even if', 'So long as' là liên từ cần mệnh đề; 'As far as' cũng cần mệnh đề (as far as I know).",
+      "translation_vi": "Xét đến chi phí nguyên liệu tăng, nhà sản xuất nội thất dự định tăng giá vào mùa xuân."
+    },
+    {
+      "id": "r5-325",
+      "level": 3,
+      "q": "The seminar was informative; ------- , it ran nearly an hour longer than scheduled.",
+      "options": [
+        "although",
+        "however",
+        "despite",
+        "whereas"
+      ],
+      "answer": 1,
+      "category": "conjunction",
+      "explain_vi": "Sau dấu chấm phẩy và trước dấu phẩy cần trạng từ nối 'however'. Bẫy: 'although' và 'whereas' là liên từ, không đứng sau dấu chấm phẩy kèm dấu phẩy; 'despite' là giới từ.",
+      "translation_vi": "Buổi hội thảo rất bổ ích; tuy nhiên, nó kéo dài hơn dự kiến gần một tiếng."
+    },
+    {
+      "id": "r5-326",
+      "level": 3,
+      "q": "All travel expenses must be approved ------- to the date of departure.",
+      "options": [
+        "before",
+        "ahead",
+        "prior",
+        "previous"
+      ],
+      "answer": 2,
+      "category": "preposition",
+      "explain_vi": "Cụm 'prior to' = trước (giới từ hai từ); tín hiệu 'to' ngay sau chỗ trống. Bẫy: 'before' tự nó là giới từ nên 'before to' sai; 'ahead' đi với 'of'; 'previous' là tính từ.",
+      "translation_vi": "Mọi chi phí đi lại phải được phê duyệt trước ngày khởi hành."
+    },
+    {
+      "id": "r5-327",
+      "level": 3,
+      "q": "------- the old system processed orders manually, the new one handles them automatically.",
+      "options": [
+        "Because",
+        "Unless",
+        "Whereas",
+        "So that"
+      ],
+      "answer": 2,
+      "category": "conjunction",
+      "explain_vi": "'Whereas' = trong khi (đối lập hai sự việc song song: thủ công – tự động). Bẫy: 'Because' tạo quan hệ nhân quả vô lý; 'Unless' = trừ khi; 'So that' chỉ mục đích.",
+      "translation_vi": "Trong khi hệ thống cũ xử lý đơn hàng thủ công, hệ thống mới xử lý tự động."
+    },
+    {
+      "id": "r5-328",
+      "level": 3,
+      "q": "The museum's east wing will remain closed ------- the completion of renovation work.",
+      "options": [
+        "awaiting",
+        "pending",
+        "waiting",
+        "until that"
+      ],
+      "answer": 1,
+      "category": "preposition",
+      "explain_vi": "'pending' dùng như giới từ = trong khi chờ, cho đến khi (pending the completion). Bẫy: 'awaiting' là động từ cần chủ ngữ phù hợp; 'waiting' phải đi với 'for'; 'until that' sai cấu trúc.",
+      "translation_vi": "Cánh phía đông của bảo tàng sẽ tiếp tục đóng cửa cho đến khi hoàn tất công tác cải tạo."
+    },
+    {
+      "id": "r5-329",
+      "level": 3,
+      "q": "------- had the CEO finished her speech than reporters began asking questions.",
+      "options": [
+        "Hardly",
+        "As soon as",
+        "No sooner",
+        "Scarcely"
+      ],
+      "answer": 2,
+      "category": "conjunction",
+      "explain_vi": "Đảo ngữ 'No sooner had S V3 than ...' = vừa mới... thì. Tín hiệu: 'than'. Bẫy: 'Hardly' và 'Scarcely' cũng đảo ngữ nhưng đi với 'when', không với 'than'; 'As soon as' không đảo ngữ.",
+      "translation_vi": "Nữ CEO vừa kết thúc bài phát biểu thì các phóng viên bắt đầu đặt câu hỏi."
+    },
+    {
+      "id": "r5-330",
+      "level": 3,
+      "q": "The contract will be renewed automatically ------- either party gives written notice of termination.",
+      "options": [
+        "except",
+        "without",
+        "unless",
+        "besides"
+      ],
+      "answer": 2,
+      "category": "conjunction",
+      "explain_vi": "Sau chỗ trống là mệnh đề (either party gives...) → liên từ 'unless' = trừ khi. Bẫy: 'except', 'without', 'besides' là giới từ, không dẫn mệnh đề đầy đủ ('except that' mới dùng được).",
+      "translation_vi": "Hợp đồng sẽ tự động gia hạn trừ khi một trong hai bên gửi thông báo chấm dứt bằng văn bản."
+    }
+  ]
+}

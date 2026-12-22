@@ -1,0 +1,432 @@
+{
+  "id": "v36",
+  "title": "Training & Education",
+  "title_vi": "Đào tạo & giáo dục",
+  "level": 2,
+  "words": [
+    {
+      "word": "curriculum",
+      "ipa": "/kəˈrɪkjələm/",
+      "pos": "n",
+      "meaning_vi": "chương trình giảng dạy",
+      "example": "The training curriculum covers safety, customer service, and sales.",
+      "example_vi": "Chương trình đào tạo bao gồm an toàn, chăm sóc khách hàng và bán hàng.",
+      "collocations": [
+        "training curriculum",
+        "design a curriculum"
+      ],
+      "note_vi": "Số nhiều: curricula hoặc curriculums.",
+      "audio": "assets/audio/vocab/v36/curriculum.mp3",
+      "example_audio": "assets/audio/vocab/v36/curriculum-ex.mp3"
+    },
+    {
+      "word": "instructor",
+      "ipa": "/ɪnˈstrʌktər/",
+      "pos": "n",
+      "meaning_vi": "giảng viên, người hướng dẫn",
+      "example": "The instructor will demonstrate how to use the new software.",
+      "example_vi": "Giảng viên sẽ hướng dẫn cách sử dụng phần mềm mới.",
+      "family": "instruct (v), instruction (n)",
+      "collocations": [
+        "certified instructor"
+      ],
+      "audio": "assets/audio/vocab/v36/instructor.mp3",
+      "example_audio": "assets/audio/vocab/v36/instructor-ex.mp3"
+    },
+    {
+      "word": "certification",
+      "ipa": "/ˌsɜːrtɪfɪˈkeɪʃn/",
+      "pos": "n",
+      "meaning_vi": "chứng chỉ; sự cấp chứng nhận",
+      "example": "All electricians must hold a valid certification.",
+      "example_vi": "Tất cả thợ điện phải có chứng chỉ còn hiệu lực.",
+      "family": "certify (v), certificate (n), certified (adj)",
+      "collocations": [
+        "obtain certification",
+        "professional certification"
+      ],
+      "audio": "assets/audio/vocab/v36/certification.mp3",
+      "example_audio": "assets/audio/vocab/v36/certification-ex.mp3"
+    },
+    {
+      "word": "tuition",
+      "ipa": "/tuˈɪʃn/",
+      "pos": "n",
+      "meaning_vi": "học phí",
+      "example": "The company will reimburse tuition for job-related courses.",
+      "example_vi": "Công ty sẽ hoàn trả học phí cho các khóa học liên quan đến công việc.",
+      "collocations": [
+        "tuition fee",
+        "tuition reimbursement"
+      ],
+      "note_vi": "tuition reimbursement = chính sách hoàn học phí, rất hay gặp ở Part 7.",
+      "audio": "assets/audio/vocab/v36/tuition.mp3",
+      "example_audio": "assets/audio/vocab/v36/tuition-ex.mp3"
+    },
+    {
+      "word": "module",
+      "ipa": "/ˈmɑːdʒuːl/",
+      "pos": "n",
+      "meaning_vi": "học phần, mô-đun",
+      "example": "Each module ends with a short online quiz.",
+      "example_vi": "Mỗi học phần kết thúc bằng một bài kiểm tra trực tuyến ngắn.",
+      "family": "modular (adj)",
+      "collocations": [
+        "training module",
+        "complete a module"
+      ],
+      "audio": "assets/audio/vocab/v36/module.mp3",
+      "example_audio": "assets/audio/vocab/v36/module-ex.mp3"
+    },
+    {
+      "word": "coursework",
+      "ipa": "/ˈkɔːrswɜːrk/",
+      "pos": "n",
+      "meaning_vi": "bài tập trong khóa học",
+      "example": "Participants must finish all coursework before receiving a certificate.",
+      "example_vi": "Học viên phải hoàn thành mọi bài tập trước khi nhận chứng chỉ.",
+      "note_vi": "Không đếm được.",
+      "audio": "assets/audio/vocab/v36/coursework.mp3",
+      "example_audio": "assets/audio/vocab/v36/coursework-ex.mp3"
+    },
+    {
+      "word": "syllabus",
+      "ipa": "/ˈsɪləbəs/",
+      "pos": "n",
+      "meaning_vi": "đề cương môn học",
+      "example": "The syllabus lists the topics for each week of the course.",
+      "example_vi": "Đề cương liệt kê các chủ đề cho từng tuần của khóa học.",
+      "audio": "assets/audio/vocab/v36/syllabus.mp3",
+      "example_audio": "assets/audio/vocab/v36/syllabus-ex.mp3"
+    },
+    {
+      "word": "lecture",
+      "ipa": "/ˈlektʃər/",
+      "pos": "n",
+      "meaning_vi": "bài giảng, buổi thuyết trình",
+      "example": "Professor Lee will give a lecture on supply chain management.",
+      "example_vi": "Giáo sư Lee sẽ có một bài giảng về quản trị chuỗi cung ứng.",
+      "family": "lecturer (n)",
+      "collocations": [
+        "give a lecture",
+        "attend a lecture",
+        "guest lecture"
+      ],
+      "audio": "assets/audio/vocab/v36/lecture.mp3",
+      "example_audio": "assets/audio/vocab/v36/lecture-ex.mp3"
+    },
+    {
+      "word": "mentor",
+      "ipa": "/ˈmentɔːr/",
+      "pos": "n",
+      "meaning_vi": "người cố vấn, người dìu dắt",
+      "example": "Each new hire is paired with a mentor for the first six months.",
+      "example_vi": "Mỗi nhân viên mới được ghép cặp với một người cố vấn trong sáu tháng đầu.",
+      "family": "mentorship (n), mentee (n)",
+      "collocations": [
+        "mentoring program"
+      ],
+      "note_vi": "Động từ: mentor someone = kèm cặp ai.",
+      "audio": "assets/audio/vocab/v36/mentor.mp3",
+      "example_audio": "assets/audio/vocab/v36/mentor-ex.mp3"
+    },
+    {
+      "word": "apprentice",
+      "ipa": "/əˈprentɪs/",
+      "pos": "n",
+      "meaning_vi": "người học việc",
+      "example": "The workshop hires two apprentices every year.",
+      "example_vi": "Xưởng tuyển hai người học việc mỗi năm.",
+      "family": "apprenticeship (n)",
+      "collocations": [
+        "apprenticeship program"
+      ],
+      "audio": "assets/audio/vocab/v36/apprentice.mp3",
+      "example_audio": "assets/audio/vocab/v36/apprentice-ex.mp3"
+    },
+    {
+      "word": "hands-on",
+      "ipa": "/ˌhændz ˈɑːn/",
+      "pos": "adj",
+      "meaning_vi": "thực hành, trực tiếp",
+      "example": "The course offers plenty of hands-on experience with the equipment.",
+      "example_vi": "Khóa học mang lại nhiều trải nghiệm thực hành với thiết bị.",
+      "collocations": [
+        "hands-on training",
+        "hands-on experience"
+      ],
+      "audio": "assets/audio/vocab/v36/hands-on.mp3",
+      "example_audio": "assets/audio/vocab/v36/hands-on-ex.mp3"
+    },
+    {
+      "word": "on-the-job",
+      "ipa": "/ˌɑːn ðə ˈdʒɑːb/",
+      "pos": "adj",
+      "meaning_vi": "tại nơi làm việc",
+      "example": "New technicians receive four weeks of on-the-job training.",
+      "example_vi": "Kỹ thuật viên mới được đào tạo tại chỗ trong bốn tuần.",
+      "collocations": [
+        "on-the-job training"
+      ],
+      "audio": "assets/audio/vocab/v36/on-the-job.mp3",
+      "example_audio": "assets/audio/vocab/v36/on-the-job-ex.mp3"
+    },
+    {
+      "word": "e-learning",
+      "ipa": "/ˈiː lɜːrnɪŋ/",
+      "pos": "n",
+      "meaning_vi": "học trực tuyến",
+      "example": "The e-learning platform allows staff to study at their own pace.",
+      "example_vi": "Nền tảng học trực tuyến cho phép nhân viên học theo tốc độ riêng.",
+      "collocations": [
+        "e-learning course",
+        "e-learning platform"
+      ],
+      "audio": "assets/audio/vocab/v36/e-learning.mp3",
+      "example_audio": "assets/audio/vocab/v36/e-learning-ex.mp3"
+    },
+    {
+      "word": "webinar",
+      "ipa": "/ˈwebɪnɑːr/",
+      "pos": "n",
+      "meaning_vi": "hội thảo trực tuyến",
+      "example": "Register now for our free webinar on digital marketing.",
+      "example_vi": "Đăng ký ngay hội thảo trực tuyến miễn phí về tiếp thị số.",
+      "collocations": [
+        "host a webinar",
+        "attend a webinar"
+      ],
+      "note_vi": "webinar = web + seminar.",
+      "audio": "assets/audio/vocab/v36/webinar.mp3",
+      "example_audio": "assets/audio/vocab/v36/webinar-ex.mp3"
+    },
+    {
+      "word": "competency",
+      "ipa": "/ˈkɑːmpɪtənsi/",
+      "pos": "n",
+      "meaning_vi": "năng lực (chuyên môn)",
+      "example": "The training focuses on core competencies such as communication and teamwork.",
+      "example_vi": "Khóa đào tạo tập trung vào các năng lực cốt lõi như giao tiếp và làm việc nhóm.",
+      "family": "competent (adj), competence (n)",
+      "collocations": [
+        "core competency",
+        "competency test"
+      ],
+      "note_vi": "competent (có năng lực) ≠ competitive (cạnh tranh).",
+      "audio": "assets/audio/vocab/v36/competency.mp3",
+      "example_audio": "assets/audio/vocab/v36/competency-ex.mp3"
+    },
+    {
+      "word": "refresher course",
+      "ipa": "/rɪˈfreʃər kɔːrs/",
+      "pos": "n",
+      "meaning_vi": "khóa học bồi dưỡng (ôn lại)",
+      "example": "Forklift operators must take a refresher course every two years.",
+      "example_vi": "Người lái xe nâng phải học khóa bồi dưỡng hai năm một lần.",
+      "family": "refresh (v)",
+      "audio": "assets/audio/vocab/v36/refresher-course.mp3",
+      "example_audio": "assets/audio/vocab/v36/refresher-course-ex.mp3"
+    },
+    {
+      "word": "diploma",
+      "ipa": "/dɪˈploʊmə/",
+      "pos": "n",
+      "meaning_vi": "văn bằng, bằng tốt nghiệp",
+      "example": "Applicants must have a high school diploma or equivalent.",
+      "example_vi": "Ứng viên phải có bằng tốt nghiệp trung học hoặc tương đương.",
+      "collocations": [
+        "high school diploma",
+        "earn a diploma"
+      ],
+      "audio": "assets/audio/vocab/v36/diploma.mp3",
+      "example_audio": "assets/audio/vocab/v36/diploma-ex.mp3"
+    },
+    {
+      "word": "degree",
+      "ipa": "/dɪˈɡriː/",
+      "pos": "n",
+      "meaning_vi": "bằng cấp (đại học)",
+      "example": "A degree in engineering is required for this position.",
+      "example_vi": "Vị trí này yêu cầu bằng kỹ sư.",
+      "collocations": [
+        "bachelor's degree",
+        "master's degree",
+        "degree in"
+      ],
+      "note_vi": "Nghĩa khác: mức độ (to some degree), độ (nhiệt độ).",
+      "audio": "assets/audio/vocab/v36/degree.mp3",
+      "example_audio": "assets/audio/vocab/v36/degree-ex.mp3"
+    },
+    {
+      "word": "graduate",
+      "ipa": "/ˈɡrædʒuət/",
+      "pos": "n",
+      "meaning_vi": "người tốt nghiệp",
+      "example": "The firm recruits recent graduates from top universities.",
+      "example_vi": "Công ty tuyển những người mới tốt nghiệp từ các trường hàng đầu.",
+      "family": "graduate (v) /ˈɡrædʒueɪt/, graduation (n)",
+      "collocations": [
+        "recent graduate",
+        "graduate program"
+      ],
+      "note_vi": "Động từ phát âm /ˈɡrædʒueɪt/: graduate FROM a university.",
+      "audio": "assets/audio/vocab/v36/graduate.mp3",
+      "example_audio": "assets/audio/vocab/v36/graduate-ex.mp3"
+    },
+    {
+      "word": "alumni",
+      "ipa": "/əˈlʌmnaɪ/",
+      "pos": "n",
+      "meaning_vi": "cựu sinh viên",
+      "example": "The university invited alumni to speak at the career fair.",
+      "example_vi": "Trường mời các cựu sinh viên phát biểu tại ngày hội việc làm.",
+      "family": "alumnus (n, số ít)",
+      "collocations": [
+        "alumni association",
+        "alumni network"
+      ],
+      "note_vi": "alumni là số nhiều; số ít: alumnus (nam) / alumna (nữ).",
+      "audio": "assets/audio/vocab/v36/alumni.mp3",
+      "example_audio": "assets/audio/vocab/v36/alumni-ex.mp3"
+    },
+    {
+      "word": "scholarship",
+      "ipa": "/ˈskɑːlərʃɪp/",
+      "pos": "n",
+      "meaning_vi": "học bổng",
+      "example": "The foundation awards ten scholarships each year to engineering students.",
+      "example_vi": "Quỹ trao mười suất học bổng mỗi năm cho sinh viên kỹ thuật.",
+      "family": "scholar (n)",
+      "collocations": [
+        "award a scholarship",
+        "scholarship recipient"
+      ],
+      "audio": "assets/audio/vocab/v36/scholarship.mp3",
+      "example_audio": "assets/audio/vocab/v36/scholarship-ex.mp3"
+    },
+    {
+      "word": "facilitator",
+      "ipa": "/fəˈsɪlɪteɪtər/",
+      "pos": "n",
+      "meaning_vi": "người điều phối (buổi học/thảo luận)",
+      "example": "The facilitator divided the participants into small groups.",
+      "example_vi": "Người điều phối chia học viên thành các nhóm nhỏ.",
+      "family": "facilitate (v)",
+      "collocations": [
+        "workshop facilitator"
+      ],
+      "audio": "assets/audio/vocab/v36/facilitator.mp3",
+      "example_audio": "assets/audio/vocab/v36/facilitator-ex.mp3"
+    },
+    {
+      "word": "prerequisite",
+      "ipa": "/priːˈrekwəzɪt/",
+      "pos": "n",
+      "meaning_vi": "điều kiện tiên quyết",
+      "example": "Basic accounting is a prerequisite for the advanced course.",
+      "example_vi": "Kế toán cơ bản là điều kiện tiên quyết cho khóa nâng cao.",
+      "collocations": [
+        "a prerequisite for"
+      ],
+      "audio": "assets/audio/vocab/v36/prerequisite.mp3",
+      "example_audio": "assets/audio/vocab/v36/prerequisite-ex.mp3"
+    },
+    {
+      "word": "attendance",
+      "ipa": "/əˈtendəns/",
+      "pos": "n",
+      "meaning_vi": "sự có mặt, sự tham dự",
+      "example": "Attendance at the safety training is mandatory for all staff.",
+      "example_vi": "Việc tham dự buổi đào tạo an toàn là bắt buộc với toàn bộ nhân viên.",
+      "family": "attend (v), attendee (n)",
+      "collocations": [
+        "attendance record",
+        "mandatory attendance"
+      ],
+      "note_vi": "Part 5: attendance (sự tham dự) vs attendee (người tham dự) vs attendant (nhân viên phục vụ).",
+      "audio": "assets/audio/vocab/v36/attendance.mp3",
+      "example_audio": "assets/audio/vocab/v36/attendance-ex.mp3"
+    },
+    {
+      "word": "transcript",
+      "ipa": "/ˈtrænskrɪpt/",
+      "pos": "n",
+      "meaning_vi": "bảng điểm; bản ghi lời",
+      "example": "Please include an official transcript with your application.",
+      "example_vi": "Vui lòng nộp kèm bảng điểm chính thức cùng đơn đăng ký.",
+      "family": "transcribe (v)",
+      "collocations": [
+        "official transcript",
+        "transcript of the speech"
+      ],
+      "audio": "assets/audio/vocab/v36/transcript.mp3",
+      "example_audio": "assets/audio/vocab/v36/transcript-ex.mp3"
+    },
+    {
+      "word": "skill set",
+      "ipa": "/ˈskɪl set/",
+      "pos": "n",
+      "meaning_vi": "bộ kỹ năng",
+      "example": "The ideal candidate has a broad skill set in digital media.",
+      "example_vi": "Ứng viên lý tưởng có bộ kỹ năng rộng về truyền thông số.",
+      "audio": "assets/audio/vocab/v36/skill-set.mp3",
+      "example_audio": "assets/audio/vocab/v36/skill-set-ex.mp3"
+    },
+    {
+      "word": "upskill",
+      "ipa": "/ˈʌpskɪl/",
+      "pos": "v",
+      "meaning_vi": "nâng cao kỹ năng",
+      "example": "The company is investing in programs to upskill its workforce.",
+      "example_vi": "Công ty đang đầu tư vào các chương trình nâng cao kỹ năng cho lực lượng lao động.",
+      "family": "upskilling (n)",
+      "note_vi": "Liên quan: reskill = đào tạo kỹ năng mới.",
+      "audio": "assets/audio/vocab/v36/upskill.mp3",
+      "example_audio": "assets/audio/vocab/v36/upskill-ex.mp3"
+    },
+    {
+      "word": "instill",
+      "ipa": "/ɪnˈstɪl/",
+      "pos": "v",
+      "meaning_vi": "truyền đạt dần, thấm nhuần",
+      "example": "The program aims to instill a culture of safety in every employee.",
+      "example_vi": "Chương trình nhằm thấm nhuần văn hóa an toàn cho mọi nhân viên.",
+      "collocations": [
+        "instill confidence",
+        "instill A in B"
+      ],
+      "note_vi": "Cấu trúc: instill something IN someone.",
+      "audio": "assets/audio/vocab/v36/instill.mp3",
+      "example_audio": "assets/audio/vocab/v36/instill-ex.mp3"
+    },
+    {
+      "word": "tutorial",
+      "ipa": "/tuːˈtɔːriəl/",
+      "pos": "n",
+      "meaning_vi": "bài hướng dẫn",
+      "example": "Watch the video tutorial to learn how to set up your account.",
+      "example_vi": "Xem video hướng dẫn để biết cách thiết lập tài khoản.",
+      "family": "tutor (n)",
+      "collocations": [
+        "online tutorial",
+        "video tutorial"
+      ],
+      "audio": "assets/audio/vocab/v36/tutorial.mp3",
+      "example_audio": "assets/audio/vocab/v36/tutorial-ex.mp3"
+    },
+    {
+      "word": "faculty",
+      "ipa": "/ˈfæklti/",
+      "pos": "n",
+      "meaning_vi": "đội ngũ giảng viên",
+      "example": "The institute's faculty includes several industry experts.",
+      "example_vi": "Đội ngũ giảng viên của học viện gồm nhiều chuyên gia trong ngành.",
+      "collocations": [
+        "faculty member"
+      ],
+      "note_vi": "Nghĩa khác: khả năng (mental faculties).",
+      "audio": "assets/audio/vocab/v36/faculty.mp3",
+      "example_audio": "assets/audio/vocab/v36/faculty-ex.mp3"
+    }
+  ]
+}

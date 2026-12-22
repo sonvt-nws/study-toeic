@@ -1,0 +1,455 @@
+{
+  "id": "v33",
+  "title": "Research & Development",
+  "title_vi": "Nghiên cứu & phát triển",
+  "level": 3,
+  "words": [
+    {
+      "word": "laboratory",
+      "ipa": "/ˈlæbrətɔːri/",
+      "pos": "n",
+      "meaning_vi": "phòng thí nghiệm",
+      "example": "The samples were sent to an outside laboratory for testing.",
+      "example_vi": "Các mẫu đã được gửi đến phòng thí nghiệm bên ngoài để kiểm nghiệm.",
+      "collocations": [
+        "research laboratory",
+        "laboratory equipment"
+      ],
+      "note_vi": "Viết tắt: lab.",
+      "audio": "assets/audio/vocab/v33/laboratory.mp3",
+      "example_audio": "assets/audio/vocab/v33/laboratory-ex.mp3"
+    },
+    {
+      "word": "experiment",
+      "ipa": "/ɪkˈsperɪmənt/",
+      "pos": "n",
+      "meaning_vi": "cuộc thí nghiệm",
+      "example": "The team conducted a series of experiments on the new coating.",
+      "example_vi": "Nhóm đã tiến hành một loạt thí nghiệm với lớp phủ mới.",
+      "family": "experimental (adj), experimentation (n)",
+      "collocations": [
+        "conduct an experiment",
+        "carry out an experiment"
+      ],
+      "note_vi": "Động từ: experiment WITH something.",
+      "audio": "assets/audio/vocab/v33/experiment.mp3",
+      "example_audio": "assets/audio/vocab/v33/experiment-ex.mp3"
+    },
+    {
+      "word": "hypothesis",
+      "ipa": "/haɪˈpɑːθəsɪs/",
+      "pos": "n",
+      "meaning_vi": "giả thuyết",
+      "example": "The results of the study supported the researchers' hypothesis.",
+      "example_vi": "Kết quả nghiên cứu ủng hộ giả thuyết của các nhà nghiên cứu.",
+      "family": "hypothetical (adj)",
+      "collocations": [
+        "test a hypothesis"
+      ],
+      "note_vi": "Số nhiều: hypotheses /haɪˈpɑːθəsiːz/.",
+      "audio": "assets/audio/vocab/v33/hypothesis.mp3",
+      "example_audio": "assets/audio/vocab/v33/hypothesis-ex.mp3"
+    },
+    {
+      "word": "findings",
+      "ipa": "/ˈfaɪndɪŋz/",
+      "pos": "n",
+      "meaning_vi": "kết quả nghiên cứu, phát hiện",
+      "example": "Dr. Patel will present her findings at the conference next month.",
+      "example_vi": "Tiến sĩ Patel sẽ trình bày kết quả nghiên cứu tại hội nghị tháng tới.",
+      "family": "find (v)",
+      "collocations": [
+        "research findings",
+        "publish findings"
+      ],
+      "note_vi": "Thường dùng số nhiều.",
+      "audio": "assets/audio/vocab/v33/findings.mp3",
+      "example_audio": "assets/audio/vocab/v33/findings-ex.mp3"
+    },
+    {
+      "word": "breakthrough",
+      "ipa": "/ˈbreɪkθruː/",
+      "pos": "n",
+      "meaning_vi": "bước đột phá",
+      "example": "The lab announced a major breakthrough in battery technology.",
+      "example_vi": "Phòng thí nghiệm công bố một bước đột phá lớn về công nghệ pin.",
+      "family": "break through (phrv)",
+      "collocations": [
+        "major breakthrough",
+        "achieve a breakthrough"
+      ],
+      "audio": "assets/audio/vocab/v33/breakthrough.mp3",
+      "example_audio": "assets/audio/vocab/v33/breakthrough-ex.mp3"
+    },
+    {
+      "word": "pilot",
+      "ipa": "/ˈpaɪlət/",
+      "pos": "adj",
+      "meaning_vi": "thử nghiệm (quy mô nhỏ)",
+      "example": "The pilot program will run in three stores before a national launch.",
+      "example_vi": "Chương trình thử nghiệm sẽ chạy ở ba cửa hàng trước khi ra mắt toàn quốc.",
+      "collocations": [
+        "pilot program",
+        "pilot project",
+        "pilot study"
+      ],
+      "note_vi": "Động từ pilot = thử nghiệm: pilot a new system.",
+      "audio": "assets/audio/vocab/v33/pilot.mp3",
+      "example_audio": "assets/audio/vocab/v33/pilot-ex.mp3"
+    },
+    {
+      "word": "trial",
+      "ipa": "/ˈtraɪəl/",
+      "pos": "n",
+      "meaning_vi": "sự thử nghiệm; dùng thử",
+      "example": "The new software is available for a 30-day free trial.",
+      "example_vi": "Phần mềm mới có bản dùng thử miễn phí 30 ngày.",
+      "family": "try (v)",
+      "collocations": [
+        "free trial",
+        "trial period",
+        "on a trial basis"
+      ],
+      "note_vi": "Nghĩa khác: phiên tòa.",
+      "audio": "assets/audio/vocab/v33/trial.mp3",
+      "example_audio": "assets/audio/vocab/v33/trial-ex.mp3"
+    },
+    {
+      "word": "clinical",
+      "ipa": "/ˈklɪnɪkl/",
+      "pos": "adj",
+      "meaning_vi": "(thuộc) lâm sàng",
+      "example": "The drug is currently in the final stage of clinical trials.",
+      "example_vi": "Loại thuốc hiện đang ở giai đoạn cuối của thử nghiệm lâm sàng.",
+      "family": "clinic (n)",
+      "collocations": [
+        "clinical trial",
+        "clinical research"
+      ],
+      "audio": "assets/audio/vocab/v33/clinical.mp3",
+      "example_audio": "assets/audio/vocab/v33/clinical-ex.mp3"
+    },
+    {
+      "word": "methodology",
+      "ipa": "/ˌmeθəˈdɑːlədʒi/",
+      "pos": "n",
+      "meaning_vi": "phương pháp luận",
+      "example": "The report explains the methodology used to collect the data.",
+      "example_vi": "Báo cáo giải thích phương pháp được dùng để thu thập dữ liệu.",
+      "family": "method (n), methodical (adj)",
+      "collocations": [
+        "research methodology"
+      ],
+      "audio": "assets/audio/vocab/v33/methodology.mp3",
+      "example_audio": "assets/audio/vocab/v33/methodology-ex.mp3"
+    },
+    {
+      "word": "dataset",
+      "ipa": "/ˈdeɪtəset/",
+      "pos": "n",
+      "meaning_vi": "tập dữ liệu",
+      "example": "The analysts worked with a dataset of over one million transactions.",
+      "example_vi": "Các nhà phân tích làm việc với tập dữ liệu hơn một triệu giao dịch.",
+      "collocations": [
+        "large dataset"
+      ],
+      "note_vi": "Cũng viết: data set.",
+      "audio": "assets/audio/vocab/v33/dataset.mp3",
+      "example_audio": "assets/audio/vocab/v33/dataset-ex.mp3"
+    },
+    {
+      "word": "sample",
+      "ipa": "/ˈsæmpl/",
+      "pos": "n",
+      "meaning_vi": "mẫu (thử)",
+      "example": "A sample of 500 customers was selected for the study.",
+      "example_vi": "Một mẫu gồm 500 khách hàng đã được chọn cho nghiên cứu.",
+      "collocations": [
+        "random sample",
+        "sample size",
+        "free sample"
+      ],
+      "note_vi": "Động từ: sample = nếm thử, dùng thử.",
+      "audio": "assets/audio/vocab/v33/sample.mp3",
+      "example_audio": "assets/audio/vocab/v33/sample-ex.mp3"
+    },
+    {
+      "word": "variable",
+      "ipa": "/ˈveriəbl/",
+      "pos": "n",
+      "meaning_vi": "biến số",
+      "example": "Researchers tried to control every variable in the experiment.",
+      "example_vi": "Các nhà nghiên cứu cố gắng kiểm soát mọi biến số trong thí nghiệm.",
+      "family": "vary (v), variation (n)",
+      "note_vi": "Tính từ variable = thay đổi, không cố định (variable costs).",
+      "audio": "assets/audio/vocab/v33/variable.mp3",
+      "example_audio": "assets/audio/vocab/v33/variable-ex.mp3"
+    },
+    {
+      "word": "empirical",
+      "ipa": "/ɪmˈpɪrɪkl/",
+      "pos": "adj",
+      "meaning_vi": "dựa trên thực nghiệm",
+      "example": "There is little empirical evidence to support the claim.",
+      "example_vi": "Có rất ít bằng chứng thực nghiệm để ủng hộ nhận định đó.",
+      "family": "empirically (adv)",
+      "collocations": [
+        "empirical evidence",
+        "empirical data"
+      ],
+      "audio": "assets/audio/vocab/v33/empirical.mp3",
+      "example_audio": "assets/audio/vocab/v33/empirical-ex.mp3"
+    },
+    {
+      "word": "quantitative",
+      "ipa": "/ˈkwɑːntəteɪtɪv/",
+      "pos": "adj",
+      "meaning_vi": "định lượng",
+      "example": "The survey produced both quantitative and qualitative data.",
+      "example_vi": "Cuộc khảo sát tạo ra cả dữ liệu định lượng lẫn định tính.",
+      "family": "quantity (n), quantify (v)",
+      "collocations": [
+        "quantitative analysis",
+        "quantitative research"
+      ],
+      "audio": "assets/audio/vocab/v33/quantitative.mp3",
+      "example_audio": "assets/audio/vocab/v33/quantitative-ex.mp3"
+    },
+    {
+      "word": "qualitative",
+      "ipa": "/ˈkwɑːlɪteɪtɪv/",
+      "pos": "adj",
+      "meaning_vi": "định tính",
+      "example": "Focus groups provide qualitative insights into customer preferences.",
+      "example_vi": "Các nhóm thảo luận cung cấp hiểu biết định tính về sở thích khách hàng.",
+      "family": "quality (n)",
+      "collocations": [
+        "qualitative research"
+      ],
+      "note_vi": "Phân biệt quantitative (về số lượng) vs qualitative (về chất lượng).",
+      "audio": "assets/audio/vocab/v33/qualitative.mp3",
+      "example_audio": "assets/audio/vocab/v33/qualitative-ex.mp3"
+    },
+    {
+      "word": "peer review",
+      "ipa": "/ˌpɪr rɪˈvjuː/",
+      "pos": "n",
+      "meaning_vi": "bình duyệt (đồng nghiệp đánh giá)",
+      "example": "The paper was published after a rigorous peer review.",
+      "example_vi": "Bài báo được công bố sau quá trình bình duyệt nghiêm ngặt.",
+      "family": "peer-reviewed (adj)",
+      "collocations": [
+        "undergo peer review"
+      ],
+      "audio": "assets/audio/vocab/v33/peer-review.mp3",
+      "example_audio": "assets/audio/vocab/v33/peer-review-ex.mp3"
+    },
+    {
+      "word": "grant",
+      "ipa": "/ɡrænt/",
+      "pos": "n",
+      "meaning_vi": "khoản tài trợ",
+      "example": "The university received a government grant to study clean energy.",
+      "example_vi": "Trường đại học nhận được khoản tài trợ của chính phủ để nghiên cứu năng lượng sạch.",
+      "collocations": [
+        "research grant",
+        "apply for a grant",
+        "award a grant"
+      ],
+      "note_vi": "Động từ grant = cấp, cho phép: grant permission.",
+      "audio": "assets/audio/vocab/v33/grant.mp3",
+      "example_audio": "assets/audio/vocab/v33/grant-ex.mp3"
+    },
+    {
+      "word": "researcher",
+      "ipa": "/ˈriːsɜːrtʃər/",
+      "pos": "n",
+      "meaning_vi": "nhà nghiên cứu",
+      "example": "The company is hiring researchers with experience in data science.",
+      "example_vi": "Công ty đang tuyển nhà nghiên cứu có kinh nghiệm về khoa học dữ liệu.",
+      "family": "research (n/v)",
+      "collocations": [
+        "lead researcher"
+      ],
+      "note_vi": "research là danh từ không đếm được: do research (không nói 'a research').",
+      "audio": "assets/audio/vocab/v33/researcher.mp3",
+      "example_audio": "assets/audio/vocab/v33/researcher-ex.mp3"
+    },
+    {
+      "word": "invention",
+      "ipa": "/ɪnˈvenʃn/",
+      "pos": "n",
+      "meaning_vi": "phát minh",
+      "example": "The engineer applied for a patent on her latest invention.",
+      "example_vi": "Kỹ sư đã nộp đơn xin bằng sáng chế cho phát minh mới nhất.",
+      "family": "invent (v), inventor (n), inventive (adj)",
+      "note_vi": "Part 5: invention (vật/việc) vs inventor (người).",
+      "audio": "assets/audio/vocab/v33/invention.mp3",
+      "example_audio": "assets/audio/vocab/v33/invention-ex.mp3"
+    },
+    {
+      "word": "conduct",
+      "ipa": "/kənˈdʌkt/",
+      "pos": "v",
+      "meaning_vi": "tiến hành, thực hiện",
+      "example": "The marketing team will conduct interviews with 50 users.",
+      "example_vi": "Nhóm marketing sẽ tiến hành phỏng vấn 50 người dùng.",
+      "family": "conduct (n) /ˈkɑːndʌkt/",
+      "collocations": [
+        "conduct research",
+        "conduct a study",
+        "conduct a survey"
+      ],
+      "note_vi": "Danh từ conduct /ˈkɑːndʌkt/ = hạnh kiểm, cách cư xử (code of conduct).",
+      "audio": "assets/audio/vocab/v33/conduct.mp3",
+      "example_audio": "assets/audio/vocab/v33/conduct-ex.mp3"
+    },
+    {
+      "word": "replicate",
+      "ipa": "/ˈreplɪkeɪt/",
+      "pos": "v",
+      "meaning_vi": "lặp lại (thí nghiệm), tái tạo",
+      "example": "Other labs were unable to replicate the results.",
+      "example_vi": "Các phòng thí nghiệm khác không thể lặp lại kết quả.",
+      "family": "replication (n)",
+      "collocations": [
+        "replicate results",
+        "replicate success"
+      ],
+      "audio": "assets/audio/vocab/v33/replicate.mp3",
+      "example_audio": "assets/audio/vocab/v33/replicate-ex.mp3"
+    },
+    {
+      "word": "verify",
+      "ipa": "/ˈverɪfaɪ/",
+      "pos": "v",
+      "meaning_vi": "xác minh, kiểm chứng",
+      "example": "Please verify the accuracy of the figures before publishing the report.",
+      "example_vi": "Vui lòng xác minh độ chính xác của số liệu trước khi công bố báo cáo.",
+      "family": "verification (n)",
+      "collocations": [
+        "verify information",
+        "verify identity"
+      ],
+      "audio": "assets/audio/vocab/v33/verify.mp3",
+      "example_audio": "assets/audio/vocab/v33/verify-ex.mp3"
+    },
+    {
+      "word": "iteration",
+      "ipa": "/ˌɪtəˈreɪʃn/",
+      "pos": "n",
+      "meaning_vi": "phiên bản (lần lặp); sự lặp lại",
+      "example": "The latest iteration of the app is faster and easier to use.",
+      "example_vi": "Phiên bản mới nhất của ứng dụng nhanh và dễ dùng hơn.",
+      "family": "iterate (v), iterative (adj)",
+      "collocations": [
+        "latest iteration",
+        "iterative process"
+      ],
+      "audio": "assets/audio/vocab/v33/iteration.mp3",
+      "example_audio": "assets/audio/vocab/v33/iteration-ex.mp3"
+    },
+    {
+      "word": "proof of concept",
+      "ipa": "/ˌpruːf əv ˈkɑːnsept/",
+      "pos": "n",
+      "meaning_vi": "bằng chứng khả thi (của ý tưởng)",
+      "example": "The engineers built a simple proof of concept to show investors.",
+      "example_vi": "Các kỹ sư xây dựng một bản chứng minh khả thi đơn giản để trình nhà đầu tư.",
+      "audio": "assets/audio/vocab/v33/proof-of-concept.mp3",
+      "example_audio": "assets/audio/vocab/v33/proof-of-concept-ex.mp3"
+    },
+    {
+      "word": "groundbreaking",
+      "ipa": "/ˈɡraʊndbreɪkɪŋ/",
+      "pos": "adj",
+      "meaning_vi": "đột phá, tiên phong",
+      "example": "The firm is known for its groundbreaking work in medical imaging.",
+      "example_vi": "Công ty nổi tiếng với các công trình tiên phong về chẩn đoán hình ảnh.",
+      "collocations": [
+        "groundbreaking research",
+        "groundbreaking ceremony"
+      ],
+      "note_vi": "groundbreaking ceremony = lễ động thổ.",
+      "audio": "assets/audio/vocab/v33/groundbreaking.mp3",
+      "example_audio": "assets/audio/vocab/v33/groundbreaking-ex.mp3"
+    },
+    {
+      "word": "state-of-the-art",
+      "ipa": "/ˌsteɪt əv ði ˈɑːrt/",
+      "pos": "adj",
+      "meaning_vi": "tối tân, hiện đại nhất",
+      "example": "The new research center is equipped with state-of-the-art facilities.",
+      "example_vi": "Trung tâm nghiên cứu mới được trang bị cơ sở vật chất tối tân.",
+      "collocations": [
+        "state-of-the-art equipment",
+        "state-of-the-art technology"
+      ],
+      "note_vi": "Đồng nghĩa: cutting-edge, advanced.",
+      "audio": "assets/audio/vocab/v33/state-of-the-art.mp3",
+      "example_audio": "assets/audio/vocab/v33/state-of-the-art-ex.mp3"
+    },
+    {
+      "word": "compile",
+      "ipa": "/kəmˈpaɪl/",
+      "pos": "v",
+      "meaning_vi": "biên soạn, tổng hợp",
+      "example": "Our assistant compiled the survey results into a single report.",
+      "example_vi": "Trợ lý của chúng tôi đã tổng hợp kết quả khảo sát thành một báo cáo.",
+      "family": "compilation (n)",
+      "collocations": [
+        "compile data",
+        "compile a list",
+        "compile a report"
+      ],
+      "audio": "assets/audio/vocab/v33/compile.mp3",
+      "example_audio": "assets/audio/vocab/v33/compile-ex.mp3"
+    },
+    {
+      "word": "observation",
+      "ipa": "/ˌɑːbzərˈveɪʃn/",
+      "pos": "n",
+      "meaning_vi": "sự quan sát; nhận xét",
+      "example": "The study is based on six months of observation in retail stores.",
+      "example_vi": "Nghiên cứu dựa trên sáu tháng quan sát tại các cửa hàng bán lẻ.",
+      "family": "observe (v), observant (adj)",
+      "collocations": [
+        "careful observation",
+        "make an observation"
+      ],
+      "audio": "assets/audio/vocab/v33/observation.mp3",
+      "example_audio": "assets/audio/vocab/v33/observation-ex.mp3"
+    },
+    {
+      "word": "correlation",
+      "ipa": "/ˌkɔːrəˈleɪʃn/",
+      "pos": "n",
+      "meaning_vi": "mối tương quan",
+      "example": "The data shows a strong correlation between training and productivity.",
+      "example_vi": "Dữ liệu cho thấy mối tương quan chặt chẽ giữa đào tạo và năng suất.",
+      "family": "correlate (v)",
+      "collocations": [
+        "correlation between A and B",
+        "strong correlation"
+      ],
+      "audio": "assets/audio/vocab/v33/correlation.mp3",
+      "example_audio": "assets/audio/vocab/v33/correlation-ex.mp3"
+    },
+    {
+      "word": "conclusive",
+      "ipa": "/kənˈkluːsɪv/",
+      "pos": "adj",
+      "meaning_vi": "mang tính kết luận, thuyết phục",
+      "example": "More testing is needed before we can reach conclusive results.",
+      "example_vi": "Cần thử nghiệm thêm trước khi đạt được kết quả mang tính kết luận.",
+      "family": "conclude (v), conclusion (n), conclusively (adv)",
+      "collocations": [
+        "conclusive evidence",
+        "conclusive results"
+      ],
+      "note_vi": "Trái nghĩa: inconclusive.",
+      "audio": "assets/audio/vocab/v33/conclusive.mp3",
+      "example_audio": "assets/audio/vocab/v33/conclusive-ex.mp3"
+    }
+  ]
+}

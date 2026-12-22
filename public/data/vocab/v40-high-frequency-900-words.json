@@ -1,0 +1,423 @@
+{
+  "id": "v40",
+  "title": "High-Frequency 900+ Words",
+  "title_vi": "Từ vựng tần suất cao mục tiêu 900+",
+  "level": 3,
+  "words": [
+    {
+      "word": "proximity",
+      "ipa": "/prɑːkˈsɪməti/",
+      "pos": "n",
+      "meaning_vi": "sự gần gũi (về vị trí)",
+      "example": "The hotel's proximity to the convention center makes it popular with business travelers.",
+      "example_vi": "Vị trí gần trung tâm hội nghị khiến khách sạn được giới doanh nhân ưa chuộng.",
+      "collocations": [
+        "in close proximity to",
+        "proximity to"
+      ],
+      "note_vi": "Part 5: 'its proximity TO the airport'.",
+      "audio": "assets/audio/vocab/v40/proximity.mp3",
+      "example_audio": "assets/audio/vocab/v40/proximity-ex.mp3"
+    },
+    {
+      "word": "mitigate",
+      "ipa": "/ˈmɪtɪɡeɪt/",
+      "pos": "v",
+      "meaning_vi": "giảm nhẹ, làm dịu bớt",
+      "example": "The company took steps to mitigate the risk of supply shortages.",
+      "example_vi": "Công ty đã thực hiện các bước để giảm thiểu rủi ro thiếu hụt nguồn cung.",
+      "family": "mitigation (n)",
+      "collocations": [
+        "mitigate risks",
+        "mitigate the impact"
+      ],
+      "note_vi": "Đồng nghĩa: alleviate, lessen.",
+      "audio": "assets/audio/vocab/v40/mitigate.mp3",
+      "example_audio": "assets/audio/vocab/v40/mitigate-ex.mp3"
+    },
+    {
+      "word": "envision",
+      "ipa": "/ɪnˈvɪʒn/",
+      "pos": "v",
+      "meaning_vi": "hình dung, mường tượng",
+      "example": "The CEO envisions a future in which all stores run on solar power.",
+      "example_vi": "CEO hình dung một tương lai mà mọi cửa hàng đều chạy bằng năng lượng mặt trời.",
+      "family": "vision (n)",
+      "note_vi": "envision + V-ing / noun (không dùng to-V).",
+      "audio": "assets/audio/vocab/v40/envision.mp3",
+      "example_audio": "assets/audio/vocab/v40/envision-ex.mp3"
+    },
+    {
+      "word": "extensive",
+      "ipa": "/ɪkˈstensɪv/",
+      "pos": "adj",
+      "meaning_vi": "rộng rãi, sâu rộng",
+      "example": "Applicants with extensive experience in logistics are preferred.",
+      "example_vi": "Ưu tiên ứng viên có kinh nghiệm sâu rộng về hậu cần.",
+      "family": "extend (v), extension (n), extensively (adv)",
+      "collocations": [
+        "extensive experience",
+        "extensive research",
+        "extensive renovations"
+      ],
+      "note_vi": "extensive (rộng, nhiều) vs expensive (đắt).",
+      "audio": "assets/audio/vocab/v40/extensive.mp3",
+      "example_audio": "assets/audio/vocab/v40/extensive-ex.mp3"
+    },
+    {
+      "word": "commence",
+      "ipa": "/kəˈmens/",
+      "pos": "v",
+      "meaning_vi": "bắt đầu (trang trọng)",
+      "example": "Construction of the new terminal will commence in April.",
+      "example_vi": "Việc xây dựng nhà ga mới sẽ bắt đầu vào tháng Tư.",
+      "family": "commencement (n)",
+      "collocations": [
+        "commence operations"
+      ],
+      "note_vi": "commence + V-ing / noun; commencement ceremony = lễ tốt nghiệp.",
+      "audio": "assets/audio/vocab/v40/commence.mp3",
+      "example_audio": "assets/audio/vocab/v40/commence-ex.mp3"
+    },
+    {
+      "word": "bolster",
+      "ipa": "/ˈboʊlstər/",
+      "pos": "v",
+      "meaning_vi": "củng cố, tăng cường",
+      "example": "The new product line is expected to bolster sales in the third quarter.",
+      "example_vi": "Dòng sản phẩm mới được kỳ vọng sẽ thúc đẩy doanh số quý ba.",
+      "collocations": [
+        "bolster sales",
+        "bolster confidence"
+      ],
+      "audio": "assets/audio/vocab/v40/bolster.mp3",
+      "example_audio": "assets/audio/vocab/v40/bolster-ex.mp3"
+    },
+    {
+      "word": "culminate",
+      "ipa": "/ˈkʌlmɪneɪt/",
+      "pos": "v",
+      "meaning_vi": "lên đến đỉnh điểm, kết thúc bằng",
+      "example": "The week-long festival will culminate in a fireworks display.",
+      "example_vi": "Lễ hội kéo dài một tuần sẽ kết thúc bằng màn bắn pháo hoa.",
+      "family": "culmination (n)",
+      "collocations": [
+        "culminate in"
+      ],
+      "note_vi": "Luôn đi với IN: culminate in something.",
+      "audio": "assets/audio/vocab/v40/culminate.mp3",
+      "example_audio": "assets/audio/vocab/v40/culminate-ex.mp3"
+    },
+    {
+      "word": "discerning",
+      "ipa": "/dɪˈsɜːrnɪŋ/",
+      "pos": "adj",
+      "meaning_vi": "sành sỏi, tinh tường",
+      "example": "The boutique caters to discerning customers who value quality.",
+      "example_vi": "Cửa hàng phục vụ những khách hàng sành sỏi coi trọng chất lượng.",
+      "family": "discern (v)",
+      "collocations": [
+        "discerning customers",
+        "discerning travelers"
+      ],
+      "audio": "assets/audio/vocab/v40/discerning.mp3",
+      "example_audio": "assets/audio/vocab/v40/discerning-ex.mp3"
+    },
+    {
+      "word": "diligent",
+      "ipa": "/ˈdɪlɪdʒənt/",
+      "pos": "adj",
+      "meaning_vi": "siêng năng, cần mẫn",
+      "example": "Thanks to the team's diligent efforts, the project finished early.",
+      "example_vi": "Nhờ nỗ lực cần mẫn của nhóm, dự án đã hoàn thành sớm.",
+      "family": "diligence (n), diligently (adv)",
+      "collocations": [
+        "diligent effort",
+        "work diligently"
+      ],
+      "note_vi": "due diligence = thẩm định (trước khi đầu tư/mua bán).",
+      "audio": "assets/audio/vocab/v40/diligent.mp3",
+      "example_audio": "assets/audio/vocab/v40/diligent-ex.mp3"
+    },
+    {
+      "word": "prominent",
+      "ipa": "/ˈprɑːmɪnənt/",
+      "pos": "adj",
+      "meaning_vi": "nổi bật, có tiếng",
+      "example": "A prominent architect was hired to design the new headquarters.",
+      "example_vi": "Một kiến trúc sư nổi tiếng được thuê thiết kế trụ sở mới.",
+      "family": "prominence (n), prominently (adv)",
+      "collocations": [
+        "prominent figure",
+        "prominently displayed"
+      ],
+      "audio": "assets/audio/vocab/v40/prominent.mp3",
+      "example_audio": "assets/audio/vocab/v40/prominent-ex.mp3"
+    },
+    {
+      "word": "noteworthy",
+      "ipa": "/ˈnoʊtwɜːrði/",
+      "pos": "adj",
+      "meaning_vi": "đáng chú ý",
+      "example": "The most noteworthy change is the new online booking system.",
+      "example_vi": "Thay đổi đáng chú ý nhất là hệ thống đặt chỗ trực tuyến mới.",
+      "note_vi": "Đồng nghĩa: notable, remarkable.",
+      "audio": "assets/audio/vocab/v40/noteworthy.mp3",
+      "example_audio": "assets/audio/vocab/v40/noteworthy-ex.mp3"
+    },
+    {
+      "word": "tangible",
+      "ipa": "/ˈtændʒəbl/",
+      "pos": "adj",
+      "meaning_vi": "hữu hình, cụ thể",
+      "example": "The training program has produced tangible results.",
+      "example_vi": "Chương trình đào tạo đã mang lại kết quả cụ thể.",
+      "family": "tangibly (adv)",
+      "collocations": [
+        "tangible benefits",
+        "tangible results",
+        "tangible assets"
+      ],
+      "note_vi": "Trái nghĩa: intangible.",
+      "audio": "assets/audio/vocab/v40/tangible.mp3",
+      "example_audio": "assets/audio/vocab/v40/tangible-ex.mp3"
+    },
+    {
+      "word": "aforementioned",
+      "ipa": "/əˈfɔːrmenʃənd/",
+      "pos": "adj",
+      "meaning_vi": "đã đề cập ở trên",
+      "example": "The aforementioned changes will take effect on July 1.",
+      "example_vi": "Những thay đổi nêu trên sẽ có hiệu lực từ ngày 1/7.",
+      "note_vi": "Văn phong trang trọng, hay gặp trong thông báo và email Part 7.",
+      "audio": "assets/audio/vocab/v40/aforementioned.mp3",
+      "example_audio": "assets/audio/vocab/v40/aforementioned-ex.mp3"
+    },
+    {
+      "word": "forthcoming",
+      "ipa": "/ˌfɔːrθˈkʌmɪŋ/",
+      "pos": "adj",
+      "meaning_vi": "sắp tới; sẵn sàng cung cấp",
+      "example": "Details of the forthcoming merger will be announced next week.",
+      "example_vi": "Chi tiết vụ sáp nhập sắp tới sẽ được công bố vào tuần sau.",
+      "collocations": [
+        "forthcoming event",
+        "forthcoming publication"
+      ],
+      "note_vi": "be forthcoming WITH information = sẵn lòng cung cấp thông tin.",
+      "audio": "assets/audio/vocab/v40/forthcoming.mp3",
+      "example_audio": "assets/audio/vocab/v40/forthcoming-ex.mp3"
+    },
+    {
+      "word": "whereby",
+      "ipa": "/werˈbaɪ/",
+      "pos": "conj",
+      "meaning_vi": "nhờ đó, theo đó",
+      "example": "We introduced a system whereby customers can track orders online.",
+      "example_vi": "Chúng tôi giới thiệu một hệ thống mà nhờ đó khách hàng có thể theo dõi đơn hàng trực tuyến.",
+      "note_vi": "whereby = by which; dùng trong văn bản trang trọng.",
+      "audio": "assets/audio/vocab/v40/whereby.mp3",
+      "example_audio": "assets/audio/vocab/v40/whereby-ex.mp3"
+    },
+    {
+      "word": "notwithstanding",
+      "ipa": "/ˌnɑːtwɪθˈstændɪŋ/",
+      "pos": "prep",
+      "meaning_vi": "mặc dù, bất chấp",
+      "example": "Notwithstanding the delays, the project was completed within budget.",
+      "example_vi": "Mặc dù có chậm trễ, dự án vẫn hoàn thành trong ngân sách.",
+      "note_vi": "Đồng nghĩa: despite, in spite of; có thể đứng sau danh từ (the delays notwithstanding).",
+      "audio": "assets/audio/vocab/v40/notwithstanding.mp3",
+      "example_audio": "assets/audio/vocab/v40/notwithstanding-ex.mp3"
+    },
+    {
+      "word": "albeit",
+      "ipa": "/ˌɔːlˈbiːɪt/",
+      "pos": "conj",
+      "meaning_vi": "mặc dù (là)",
+      "example": "Sales increased, albeit at a slower rate than last year.",
+      "example_vi": "Doanh số tăng, mặc dù với tốc độ chậm hơn năm ngoái.",
+      "note_vi": "albeit + tính từ/trạng từ/cụm từ (không đi với mệnh đề đầy đủ).",
+      "audio": "assets/audio/vocab/v40/albeit.mp3",
+      "example_audio": "assets/audio/vocab/v40/albeit-ex.mp3"
+    },
+    {
+      "word": "henceforth",
+      "ipa": "/ˌhensˈfɔːrθ/",
+      "pos": "adv",
+      "meaning_vi": "từ nay về sau",
+      "example": "Henceforth, all travel requests must be submitted online.",
+      "example_vi": "Từ nay về sau, mọi yêu cầu công tác phải được nộp trực tuyến.",
+      "note_vi": "Đồng nghĩa: from now on.",
+      "audio": "assets/audio/vocab/v40/henceforth.mp3",
+      "example_audio": "assets/audio/vocab/v40/henceforth-ex.mp3"
+    },
+    {
+      "word": "solicit",
+      "ipa": "/səˈlɪsɪt/",
+      "pos": "v",
+      "meaning_vi": "xin, kêu gọi (ý kiến, tài trợ)",
+      "example": "The committee is soliciting feedback from employees on the new policy.",
+      "example_vi": "Ủy ban đang thu thập ý kiến của nhân viên về chính sách mới.",
+      "family": "solicitation (n)",
+      "collocations": [
+        "solicit feedback",
+        "solicit donations",
+        "solicit bids"
+      ],
+      "note_vi": "unsolicited = không được yêu cầu (unsolicited e-mail).",
+      "audio": "assets/audio/vocab/v40/solicit.mp3",
+      "example_audio": "assets/audio/vocab/v40/solicit-ex.mp3"
+    },
+    {
+      "word": "relinquish",
+      "ipa": "/rɪˈlɪŋkwɪʃ/",
+      "pos": "v",
+      "meaning_vi": "từ bỏ, nhường lại",
+      "example": "Mr. Ortiz will relinquish his role as chairman at the end of the year.",
+      "example_vi": "Ông Ortiz sẽ thôi giữ vai trò chủ tịch vào cuối năm.",
+      "collocations": [
+        "relinquish control",
+        "relinquish a position"
+      ],
+      "audio": "assets/audio/vocab/v40/relinquish.mp3",
+      "example_audio": "assets/audio/vocab/v40/relinquish-ex.mp3"
+    },
+    {
+      "word": "adjacent",
+      "ipa": "/əˈdʒeɪsnt/",
+      "pos": "adj",
+      "meaning_vi": "kế bên, liền kề",
+      "example": "Parking is available in the lot adjacent to the building.",
+      "example_vi": "Có chỗ đỗ xe ở bãi liền kề tòa nhà.",
+      "collocations": [
+        "adjacent to"
+      ],
+      "note_vi": "Luôn đi với TO: adjacent to something.",
+      "audio": "assets/audio/vocab/v40/adjacent.mp3",
+      "example_audio": "assets/audio/vocab/v40/adjacent-ex.mp3"
+    },
+    {
+      "word": "arguably",
+      "ipa": "/ˈɑːrɡjuəbli/",
+      "pos": "adv",
+      "meaning_vi": "có thể cho rằng, được xem là",
+      "example": "It is arguably the best-designed product on the market.",
+      "example_vi": "Có thể nói đây là sản phẩm được thiết kế tốt nhất trên thị trường.",
+      "family": "argue (v), arguable (adj)",
+      "note_vi": "Thường đứng trước so sánh nhất.",
+      "audio": "assets/audio/vocab/v40/arguably.mp3",
+      "example_audio": "assets/audio/vocab/v40/arguably-ex.mp3"
+    },
+    {
+      "word": "predominantly",
+      "ipa": "/prɪˈdɑːmɪnəntli/",
+      "pos": "adv",
+      "meaning_vi": "chủ yếu, phần lớn",
+      "example": "Our customers are predominantly small and medium-sized businesses.",
+      "example_vi": "Khách hàng của chúng tôi chủ yếu là doanh nghiệp vừa và nhỏ.",
+      "family": "predominant (adj), predominate (v)",
+      "note_vi": "Đồng nghĩa: mainly, primarily, largely.",
+      "audio": "assets/audio/vocab/v40/predominantly.mp3",
+      "example_audio": "assets/audio/vocab/v40/predominantly-ex.mp3"
+    },
+    {
+      "word": "intermittent",
+      "ipa": "/ˌɪntərˈmɪtənt/",
+      "pos": "adj",
+      "meaning_vi": "gián đoạn, không liên tục",
+      "example": "Intermittent power outages are expected during the upgrade.",
+      "example_vi": "Dự kiến sẽ mất điện gián đoạn trong quá trình nâng cấp.",
+      "family": "intermittently (adv)",
+      "collocations": [
+        "intermittent delays",
+        "intermittent rain"
+      ],
+      "audio": "assets/audio/vocab/v40/intermittent.mp3",
+      "example_audio": "assets/audio/vocab/v40/intermittent-ex.mp3"
+    },
+    {
+      "word": "concurrently",
+      "ipa": "/kənˈkɜːrəntli/",
+      "pos": "adv",
+      "meaning_vi": "đồng thời",
+      "example": "The two training sessions will run concurrently in different rooms.",
+      "example_vi": "Hai buổi đào tạo sẽ diễn ra đồng thời ở hai phòng khác nhau.",
+      "family": "concurrent (adj)",
+      "note_vi": "Đồng nghĩa: simultaneously, at the same time.",
+      "audio": "assets/audio/vocab/v40/concurrently.mp3",
+      "example_audio": "assets/audio/vocab/v40/concurrently-ex.mp3"
+    },
+    {
+      "word": "deem",
+      "ipa": "/diːm/",
+      "pos": "v",
+      "meaning_vi": "cho là, coi là",
+      "example": "The manager will take whatever action is deemed necessary.",
+      "example_vi": "Quản lý sẽ thực hiện bất kỳ hành động nào được cho là cần thiết.",
+      "collocations": [
+        "deem it necessary",
+        "be deemed appropriate"
+      ],
+      "note_vi": "Cấu trúc: deem + O + adj; bị động: be deemed (to be) + adj.",
+      "audio": "assets/audio/vocab/v40/deem.mp3",
+      "example_audio": "assets/audio/vocab/v40/deem-ex.mp3"
+    },
+    {
+      "word": "encompass",
+      "ipa": "/ɪnˈkʌmpəs/",
+      "pos": "v",
+      "meaning_vi": "bao gồm, bao quát",
+      "example": "The new role encompasses both marketing and public relations.",
+      "example_vi": "Vai trò mới bao gồm cả marketing và quan hệ công chúng.",
+      "note_vi": "Đồng nghĩa: include, cover.",
+      "audio": "assets/audio/vocab/v40/encompass.mp3",
+      "example_audio": "assets/audio/vocab/v40/encompass-ex.mp3"
+    },
+    {
+      "word": "exemplary",
+      "ipa": "/ɪɡˈzempləri/",
+      "pos": "adj",
+      "meaning_vi": "mẫu mực, gương mẫu",
+      "example": "Ms. Chen received an award for her exemplary customer service.",
+      "example_vi": "Bà Chen nhận giải thưởng nhờ dịch vụ khách hàng mẫu mực.",
+      "family": "exemplify (v), example (n)",
+      "collocations": [
+        "exemplary service",
+        "exemplary performance"
+      ],
+      "audio": "assets/audio/vocab/v40/exemplary.mp3",
+      "example_audio": "assets/audio/vocab/v40/exemplary-ex.mp3"
+    },
+    {
+      "word": "impeccable",
+      "ipa": "/ɪmˈpekəbl/",
+      "pos": "adj",
+      "meaning_vi": "hoàn hảo, không chê vào đâu được",
+      "example": "The restaurant is known for its impeccable service.",
+      "example_vi": "Nhà hàng nổi tiếng với dịch vụ hoàn hảo.",
+      "family": "impeccably (adv)",
+      "collocations": [
+        "impeccable service",
+        "impeccable record"
+      ],
+      "audio": "assets/audio/vocab/v40/impeccable.mp3",
+      "example_audio": "assets/audio/vocab/v40/impeccable-ex.mp3"
+    },
+    {
+      "word": "unanimously",
+      "ipa": "/juˈnænɪməsli/",
+      "pos": "adv",
+      "meaning_vi": "nhất trí, đồng lòng",
+      "example": "The board unanimously approved the budget for next year.",
+      "example_vi": "Hội đồng quản trị đã nhất trí thông qua ngân sách năm sau.",
+      "family": "unanimous (adj)",
+      "collocations": [
+        "unanimously approve",
+        "unanimously elected"
+      ],
+      "audio": "assets/audio/vocab/v40/unanimously.mp3",
+      "example_audio": "assets/audio/vocab/v40/unanimously-ex.mp3"
+    }
+  ]
+}

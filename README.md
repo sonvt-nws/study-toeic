@@ -10,10 +10,10 @@ Chạy hoàn toàn tĩnh trên **GitHub Pages**: không cần server hay databas
 | Mục | Nội dung |
 |---|---|
 | 🗺️ **Lộ trình 12 tuần** | 84 ngày, 4 giai đoạn (Xây nền → Kỹ năng LR → Nâng cao & SW → Luyện đề). Mỗi ngày có danh sách nhiệm vụ; làm xong thì nhiệm vụ tự được đánh dấu. |
-| 📚 **Từ vựng** | 30 chủ đề × 30 từ (900 từ), có IPA, ví dụ, họ từ và bẫy TOEIC. Học bằng flashcard lặp lại ngắt quãng (Leitner), kèm quiz nghĩa/nghe. |
+| 📚 **Từ vựng** | 40 chủ đề × 30 từ (1.200 từ, có audio phát âm), có IPA, ví dụ, họ từ và bẫy TOEIC. Học bằng flashcard lặp lại ngắt quãng (Leitner), kèm quiz nghĩa/nghe. |
 | ✏️ **Ngữ pháp** | 24 chủ điểm, giải thích bằng tiếng Việt cho người mất gốc. Mỗi bài có 15 câu luyện kiểu Part 5 kèm giải thích. |
-| 🎧 **Listening** | Part 1–4 đúng format ETS (ảnh chụp thật, hỏi–đáp, hội thoại 3 người, câu hỏi biểu đồ, câu hỏi hàm ý). Audio mp3 giọng neural theo 4 accent Mỹ/Anh/Úc(+NZ)/Canada, mỗi người nói một giọng; trình phát có tua, đổi tốc độ, bấm từng câu transcript để nghe lại (shadowing). |
-| 📖 **Reading** | Part 5 (300 câu, 10 set), Part 6 (28 đoạn, có câu chèn), Part 7 (40 đoạn đơn có chuỗi tin nhắn, 24 bộ đoạn đôi/ba). Có đồng hồ bấm giờ và giải thích dẫn chứng. |
+| 🎧 **Listening** | Part 1–4 đúng format ETS: 80 câu ảnh chụp thật, 300 câu hỏi–đáp, 100 hội thoại, 74 bài nói ( hỏi–đáp, hội thoại 3 người, câu hỏi biểu đồ, câu hỏi hàm ý). Audio mp3 giọng neural theo 4 accent Mỹ/Anh/Úc(+NZ)/Canada, mỗi người nói một giọng; trình phát có tua, đổi tốc độ, bấm từng câu transcript để nghe lại (shadowing). Thêm 40 bài **giọng người thật** VOA Learning English (public domain) có câu hỏi. |
+| 📖 **Reading** | Part 5 (450 câu, 15 set), Part 6 (44 đoạn, có câu chèn), Part 7 (70 đoạn đơn có chuỗi tin nhắn, 40 bộ đoạn đôi/ba). Có đồng hồ bấm giờ và giải thích dẫn chứng. |
 | 🎤 **Speaking** | 5 dạng câu hỏi (Q1–11), bấm giờ chuẩn bị và trả lời đúng như đề, ghi âm để nghe lại, nhận diện giọng nói, bài mẫu và ghi chú phát âm. |
 | 📝 **Writing** | Q1–5 viết câu theo tranh, Q6–7 trả lời email, Q8 bài luận. Có đồng hồ, đếm từ, checklist tự chấm và bài mẫu. |
 | 🏁 **Thi thử** | Mini test LR 50 câu, Full test LR 200 câu (ước tính điểm theo thang 990), thi thử SW đầy đủ. Có lịch sử điểm. |
@@ -29,7 +29,7 @@ public/
     roadmap.json           ← lộ trình 12 tuần, sinh từ tools/build-roadmap.mjs
     strategies.json        ← cấu trúc đề + mẹo từng part
     scenes.json            ← mô tả các ảnh minh họa
-    vocab/vNN-*.json       ← 30 chủ đề từ vựng
+    vocab/vNN-*.json       ← 40 chủ đề từ vựng
     grammar/gNN-*.json     ← 24 bài ngữ pháp
     listening/part1..4.json
     reading/part5-set1..5.json, part6.json, part7-single.json, part7-multi.json

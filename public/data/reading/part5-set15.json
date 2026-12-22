@@ -1,0 +1,457 @@
+{
+  "part": 5,
+  "set": 15,
+  "title": "Set 15 – Mixed real-test D (900+)",
+  "items": [
+    {
+      "id": "r5-421",
+      "level": 2,
+      "q": "The CEO's remarks were deliberately ------- so as not to alarm investors.",
+      "options": [
+        "understating",
+        "understatement",
+        "understated",
+        "understate"
+      ],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Sau 'were' + trạng từ 'deliberately' cần tính từ/quá khứ phân từ mô tả lời phát biểu → 'understated' (nói giảm, kiềm chế). Bẫy: 'understating' (tiếp diễn chủ động) sai vì lời phát biểu không tự 'nói giảm' cái gì; 'understatement' là danh từ.",
+      "translation_vi": "Những phát biểu của CEO được cố ý nói giảm nhẹ để không làm các nhà đầu tư hoảng sợ."
+    },
+    {
+      "id": "r5-422",
+      "level": 2,
+      "q": "The partners signed a ------- arrangement to share distribution costs.",
+      "options": [
+        "mutual benefit",
+        "mutually beneficial",
+        "beneficially mutual",
+        "mutually benefit"
+      ],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "Trước danh từ 'arrangement' cần cụm tính từ: trạng từ 'mutually' + tính từ 'beneficial' (đôi bên cùng có lợi). Bẫy: 'mutual benefit' là cụm danh từ; 'mutually benefit' chứa động từ, sai vị trí.",
+      "translation_vi": "Các đối tác đã ký một thỏa thuận đôi bên cùng có lợi để chia sẻ chi phí phân phối."
+    },
+    {
+      "id": "r5-423",
+      "level": 2,
+      "q": "Ms. Dubois ------- for the company for nearly a decade when she was appointed vice president.",
+      "options": [
+        "has been working",
+        "is working",
+        "had been working",
+        "will have worked"
+      ],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "Hành động kéo dài trước một mốc quá khứ (when she was appointed) → quá khứ hoàn thành tiếp diễn 'had been working'. Bẫy: 'has been working' chỉ kéo dài đến hiện tại, mâu thuẫn với mốc quá khứ.",
+      "translation_vi": "Cô Dubois đã làm việc cho công ty gần một thập kỷ khi được bổ nhiệm làm phó chủ tịch."
+    },
+    {
+      "id": "r5-424",
+      "level": 2,
+      "q": "The firm is committed to ------- its carbon emissions by thirty percent over the next five years.",
+      "options": [
+        "reduce",
+        "be reduced",
+        "have reduced",
+        "reducing"
+      ],
+      "answer": 3,
+      "category": "gerund-infinitive",
+      "explain_vi": "'be committed to + V-ing' ('to' là giới từ) → 'reducing'. Bẫy: 'reduce' sai vì 'to' ở đây không phải dấu hiệu nguyên mẫu (tương tự look forward to, be dedicated to).",
+      "translation_vi": "Công ty cam kết giảm 30% lượng khí thải carbon trong năm năm tới."
+    },
+    {
+      "id": "r5-425",
+      "level": 3,
+      "q": "The merger is ------- on approval from regulatory authorities in both countries.",
+      "options": [
+        "contingent",
+        "consistent",
+        "continual",
+        "convenient"
+      ],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'be contingent on/upon' = phụ thuộc vào, tùy thuộc. Bẫy: 'consistent' đi với 'with' (nhất quán với); 'continual' = liên tục; 'convenient' = thuận tiện.",
+      "translation_vi": "Việc sáp nhập phụ thuộc vào sự phê duyệt của cơ quan quản lý ở cả hai quốc gia."
+    },
+    {
+      "id": "r5-426",
+      "level": 3,
+      "q": "------- the market conditions improve, the company does not plan to resume hiring this year.",
+      "options": [
+        "Only if",
+        "Even if",
+        "As long as",
+        "Provided that"
+      ],
+      "answer": 1,
+      "category": "conjunction",
+      "explain_vi": "'Even if' = ngay cả khi: dù thị trường có cải thiện, công ty vẫn không tuyển. Bẫy: 'Provided that', 'As long as', 'Only if' là điều kiện khẳng định (miễn là thị trường cải thiện thì...) → mâu thuẫn với 'does not plan'.",
+      "translation_vi": "Ngay cả khi điều kiện thị trường cải thiện, công ty cũng không có kế hoạch tuyển dụng lại trong năm nay."
+    },
+    {
+      "id": "r5-427",
+      "level": 3,
+      "q": "The proposal, ------- revised three times, was finally accepted by the steering committee.",
+      "options": [
+        "having",
+        "being",
+        "having been",
+        "to have"
+      ],
+      "answer": 2,
+      "category": "passive",
+      "explain_vi": "Phân từ hoàn thành bị động 'having been + V3' diễn tả hành động xảy ra trước 'was accepted' và đề xuất bị chỉnh sửa. Bẫy: 'having revised' là chủ động (đề xuất tự chỉnh sửa); 'being revised' chỉ đồng thời, không thể hiện sự hoàn tất trước.",
+      "translation_vi": "Đề xuất, sau khi đã được chỉnh sửa ba lần, cuối cùng đã được ban chỉ đạo chấp thuận."
+    },
+    {
+      "id": "r5-428",
+      "level": 3,
+      "q": "The new regulations will have far-reaching ------- for small businesses in the region.",
+      "options": [
+        "implicates",
+        "implications",
+        "implicitly",
+        "implicated"
+      ],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "Sau tính từ 'far-reaching' cần danh từ; 'have implications for' = có ảnh hưởng/hệ quả đối với. Bẫy: 'implicates' là động từ chia ngôi thứ ba; 'implicated' là quá khứ phân từ.",
+      "translation_vi": "Các quy định mới sẽ có ảnh hưởng sâu rộng đối với doanh nghiệp nhỏ trong khu vực."
+    },
+    {
+      "id": "r5-429",
+      "level": 3,
+      "q": "A number of key suppliers ------- expressed concern about the new payment terms.",
+      "options": [
+        "have",
+        "has",
+        "having",
+        "is"
+      ],
+      "answer": 0,
+      "category": "subject-verb",
+      "explain_vi": "'A number of + danh từ số nhiều' = nhiều → động từ số nhiều 'have'. Bẫy: 'has' dùng cho 'The number of' (con số, số ít) — hai cấu trúc hay bị đánh tráo.",
+      "translation_vi": "Nhiều nhà cung cấp chủ chốt đã bày tỏ lo ngại về các điều khoản thanh toán mới."
+    },
+    {
+      "id": "r5-430",
+      "level": 3,
+      "q": "The consultant's report offered a ------- assessment of the company's weaknesses, sparing no details.",
+      "options": [
+        "candied",
+        "candid",
+        "canned",
+        "casual"
+      ],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'a candid assessment' = đánh giá thẳng thắn; tín hiệu 'sparing no details' (không bỏ qua chi tiết nào). Bẫy: 'casual' = qua loa, trái nghĩa với tín hiệu; 'candied' = tẩm đường; 'canned' = đóng hộp/soạn sẵn.",
+      "translation_vi": "Báo cáo của chuyên gia tư vấn đưa ra đánh giá thẳng thắn về các điểm yếu của công ty, không bỏ qua chi tiết nào."
+    },
+    {
+      "id": "r5-431",
+      "level": 3,
+      "q": "Were the company to relocate its headquarters, many employees ------- to commute much longer distances.",
+      "options": [
+        "will have",
+        "would have",
+        "had",
+        "have had"
+      ],
+      "answer": 1,
+      "category": "verb-tense",
+      "explain_vi": "Đảo ngữ điều kiện loại 2 'Were + S + to V' = If the company relocated → mệnh đề chính 'would + V'. Bẫy: 'will have' là loại 1; 'had' thiếu 'would'.",
+      "translation_vi": "Nếu công ty chuyển trụ sở chính, nhiều nhân viên sẽ phải đi lại quãng đường xa hơn nhiều."
+    },
+    {
+      "id": "r5-432",
+      "level": 3,
+      "q": "The company's growth strategy hinges ------- its ability to attract skilled engineers.",
+      "options": [
+        "on",
+        "at",
+        "with",
+        "for"
+      ],
+      "answer": 0,
+      "category": "preposition",
+      "explain_vi": "Cụm động từ 'hinge on/upon' = phụ thuộc hoàn toàn vào. Bẫy: 'depend' cũng đi với 'on', nhưng không có 'hinge at/with/for'.",
+      "translation_vi": "Chiến lược tăng trưởng của công ty phụ thuộc vào khả năng thu hút kỹ sư lành nghề."
+    },
+    {
+      "id": "r5-433",
+      "level": 3,
+      "q": "Sales of the premium line have been ------- strong, exceeding even the most optimistic forecasts.",
+      "options": [
+        "exception",
+        "exceptional",
+        "excepting",
+        "exceptionally"
+      ],
+      "answer": 3,
+      "category": "adverb",
+      "explain_vi": "Trước tính từ 'strong' cần trạng từ chỉ mức độ → 'exceptionally'. Bẫy: 'exceptional' là tính từ — hai tính từ đứng liền nhau không bổ nghĩa cho nhau; 'excepting' = ngoại trừ.",
+      "translation_vi": "Doanh số dòng cao cấp mạnh một cách đặc biệt, vượt cả những dự báo lạc quan nhất."
+    },
+    {
+      "id": "r5-434",
+      "level": 3,
+      "q": "Several longtime clients have threatened to take their business elsewhere if service quality continues to -------.",
+      "options": [
+        "detonate",
+        "deteriorate",
+        "dominate",
+        "delegate"
+      ],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'deteriorate' = xấu đi, suy giảm (nội động từ); tín hiệu 'threatened to take their business elsewhere'. Bẫy: 'dominate' và 'delegate' là ngoại động từ cần tân ngữ; 'detonate' = phát nổ.",
+      "translation_vi": "Nhiều khách hàng lâu năm đã đe dọa chuyển sang nơi khác nếu chất lượng dịch vụ tiếp tục giảm sút."
+    },
+    {
+      "id": "r5-435",
+      "level": 3,
+      "q": "The applicant ------- qualifications we discussed yesterday has withdrawn from consideration.",
+      "options": [
+        "whom",
+        "who",
+        "whose",
+        "that"
+      ],
+      "answer": 2,
+      "category": "relative",
+      "explain_vi": "Sau chỗ trống là danh từ 'qualifications' thuộc về 'applicant' → 'whose'. Bẫy: 'whom' trông hợp lý vì 'we discussed' là chủ ngữ + động từ, nhưng 'discussed' đã có tân ngữ 'qualifications'.",
+      "translation_vi": "Ứng viên mà chúng ta đã thảo luận về trình độ hôm qua đã rút lui khỏi quá trình xét tuyển."
+    },
+    {
+      "id": "r5-436",
+      "level": 3,
+      "q": "To avoid any appearance of bias, Ms. Novak ------- herself from the vote on her brother's bid.",
+      "options": [
+        "refused",
+        "reduced",
+        "recalled",
+        "recused"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'recuse oneself from' = tự rút lui (khỏi việc xét xử/bỏ phiếu) để tránh xung đột lợi ích; tín hiệu 'appearance of bias'. Bẫy: 'refused' không đi với đại từ phản thân + from; 'recalled' = thu hồi/nhớ lại.",
+      "translation_vi": "Để tránh mọi biểu hiện thiên vị, cô Novak đã tự rút khỏi cuộc bỏ phiếu về hồ sơ thầu của anh trai mình."
+    },
+    {
+      "id": "r5-437",
+      "level": 3,
+      "q": "The second quarter was by ------- the most profitable period in the company's history.",
+      "options": [
+        "much",
+        "far",
+        "more",
+        "very"
+      ],
+      "answer": 1,
+      "category": "comparison",
+      "explain_vi": "Cụm 'by far + so sánh nhất' = hơn hẳn, vượt xa. Tín hiệu 'the most profitable'. Bẫy: 'much' có thể bổ nghĩa so sánh nhất (much the best) nhưng không đi sau 'by'.",
+      "translation_vi": "Quý hai là giai đoạn có lợi nhuận cao nhất trong lịch sử công ty, vượt xa các giai đoạn khác."
+    },
+    {
+      "id": "r5-438",
+      "level": 3,
+      "q": "Despite fierce competition, the start-up has managed to remain ------- profitable since its second year.",
+      "options": [
+        "consistent",
+        "consistency",
+        "consisted",
+        "consistently"
+      ],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "'remain + adj' (profitable); trước tính từ cần trạng từ → 'consistently profitable'. Bẫy: 'consistent' là tính từ — sau 'remain' trông hợp lý nhưng vị trí tính từ đã thuộc về 'profitable'.",
+      "translation_vi": "Bất chấp cạnh tranh khốc liệt, công ty khởi nghiệp vẫn duy trì lợi nhuận ổn định kể từ năm thứ hai."
+    },
+    {
+      "id": "r5-439",
+      "level": 3,
+      "q": "Employees are reminded that confidential client information must not be ------- to third parties.",
+      "options": [
+        "diverted",
+        "diluted",
+        "divulged",
+        "digested"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'divulge information to' = tiết lộ thông tin cho. Tín hiệu 'confidential ... third parties'. Bẫy: 'diverted' = chuyển hướng; 'diluted' = pha loãng; 'digested' = tiêu hóa/tiếp thu.",
+      "translation_vi": "Nhân viên được nhắc rằng thông tin khách hàng bảo mật không được tiết lộ cho bên thứ ba."
+    },
+    {
+      "id": "r5-440",
+      "level": 3,
+      "q": "The director is said ------- the original plans before the project was transferred to another team.",
+      "options": [
+        "to have drafted",
+        "to draft",
+        "drafting",
+        "having drafted"
+      ],
+      "answer": 0,
+      "category": "gerund-infinitive",
+      "explain_vi": "'be said + to have V3' diễn tả hành động xảy ra trước thời điểm nói; tín hiệu 'before the project was transferred'. Bẫy: 'to draft' chỉ hành động hiện tại/chung chung.",
+      "translation_vi": "Người ta nói rằng vị giám đốc đã soạn thảo kế hoạch ban đầu trước khi dự án được chuyển cho nhóm khác."
+    },
+    {
+      "id": "r5-441",
+      "level": 3,
+      "q": "The figures were revised ------- reflect the corrected exchange rates.",
+      "options": [
+        "so as to",
+        "so that",
+        "in order for",
+        "such as to"
+      ],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "'so as to + V nguyên mẫu' = để. Tín hiệu: 'reflect' là động từ nguyên mẫu, không có chủ ngữ mới. Bẫy: 'so that' cần mệnh đề (so that they reflect); 'in order for' cần 'sb to V'.",
+      "translation_vi": "Các số liệu đã được điều chỉnh để phản ánh tỷ giá hối đoái đã được hiệu chỉnh."
+    },
+    {
+      "id": "r5-442",
+      "level": 3,
+      "q": "The airline compensated passengers for the delay by offering vouchers ------- toward future flights.",
+      "options": [
+        "remarkable",
+        "reliable",
+        "redeemable",
+        "renewable"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'redeemable toward/for' = có thể đổi/quy đổi thành; tín hiệu 'vouchers'. Bẫy: 'renewable' = có thể gia hạn/tái tạo; 'reliable' = đáng tin cậy.",
+      "translation_vi": "Hãng hàng không đã bồi thường cho hành khách bị chậm chuyến bằng phiếu có thể quy đổi cho các chuyến bay sau."
+    },
+    {
+      "id": "r5-443",
+      "level": 3,
+      "q": "Not until the inspection was complete ------- to reopen the facility.",
+      "options": [
+        "was permission granted",
+        "permission was granted",
+        "permission granted",
+        "granted permission"
+      ],
+      "answer": 0,
+      "category": "passive",
+      "explain_vi": "Đảo ngữ với 'Not until + mệnh đề' ở đầu câu → trợ động từ đứng trước chủ ngữ ở mệnh đề chính: 'was permission granted'. Bẫy: 'permission was granted' đúng ngữ pháp thường nhưng không đảo ngữ.",
+      "translation_vi": "Mãi đến khi việc kiểm tra hoàn tất, giấy phép mở cửa lại cơ sở mới được cấp."
+    },
+    {
+      "id": "r5-444",
+      "level": 3,
+      "q": "The CFO warned that the company's cash reserves were being ------- faster than anticipated.",
+      "options": [
+        "deployed",
+        "depleted",
+        "depicted",
+        "deported"
+      ],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'deplete reserves' = làm cạn kiệt nguồn dự trữ; tín hiệu 'warned', 'faster than anticipated'. Bẫy: 'deployed' = triển khai (trung tính, không mang tính cảnh báo); 'depicted' = mô tả; 'deported' = trục xuất.",
+      "translation_vi": "Giám đốc tài chính cảnh báo rằng dự trữ tiền mặt của công ty đang cạn kiệt nhanh hơn dự kiến."
+    },
+    {
+      "id": "r5-445",
+      "level": 3,
+      "q": "Hardly ------- of the survey respondents expressed dissatisfaction with the new interface.",
+      "options": [
+        "none",
+        "some",
+        "any",
+        "no"
+      ],
+      "answer": 2,
+      "category": "quantifier",
+      "explain_vi": "'Hardly' mang nghĩa phủ định → đi với 'any' (hardly any = hầu như không ai). Bẫy: 'none' và 'no' tạo phủ định kép; 'some' dùng trong câu khẳng định.",
+      "translation_vi": "Hầu như không có người tham gia khảo sát nào bày tỏ sự không hài lòng với giao diện mới."
+    },
+    {
+      "id": "r5-446",
+      "level": 3,
+      "q": "The manufacturer has ------- a strict quality-control protocol to prevent further product recalls.",
+      "options": [
+        "instigated",
+        "insinuated",
+        "intercepted",
+        "instituted"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'institute a protocol/policy' = thiết lập, ban hành (quy trình). Bẫy: 'instigated' = xúi giục, khơi mào (thường mang nghĩa tiêu cực); 'insinuated' = ám chỉ; 'intercepted' = chặn lại.",
+      "translation_vi": "Nhà sản xuất đã ban hành một quy trình kiểm soát chất lượng nghiêm ngặt để ngăn chặn việc thu hồi sản phẩm tiếp theo."
+    },
+    {
+      "id": "r5-447",
+      "level": 3,
+      "q": "------- its modest size, the gallery houses one of the most important collections in the country.",
+      "options": [
+        "Owing to",
+        "Thanks to",
+        "By virtue of",
+        "For all"
+      ],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "'For all + danh từ' = mặc dù, bất chấp (tương phản: nhỏ – nhưng có bộ sưu tập quan trọng). Bẫy: 'Owing to', 'Thanks to', 'By virtue of' đều chỉ nguyên nhân → vô lý về nghĩa.",
+      "translation_vi": "Mặc dù quy mô khiêm tốn, phòng trưng bày lưu giữ một trong những bộ sưu tập quan trọng nhất cả nước."
+    },
+    {
+      "id": "r5-448",
+      "level": 3,
+      "q": "It is essential that every contractor ------- the safety guidelines before entering the site.",
+      "options": [
+        "review",
+        "reviews",
+        "reviewed",
+        "will review"
+      ],
+      "answer": 0,
+      "category": "verb-tense",
+      "explain_vi": "Sau 'It is essential that' dùng thức giả định: động từ nguyên mẫu không chia (review) dù chủ ngữ số ít. Bẫy: 'reviews' theo quy tắc chia ngôi thứ ba thông thường — sai trong cấu trúc giả định.",
+      "translation_vi": "Điều thiết yếu là mọi nhà thầu phải xem xét hướng dẫn an toàn trước khi vào công trường."
+    },
+    {
+      "id": "r5-449",
+      "level": 3,
+      "q": "The proposed budget cuts drew ------- criticism from both employees and community leaders.",
+      "options": [
+        "widened",
+        "worldly",
+        "widespread",
+        "wide-eyed"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'widespread criticism' = sự chỉ trích lan rộng; tín hiệu 'from both employees and community leaders'. Bẫy: 'widened' = được mở rộng (quá khứ phân từ, không collocate với criticism); 'wide-eyed' = ngây thơ/tròn mắt; 'worldly' = trần tục/từng trải.",
+      "translation_vi": "Đề xuất cắt giảm ngân sách đã vấp phải sự chỉ trích rộng rãi từ cả nhân viên lẫn lãnh đạo cộng đồng."
+    },
+    {
+      "id": "r5-450",
+      "level": 3,
+      "q": "The new procedure is ------- more efficient than the one it replaced, cutting processing time in half.",
+      "options": [
+        "substantial",
+        "substance",
+        "substantiate",
+        "substantially"
+      ],
+      "answer": 3,
+      "category": "adverb",
+      "explain_vi": "Trước so sánh hơn 'more efficient' cần trạng từ nhấn mạnh → 'substantially'. Bẫy: 'substantial' là tính từ, không bổ nghĩa cho cụm so sánh; 'substantiate' là động từ (chứng minh).",
+      "translation_vi": "Quy trình mới hiệu quả hơn đáng kể so với quy trình cũ, cắt giảm một nửa thời gian xử lý."
+    }
+  ]
+}

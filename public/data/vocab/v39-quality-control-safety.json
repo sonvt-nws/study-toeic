@@ -1,0 +1,429 @@
+{
+  "id": "v39",
+  "title": "Quality Control & Safety",
+  "title_vi": "Kiểm soát chất lượng & an toàn",
+  "level": 2,
+  "words": [
+    {
+      "word": "protocol",
+      "ipa": "/ˈproʊtəkɔːl/",
+      "pos": "n",
+      "meaning_vi": "quy trình chuẩn, nghi thức",
+      "example": "All staff must follow the safety protocol when handling chemicals.",
+      "example_vi": "Mọi nhân viên phải tuân theo quy trình an toàn khi xử lý hóa chất.",
+      "collocations": [
+        "safety protocol",
+        "follow protocol"
+      ],
+      "audio": "assets/audio/vocab/v39/protocol.mp3",
+      "example_audio": "assets/audio/vocab/v39/protocol-ex.mp3"
+    },
+    {
+      "word": "precaution",
+      "ipa": "/prɪˈkɔːʃn/",
+      "pos": "n",
+      "meaning_vi": "biện pháp phòng ngừa",
+      "example": "As a precaution, the elevators will be shut down during the inspection.",
+      "example_vi": "Để phòng ngừa, thang máy sẽ tạm ngừng trong lúc kiểm tra.",
+      "family": "precautionary (adj)",
+      "collocations": [
+        "take precautions",
+        "as a precaution",
+        "safety precautions"
+      ],
+      "audio": "assets/audio/vocab/v39/precaution.mp3",
+      "example_audio": "assets/audio/vocab/v39/precaution-ex.mp3"
+    },
+    {
+      "word": "recall",
+      "ipa": "/rɪˈkɔːl/",
+      "pos": "v",
+      "meaning_vi": "thu hồi (sản phẩm lỗi)",
+      "example": "The manufacturer recalled 5,000 heaters because of a wiring problem.",
+      "example_vi": "Nhà sản xuất đã thu hồi 5.000 máy sưởi vì lỗi dây điện.",
+      "family": "recall (n)",
+      "collocations": [
+        "product recall",
+        "issue a recall"
+      ],
+      "note_vi": "Nghĩa khác: nhớ lại (I can't recall his name).",
+      "audio": "assets/audio/vocab/v39/recall.mp3",
+      "example_audio": "assets/audio/vocab/v39/recall-ex.mp3"
+    },
+    {
+      "word": "tolerance",
+      "ipa": "/ˈtɑːlərəns/",
+      "pos": "n",
+      "meaning_vi": "dung sai; sự chịu đựng",
+      "example": "Each part must be manufactured within a tolerance of 0.1 millimeters.",
+      "example_vi": "Mỗi bộ phận phải được sản xuất trong dung sai 0,1 mm.",
+      "family": "tolerate (v), tolerant (adj)",
+      "collocations": [
+        "zero tolerance",
+        "tight tolerance"
+      ],
+      "note_vi": "zero tolerance = không khoan nhượng.",
+      "audio": "assets/audio/vocab/v39/tolerance.mp3",
+      "example_audio": "assets/audio/vocab/v39/tolerance-ex.mp3"
+    },
+    {
+      "word": "standard",
+      "ipa": "/ˈstændərd/",
+      "pos": "n",
+      "meaning_vi": "tiêu chuẩn",
+      "example": "All products must meet international safety standards.",
+      "example_vi": "Tất cả sản phẩm phải đáp ứng tiêu chuẩn an toàn quốc tế.",
+      "family": "standardize (v)",
+      "collocations": [
+        "meet standards",
+        "quality standards",
+        "industry standard"
+      ],
+      "audio": "assets/audio/vocab/v39/standard.mp3",
+      "example_audio": "assets/audio/vocab/v39/standard-ex.mp3"
+    },
+    {
+      "word": "safety goggles",
+      "ipa": "/ˈseɪfti ˌɡɑːɡlz/",
+      "pos": "n",
+      "meaning_vi": "kính bảo hộ",
+      "example": "Safety goggles must be worn at all times in the laboratory.",
+      "example_vi": "Luôn phải đeo kính bảo hộ trong phòng thí nghiệm.",
+      "note_vi": "Luôn ở số nhiều.",
+      "audio": "assets/audio/vocab/v39/safety-goggles.mp3",
+      "example_audio": "assets/audio/vocab/v39/safety-goggles-ex.mp3"
+    },
+    {
+      "word": "hard hat",
+      "ipa": "/ˈhɑːrd hæt/",
+      "pos": "n",
+      "meaning_vi": "mũ bảo hộ",
+      "example": "Visitors to the construction site must wear a hard hat.",
+      "example_vi": "Khách đến công trường phải đội mũ bảo hộ.",
+      "collocations": [
+        "wear a hard hat"
+      ],
+      "note_vi": "Part 1: 'The workers are wearing hard hats.'",
+      "audio": "assets/audio/vocab/v39/hard-hat.mp3",
+      "example_audio": "assets/audio/vocab/v39/hard-hat-ex.mp3"
+    },
+    {
+      "word": "fire extinguisher",
+      "ipa": "/ˈfaɪər ɪkˌstɪŋɡwɪʃər/",
+      "pos": "n",
+      "meaning_vi": "bình chữa cháy",
+      "example": "Fire extinguishers are located next to each stairwell.",
+      "example_vi": "Bình chữa cháy được đặt cạnh mỗi cầu thang.",
+      "family": "extinguish (v)",
+      "audio": "assets/audio/vocab/v39/fire-extinguisher.mp3",
+      "example_audio": "assets/audio/vocab/v39/fire-extinguisher-ex.mp3"
+    },
+    {
+      "word": "emergency exit",
+      "ipa": "/ɪˈmɜːrdʒənsi ˌeɡzɪt/",
+      "pos": "n",
+      "meaning_vi": "lối thoát hiểm",
+      "example": "Keep the emergency exits clear at all times.",
+      "example_vi": "Luôn giữ lối thoát hiểm thông thoáng.",
+      "audio": "assets/audio/vocab/v39/emergency-exit.mp3",
+      "example_audio": "assets/audio/vocab/v39/emergency-exit-ex.mp3"
+    },
+    {
+      "word": "evacuation",
+      "ipa": "/ɪˌvækjuˈeɪʃn/",
+      "pos": "n",
+      "meaning_vi": "sự sơ tán",
+      "example": "The evacuation of the building took less than five minutes.",
+      "example_vi": "Việc sơ tán tòa nhà mất chưa đến năm phút.",
+      "family": "evacuate (v)",
+      "collocations": [
+        "evacuation route",
+        "evacuation plan"
+      ],
+      "audio": "assets/audio/vocab/v39/evacuation.mp3",
+      "example_audio": "assets/audio/vocab/v39/evacuation-ex.mp3"
+    },
+    {
+      "word": "fire drill",
+      "ipa": "/ˈfaɪər drɪl/",
+      "pos": "n",
+      "meaning_vi": "buổi diễn tập chữa cháy",
+      "example": "A fire drill will be held on Thursday at 10 A.M.",
+      "example_vi": "Một buổi diễn tập chữa cháy sẽ diễn ra vào 10 giờ sáng thứ Năm.",
+      "collocations": [
+        "hold a fire drill"
+      ],
+      "audio": "assets/audio/vocab/v39/fire-drill.mp3",
+      "example_audio": "assets/audio/vocab/v39/fire-drill-ex.mp3"
+    },
+    {
+      "word": "injury",
+      "ipa": "/ˈɪndʒəri/",
+      "pos": "n",
+      "meaning_vi": "thương tích",
+      "example": "The new guidelines have reduced workplace injuries by half.",
+      "example_vi": "Hướng dẫn mới đã giảm một nửa số ca chấn thương tại nơi làm việc.",
+      "family": "injure (v), injured (adj)",
+      "collocations": [
+        "workplace injury",
+        "prevent injuries"
+      ],
+      "audio": "assets/audio/vocab/v39/injury.mp3",
+      "example_audio": "assets/audio/vocab/v39/injury-ex.mp3"
+    },
+    {
+      "word": "mishap",
+      "ipa": "/ˈmɪshæp/",
+      "pos": "n",
+      "meaning_vi": "sự cố nhỏ, rủi ro",
+      "example": "Thanks to careful planning, the move was completed without any mishaps.",
+      "example_vi": "Nhờ lên kế hoạch kỹ, việc chuyển chỗ hoàn tất mà không có sự cố nào.",
+      "audio": "assets/audio/vocab/v39/mishap.mp3",
+      "example_audio": "assets/audio/vocab/v39/mishap-ex.mp3"
+    },
+    {
+      "word": "checklist",
+      "ipa": "/ˈtʃeklɪst/",
+      "pos": "n",
+      "meaning_vi": "danh sách kiểm tra",
+      "example": "Inspectors use a detailed checklist for every machine.",
+      "example_vi": "Thanh tra viên dùng danh sách kiểm tra chi tiết cho mỗi máy.",
+      "collocations": [
+        "safety checklist"
+      ],
+      "audio": "assets/audio/vocab/v39/checklist.mp3",
+      "example_audio": "assets/audio/vocab/v39/checklist-ex.mp3"
+    },
+    {
+      "word": "conformity",
+      "ipa": "/kənˈfɔːrməti/",
+      "pos": "n",
+      "meaning_vi": "sự phù hợp, tuân thủ (tiêu chuẩn)",
+      "example": "The products were tested for conformity with European standards.",
+      "example_vi": "Sản phẩm đã được kiểm tra sự phù hợp với tiêu chuẩn châu Âu.",
+      "family": "conform (v)",
+      "collocations": [
+        "in conformity with",
+        "certificate of conformity"
+      ],
+      "note_vi": "conform TO/WITH standards.",
+      "audio": "assets/audio/vocab/v39/conformity.mp3",
+      "example_audio": "assets/audio/vocab/v39/conformity-ex.mp3"
+    },
+    {
+      "word": "deviation",
+      "ipa": "/ˌdiːviˈeɪʃn/",
+      "pos": "n",
+      "meaning_vi": "sự sai lệch",
+      "example": "Any deviation from the approved procedure must be reported.",
+      "example_vi": "Mọi sai lệch so với quy trình đã duyệt đều phải được báo cáo.",
+      "family": "deviate (v)",
+      "collocations": [
+        "deviation from"
+      ],
+      "note_vi": "deviate FROM something.",
+      "audio": "assets/audio/vocab/v39/deviation.mp3",
+      "example_audio": "assets/audio/vocab/v39/deviation-ex.mp3"
+    },
+    {
+      "word": "uniformity",
+      "ipa": "/ˌjuːnɪˈfɔːrməti/",
+      "pos": "n",
+      "meaning_vi": "tính đồng nhất",
+      "example": "Automated machines ensure uniformity in size and color.",
+      "example_vi": "Máy tự động đảm bảo tính đồng nhất về kích thước và màu sắc.",
+      "family": "uniform (adj)",
+      "audio": "assets/audio/vocab/v39/uniformity.mp3",
+      "example_audio": "assets/audio/vocab/v39/uniformity-ex.mp3"
+    },
+    {
+      "word": "traceability",
+      "ipa": "/ˌtreɪsəˈbɪləti/",
+      "pos": "n",
+      "meaning_vi": "khả năng truy xuất nguồn gốc",
+      "example": "Barcodes improve the traceability of every ingredient we use.",
+      "example_vi": "Mã vạch cải thiện khả năng truy xuất nguồn gốc của mọi nguyên liệu chúng tôi dùng.",
+      "family": "trace (v), traceable (adj)",
+      "audio": "assets/audio/vocab/v39/traceability.mp3",
+      "example_audio": "assets/audio/vocab/v39/traceability-ex.mp3"
+    },
+    {
+      "word": "root cause",
+      "ipa": "/ˌruːt ˈkɔːz/",
+      "pos": "n",
+      "meaning_vi": "nguyên nhân gốc rễ",
+      "example": "Engineers are still trying to identify the root cause of the failure.",
+      "example_vi": "Các kỹ sư vẫn đang cố xác định nguyên nhân gốc rễ của sự cố.",
+      "collocations": [
+        "root cause analysis",
+        "identify the root cause"
+      ],
+      "audio": "assets/audio/vocab/v39/root-cause.mp3",
+      "example_audio": "assets/audio/vocab/v39/root-cause-ex.mp3"
+    },
+    {
+      "word": "corrective action",
+      "ipa": "/kəˈrektɪv ˈækʃn/",
+      "pos": "n",
+      "meaning_vi": "hành động khắc phục",
+      "example": "The supplier must submit a corrective action plan within ten days.",
+      "example_vi": "Nhà cung cấp phải nộp kế hoạch khắc phục trong vòng mười ngày.",
+      "family": "correct (v), correction (n)",
+      "collocations": [
+        "take corrective action"
+      ],
+      "audio": "assets/audio/vocab/v39/corrective-action.mp3",
+      "example_audio": "assets/audio/vocab/v39/corrective-action-ex.mp3"
+    },
+    {
+      "word": "sanitation",
+      "ipa": "/ˌsænɪˈteɪʃn/",
+      "pos": "n",
+      "meaning_vi": "vệ sinh (môi trường), hệ thống vệ sinh",
+      "example": "The kitchen passed its sanitation inspection with no violations.",
+      "example_vi": "Bếp đã vượt qua đợt kiểm tra vệ sinh mà không có vi phạm nào.",
+      "family": "sanitize (v), sanitary (adj)",
+      "collocations": [
+        "sanitation standards"
+      ],
+      "audio": "assets/audio/vocab/v39/sanitation.mp3",
+      "example_audio": "assets/audio/vocab/v39/sanitation-ex.mp3"
+    },
+    {
+      "word": "slippery",
+      "ipa": "/ˈslɪpəri/",
+      "pos": "adj",
+      "meaning_vi": "trơn trượt",
+      "example": "Caution: the floor may be slippery when wet.",
+      "example_vi": "Cẩn thận: sàn có thể trơn khi ướt.",
+      "family": "slip (v)",
+      "collocations": [
+        "slippery floor"
+      ],
+      "audio": "assets/audio/vocab/v39/slippery.mp3",
+      "example_audio": "assets/audio/vocab/v39/slippery-ex.mp3"
+    },
+    {
+      "word": "safeguard",
+      "ipa": "/ˈseɪfɡɑːrd/",
+      "pos": "v",
+      "meaning_vi": "bảo vệ, phòng vệ",
+      "example": "The new system safeguards customer data against theft.",
+      "example_vi": "Hệ thống mới bảo vệ dữ liệu khách hàng khỏi bị đánh cắp.",
+      "family": "safeguard (n)",
+      "collocations": [
+        "safeguard against",
+        "safeguard interests"
+      ],
+      "note_vi": "Danh từ: safeguards = biện pháp bảo vệ.",
+      "audio": "assets/audio/vocab/v39/safeguard.mp3",
+      "example_audio": "assets/audio/vocab/v39/safeguard-ex.mp3"
+    },
+    {
+      "word": "ventilation",
+      "ipa": "/ˌventɪˈleɪʃn/",
+      "pos": "n",
+      "meaning_vi": "sự thông gió",
+      "example": "Proper ventilation is required in areas where paint is used.",
+      "example_vi": "Cần thông gió đầy đủ ở những khu vực dùng sơn.",
+      "family": "ventilate (v)",
+      "collocations": [
+        "ventilation system",
+        "poor ventilation"
+      ],
+      "audio": "assets/audio/vocab/v39/ventilation.mp3",
+      "example_audio": "assets/audio/vocab/v39/ventilation-ex.mp3"
+    },
+    {
+      "word": "flammable",
+      "ipa": "/ˈflæməbl/",
+      "pos": "adj",
+      "meaning_vi": "dễ cháy",
+      "example": "Store flammable liquids away from heat sources.",
+      "example_vi": "Bảo quản chất lỏng dễ cháy tránh xa nguồn nhiệt.",
+      "collocations": [
+        "flammable materials",
+        "highly flammable"
+      ],
+      "note_vi": "Bẫy: inflammable cũng = dễ cháy; trái nghĩa là non-flammable.",
+      "audio": "assets/audio/vocab/v39/flammable.mp3",
+      "example_audio": "assets/audio/vocab/v39/flammable-ex.mp3"
+    },
+    {
+      "word": "spill",
+      "ipa": "/spɪl/",
+      "pos": "n",
+      "meaning_vi": "sự tràn, đổ (chất lỏng)",
+      "example": "Report any chemical spill to your supervisor immediately.",
+      "example_vi": "Báo ngay cho người giám sát mọi sự cố tràn hóa chất.",
+      "family": "spill (v)",
+      "collocations": [
+        "clean up a spill",
+        "oil spill"
+      ],
+      "audio": "assets/audio/vocab/v39/spill.mp3",
+      "example_audio": "assets/audio/vocab/v39/spill-ex.mp3"
+    },
+    {
+      "word": "occupational",
+      "ipa": "/ˌɑːkjuˈpeɪʃənl/",
+      "pos": "adj",
+      "meaning_vi": "(thuộc) nghề nghiệp",
+      "example": "The company follows strict occupational health and safety guidelines.",
+      "example_vi": "Công ty tuân thủ nghiêm ngặt hướng dẫn an toàn và sức khỏe nghề nghiệp.",
+      "family": "occupation (n)",
+      "collocations": [
+        "occupational safety",
+        "occupational hazard"
+      ],
+      "audio": "assets/audio/vocab/v39/occupational.mp3",
+      "example_audio": "assets/audio/vocab/v39/occupational-ex.mp3"
+    },
+    {
+      "word": "spot check",
+      "ipa": "/ˈspɑːt tʃek/",
+      "pos": "n",
+      "meaning_vi": "kiểm tra đột xuất (ngẫu nhiên)",
+      "example": "Supervisors carry out spot checks on the production line every day.",
+      "example_vi": "Giám sát viên tiến hành kiểm tra đột xuất dây chuyền sản xuất mỗi ngày.",
+      "collocations": [
+        "carry out a spot check",
+        "random spot check"
+      ],
+      "audio": "assets/audio/vocab/v39/spot-check.mp3",
+      "example_audio": "assets/audio/vocab/v39/spot-check-ex.mp3"
+    },
+    {
+      "word": "stringent",
+      "ipa": "/ˈstrɪndʒənt/",
+      "pos": "adj",
+      "meaning_vi": "nghiêm ngặt, khắt khe",
+      "example": "Food manufacturers must meet stringent hygiene requirements.",
+      "example_vi": "Nhà sản xuất thực phẩm phải đáp ứng yêu cầu vệ sinh nghiêm ngặt.",
+      "family": "stringently (adv)",
+      "collocations": [
+        "stringent standards",
+        "stringent regulations"
+      ],
+      "note_vi": "Đồng nghĩa: strict, rigorous.",
+      "audio": "assets/audio/vocab/v39/stringent.mp3",
+      "example_audio": "assets/audio/vocab/v39/stringent-ex.mp3"
+    },
+    {
+      "word": "faulty",
+      "ipa": "/ˈfɔːlti/",
+      "pos": "adj",
+      "meaning_vi": "bị lỗi, hỏng",
+      "example": "The fire was caused by faulty wiring.",
+      "example_vi": "Vụ cháy do hệ thống dây điện bị lỗi gây ra.",
+      "family": "fault (n)",
+      "collocations": [
+        "faulty wiring",
+        "faulty product"
+      ],
+      "note_vi": "Đồng nghĩa: defective.",
+      "audio": "assets/audio/vocab/v39/faulty.mp3",
+      "example_audio": "assets/audio/vocab/v39/faulty-ex.mp3"
+    }
+  ]
+}

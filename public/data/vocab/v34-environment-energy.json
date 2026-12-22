@@ -1,0 +1,444 @@
+{
+  "id": "v34",
+  "title": "Environment & Energy",
+  "title_vi": "Môi trường & năng lượng",
+  "level": 2,
+  "words": [
+    {
+      "word": "renewable",
+      "ipa": "/rɪˈnuːəbl/",
+      "pos": "adj",
+      "meaning_vi": "tái tạo được",
+      "example": "The factory now gets 40 percent of its power from renewable sources.",
+      "example_vi": "Nhà máy hiện lấy 40% điện năng từ các nguồn tái tạo.",
+      "family": "renew (v), renewal (n)",
+      "collocations": [
+        "renewable energy",
+        "renewable resources"
+      ],
+      "note_vi": "Trong hợp đồng: renewable = có thể gia hạn (a renewable contract).",
+      "audio": "assets/audio/vocab/v34/renewable.mp3",
+      "example_audio": "assets/audio/vocab/v34/renewable-ex.mp3"
+    },
+    {
+      "word": "sustainable",
+      "ipa": "/səˈsteɪnəbl/",
+      "pos": "adj",
+      "meaning_vi": "bền vững",
+      "example": "The company is committed to sustainable packaging.",
+      "example_vi": "Công ty cam kết sử dụng bao bì bền vững.",
+      "family": "sustain (v), sustainability (n), sustainably (adv)",
+      "collocations": [
+        "sustainable development",
+        "sustainable growth"
+      ],
+      "audio": "assets/audio/vocab/v34/sustainable.mp3",
+      "example_audio": "assets/audio/vocab/v34/sustainable-ex.mp3"
+    },
+    {
+      "word": "emission",
+      "ipa": "/iˈmɪʃn/",
+      "pos": "n",
+      "meaning_vi": "khí thải, sự phát thải",
+      "example": "The new trucks produce 30 percent fewer emissions.",
+      "example_vi": "Những xe tải mới thải ra ít hơn 30% khí thải.",
+      "family": "emit (v)",
+      "collocations": [
+        "carbon emissions",
+        "reduce emissions",
+        "zero emissions"
+      ],
+      "note_vi": "Thường dùng số nhiều.",
+      "audio": "assets/audio/vocab/v34/emission.mp3",
+      "example_audio": "assets/audio/vocab/v34/emission-ex.mp3"
+    },
+    {
+      "word": "carbon footprint",
+      "ipa": "/ˌkɑːrbən ˈfʊtprɪnt/",
+      "pos": "n",
+      "meaning_vi": "lượng khí thải carbon (dấu chân carbon)",
+      "example": "Holding meetings online helps reduce our carbon footprint.",
+      "example_vi": "Họp trực tuyến giúp giảm lượng phát thải carbon của chúng ta.",
+      "collocations": [
+        "reduce one's carbon footprint"
+      ],
+      "audio": "assets/audio/vocab/v34/carbon-footprint.mp3",
+      "example_audio": "assets/audio/vocab/v34/carbon-footprint-ex.mp3"
+    },
+    {
+      "word": "recycle",
+      "ipa": "/ˌriːˈsaɪkl/",
+      "pos": "v",
+      "meaning_vi": "tái chế",
+      "example": "Please recycle used paper in the blue bins.",
+      "example_vi": "Vui lòng tái chế giấy đã dùng vào thùng màu xanh.",
+      "family": "recycling (n), recyclable (adj)",
+      "collocations": [
+        "recycling bin",
+        "recycled materials"
+      ],
+      "audio": "assets/audio/vocab/v34/recycle.mp3",
+      "example_audio": "assets/audio/vocab/v34/recycle-ex.mp3"
+    },
+    {
+      "word": "conservation",
+      "ipa": "/ˌkɑːnsərˈveɪʃn/",
+      "pos": "n",
+      "meaning_vi": "sự bảo tồn; tiết kiệm (năng lượng)",
+      "example": "The city launched a water conservation campaign this summer.",
+      "example_vi": "Thành phố phát động chiến dịch tiết kiệm nước mùa hè này.",
+      "family": "conserve (v)",
+      "collocations": [
+        "energy conservation",
+        "wildlife conservation"
+      ],
+      "note_vi": "conservation (bảo tồn) ≠ conversation (cuộc trò chuyện).",
+      "audio": "assets/audio/vocab/v34/conservation.mp3",
+      "example_audio": "assets/audio/vocab/v34/conservation-ex.mp3"
+    },
+    {
+      "word": "pollution",
+      "ipa": "/pəˈluːʃn/",
+      "pos": "n",
+      "meaning_vi": "sự ô nhiễm",
+      "example": "Air pollution in the city has decreased since the new rules took effect.",
+      "example_vi": "Ô nhiễm không khí trong thành phố đã giảm từ khi quy định mới có hiệu lực.",
+      "family": "pollute (v), pollutant (n)",
+      "collocations": [
+        "air pollution",
+        "reduce pollution"
+      ],
+      "audio": "assets/audio/vocab/v34/pollution.mp3",
+      "example_audio": "assets/audio/vocab/v34/pollution-ex.mp3"
+    },
+    {
+      "word": "solar panel",
+      "ipa": "/ˌsoʊlər ˈpænl/",
+      "pos": "n",
+      "meaning_vi": "tấm pin năng lượng mặt trời",
+      "example": "Solar panels were installed on the roof of the warehouse.",
+      "example_vi": "Các tấm pin mặt trời đã được lắp trên mái nhà kho.",
+      "family": "solar (adj)",
+      "collocations": [
+        "install solar panels",
+        "solar energy"
+      ],
+      "audio": "assets/audio/vocab/v34/solar-panel.mp3",
+      "example_audio": "assets/audio/vocab/v34/solar-panel-ex.mp3"
+    },
+    {
+      "word": "wind turbine",
+      "ipa": "/ˈwɪnd tɜːrbaɪn/",
+      "pos": "n",
+      "meaning_vi": "tua-bin gió",
+      "example": "The utility company plans to build fifty wind turbines off the coast.",
+      "example_vi": "Công ty điện lực dự định xây năm mươi tua-bin gió ngoài khơi.",
+      "collocations": [
+        "wind farm",
+        "wind power"
+      ],
+      "audio": "assets/audio/vocab/v34/wind-turbine.mp3",
+      "example_audio": "assets/audio/vocab/v34/wind-turbine-ex.mp3"
+    },
+    {
+      "word": "energy-efficient",
+      "ipa": "/ˈenərdʒi ɪˌfɪʃnt/",
+      "pos": "adj",
+      "meaning_vi": "tiết kiệm năng lượng",
+      "example": "We replaced all the lights with energy-efficient bulbs.",
+      "example_vi": "Chúng tôi đã thay toàn bộ đèn bằng bóng tiết kiệm năng lượng.",
+      "family": "energy efficiency (n)",
+      "collocations": [
+        "energy-efficient appliances"
+      ],
+      "audio": "assets/audio/vocab/v34/energy-efficient.mp3",
+      "example_audio": "assets/audio/vocab/v34/energy-efficient-ex.mp3"
+    },
+    {
+      "word": "eco-friendly",
+      "ipa": "/ˌiːkoʊ ˈfrendli/",
+      "pos": "adj",
+      "meaning_vi": "thân thiện với môi trường",
+      "example": "The hotel uses only eco-friendly cleaning products.",
+      "example_vi": "Khách sạn chỉ dùng sản phẩm tẩy rửa thân thiện với môi trường.",
+      "collocations": [
+        "eco-friendly products"
+      ],
+      "note_vi": "Đồng nghĩa: environmentally friendly, green.",
+      "audio": "assets/audio/vocab/v34/eco-friendly.mp3",
+      "example_audio": "assets/audio/vocab/v34/eco-friendly-ex.mp3"
+    },
+    {
+      "word": "biodegradable",
+      "ipa": "/ˌbaɪoʊdɪˈɡreɪdəbl/",
+      "pos": "adj",
+      "meaning_vi": "có thể phân hủy sinh học",
+      "example": "All our takeout containers are made from biodegradable materials.",
+      "example_vi": "Tất cả hộp mang đi của chúng tôi làm từ vật liệu phân hủy sinh học.",
+      "family": "degrade (v)",
+      "collocations": [
+        "biodegradable packaging"
+      ],
+      "audio": "assets/audio/vocab/v34/biodegradable.mp3",
+      "example_audio": "assets/audio/vocab/v34/biodegradable-ex.mp3"
+    },
+    {
+      "word": "waste disposal",
+      "ipa": "/ˈweɪst dɪˌspoʊzl/",
+      "pos": "n",
+      "meaning_vi": "việc xử lý chất thải",
+      "example": "The contractor is responsible for waste disposal at the construction site.",
+      "example_vi": "Nhà thầu chịu trách nhiệm xử lý chất thải tại công trường.",
+      "family": "dispose (v), disposable (adj)",
+      "collocations": [
+        "waste disposal facility"
+      ],
+      "note_vi": "dispose OF something (giới từ bắt buộc).",
+      "audio": "assets/audio/vocab/v34/waste-disposal.mp3",
+      "example_audio": "assets/audio/vocab/v34/waste-disposal-ex.mp3"
+    },
+    {
+      "word": "landfill",
+      "ipa": "/ˈlændfɪl/",
+      "pos": "n",
+      "meaning_vi": "bãi chôn lấp rác",
+      "example": "The program has kept tons of plastic out of local landfills.",
+      "example_vi": "Chương trình đã giữ hàng tấn nhựa không đổ vào các bãi rác địa phương.",
+      "collocations": [
+        "landfill site"
+      ],
+      "audio": "assets/audio/vocab/v34/landfill.mp3",
+      "example_audio": "assets/audio/vocab/v34/landfill-ex.mp3"
+    },
+    {
+      "word": "fossil fuel",
+      "ipa": "/ˈfɑːsl fjuːəl/",
+      "pos": "n",
+      "meaning_vi": "nhiên liệu hóa thạch",
+      "example": "The government aims to reduce its dependence on fossil fuels.",
+      "example_vi": "Chính phủ đặt mục tiêu giảm sự phụ thuộc vào nhiên liệu hóa thạch.",
+      "audio": "assets/audio/vocab/v34/fossil-fuel.mp3",
+      "example_audio": "assets/audio/vocab/v34/fossil-fuel-ex.mp3"
+    },
+    {
+      "word": "greenhouse gas",
+      "ipa": "/ˌɡriːnhaʊs ˈɡæs/",
+      "pos": "n",
+      "meaning_vi": "khí nhà kính",
+      "example": "Greenhouse gas emissions from the plant must be reported annually.",
+      "example_vi": "Lượng khí nhà kính từ nhà máy phải được báo cáo hằng năm.",
+      "collocations": [
+        "greenhouse effect"
+      ],
+      "audio": "assets/audio/vocab/v34/greenhouse-gas.mp3",
+      "example_audio": "assets/audio/vocab/v34/greenhouse-gas-ex.mp3"
+    },
+    {
+      "word": "consumption",
+      "ipa": "/kənˈsʌmpʃn/",
+      "pos": "n",
+      "meaning_vi": "sự tiêu thụ",
+      "example": "Electricity consumption rises sharply during the summer months.",
+      "example_vi": "Mức tiêu thụ điện tăng mạnh vào các tháng mùa hè.",
+      "family": "consume (v), consumer (n)",
+      "collocations": [
+        "energy consumption",
+        "fuel consumption"
+      ],
+      "note_vi": "Part 5: consumption (sự tiêu thụ) vs consumer (người tiêu dùng).",
+      "audio": "assets/audio/vocab/v34/consumption.mp3",
+      "example_audio": "assets/audio/vocab/v34/consumption-ex.mp3"
+    },
+    {
+      "word": "deplete",
+      "ipa": "/dɪˈpliːt/",
+      "pos": "v",
+      "meaning_vi": "làm cạn kiệt",
+      "example": "Overfishing has depleted fish stocks in the region.",
+      "example_vi": "Đánh bắt quá mức đã làm cạn kiệt nguồn cá trong khu vực.",
+      "family": "depletion (n)",
+      "collocations": [
+        "deplete resources",
+        "depleted supplies"
+      ],
+      "audio": "assets/audio/vocab/v34/deplete.mp3",
+      "example_audio": "assets/audio/vocab/v34/deplete-ex.mp3"
+    },
+    {
+      "word": "preserve",
+      "ipa": "/prɪˈzɜːrv/",
+      "pos": "v",
+      "meaning_vi": "bảo tồn, gìn giữ",
+      "example": "The park was created to preserve the wetlands.",
+      "example_vi": "Công viên được lập ra để bảo tồn vùng đất ngập nước.",
+      "family": "preservation (n)",
+      "collocations": [
+        "preserve the environment",
+        "preserve natural resources"
+      ],
+      "audio": "assets/audio/vocab/v34/preserve.mp3",
+      "example_audio": "assets/audio/vocab/v34/preserve-ex.mp3"
+    },
+    {
+      "word": "habitat",
+      "ipa": "/ˈhæbɪtæt/",
+      "pos": "n",
+      "meaning_vi": "môi trường sống",
+      "example": "The new highway could threaten the habitat of several bird species.",
+      "example_vi": "Đường cao tốc mới có thể đe dọa môi trường sống của nhiều loài chim.",
+      "collocations": [
+        "natural habitat",
+        "wildlife habitat"
+      ],
+      "audio": "assets/audio/vocab/v34/habitat.mp3",
+      "example_audio": "assets/audio/vocab/v34/habitat-ex.mp3"
+    },
+    {
+      "word": "ecosystem",
+      "ipa": "/ˈiːkoʊsɪstəm/",
+      "pos": "n",
+      "meaning_vi": "hệ sinh thái",
+      "example": "Pollution from the factory has damaged the river's ecosystem.",
+      "example_vi": "Ô nhiễm từ nhà máy đã làm tổn hại hệ sinh thái của con sông.",
+      "collocations": [
+        "fragile ecosystem"
+      ],
+      "note_vi": "Nghĩa bóng: business ecosystem = hệ sinh thái kinh doanh.",
+      "audio": "assets/audio/vocab/v34/ecosystem.mp3",
+      "example_audio": "assets/audio/vocab/v34/ecosystem-ex.mp3"
+    },
+    {
+      "word": "contaminate",
+      "ipa": "/kənˈtæmɪneɪt/",
+      "pos": "v",
+      "meaning_vi": "làm ô nhiễm, làm nhiễm bẩn",
+      "example": "Chemicals from the old plant contaminated the soil.",
+      "example_vi": "Hóa chất từ nhà máy cũ đã làm ô nhiễm đất.",
+      "family": "contamination (n), contaminant (n)",
+      "collocations": [
+        "contaminated water"
+      ],
+      "audio": "assets/audio/vocab/v34/contaminate.mp3",
+      "example_audio": "assets/audio/vocab/v34/contaminate-ex.mp3"
+    },
+    {
+      "word": "toxic",
+      "ipa": "/ˈtɑːksɪk/",
+      "pos": "adj",
+      "meaning_vi": "độc hại",
+      "example": "Toxic waste must be handled by licensed professionals.",
+      "example_vi": "Chất thải độc hại phải được xử lý bởi chuyên gia có giấy phép.",
+      "family": "toxin (n), toxicity (n)",
+      "collocations": [
+        "toxic waste",
+        "toxic chemicals"
+      ],
+      "audio": "assets/audio/vocab/v34/toxic.mp3",
+      "example_audio": "assets/audio/vocab/v34/toxic-ex.mp3"
+    },
+    {
+      "word": "environmentally",
+      "ipa": "/ɪnˌvaɪrənˈmentəli/",
+      "pos": "adv",
+      "meaning_vi": "về mặt môi trường",
+      "example": "The new office was designed to be environmentally friendly.",
+      "example_vi": "Văn phòng mới được thiết kế thân thiện với môi trường.",
+      "family": "environment (n), environmental (adj)",
+      "collocations": [
+        "environmentally friendly",
+        "environmentally responsible"
+      ],
+      "note_vi": "Part 5: trạng từ đứng trước tính từ – environmentally (adv) + friendly (adj).",
+      "audio": "assets/audio/vocab/v34/environmentally.mp3",
+      "example_audio": "assets/audio/vocab/v34/environmentally-ex.mp3"
+    },
+    {
+      "word": "power grid",
+      "ipa": "/ˈpaʊər ɡrɪd/",
+      "pos": "n",
+      "meaning_vi": "lưới điện",
+      "example": "The storm damaged parts of the regional power grid.",
+      "example_vi": "Cơn bão làm hư hại một phần lưới điện khu vực.",
+      "collocations": [
+        "national power grid"
+      ],
+      "audio": "assets/audio/vocab/v34/power-grid.mp3",
+      "example_audio": "assets/audio/vocab/v34/power-grid-ex.mp3"
+    },
+    {
+      "word": "generator",
+      "ipa": "/ˈdʒenəreɪtər/",
+      "pos": "n",
+      "meaning_vi": "máy phát điện",
+      "example": "The hospital switched to its backup generator during the blackout.",
+      "example_vi": "Bệnh viện chuyển sang máy phát dự phòng trong lúc mất điện.",
+      "family": "generate (v), generation (n)",
+      "collocations": [
+        "backup generator"
+      ],
+      "note_vi": "generate revenue/leads = tạo ra doanh thu/khách hàng tiềm năng.",
+      "audio": "assets/audio/vocab/v34/generator.mp3",
+      "example_audio": "assets/audio/vocab/v34/generator-ex.mp3"
+    },
+    {
+      "word": "reusable",
+      "ipa": "/ˌriːˈjuːzəbl/",
+      "pos": "adj",
+      "meaning_vi": "có thể tái sử dụng",
+      "example": "Employees received reusable water bottles to cut down on plastic waste.",
+      "example_vi": "Nhân viên được phát chai nước tái sử dụng để giảm rác thải nhựa.",
+      "family": "reuse (v)",
+      "collocations": [
+        "reusable bags",
+        "reusable containers"
+      ],
+      "audio": "assets/audio/vocab/v34/reusable.mp3",
+      "example_audio": "assets/audio/vocab/v34/reusable-ex.mp3"
+    },
+    {
+      "word": "compost",
+      "ipa": "/ˈkɑːmpoʊst/",
+      "pos": "n",
+      "meaning_vi": "phân hữu cơ, phân ủ",
+      "example": "Food scraps from the cafeteria are turned into compost.",
+      "example_vi": "Thức ăn thừa từ nhà ăn được ủ thành phân hữu cơ.",
+      "family": "composting (n)",
+      "collocations": [
+        "compost bin"
+      ],
+      "note_vi": "Cũng là động từ: compost food waste.",
+      "audio": "assets/audio/vocab/v34/compost.mp3",
+      "example_audio": "assets/audio/vocab/v34/compost-ex.mp3"
+    },
+    {
+      "word": "offset",
+      "ipa": "/ˌɔːfˈset/",
+      "pos": "v",
+      "meaning_vi": "bù đắp, bù trừ",
+      "example": "The airline plants trees to offset its carbon emissions.",
+      "example_vi": "Hãng hàng không trồng cây để bù đắp lượng khí thải carbon.",
+      "family": "offset (n) /ˈɔːfset/",
+      "collocations": [
+        "offset costs",
+        "offset emissions"
+      ],
+      "note_vi": "Part 7: 'offset by' = được bù đắp bởi (losses were offset by gains).",
+      "audio": "assets/audio/vocab/v34/offset.mp3",
+      "example_audio": "assets/audio/vocab/v34/offset-ex.mp3"
+    },
+    {
+      "word": "insulation",
+      "ipa": "/ˌɪnsəˈleɪʃn/",
+      "pos": "n",
+      "meaning_vi": "vật liệu/sự cách nhiệt",
+      "example": "Better insulation could lower the building's heating costs.",
+      "example_vi": "Cách nhiệt tốt hơn có thể giảm chi phí sưởi ấm của tòa nhà.",
+      "family": "insulate (v)",
+      "collocations": [
+        "thermal insulation"
+      ],
+      "audio": "assets/audio/vocab/v34/insulation.mp3",
+      "example_audio": "assets/audio/vocab/v34/insulation-ex.mp3"
+    }
+  ]
+}

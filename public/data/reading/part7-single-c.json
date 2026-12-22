@@ -1,0 +1,1568 @@
+{
+  "part": 7,
+  "title": "Single Passages (Set C)",
+  "title_vi": "Đọc hiểu – đoạn đơn (Bộ C)",
+  "directions_vi": "Đọc từng văn bản (email, thông báo, quảng cáo, bài báo, tin nhắn, trò chuyện trực tuyến, biểu mẫu, lịch trình...) và trả lời các câu hỏi bên dưới. Chọn đáp án đúng nhất (A, B, C hoặc D). Mẹo: với câu hỏi hàm ý trong tin nhắn, đọc kỹ tin nhắn ngay trước và sau câu được trích; với câu từ vựng, thay từng đáp án vào câu gốc; với câu 'NOT true' hãy loại trừ từng đáp án; với câu chèn câu [1]–[4], tìm đại từ/từ nối trong câu cần chèn.",
+  "items": [
+    {
+      "id": "r7s-125",
+      "level": 1,
+      "doc_type": "text-chain",
+      "passages": [
+        {
+          "title": "Text-message chain",
+          "text": "Naomi Brandt (9:12 A.M.): Dario, the printer on our floor is jammed again. I need 15 copies of the client proposal by 10:00.\nDario Lucci (9:14 A.M.): I'm in the stockroom right now. Did you try the one by the reception desk?\nNaomi Brandt (9:15 A.M.): Tried it. It's out of toner.\nDario Lucci (9:16 A.M.): Leave it with me.\nDario Lucci (9:21 A.M.): Toner replaced. You should be able to print from reception now.\nNaomi Brandt (9:22 A.M.): You're a lifesaver. I'll call IT about our printer after the meeting."
+        }
+      ],
+      "questions": [
+        {
+          "q": "At 9:16 A.M., what does Mr. Lucci most likely mean when he writes, \"Leave it with me\"?",
+          "options": [
+            "He will fix the problem himself.",
+            "He wants Ms. Brandt to give him the proposal.",
+            "He will attend the client meeting instead.",
+            "He prefers to wait until IT arrives."
+          ],
+          "answer": 0,
+          "explain_vi": "Ngay trước đó Naomi viết máy ở quầy lễ tân 'It's out of toner'; 5 phút sau Dario báo 'Toner replaced. You should be able to print from reception now.' → anh tự xử lý vấn đề.",
+          "type": "implied-meaning"
+        },
+        {
+          "q": "What does Ms. Brandt need to do by 10:00?",
+          "options": [
+            "Order more toner",
+            "Meet with an IT technician",
+            "Clean out the stockroom",
+            "Make copies of a document"
+          ],
+          "answer": 3,
+          "explain_vi": "'I need 15 copies of the client proposal by 10:00.'",
+          "type": "detail"
+        },
+        {
+          "q": "What will Ms. Brandt do after the meeting?",
+          "options": [
+            "Contact the IT department",
+            "Return to the stockroom",
+            "Send the proposal by e-mail",
+            "Replace a toner cartridge"
+          ],
+          "answer": 0,
+          "explain_vi": "'I'll call IT about our printer after the meeting.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Tin nhắn: Naomi báo máy in tầng mình lại kẹt giấy, cần 15 bản đề xuất cho khách trước 10h. Máy ở quầy lễ tân hết mực. Dario nói 'để tôi lo', 5 phút sau đã thay mực xong. Naomi cảm ơn và sẽ gọi IT về máy in sau cuộc họp."
+    },
+    {
+      "id": "r7s-126",
+      "level": 1,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "NOTICE — Ferncliff Apartments Parking Garage",
+          "text": "Please be advised that the city will be repairing a water main beneath Ferncliff Avenue on Wednesday, June 11. As a result, the garage entrance on Ferncliff Avenue will be closed from 7:00 A.M. to 6:00 P.M. that day.\n\nResidents may enter and exit the garage using the rear entrance on Holt Lane. Please drive slowly, as this lane is narrower than the main entrance. Water service in the building will not be affected.\n\nWe apologize for any inconvenience.\n— Ferncliff Management Office"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why will the garage entrance be closed?",
+          "options": [
+            "Because the garage is being repainted",
+            "Because of a building inspection",
+            "Because the entrance gate is broken",
+            "Because of work on a water pipe"
+          ],
+          "answer": 3,
+          "explain_vi": "'the city will be repairing a water main beneath Ferncliff Avenue... As a result, the garage entrance... will be closed'.",
+          "type": "detail"
+        },
+        {
+          "q": "What are residents asked to do?",
+          "options": [
+            "Store extra drinking water",
+            "Park on Ferncliff Avenue",
+            "Move their cars before 7:00 A.M.",
+            "Drive carefully on Holt Lane"
+          ],
+          "answer": 3,
+          "explain_vi": "'Residents may enter and exit... on Holt Lane. Please drive slowly, as this lane is narrower...'. Thông báo còn nói nước trong tòa nhà không bị ảnh hưởng nên không cần trữ nước.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Thông báo nhà để xe chung cư Ferncliff: thứ Tư 11/6 thành phố sửa ống nước chính dưới đại lộ Ferncliff nên lối vào trên đại lộ đóng từ 7h đến 18h. Cư dân dùng lối sau trên ngõ Holt (lái chậm vì đường hẹp). Nước trong tòa nhà không bị ảnh hưởng."
+    },
+    {
+      "id": "r7s-127",
+      "level": 2,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: All Staff, Tamsin Architecture / From: Rhys Holloway, Office Manager / Subject: Meeting room bookings",
+          "text": "Hi everyone,\n\nFrom Monday, March 17, meeting rooms will no longer be booked through the shared spreadsheet. Instead, please use the RoomFinder tool in your company calendar. When you create a meeting invitation, simply click \"Add room\" to see which rooms are free.\n\nThe new system will also show the capacity of each room and whether it has a video screen. Bookings for the large boardroom on the sixth floor will still require approval from me, since it is often reserved for client presentations.\n\nIf a meeting is canceled, please remember to delete the booking so that the room becomes available to others. Rooms that are not checked into within 15 minutes of the start time will be released automatically.\n\nThanks,\nRhys"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the purpose of the e-mail?",
+          "options": [
+            "To explain a new way to reserve rooms",
+            "To announce the opening of a new office",
+            "To schedule a client presentation",
+            "To request feedback on a spreadsheet"
+          ],
+          "answer": 0,
+          "explain_vi": "'meeting rooms will no longer be booked through the shared spreadsheet. Instead, please use the RoomFinder tool...' → giới thiệu cách đặt phòng mới.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is indicated about the boardroom?",
+          "options": [
+            "Its use must be approved by Mr. Holloway.",
+            "It has recently been renovated.",
+            "It cannot be used for client meetings.",
+            "It is located on the first floor."
+          ],
+          "answer": 0,
+          "explain_vi": "'Bookings for the large boardroom on the sixth floor will still require approval from me' – người viết là Rhys Holloway.",
+          "type": "detail"
+        },
+        {
+          "q": "What will happen if no one checks into a room within 15 minutes?",
+          "options": [
+            "Mr. Holloway will send a reminder.",
+            "The meeting will be moved to another room.",
+            "The organizer will be charged a fee.",
+            "The booking will be canceled automatically."
+          ],
+          "answer": 3,
+          "explain_vi": "'Rooms that are not checked into within 15 minutes of the start time will be released automatically.' – 'released' nghĩa là phòng được trả lại, tức lượt đặt bị hủy.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Email quản lý văn phòng Tamsin Architecture: từ 17/3 không đặt phòng họp qua bảng tính chung mà dùng công cụ RoomFinder trong lịch công ty (bấm 'Add room'). Hệ thống hiện sức chứa và màn hình. Phòng họp lớn tầng 6 vẫn cần ông Rhys duyệt. Hủy họp thì xóa lượt đặt; không check-in trong 15 phút phòng sẽ tự động được trả."
+    },
+    {
+      "id": "r7s-128",
+      "level": 2,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Granton Valley News — Business",
+          "text": "GRANTON (May 3) — BrightRoof Solar, a solar panel installer based in Granton, will open a second branch in the city of Milford this summer. [1] The company has installed panels on more than 2,000 homes and businesses since it was founded eight years ago.\n\nOwner Patrice Okonjo said the expansion was driven by growing interest in renewable energy. \"About a third of our recent customers live in the Milford area,\" she explained. \"Our technicians were spending hours driving back and forth.\" [2]\n\nThe Milford branch will be located in a former furniture showroom on Carver Road. It will employ twelve people, including installers, sales consultants, and an office manager. [3]\n\nBrightRoof also plans to offer free energy assessments to Milford homeowners during its first three months of operation. [4]"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the article mainly about?",
+          "options": [
+            "A new law about renewable energy",
+            "The closing of a furniture store",
+            "A shortage of trained technicians",
+            "A company's expansion to a new location"
+          ],
+          "answer": 3,
+          "explain_vi": "'BrightRoof Solar... will open a second branch in the city of Milford this summer.' Cả bài nói về chi nhánh mới.",
+          "type": "main-idea"
+        },
+        {
+          "q": "According to Ms. Okonjo, why did the company decide to open the branch?",
+          "options": [
+            "Rent in Granton has increased.",
+            "A competitor recently left Milford.",
+            "Many customers are located in Milford.",
+            "The city offered the company a grant."
+          ],
+          "answer": 2,
+          "explain_vi": "'About a third of our recent customers live in the Milford area... Our technicians were spending hours driving back and forth.'",
+          "type": "detail"
+        },
+        {
+          "q": "The word \"driven\" in paragraph 2, line 1, is closest in meaning to",
+          "options": [
+            "steered",
+            "caused",
+            "delivered",
+            "traveled"
+          ],
+          "answer": 1,
+          "explain_vi": "'the expansion was driven by growing interest' = việc mở rộng được thúc đẩy/gây ra bởi sự quan tâm ngày càng tăng → gần nghĩa 'caused'. Không mang nghĩa lái xe hay di chuyển.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Hiring for these positions has already begun.\"",
+          "options": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 2,
+          "explain_vi": "'these positions' phải chỉ các vị trí việc làm vừa được nhắc tới: 'twelve people, including installers, sales consultants, and an office manager' → vị trí [3].",
+          "type": "sentence-insert"
+        }
+      ],
+      "translation_vi": "Bài báo: BrightRoof Solar (Granton) sẽ mở chi nhánh thứ hai tại Milford mùa hè này; đã lắp pin mặt trời cho hơn 2.000 nhà và doanh nghiệp trong 8 năm. Chủ Patrice Okonjo cho biết khoảng 1/3 khách gần đây ở Milford, kỹ thuật viên mất hàng giờ đi lại. Chi nhánh đặt tại phòng trưng bày nội thất cũ trên đường Carver, tuyển 12 người (đã bắt đầu tuyển). Ba tháng đầu sẽ đánh giá năng lượng miễn phí cho chủ nhà ở Milford."
+    },
+    {
+      "id": "r7s-129",
+      "level": 1,
+      "doc_type": "advertisement",
+      "passages": [
+        {
+          "title": "Advertisement — Wag & Wash Mobile Pet Grooming",
+          "text": "No time to take your dog to the groomer? Let the groomer come to you!\n\nWag & Wash brings a fully equipped grooming van right to your door. Our professional groomers offer baths, haircuts, nail trimming, and ear cleaning for dogs and cats of all sizes.\n\n• Appointments available Monday through Saturday, 8 A.M.–6 P.M.\n• Each pet is groomed individually — no cages, no waiting with other animals\n• Serving all neighborhoods within 20 km of downtown Ridgefield\n\nNew customers receive 20% off their first visit. Book online at www.wagandwash.com or call 555-0139."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is special about Wag & Wash?",
+          "options": [
+            "It sells pet food and toys.",
+            "It is open seven days a week.",
+            "It specializes in large dogs only.",
+            "It provides services at customers' homes."
+          ],
+          "answer": 3,
+          "explain_vi": "'Let the groomer come to you! Wag & Wash brings a fully equipped grooming van right to your door.'",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is NOT mentioned as a service offered by Wag & Wash?",
+          "options": [
+            "Nail trimming",
+            "Ear cleaning",
+            "Haircuts",
+            "Pet training"
+          ],
+          "answer": 3,
+          "explain_vi": "Quảng cáo liệt kê 'baths, haircuts, nail trimming, and ear cleaning' – không hề nhắc đến huấn luyện thú cưng.",
+          "type": "not-true"
+        },
+        {
+          "q": "How can new customers save money?",
+          "options": [
+            "By grooming two pets at once",
+            "By visiting on a weekday",
+            "By booking their first appointment",
+            "By referring a friend"
+          ],
+          "answer": 2,
+          "explain_vi": "'New customers receive 20% off their first visit.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Quảng cáo Wag & Wash – dịch vụ làm đẹp thú cưng lưu động: xe chuyên dụng đến tận nhà, tắm, cắt tỉa lông, cắt móng, vệ sinh tai cho chó mèo mọi cỡ. Thứ Hai–thứ Bảy 8h–18h; mỗi con được chăm riêng, không nhốt lồng; phục vụ trong bán kính 20 km quanh trung tâm Ridgefield. Khách mới giảm 20% lần đầu."
+    },
+    {
+      "id": "r7s-130",
+      "level": 2,
+      "doc_type": "text-chain",
+      "passages": [
+        {
+          "title": "Text-message chain",
+          "text": "Yolanda Price (11:03 A.M.): Hi Marcus, it's Yolanda from Orchard Events. Quick question about Friday's lunch for the Delgado Group.\nMarcus Feld (11:05 A.M.): Sure. We have you down for 30 boxed lunches, delivered at 12:15.\nYolanda Price (11:06 A.M.): Right. The client just told me eight more people are coming. Is it too late to change the order?\nMarcus Feld (11:09 A.M.): Not at all. Today is our cut-off for changes, so you're just in time.\nYolanda Price (11:10 A.M.): Great. Can two of the extra ones be vegetarian?\nMarcus Feld (11:11 A.M.): No problem. I'll send you an updated invoice this afternoon."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Ms. Price contact Mr. Feld?",
+          "options": [
+            "To cancel a delivery",
+            "To ask about a delivery time",
+            "To increase the size of an order",
+            "To complain about a meal"
+          ],
+          "answer": 2,
+          "explain_vi": "'The client just told me eight more people are coming. Is it too late to change the order?' → muốn tăng số suất.",
+          "type": "main-idea"
+        },
+        {
+          "q": "At 11:09 A.M., what does Mr. Feld mean when he writes, \"you're just in time\"?",
+          "options": [
+            "The lunch has already been prepared.",
+            "The delivery will arrive early.",
+            "Changes cannot be made after today.",
+            "He was about to call Ms. Price."
+          ],
+          "answer": 2,
+          "explain_vi": "Câu ngay trước: 'Today is our cut-off for changes' → hôm nay là hạn chót để thay đổi, nên chị liên hệ vừa kịp.",
+          "type": "implied-meaning"
+        },
+        {
+          "q": "How many lunches will most likely be delivered on Friday?",
+          "options": [
+            "38",
+            "30",
+            "32",
+            "40"
+          ],
+          "answer": 0,
+          "explain_vi": "Đơn ban đầu '30 boxed lunches' + 'eight more people are coming' = 38 suất (trong đó 2 suất chay).",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Tin nhắn: Yolanda (Orchard Events) hỏi về bữa trưa thứ Sáu cho Delgado Group – đã đặt 30 suất hộp giao lúc 12h15. Khách vừa báo thêm 8 người; Marcus nói hôm nay là hạn chót đổi đơn nên vừa kịp. Hai suất thêm là món chay; Marcus sẽ gửi hóa đơn cập nhật chiều nay."
+    },
+    {
+      "id": "r7s-131",
+      "level": 2,
+      "doc_type": "invoice",
+      "passages": [
+        {
+          "title": "INVOICE — GreenScape Landscaping",
+          "text": "GreenScape Landscaping\n214 Orchard Road, Bexley\n\nInvoice No.: 5527   Date: September 30\nBill to: Hartley Medical Clinic, 90 Quarry Street, Bexley\n\nServices for September:\n• Lawn mowing (4 visits) .......................... $320.00\n• Hedge trimming (front entrance) ............. $140.00\n• Replacement of 6 rose bushes ................ $210.00\n• Leaf removal (1 visit) .......................... $ 0.00*\n\nTotal due: $670.00\n\n*Complimentary as part of your annual service contract.\n\nPayment is due within 30 days. A 2% late fee will be added to unpaid balances after October 30. Questions? Contact accounts@greenscape.com."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who most likely is Hartley Medical Clinic?",
+          "options": [
+            "A customer of GreenScape",
+            "A supplier of plants",
+            "A GreenScape branch office",
+            "A local government office"
+          ],
+          "answer": 0,
+          "explain_vi": "Hóa đơn ghi 'Bill to: Hartley Medical Clinic' → phòng khám là khách hàng được tính tiền.",
+          "type": "inference"
+        },
+        {
+          "q": "Why was the clinic not charged for leaf removal?",
+          "options": [
+            "The work was not completed.",
+            "It was a one-time promotion.",
+            "It is included in a yearly agreement.",
+            "The clinic removed the leaves itself."
+          ],
+          "answer": 2,
+          "explain_vi": "'*Complimentary as part of your annual service contract.' → miễn phí theo hợp đồng dịch vụ hằng năm.",
+          "type": "detail"
+        },
+        {
+          "q": "What will happen if the invoice is paid after October 30?",
+          "options": [
+            "An extra charge will be added.",
+            "Services will be stopped.",
+            "The contract will be canceled.",
+            "A new invoice number will be issued."
+          ],
+          "answer": 0,
+          "explain_vi": "'A 2% late fee will be added to unpaid balances after October 30.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Hóa đơn GreenScape Landscaping gửi phòng khám Hartley (30/9): cắt cỏ 4 lần 320 đô, tỉa hàng rào lối vào 140 đô, thay 6 bụi hồng 210 đô, dọn lá 0 đô (miễn phí theo hợp đồng năm). Tổng 670 đô, thanh toán trong 30 ngày; sau 30/10 cộng phí trễ 2%."
+    },
+    {
+      "id": "r7s-132",
+      "level": 2,
+      "doc_type": "web-page",
+      "passages": [
+        {
+          "title": "www.harrowgatemuseum.org/visit/audio-guide — Audio Guide FAQ",
+          "text": "How do I get an audio guide?\nAudio guides can be rented at the ticket desk for $5. Members may borrow one free of charge. A photo ID is required as a deposit.\n\nWhat languages are available?\nThe guide is available in English, Spanish, French, German, Japanese, and Korean. A special version for children aged 6–12 is offered in English only.\n\nCan I use my own phone instead?\nYes. Download the free Harrowgate Museum app and connect to the museum's Wi-Fi network. Please bring your own headphones, as headphones are not sold at the museum.\n\nHow long is the tour?\nThe full tour covers 40 highlights and takes about 90 minutes. You can also choose a shorter 45-minute tour of the permanent collection."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What must visitors provide to rent an audio guide?",
+          "options": [
+            "A membership card",
+            "A credit card number",
+            "A pair of headphones",
+            "Identification"
+          ],
+          "answer": 3,
+          "explain_vi": "'A photo ID is required as a deposit.' → phải để lại giấy tờ tùy thân có ảnh.",
+          "type": "detail"
+        },
+        {
+          "q": "What is indicated about the children's version of the guide?",
+          "options": [
+            "It is offered in only one language.",
+            "It lasts 90 minutes.",
+            "It is free for all visitors.",
+            "It is available only on the app."
+          ],
+          "answer": 0,
+          "explain_vi": "'A special version for children aged 6–12 is offered in English only.'",
+          "type": "detail"
+        },
+        {
+          "q": "What is suggested about the museum?",
+          "options": [
+            "It does not sell headphones.",
+            "It is closed on Mondays.",
+            "It recently added new exhibits.",
+            "It charges members for audio guides."
+          ],
+          "answer": 0,
+          "explain_vi": "'Please bring your own headphones, as headphones are not sold at the museum.' Hội viên được mượn miễn phí ('Members may borrow one free of charge').",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Trang FAQ thuyết minh tự động của bảo tàng Harrowgate: thuê tại quầy vé 5 đô (hội viên miễn phí), đặt cọc giấy tờ có ảnh. Có 6 ngôn ngữ; bản cho trẻ 6–12 tuổi chỉ có tiếng Anh. Có thể dùng điện thoại với ứng dụng miễn phí và Wi-Fi bảo tàng, nhưng tự mang tai nghe vì bảo tàng không bán. Tour đầy đủ 40 điểm nhấn khoảng 90 phút; tour ngắn 45 phút."
+    },
+    {
+      "id": "r7s-133",
+      "level": 2,
+      "doc_type": "memo",
+      "passages": [
+        {
+          "title": "MEMO — To: All Employees, Calvert Biotech / From: Security Department / Date: January 8 / Re: New access badges",
+          "text": "Beginning February 3, all employees will be required to use new electronic access badges to enter the building and the laboratory areas. The current paper ID cards will be phased out at that time.\n\nNew badges will be distributed in the main lobby from January 20 to January 31, between 9:00 A.M. and 4:00 P.M. Please bring your current ID card; it will be collected when you receive your new badge. Employees who work night shifts may pick up their badges from the security office after 6:00 P.M.\n\nLost badges must be reported immediately. A replacement fee of $15 will apply.\n\nVisitors will continue to sign in at the reception desk and will be issued temporary passes."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the main purpose of the memo?",
+          "options": [
+            "To announce changes to laboratory hours",
+            "To recruit new security staff",
+            "To introduce a new identification system",
+            "To explain visitor parking rules"
+          ],
+          "answer": 2,
+          "explain_vi": "'all employees will be required to use new electronic access badges... The current paper ID cards will be phased out' → giới thiệu hệ thống thẻ ra vào mới.",
+          "type": "main-idea"
+        },
+        {
+          "q": "The phrase \"phased out\" in paragraph 1, line 2, is closest in meaning to",
+          "options": [
+            "carefully examined",
+            "printed again",
+            "handed out",
+            "gradually stopped"
+          ],
+          "answer": 3,
+          "explain_vi": "'The current paper ID cards will be phased out' = thẻ giấy hiện tại sẽ dần bị loại bỏ (ngừng sử dụng) → 'gradually stopped'.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "What are employees asked to bring when they collect their badges?",
+          "options": [
+            "A recent photograph",
+            "A $15 payment",
+            "Their old ID card",
+            "A signed form from a manager"
+          ],
+          "answer": 2,
+          "explain_vi": "'Please bring your current ID card; it will be collected when you receive your new badge.' Phí 15 đô chỉ áp dụng khi làm lại thẻ bị mất.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Bản ghi nhớ phòng An ninh Calvert Biotech: từ 3/2 dùng thẻ ra vào điện tử mới, thẻ giấy bị loại bỏ dần. Phát thẻ ở sảnh chính 20–31/1, 9h–16h, mang theo thẻ cũ để nộp lại; ca đêm nhận ở phòng an ninh sau 18h. Mất thẻ báo ngay, phí làm lại 15 đô. Khách vẫn đăng ký ở lễ tân và nhận thẻ tạm."
+    },
+    {
+      "id": "r7s-134",
+      "level": 2,
+      "doc_type": "letter",
+      "passages": [
+        {
+          "title": "Letter — Modern Kitchen Trade Journal to Ms. Beatrice Thornton",
+          "text": "Dear Ms. Thornton,\n\nOur records show that your subscription to Modern Kitchen Trade Journal will end with the November issue. We hope you have enjoyed a year of industry news, product reviews, and interviews with leading chefs and restaurant owners.\n\nIf you renew before October 15, you will pay just $48 for twelve monthly issues — a savings of 20 percent off the regular price. Renewing subscribers will also gain access to our online archive, which includes every article published since 2010.\n\nTo renew, simply return the enclosed card in the postage-paid envelope or visit www.mktj.com/renew and enter the code MK2210.\n\nWe look forward to continuing to serve you.\n\nSincerely,\nAlan Pressman\nCirculation Manager"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why was the letter sent to Ms. Thornton?",
+          "options": [
+            "To thank her for writing an article",
+            "To encourage her to continue a subscription",
+            "To inform her of a late payment",
+            "To invite her to a restaurant opening"
+          ],
+          "answer": 1,
+          "explain_vi": "'your subscription... will end with the November issue' và đưa ưu đãi gia hạn → khuyến khích bà tiếp tục đặt báo.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is NOT mentioned as a benefit of renewing early?",
+          "options": [
+            "A reduced price",
+            "Access to past articles",
+            "Twelve monthly issues",
+            "A free gift"
+          ],
+          "answer": 3,
+          "explain_vi": "Thư nêu giá 48 đô (giảm 20%) cho 12 số và quyền truy cập kho lưu trữ trực tuyến; không có quà tặng miễn phí.",
+          "type": "not-true"
+        },
+        {
+          "q": "What is most likely true about Ms. Thornton?",
+          "options": [
+            "She works in the food industry.",
+            "She has subscribed for ten years.",
+            "She lives outside the country.",
+            "She recently changed her address."
+          ],
+          "answer": 0,
+          "explain_vi": "Tạp chí là 'Modern Kitchen Trade Journal' – tạp chí ngành với tin ngành, phỏng vấn đầu bếp và chủ nhà hàng → người đặt nhiều khả năng làm trong ngành ẩm thực. Thư nói 'a year of...' nên không phải mười năm.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Thư của tạp chí ngành Modern Kitchen gửi bà Beatrice Thornton: gói đặt báo kết thúc với số tháng 11. Gia hạn trước 15/10 chỉ 48 đô cho 12 số (giảm 20%) và được truy cập kho bài viết từ 2010. Gia hạn bằng thẻ gửi kèm (phong bì trả cước sẵn) hoặc trên web với mã MK2210."
+    },
+    {
+      "id": "r7s-135",
+      "level": 3,
+      "doc_type": "text-chain",
+      "passages": [
+        {
+          "title": "Online Chat — Kovac Electronics Product Launch Team",
+          "text": "Elise Moreau (1:30 P.M.): Has anyone heard from the hotel about the ballroom? The launch event is in nine days.\nTariq Hassan (1:32 P.M.): I spoke to them this morning. The ceiling repairs are running behind, so the ballroom might not be ready.\nElise Moreau (1:33 P.M.): Might not? We've already sent 200 invitations with that address.\nJun Park (1:35 P.M.): The hotel also has a garden terrace. It holds about 250 people.\nElise Moreau (1:36 P.M.): In October? I'm not sure about that.\nTariq Hassan (1:38 P.M.): They said they can put up a heated tent. And the location wouldn't change, so we wouldn't need to send new invitations.\nElise Moreau (1:40 P.M.): OK, that's worth considering. Tariq, can you get a price for the tent by tomorrow?\nTariq Hassan (1:41 P.M.): I'll call them right away."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What problem is being discussed?",
+          "options": [
+            "Too few guests have replied to invitations.",
+            "A product launch has been postponed.",
+            "The hotel has raised its prices.",
+            "A room may not be available for an event."
+          ],
+          "answer": 3,
+          "explain_vi": "'The ceiling repairs are running behind, so the ballroom might not be ready.'",
+          "type": "main-idea"
+        },
+        {
+          "q": "At 1:36 P.M., what does Ms. Moreau imply when she writes, \"In October?\"",
+          "options": [
+            "She is worried that the weather will be too cold.",
+            "She thinks the event should be held earlier.",
+            "She did not know the date of the event.",
+            "She believes the terrace is too small."
+          ],
+          "answer": 0,
+          "explain_vi": "Jun đề xuất sân hiên ngoài trời; Elise nói 'In October? I'm not sure about that.' và Tariq đáp lại bằng 'a heated tent' (lều có sưởi) → cô lo trời tháng 10 quá lạnh để tổ chức ngoài trời.",
+          "type": "implied-meaning"
+        },
+        {
+          "q": "What is mentioned as an advantage of the garden terrace?",
+          "options": [
+            "It is less expensive than the ballroom.",
+            "It holds more than 300 people.",
+            "It has a view of the ocean.",
+            "Guests would not need new invitations."
+          ],
+          "answer": 3,
+          "explain_vi": "'the location wouldn't change, so we wouldn't need to send new invitations.' Sân hiên chứa khoảng 250 người, không phải hơn 300.",
+          "type": "detail"
+        },
+        {
+          "q": "What will Mr. Hassan most likely do next?",
+          "options": [
+            "Contact the hotel",
+            "Print new invitations",
+            "Visit the ballroom",
+            "Cancel the event"
+          ],
+          "answer": 0,
+          "explain_vi": "Elise nhờ 'can you get a price for the tent by tomorrow?' – Tariq đáp 'I'll call them right away.' (them = khách sạn).",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Trò chuyện trực tuyến nhóm ra mắt sản phẩm Kovac Electronics: còn 9 ngày đến sự kiện, khách sạn sửa trần chậm nên phòng tiệc có thể chưa xong, trong khi đã gửi 200 thiệp mời. Jun gợi ý sân vườn (khoảng 250 người); Elise lo tháng 10 trời lạnh. Tariq nói khách sạn có thể dựng lều sưởi và địa điểm không đổi nên không cần gửi thiệp mới. Elise nhờ Tariq hỏi giá lều trước ngày mai; Tariq gọi ngay."
+    },
+    {
+      "id": "r7s-136",
+      "level": 1,
+      "doc_type": "form",
+      "passages": [
+        {
+          "title": "Lost Property Report — Eastvale Central Station",
+          "text": "Lost Property Report — Eastvale Central Station\n\nName: Tobias Rendell\nPhone: 555-0163\nE-mail: t.rendell@quickmail.net\n\nItem lost: Black laptop bag (contains a laptop, charger, and a blue notebook)\nDate and time: Tuesday, November 4, approx. 6:40 P.M.\nLocation: Platform 3, on the bench near the coffee kiosk — or possibly on the 6:45 P.M. train to Larkfield\n\nPlease describe any identifying features: Silver zipper; small luggage tag with the name \"T. Rendell\"\n\nHow would you like to be contacted? ☐ Phone ☒ E-mail\n\nFor office use only: Report received by C. Ngata, 7:15 P.M."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Mr. Rendell fill out the form?",
+          "options": [
+            "He found someone's laptop.",
+            "He missed his train.",
+            "He misplaced a bag.",
+            "He wants a refund for a ticket."
+          ],
+          "answer": 2,
+          "explain_vi": "Mẫu đơn là 'Lost Property Report' và ghi 'Item lost: Black laptop bag'.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is indicated about the item?",
+          "options": [
+            "It was left on a bus.",
+            "It has his name on it.",
+            "It is blue.",
+            "It contains a phone."
+          ],
+          "answer": 1,
+          "explain_vi": "'small luggage tag with the name \"T. Rendell\"' → có thẻ ghi tên. Túi màu đen; cuốn sổ mới là màu xanh.",
+          "type": "detail"
+        },
+        {
+          "q": "How does Mr. Rendell prefer to be contacted?",
+          "options": [
+            "By phone",
+            "By e-mail",
+            "By mail",
+            "In person"
+          ],
+          "answer": 1,
+          "explain_vi": "'How would you like to be contacted? ☐ Phone ☒ E-mail' – ô E-mail được đánh dấu.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Mẫu báo mất đồ ga trung tâm Eastvale: Tobias Rendell mất túi laptop đen (laptop, sạc, sổ xanh) khoảng 18h40 thứ Ba 4/11 ở ghế gần ki-ốt cà phê sân ga 3 hoặc trên tàu 18h45 đi Larkfield. Đặc điểm: khóa kéo bạc, thẻ hành lý ghi tên. Muốn liên hệ qua email. Nhân viên C. Ngata nhận báo lúc 19h15."
+    },
+    {
+      "id": "r7s-137",
+      "level": 2,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Saltmarsh Weekly — Arts & Living",
+          "text": "When Farah Quinlan opened Clay Corner in a converted garage five years ago, she offered just one pottery class a week. [1] Today, the studio runs eighteen classes weekly and has a waiting list of more than 100 people.\n\nQuinlan, who studied ceramics in Portugal, believes the studio's popularity comes from its relaxed atmosphere. \"People come here to slow down,\" she said. \"Many of our students work in offices all day, and they enjoy using their hands.\" [2]\n\nTo meet demand, Clay Corner will move next month to a larger space on Harbor Street, a former printing shop. [3] The new studio will have twelve pottery wheels instead of five, as well as a second kiln for firing pieces.\n\nQuinlan also plans to start a monthly market where students can sell their work. [4] \"It's exciting for beginners to see someone buy a bowl they made,\" she said."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is indicated about Clay Corner?",
+          "options": [
+            "It was founded by a group of artists.",
+            "It has become much more popular.",
+            "It sells supplies to other studios.",
+            "It is located in Portugal."
+          ],
+          "answer": 1,
+          "explain_vi": "Từ 'just one pottery class a week' lên 'eighteen classes weekly' và 'a waiting list of more than 100 people'. Bà Quinlan chỉ học gốm ở Bồ Đào Nha.",
+          "type": "detail"
+        },
+        {
+          "q": "According to Ms. Quinlan, why do people take classes at the studio?",
+          "options": [
+            "To relax and work with their hands",
+            "To prepare for careers in art",
+            "To meet business contacts",
+            "To make gifts for holidays"
+          ],
+          "answer": 0,
+          "explain_vi": "'People come here to slow down... they enjoy using their hands.'",
+          "type": "detail"
+        },
+        {
+          "q": "What will the new studio have?",
+          "options": [
+            "A café",
+            "A printing shop",
+            "More pottery wheels",
+            "An outdoor garden"
+          ],
+          "answer": 2,
+          "explain_vi": "'The new studio will have twelve pottery wheels instead of five, as well as a second kiln'. Xưởng in chỉ là công năng cũ của tòa nhà.",
+          "type": "detail"
+        },
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"The building's high ceilings and large windows make it ideal for an art studio.\"",
+          "options": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 2,
+          "explain_vi": "'The building' phải chỉ một tòa nhà vừa được nhắc: 'a larger space on Harbor Street, a former printing shop' → vị trí [3].",
+          "type": "sentence-insert"
+        }
+      ],
+      "translation_vi": "Bài báo: Farah Quinlan mở xưởng gốm Clay Corner trong một ga-ra cải tạo 5 năm trước, ban đầu chỉ 1 lớp/tuần, nay 18 lớp và hơn 100 người chờ. Bà học gốm ở Bồ Đào Nha, cho rằng học viên (nhiều người làm văn phòng) đến để thư giãn và làm việc bằng tay. Tháng sau xưởng chuyển đến xưởng in cũ trên phố Harbor (trần cao, cửa sổ lớn), có 12 bàn xoay thay vì 5 và thêm lò nung. Bà dự định mở chợ hằng tháng để học viên bán sản phẩm."
+    },
+    {
+      "id": "r7s-138",
+      "level": 1,
+      "doc_type": "schedule",
+      "passages": [
+        {
+          "title": "Hollins Chocolate Factory — Public Tour Schedule",
+          "text": "Hollins Chocolate Factory — Public Tours\n\nTuesday–Friday: 10:00 A.M., 1:00 P.M., 3:00 P.M.\nSaturday: 10:00 A.M., 11:30 A.M., 1:00 P.M., 2:30 P.M.\nSunday and Monday: No tours\n\nTour length: 60 minutes, followed by a tasting in the Cocoa Room\nTickets: Adults $14 / Children (5–12) $8 / Under 5 free\n\nNotes:\n• Groups of 10 or more must book at least one week in advance.\n• For safety reasons, closed-toe shoes are required on the factory floor.\n• Photography is permitted everywhere except the packaging area."
+        }
+      ],
+      "questions": [
+        {
+          "q": "When is the factory closed to tours?",
+          "options": [
+            "On Fridays",
+            "On Saturday afternoons",
+            "On Mondays",
+            "On Tuesday mornings"
+          ],
+          "answer": 2,
+          "explain_vi": "'Sunday and Monday: No tours'.",
+          "type": "detail"
+        },
+        {
+          "q": "What happens after each tour?",
+          "options": [
+            "Visitors can taste chocolate.",
+            "Visitors watch a film.",
+            "Visitors receive a gift box.",
+            "Visitors meet the factory owner."
+          ],
+          "answer": 0,
+          "explain_vi": "'Tour length: 60 minutes, followed by a tasting in the Cocoa Room'.",
+          "type": "detail"
+        },
+        {
+          "q": "What are visitors NOT allowed to do?",
+          "options": [
+            "Bring children under five",
+            "Take photographs in the packaging area",
+            "Join a tour on Saturday",
+            "Wear closed-toe shoes"
+          ],
+          "answer": 1,
+          "explain_vi": "'Photography is permitted everywhere except the packaging area.' → không được chụp ảnh ở khu đóng gói. Giày kín mũi là bắt buộc chứ không bị cấm.",
+          "type": "not-true"
+        }
+      ],
+      "translation_vi": "Lịch tham quan nhà máy sô-cô-la Hollins: thứ Ba–thứ Sáu 10h, 13h, 15h; thứ Bảy 4 suất; Chủ nhật và thứ Hai nghỉ. Tour 60 phút, sau đó nếm thử ở phòng Cocoa. Vé người lớn 14 đô, trẻ 5–12 tuổi 8 đô, dưới 5 tuổi miễn phí. Đoàn từ 10 người đặt trước 1 tuần; phải đi giày kín mũi; được chụp ảnh trừ khu đóng gói."
+    },
+    {
+      "id": "r7s-139",
+      "level": 2,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: Selena Achebe / From: Victor Lindqvist, Human Resources, Orbis Freight / Subject: Offer of employment",
+          "text": "Dear Ms. Achebe,\n\nOn behalf of Orbis Freight, I am delighted to offer you the position of Logistics Coordinator at our Danford office. The team was impressed by your experience managing international shipments and your fluency in Portuguese.\n\nAs discussed during your interview, the position offers an annual salary of $58,000. You will be eligible for health insurance from your first day and for our retirement savings plan after three months. You will also receive 20 days of paid vacation per year.\n\nWe would like you to start on Monday, July 7. Your first week will consist of orientation and training at our headquarters in Westbury, and travel and hotel costs for that week will be covered by the company.\n\nPlease sign and return the attached contract by June 20. If you have any questions, do not hesitate to contact me.\n\nBest regards,\nVictor Lindqvist"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Mr. Lindqvist send the e-mail?",
+          "options": [
+            "To schedule a job interview",
+            "To ask for a reference",
+            "To offer Ms. Achebe a job",
+            "To explain a change in salary"
+          ],
+          "answer": 2,
+          "explain_vi": "'I am delighted to offer you the position of Logistics Coordinator'.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is mentioned about Ms. Achebe?",
+          "options": [
+            "She lives in Westbury.",
+            "She speaks Portuguese.",
+            "She has worked for Orbis Freight before.",
+            "She requested a higher salary."
+          ],
+          "answer": 1,
+          "explain_vi": "'The team was impressed by... your fluency in Portuguese.'",
+          "type": "detail"
+        },
+        {
+          "q": "What is NOT stated as a benefit of the position?",
+          "options": [
+            "A company car",
+            "Health insurance",
+            "Paid vacation",
+            "A retirement savings plan"
+          ],
+          "answer": 0,
+          "explain_vi": "Email nêu bảo hiểm y tế, kế hoạch tiết kiệm hưu trí và 20 ngày nghỉ phép có lương; không nhắc đến xe công ty.",
+          "type": "not-true"
+        },
+        {
+          "q": "Where will Ms. Achebe spend her first week of work?",
+          "options": [
+            "At the Danford office",
+            "At a client's warehouse",
+            "At the company headquarters",
+            "At home"
+          ],
+          "answer": 2,
+          "explain_vi": "'Your first week will consist of orientation and training at our headquarters in Westbury'.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Email HR của Orbis Freight gửi Selena Achebe: mời làm Điều phối viên hậu cần tại văn phòng Danford (ấn tượng với kinh nghiệm vận chuyển quốc tế và tiếng Bồ Đào Nha). Lương 58.000 đô/năm, bảo hiểm y tế từ ngày đầu, kế hoạch hưu trí sau 3 tháng, 20 ngày phép. Bắt đầu thứ Hai 7/7; tuần đầu đào tạo tại trụ sở Westbury, công ty chi trả đi lại và khách sạn. Ký hợp đồng gửi lại trước 20/6."
+    },
+    {
+      "id": "r7s-140",
+      "level": 2,
+      "doc_type": "text-chain",
+      "passages": [
+        {
+          "title": "Text-message chain",
+          "text": "Ruth Abara (4:02 P.M.): Kenji, I'm at the airport to pick up Mr. Lindgren, but his flight from Oslo now shows a two-hour delay.\nKenji Mori (4:05 P.M.): Oh no. His dinner with the board is at 7:30.\nRuth Abara (4:06 P.M.): If he lands at 6:15, we could still make it, but he won't have time to check into the hotel first.\nKenji Mori (4:08 P.M.): I'll ask the restaurant if they can push it back half an hour.\nRuth Abara (4:15 P.M.): Any luck?\nKenji Mori (4:17 P.M.): They've got us down for 8:00 now.\nRuth Abara (4:18 P.M.): Perfect. I'll wait here and drive him straight to the hotel when he arrives."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why is Ms. Abara at the airport?",
+          "options": [
+            "To catch a flight to Oslo",
+            "To pick up a package",
+            "To rent a car",
+            "To meet a visitor"
+          ],
+          "answer": 3,
+          "explain_vi": "'I'm at the airport to pick up Mr. Lindgren'.",
+          "type": "detail"
+        },
+        {
+          "q": "At 4:17 P.M., what does Mr. Mori mean when he writes, \"They've got us down for 8:00 now\"?",
+          "options": [
+            "The dinner reservation has been changed.",
+            "The flight will now land at 8:00.",
+            "The hotel check-in time is fixed.",
+            "The board meeting has been canceled."
+          ],
+          "answer": 0,
+          "explain_vi": "Trước đó ông nói 'I'll ask the restaurant if they can push it back half an hour'; Ruth hỏi 'Any luck?' → nhà hàng đã dời bàn từ 7h30 sang 8h00.",
+          "type": "implied-meaning"
+        },
+        {
+          "q": "What will Ms. Abara most likely do after Mr. Lindgren arrives?",
+          "options": [
+            "Take him directly to the restaurant",
+            "Bring him to the office",
+            "Book him a new flight",
+            "Take him to his hotel"
+          ],
+          "answer": 3,
+          "explain_vi": "'I'll wait here and drive him straight to the hotel when he arrives.' – vì bữa tối đã dời nên có thời gian nhận phòng.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Tin nhắn: Ruth ở sân bay đón ông Lindgren nhưng chuyến bay từ Oslo trễ 2 tiếng. Bữa tối với ban giám đốc lúc 7h30; nếu ông hạ cánh 6h15 thì không kịp nhận phòng. Kenji nhờ nhà hàng dời nửa tiếng – đã đổi sang 8h. Ruth sẽ chờ và đưa ông thẳng về khách sạn."
+    },
+    {
+      "id": "r7s-141",
+      "level": 2,
+      "doc_type": "review",
+      "passages": [
+        {
+          "title": "www.trailgearreviews.com — Summit Trek GTX Hiking Boots ★★★★☆",
+          "text": "Reviewed by Ingrid Halvorsen, October 12\n\nI bought the Summit Trek GTX boots before a two-week hiking trip in the mountains, and overall I'm very pleased. They are lighter than my previous boots, and the waterproof lining kept my feet completely dry, even when I crossed several streams.\n\nThe grip on rocky trails was excellent. I never once slipped, even on wet stones. The boots also come with a spare set of laces, which turned out to be useful when one of mine broke on the eighth day.\n\nMy main criticism is the sizing. I usually wear a size 39, but I had to exchange them for a 40 because the toe area is quite narrow. I'd recommend trying them on in a store before ordering online. Also, they needed about a week of wear before they felt truly comfortable."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Ms. Halvorsen praise about the boots?",
+          "options": [
+            "They were inexpensive.",
+            "They fit perfectly when she first ordered them.",
+            "They kept her feet dry.",
+            "They were comfortable immediately."
+          ],
+          "answer": 2,
+          "explain_vi": "'the waterproof lining kept my feet completely dry, even when I crossed several streams.' Bà phải đổi cỡ và cần khoảng một tuần mới thấy thoải mái.",
+          "type": "detail"
+        },
+        {
+          "q": "What is suggested about Ms. Halvorsen's trip?",
+          "options": [
+            "One of her laces broke during it.",
+            "It took place in the desert.",
+            "It lasted one week.",
+            "She took it with a tour group."
+          ],
+          "answer": 0,
+          "explain_vi": "'a spare set of laces, which turned out to be useful when one of mine broke on the eighth day.' Chuyến đi kéo dài hai tuần ở vùng núi.",
+          "type": "inference"
+        },
+        {
+          "q": "What does Ms. Halvorsen recommend that other buyers do?",
+          "options": [
+            "Order a smaller size",
+            "Buy an extra pair of laces",
+            "Wear thick socks",
+            "Try the boots on before buying"
+          ],
+          "answer": 3,
+          "explain_vi": "'I'd recommend trying them on in a store before ordering online.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Đánh giá giày leo núi Summit Trek GTX (4 sao): Ingrid mua trước chuyến leo núi 2 tuần, rất hài lòng – nhẹ hơn giày cũ, lớp chống nước giữ chân khô khi lội suối, bám tốt trên đá ướt, có dây giày dự phòng (dùng khi dây đứt ngày thứ 8). Điểm trừ: cỡ chật ở mũi, phải đổi từ 39 lên 40 – nên thử ở cửa hàng trước khi mua online; cần đi khoảng một tuần mới êm."
+    },
+    {
+      "id": "r7s-142",
+      "level": 1,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "NOTICE — Town of Millhaven Recycling Collection",
+          "text": "Starting the week of January 13, recycling in Millhaven will be collected every other week instead of weekly. Each household will receive a larger blue bin to hold the additional material.\n\nThe new bins will be delivered between January 2 and January 10. Please leave your old bin at the curb on your regular collection day during that period, and it will be taken away.\n\nA calendar showing your new collection dates is available on the town's Web site. Printed copies can be picked up at the Town Hall reception desk.\n\nGarbage collection will continue to take place weekly."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What change is being announced?",
+          "options": [
+            "Garbage will be collected every other week.",
+            "Recycling will be picked up less often.",
+            "Residents must buy new bins.",
+            "The Town Hall will close in January."
+          ],
+          "answer": 1,
+          "explain_vi": "'recycling... will be collected every other week instead of weekly' → hai tuần một lần, ít hơn trước. Rác thường vẫn thu hằng tuần.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What are residents asked to do with their old bins?",
+          "options": [
+            "Return them to the Town Hall",
+            "Use them for garbage",
+            "Put them at the curb to be collected",
+            "Keep them for extra recycling"
+          ],
+          "answer": 2,
+          "explain_vi": "'Please leave your old bin at the curb on your regular collection day during that period, and it will be taken away.'",
+          "type": "detail"
+        },
+        {
+          "q": "How can residents get a printed calendar?",
+          "options": [
+            "By calling the town office",
+            "By visiting the Town Hall",
+            "By downloading an app",
+            "By checking inside the new bin"
+          ],
+          "answer": 1,
+          "explain_vi": "'Printed copies can be picked up at the Town Hall reception desk.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Thông báo thị trấn Millhaven: từ tuần 13/1, rác tái chế thu 2 tuần/lần thay vì hằng tuần; mỗi hộ nhận thùng xanh lớn hơn (giao 2–10/1). Để thùng cũ ở lề đường vào ngày thu gom thường lệ để được mang đi. Lịch thu gom mới có trên web hoặc lấy bản in ở quầy lễ tân Tòa thị chính. Rác thường vẫn thu hằng tuần."
+    },
+    {
+      "id": "r7s-143",
+      "level": 2,
+      "doc_type": "advertisement",
+      "passages": [
+        {
+          "title": "Apartment for Rent — 17 Linden Court, Unit 4B",
+          "text": "Bright two-bedroom apartment for rent in the quiet Linden Court building, a five-minute walk from Ashby Station.\n\n• 85 square meters, fourth floor, with elevator\n• Newly renovated kitchen with dishwasher\n• Large balcony facing the park\n• Shared laundry room in the basement\n• Heating and water included in rent\n\nRent: $1,450 per month. Electricity and Internet are paid separately by the tenant. A one-year lease and a security deposit of one month's rent are required. Sorry, no pets.\n\nAvailable from August 1. To arrange a viewing, contact the building manager, Hiro Tanabe, at 555-0115 on weekdays between 9 A.M. and 5 P.M."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is NOT true about the apartment?",
+          "options": [
+            "It is close to a train station.",
+            "It has a washing machine inside the unit.",
+            "It has a balcony.",
+            "It is on the fourth floor."
+          ],
+          "answer": 1,
+          "explain_vi": "Quảng cáo ghi 'Shared laundry room in the basement' → giặt ở phòng giặt chung dưới tầng hầm, không có máy giặt trong căn hộ. Các ý khác đều có: 'five-minute walk from Ashby Station', 'Large balcony', 'fourth floor'.",
+          "type": "not-true"
+        },
+        {
+          "q": "What expense is included in the rent?",
+          "options": [
+            "Water",
+            "Electricity",
+            "Internet",
+            "Parking"
+          ],
+          "answer": 0,
+          "explain_vi": "'Heating and water included in rent' – còn 'Electricity and Internet are paid separately'.",
+          "type": "detail"
+        },
+        {
+          "q": "What is indicated about Mr. Tanabe?",
+          "options": [
+            "He lives in Unit 4B.",
+            "He can be reached on weekdays.",
+            "He owns several buildings.",
+            "He allows tenants to keep pets."
+          ],
+          "answer": 1,
+          "explain_vi": "'contact the building manager, Hiro Tanabe, at 555-0115 on weekdays between 9 A.M. and 5 P.M.' Quảng cáo ghi 'no pets'.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Quảng cáo cho thuê căn hộ 2 phòng ngủ tại Linden Court, đi bộ 5 phút đến ga Ashby: 85 m², tầng 4 có thang máy, bếp mới sửa có máy rửa bát, ban công lớn nhìn ra công viên, phòng giặt chung ở tầng hầm, giá thuê gồm sưởi và nước. 1.450 đô/tháng, điện và Internet tự trả; hợp đồng 1 năm, cọc 1 tháng; không nuôi thú cưng. Trống từ 1/8; liên hệ quản lý Hiro Tanabe các ngày trong tuần 9h–17h."
+    },
+    {
+      "id": "r7s-144",
+      "level": 3,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Commerce Ledger — Corporate News",
+          "text": "STANWICK (February 18) — Two of the region's largest grocery distributors, Fairfield Foods and Coastal Provisions, announced yesterday that they have agreed to merge. The combined company, to be called Fairfield Coastal, will supply more than 1,200 supermarkets and restaurants. [1]\n\nThe merger is expected to be completed by the end of June, pending approval from regulators. [2] Executives from both firms said that customers should notice no immediate changes to their deliveries or pricing.\n\nFairfield's chief executive, Lorraine Whitcombe, will lead the new company. Coastal Provisions' founder, Bernard Achterberg, will serve as chairman of the board. [3]\n\nAnalysts said the deal would allow the two firms to share warehouses and delivery trucks, reducing costs. However, some industry observers have raised concerns that it could lead to job losses. [4] In response, Ms. Whitcombe stated that the company has no plans to close any of its distribution centers in the next two years."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the article mainly about?",
+          "options": [
+            "The opening of a new supermarket",
+            "A rise in food prices",
+            "The joining of two companies",
+            "A change in government regulations"
+          ],
+          "answer": 2,
+          "explain_vi": "'Fairfield Foods and Coastal Provisions, announced yesterday that they have agreed to merge.'",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is suggested about the merger?",
+          "options": [
+            "It has already been completed.",
+            "It will raise delivery prices.",
+            "It still needs official approval.",
+            "It was opposed by Ms. Whitcombe."
+          ],
+          "answer": 2,
+          "explain_vi": "'The merger is expected to be completed by the end of June, pending approval from regulators.' → vẫn chờ cơ quan quản lý phê duyệt.",
+          "type": "inference"
+        },
+        {
+          "q": "What role will Mr. Achterberg have in the new company?",
+          "options": [
+            "Chairman of the board",
+            "Chief executive",
+            "Warehouse manager",
+            "Head of sales"
+          ],
+          "answer": 0,
+          "explain_vi": "'Coastal Provisions' founder, Bernard Achterberg, will serve as chairman of the board.'",
+          "type": "detail"
+        },
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Both distributors together currently employ about 3,400 people.\"",
+          "options": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 3,
+          "explain_vi": "Câu chèn nói về số nhân viên, liên quan trực tiếp đến mối lo 'it could lead to job losses' (mất việc làm) ngay trước vị trí [4], và câu sau là phản hồi của bà Whitcombe về việc không đóng cửa trung tâm phân phối.",
+          "type": "sentence-insert"
+        }
+      ],
+      "translation_vi": "Bài báo: Hai nhà phân phối thực phẩm lớn Fairfield Foods và Coastal Provisions đồng ý sáp nhập thành Fairfield Coastal, cung cấp cho hơn 1.200 siêu thị và nhà hàng. Dự kiến hoàn tất cuối tháng 6 nếu được cơ quan quản lý duyệt; khách hàng sẽ không thấy thay đổi ngay. Lorraine Whitcombe làm CEO, Bernard Achterberg làm chủ tịch HĐQT. Giới phân tích nói sẽ dùng chung kho và xe để giảm chi phí; có lo ngại mất việc (hai công ty có khoảng 3.400 nhân viên); bà Whitcombe khẳng định không đóng trung tâm phân phối nào trong 2 năm tới."
+    },
+    {
+      "id": "r7s-145",
+      "level": 2,
+      "doc_type": "memo",
+      "passages": [
+        {
+          "title": "MEMO — To: Marketing Department / From: Alina Reyes, Facilities / Date: April 2 / Re: Move to the third floor",
+          "text": "As you know, the marketing department will move from the fifth floor to the newly renovated space on the third floor. The move will take place over the weekend of April 12–13.\n\nPlease pack the contents of your desk into the boxes provided by Thursday, April 10. Label each box with your name and new desk number, which you can find on the floor plan attached to this memo. Computers and monitors will be moved by the IT team, so please do not pack them.\n\nThe new space includes two small meeting rooms and a kitchen area. Because the third floor has fewer storage cabinets, we ask that you take this opportunity to recycle or shred any old documents you no longer need.\n\nYou should be able to start working in your new location on Monday, April 14."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What are employees asked to do by April 10?",
+          "options": [
+            "Choose a new desk",
+            "Move their computers",
+            "Pack their belongings",
+            "Visit the third floor"
+          ],
+          "answer": 2,
+          "explain_vi": "'Please pack the contents of your desk into the boxes provided by Thursday, April 10.'",
+          "type": "detail"
+        },
+        {
+          "q": "What is attached to the memo?",
+          "options": [
+            "A list of IT staff",
+            "A packing checklist",
+            "A floor plan",
+            "A recycling schedule"
+          ],
+          "answer": 2,
+          "explain_vi": "'your new desk number, which you can find on the floor plan attached to this memo'.",
+          "type": "detail"
+        },
+        {
+          "q": "Why are employees encouraged to get rid of old documents?",
+          "options": [
+            "The documents contain errors.",
+            "The company is going paperless.",
+            "The boxes are too small.",
+            "The new space has less storage."
+          ],
+          "answer": 3,
+          "explain_vi": "'Because the third floor has fewer storage cabinets, we ask that you... recycle or shred any old documents'.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Bản ghi nhớ bộ phận Cơ sở vật chất: phòng Marketing chuyển từ tầng 5 xuống tầng 3 mới sửa vào cuối tuần 12–13/4. Đóng đồ trên bàn vào thùng trước thứ Năm 10/4, ghi tên và số bàn mới (xem sơ đồ đính kèm); IT sẽ chuyển máy tính, màn hình. Tầng mới có 2 phòng họp nhỏ và khu bếp nhưng ít tủ hơn, nên hủy/tái chế tài liệu cũ. Làm việc ở chỗ mới từ thứ Hai 14/4."
+    },
+    {
+      "id": "r7s-146",
+      "level": 2,
+      "doc_type": "text-chain",
+      "passages": [
+        {
+          "title": "Online Chat — Pressa Home Appliances Customer Support",
+          "text": "Agent (Mina): Hello, thank you for contacting Pressa Support. How can I help you today?\nCustomer (Oliver Grant): Hi. I bought a Pressa Blend 900 three weeks ago, and now it won't turn on at all.\nAgent (Mina): I'm sorry to hear that. Have you checked that the jar is locked firmly onto the base? The motor won't start otherwise.\nCustomer (Oliver Grant): Yes, I've done that several times.\nAgent (Mina): I see. Since your blender is still under its two-year warranty, we can send you a replacement. Could you give me your order number?\nCustomer (Oliver Grant): Sure, it's PB-48812.\nAgent (Mina): Thank you. A new blender will be shipped within three days, along with a prepaid label for returning the old one.\nCustomer (Oliver Grant): That's a relief. I use it every morning."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What problem does Mr. Grant report?",
+          "options": [
+            "His order has not arrived.",
+            "He was charged twice.",
+            "His blender does not work.",
+            "His blender is too noisy."
+          ],
+          "answer": 2,
+          "explain_vi": "'I bought a Pressa Blend 900 three weeks ago, and now it won't turn on at all.'",
+          "type": "main-idea"
+        },
+        {
+          "q": "When Mr. Grant writes, \"Yes, I've done that several times,\" what does he mean?",
+          "options": [
+            "He has contacted support before.",
+            "The suggested solution did not help.",
+            "He has bought several blenders.",
+            "He reads the manual every day."
+          ],
+          "answer": 1,
+          "explain_vi": "Mina hỏi đã kiểm tra cối được khóa chặt vào đế chưa; ông trả lời đã làm nhiều lần → cách khắc phục được gợi ý không có tác dụng, nên Mina chuyển sang phương án gửi máy thay thế.",
+          "type": "implied-meaning"
+        },
+        {
+          "q": "What will Pressa send to Mr. Grant?",
+          "options": [
+            "A refund check",
+            "A replacement jar",
+            "A repair technician",
+            "A new blender and a return label"
+          ],
+          "answer": 3,
+          "explain_vi": "'A new blender will be shipped within three days, along with a prepaid label for returning the old one.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Trò chuyện với bộ phận hỗ trợ Pressa: Oliver Grant mua máy xay Pressa Blend 900 ba tuần trước, nay không bật được. Nhân viên Mina hỏi đã khóa chặt cối vào đế chưa – ông đã thử nhiều lần. Máy còn bảo hành 2 năm nên Pressa gửi máy mới trong 3 ngày kèm nhãn gửi trả máy cũ trả cước sẵn."
+    },
+    {
+      "id": "r7s-147",
+      "level": 3,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: Studio Lumen Web Design / From: Patricia Holm, Wexley Community Theater / Subject: Request for proposal",
+          "text": "Dear Studio Lumen team,\n\nWexley Community Theater is seeking a design firm to rebuild our Web site, which was created more than ten years ago and is difficult to update. A colleague at the Bramford Arts Council spoke highly of the work you did for them last year.\n\nOur main goals are to allow visitors to buy tickets directly on the site, to display our performance calendar more clearly, and to make the site easy to read on mobile phones. Our staff would also like to be able to post news and photos without technical help.\n\nOur budget for the project is approximately $12,000, and we hope to launch the new site before our autumn season opens on September 5. If you are interested, please send a proposal, including a timeline and examples of similar projects, by May 16.\n\nKind regards,\nPatricia Holm\nMarketing Director"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How did Ms. Holm learn about Studio Lumen?",
+          "options": [
+            "From an online advertisement",
+            "Through a recommendation from another organization",
+            "At a theater performance",
+            "From a newspaper article"
+          ],
+          "answer": 1,
+          "explain_vi": "'A colleague at the Bramford Arts Council spoke highly of the work you did for them last year.' → được tổ chức khác giới thiệu.",
+          "type": "detail"
+        },
+        {
+          "q": "What is NOT mentioned as a goal for the new Web site?",
+          "options": [
+            "Selling tickets online",
+            "Showing a clearer schedule",
+            "Offering video streaming of shows",
+            "Working well on mobile phones"
+          ],
+          "answer": 2,
+          "explain_vi": "Mục tiêu nêu: bán vé trực tiếp, lịch diễn rõ hơn, dễ đọc trên điện thoại, nhân viên tự đăng tin – không nhắc đến phát video trực tuyến.",
+          "type": "not-true"
+        },
+        {
+          "q": "What is implied about the theater's current Web site?",
+          "options": [
+            "It was designed by Studio Lumen.",
+            "It already sells tickets.",
+            "It was launched last September.",
+            "Staff find it hard to make changes to it."
+          ],
+          "answer": 3,
+          "explain_vi": "'which was created more than ten years ago and is difficult to update' và muốn nhân viên 'post news and photos without technical help' → hiện nhân viên khó tự cập nhật.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Email của Giám đốc Marketing nhà hát cộng đồng Wexley gửi Studio Lumen: cần làm lại website (hơn 10 năm tuổi, khó cập nhật); được Hội đồng Nghệ thuật Bramford giới thiệu. Mục tiêu: bán vé trực tiếp, lịch diễn rõ ràng, thân thiện điện thoại, nhân viên tự đăng tin/ảnh. Ngân sách khoảng 12.000 đô, ra mắt trước mùa thu 5/9. Gửi đề xuất kèm tiến độ và dự án mẫu trước 16/5."
+    },
+    {
+      "id": "r7s-148",
+      "level": 2,
+      "doc_type": "web-page",
+      "passages": [
+        {
+          "title": "www.drivewayrentals.com/protection — Rental Protection Options",
+          "text": "Protect your trip with one of our coverage packages. All prices are per day.\n\nBasic Cover — $12\nCovers damage to the rental vehicle above a $1,000 deductible. Does not include windshields or tires.\n\nPlus Cover — $21\nReduces your deductible to $300 and includes windshield and tire damage.\n\nPremium Cover — $29\nNo deductible. Includes everything in Plus Cover, as well as 24-hour roadside assistance and a replacement vehicle if yours breaks down.\n\nCoverage can be added when you book online or at the rental counter. Customers who pay with a Driveway Rewards credit card receive Basic Cover at no extra charge."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the purpose of the Web page?",
+          "options": [
+            "To describe insurance choices for rented cars",
+            "To advertise new rental locations",
+            "To explain how to return a vehicle",
+            "To list available car models"
+          ],
+          "answer": 0,
+          "explain_vi": "Trang giới thiệu 'coverage packages' (các gói bảo hiểm) Basic, Plus, Premium cho xe thuê.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is included only in Premium Cover?",
+          "options": [
+            "Tire damage",
+            "Windshield damage",
+            "A $300 deductible",
+            "Roadside assistance"
+          ],
+          "answer": 3,
+          "explain_vi": "Chỉ gói Premium có '24-hour roadside assistance and a replacement vehicle'. Hư hại kính chắn gió và lốp đã có từ gói Plus.",
+          "type": "detail"
+        },
+        {
+          "q": "How can a customer receive Basic Cover for free?",
+          "options": [
+            "By booking online",
+            "By paying with a particular credit card",
+            "By renting for more than a week",
+            "By choosing Plus Cover"
+          ],
+          "answer": 1,
+          "explain_vi": "'Customers who pay with a Driveway Rewards credit card receive Basic Cover at no extra charge.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Trang web Driveway Rentals – các gói bảo hiểm xe thuê (giá/ngày): Basic 12 đô (khấu trừ 1.000 đô, không gồm kính và lốp); Plus 21 đô (khấu trừ 300 đô, gồm kính và lốp); Premium 29 đô (không khấu trừ, thêm cứu hộ 24/7 và xe thay thế). Thêm khi đặt online hoặc tại quầy; trả bằng thẻ tín dụng Driveway Rewards được miễn phí gói Basic."
+    },
+    {
+      "id": "r7s-149",
+      "level": 2,
+      "doc_type": "letter",
+      "passages": [
+        {
+          "title": "Letter — Marston County Volunteer Council to Mr. Emeka Nwosu",
+          "text": "Dear Mr. Nwosu,\n\nIt is my pleasure to inform you that you have been selected as this year's recipient of the Marston County Community Service Award. [1] The selection committee reviewed more than 60 nominations before reaching its decision.\n\nYour colleagues at Rivermont Engineering nominated you for your work with the Saturday Homework Club, which you started three years ago. [2] Since then, the club has grown from a handful of students to more than 50, many of whom have improved their grades significantly.\n\nThe award will be presented at our annual dinner on Friday, November 21, at the Marston Civic Hall. [3] You are welcome to bring up to three guests, and we would be honored if you would say a few words about the club.\n\nPlease confirm your attendance by November 7. [4]\n\nWarm regards,\nGeraldine Osei\nChair, Marston County Volunteer Council"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Ms. Osei write the letter?",
+          "options": [
+            "To notify Mr. Nwosu that he has won an award",
+            "To ask Mr. Nwosu to join a committee",
+            "To invite Mr. Nwosu to nominate a colleague",
+            "To thank Mr. Nwosu for a donation"
+          ],
+          "answer": 0,
+          "explain_vi": "'you have been selected as this year's recipient of the Marston County Community Service Award.'",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is indicated about the Saturday Homework Club?",
+          "options": [
+            "It was started by Rivermont Engineering.",
+            "It meets at the Marston Civic Hall.",
+            "It is for engineering students.",
+            "It has grown in size."
+          ],
+          "answer": 3,
+          "explain_vi": "'the club has grown from a handful of students to more than 50'. Câu lạc bộ do ông Nwosu lập; đồng nghiệp ở Rivermont chỉ đề cử ông.",
+          "type": "detail"
+        },
+        {
+          "q": "What is Mr. Nwosu asked to do at the dinner?",
+          "options": [
+            "Present an award to a student",
+            "Give a short speech",
+            "Introduce the committee",
+            "Organize the seating"
+          ],
+          "answer": 1,
+          "explain_vi": "'we would be honored if you would say a few words about the club.' → phát biểu ngắn.",
+          "type": "detail"
+        },
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"The club offers free tutoring in math and science to local secondary school students.\"",
+          "options": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 1,
+          "explain_vi": "Câu chèn giải thích 'The club' là gì, nên phải đứng ngay sau khi 'the Saturday Homework Club' được nhắc lần đầu và trước câu 'Since then, the club has grown...' → vị trí [2].",
+          "type": "sentence-insert"
+        }
+      ],
+      "translation_vi": "Thư của Hội đồng Tình nguyện quận Marston gửi ông Emeka Nwosu: ông được chọn nhận Giải thưởng Phục vụ Cộng đồng năm nay (hơn 60 đề cử). Đồng nghiệp ở Rivermont Engineering đề cử ông vì Câu lạc bộ Bài tập thứ Bảy do ông lập 3 năm trước, dạy kèm miễn phí toán và khoa học cho học sinh trung học, nay hơn 50 em. Trao giải tại tiệc thường niên thứ Sáu 21/11 ở Hội trường Marston; được mời 3 khách và mong ông phát biểu. Xác nhận trước 7/11."
+    },
+    {
+      "id": "r7s-150",
+      "level": 1,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "NOTICE — Scheduled Power Outage, Delmont Business Park",
+          "text": "Delmont Electric will carry out maintenance on the power lines serving Delmont Business Park on Sunday, August 24. Electricity will be shut off in Buildings A through D from 6:00 A.M. to approximately 2:00 P.M.\n\nTenants are advised to shut down computers and other sensitive equipment before leaving work on Friday. Refrigerators in shared kitchens will be emptied by cleaning staff on Saturday evening, so please remove any personal food items by then.\n\nBuilding E is served by a different line and will not be affected."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What are tenants asked to do before the outage?",
+          "options": [
+            "Work from home on Friday",
+            "Turn off their computers",
+            "Move to Building E",
+            "Contact Delmont Electric"
+          ],
+          "answer": 1,
+          "explain_vi": "'Tenants are advised to shut down computers and other sensitive equipment before leaving work on Friday.'",
+          "type": "detail"
+        },
+        {
+          "q": "What is indicated about Building E?",
+          "options": [
+            "Its kitchen will be cleaned.",
+            "It will still have electricity.",
+            "It will close on Sunday.",
+            "It is the newest building."
+          ],
+          "answer": 1,
+          "explain_vi": "'Building E is served by a different line and will not be affected.' → vẫn có điện.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Thông báo khu văn phòng Delmont: Chủ nhật 24/8 công ty điện bảo trì đường dây, cắt điện tòa A–D từ 6h đến khoảng 14h. Người thuê tắt máy tính, thiết bị nhạy cảm trước khi về chiều thứ Sáu; tủ lạnh bếp chung sẽ được dọn tối thứ Bảy nên lấy đồ ăn cá nhân trước đó. Tòa E dùng đường dây khác, không bị ảnh hưởng."
+    },
+    {
+      "id": "r7s-151",
+      "level": 2,
+      "doc_type": "text-chain",
+      "passages": [
+        {
+          "title": "Text-message chain",
+          "text": "Gustavo Ruiz (8:47 A.M.): Morning, Hannah. I'm at the convention center. Our booth materials still haven't arrived.\nHannah Lowe (8:49 A.M.): The shipping company said they'd be delivered by 8:00. The doors open to visitors at 10:00, right?\nGustavo Ruiz (8:50 A.M.): Right. I've got the brochures in my car, but not the display stand or the product samples.\nHannah Lowe (8:52 A.M.): Let me make a few calls.\nHannah Lowe (9:05 A.M.): The truck is stuck in traffic on the highway. The driver expects to be there around 9:30.\nGustavo Ruiz (9:06 A.M.): That's cutting it close.\nHannah Lowe (9:07 A.M.): I know. I'll ask Leon from the Portland office to come help you set up. He's already at the hotel next door."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where most likely is Mr. Ruiz?",
+          "options": [
+            "At a trade show",
+            "At a shipping company",
+            "In a hotel lobby",
+            "At a factory"
+          ],
+          "answer": 0,
+          "explain_vi": "'I'm at the convention center. Our booth materials still haven't arrived.' và 'doors open to visitors at 10:00' → anh đang ở một hội chợ/triển lãm.",
+          "type": "inference"
+        },
+        {
+          "q": "At 9:06 A.M., what does Mr. Ruiz mean when he writes, \"That's cutting it close\"?",
+          "options": [
+            "The driver is taking a shorter route.",
+            "The brochures are not good enough.",
+            "There will be little time to prepare the booth.",
+            "The event will start late."
+          ],
+          "answer": 2,
+          "explain_vi": "Xe dự kiến đến khoảng 9h30 trong khi 10h00 đã mở cửa đón khách → chỉ còn rất ít thời gian để dựng gian hàng. Hannah đáp 'I know' và cử người đến giúp.",
+          "type": "implied-meaning"
+        },
+        {
+          "q": "What does Ms. Lowe offer to do?",
+          "options": [
+            "Drive the brochures to the convention center",
+            "Postpone the opening of the booth",
+            "Send a colleague to help",
+            "Order new product samples"
+          ],
+          "answer": 2,
+          "explain_vi": "'I'll ask Leon from the Portland office to come help you set up.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Tin nhắn: Gustavo ở trung tâm hội nghị, đồ dựng gian hàng chưa tới (lẽ ra giao trước 8h, mở cửa đón khách 10h). Anh có tờ rơi trong xe nhưng thiếu giá trưng bày và hàng mẫu. Hannah gọi điện: xe tải kẹt trên cao tốc, khoảng 9h30 mới tới – Gustavo nói thế là sát giờ quá. Hannah nhờ Leon (văn phòng Portland, đang ở khách sạn bên cạnh) đến giúp dựng."
+    },
+    {
+      "id": "r7s-152",
+      "level": 3,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Lakeport Daily — Local Profiles",
+          "text": "Every weekday at 11:00 A.M., a bright orange truck pulls up outside the Lakeport Financial Tower, and within minutes a line has formed. The truck belongs to Andrés Villanueva, whose business, Sabor Rodante, serves Filipino-Mexican dishes. [1]\n\nVillanueva spent twelve years as a hotel chef before deciding to work for himself. \"I wanted to cook the food I grew up with,\" he said. His mother is from Manila and his father from Guadalajara, and his menu reflects both traditions. [2]\n\nStarting a food truck was not easy. Villanueva spent nearly a year obtaining permits and searching for a used truck he could afford. [3] Today, Sabor Rodante sells around 250 meals a day and caters private events on weekends.\n\nThis spring, Villanueva will take a new step: a small restaurant in the Westgate neighborhood. [4] He says the truck will keep running, though. \"The truck is where it all began,\" he said. \"I'm not giving that up.\""
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the article mainly about?",
+          "options": [
+            "A new office building in Lakeport",
+            "The history of Filipino cooking",
+            "Rules for food trucks in the city",
+            "The owner of a successful food business"
+          ],
+          "answer": 3,
+          "explain_vi": "Bài báo kể về Andrés Villanueva và xe đồ ăn Sabor Rodante – một hồ sơ (profile) về chủ doanh nghiệp ẩm thực thành công.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What did Mr. Villanueva do before starting Sabor Rodante?",
+          "options": [
+            "He managed a restaurant in Manila.",
+            "He worked as a chef in a hotel.",
+            "He sold used trucks.",
+            "He worked at the Lakeport Financial Tower."
+          ],
+          "answer": 1,
+          "explain_vi": "'Villanueva spent twelve years as a hotel chef before deciding to work for himself.'",
+          "type": "detail"
+        },
+        {
+          "q": "What can be inferred about Mr. Villanueva's food truck?",
+          "options": [
+            "It operates only on weekends.",
+            "It is popular with office workers.",
+            "It was bought new.",
+            "It will be sold this spring."
+          ],
+          "answer": 1,
+          "explain_vi": "Xe đỗ trước 'Lakeport Financial Tower' vào giờ trưa các ngày trong tuần và 'within minutes a line has formed' → được dân văn phòng ưa chuộng. Xe là xe cũ ('a used truck') và vẫn tiếp tục chạy.",
+          "type": "inference"
+        },
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"His best-selling item, adobo tacos, combines a classic dish from each country.\"",
+          "options": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 1,
+          "explain_vi": "Câu chèn minh họa cho ý 'his menu reflects both traditions' (thực đơn phản ánh cả hai truyền thống Philippines và Mexico) ngay trước vị trí [2].",
+          "type": "sentence-insert"
+        }
+      ],
+      "translation_vi": "Bài báo hồ sơ: Mỗi trưa ngày thường, xe tải cam của Andrés Villanueva (Sabor Rodante, món Philippines–Mexico) đỗ trước tòa Lakeport Financial và khách xếp hàng ngay. Ông làm đầu bếp khách sạn 12 năm, mẹ người Manila, bố người Guadalajara; món bán chạy nhất là taco adobo kết hợp món kinh điển hai nước. Mất gần một năm xin giấy phép và tìm xe cũ vừa túi tiền; nay bán khoảng 250 suất/ngày, cuối tuần nhận tiệc. Mùa xuân này mở nhà hàng nhỏ ở Westgate nhưng xe vẫn tiếp tục chạy."
+    },
+    {
+      "id": "r7s-153",
+      "level": 2,
+      "doc_type": "form",
+      "passages": [
+        {
+          "title": "Registration Confirmation — Northern Retail Leaders Forum",
+          "text": "Registration Confirmation\nNorthern Retail Leaders Forum — Halvorsen Convention Center, Bergton\nMarch 12–13\n\nAttendee: Dmitri Volkov, Store Operations Manager, Ostrava Home Goods\nConfirmation number: NRLF-3071\n\nRegistration type: Full two-day pass (early rate) ........ $395.00\nWorkshop add-on: \"Managing Seasonal Staff\" (March 13, 2:00 P.M.) ........ $45.00\nNetworking dinner (March 12) ........ Included\nTotal charged to card ending in 4419: $440.00\n\nPlease bring this confirmation and a photo ID to the registration desk to receive your badge. Cancellations made before February 26 will be refunded minus a $50 processing fee. No refunds will be given after that date, but registrations may be transferred to a colleague."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is indicated about Mr. Volkov?",
+          "options": [
+            "He will attend only one day of the forum.",
+            "He is giving a workshop.",
+            "He has to pay extra for the dinner.",
+            "He paid an early registration rate."
+          ],
+          "answer": 3,
+          "explain_vi": "'Registration type: Full two-day pass (early rate)'. Bữa tối kết nối 'Included' – đã bao gồm.",
+          "type": "detail"
+        },
+        {
+          "q": "What must Mr. Volkov bring to receive his badge?",
+          "options": [
+            "Identification with a photo",
+            "The credit card he used",
+            "A business card",
+            "A letter from his employer"
+          ],
+          "answer": 0,
+          "explain_vi": "'Please bring this confirmation and a photo ID to the registration desk to receive your badge.'",
+          "type": "detail"
+        },
+        {
+          "q": "What can Mr. Volkov do if he cannot attend after February 26?",
+          "options": [
+            "Receive a full refund",
+            "Give his registration to a coworker",
+            "Attend next year's forum for free",
+            "Change to a one-day pass"
+          ],
+          "answer": 1,
+          "explain_vi": "'No refunds will be given after that date, but registrations may be transferred to a colleague.'",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Xác nhận đăng ký Diễn đàn Lãnh đạo Bán lẻ phía Bắc (12–13/3, Trung tâm Hội nghị Halvorsen): Dmitri Volkov (Ostrava Home Goods), vé 2 ngày giá sớm 395 đô + hội thảo 'Quản lý nhân viên thời vụ' 45 đô, tiệc kết nối đã bao gồm; tổng 440 đô. Mang xác nhận và giấy tờ có ảnh để nhận thẻ. Hủy trước 26/2 hoàn tiền trừ 50 đô phí; sau đó không hoàn nhưng có thể chuyển cho đồng nghiệp."
+    },
+    {
+      "id": "r7s-154",
+      "level": 2,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: bookings@silverframephoto.com / From: Lucinda Marsh / Subject: Order #8823 — Company headshots",
+          "text": "Dear Silverframe Photography,\n\nOn October 2, your photographer visited our office to take professional headshots of our 18 staff members. The photographer was friendly and efficient, and everyone was pleased with how the session went.\n\nHowever, when I booked the session, I was told that the edited photos would be delivered within one week. It has now been more than three weeks, and we have not received them. We need the photos for our new company Web site, which is scheduled to go live on November 1.\n\nI have called your office twice and left messages, but no one has returned my calls. Could you please let me know when we can expect the photos? If they cannot be delivered by October 28, I would like to discuss a partial refund.\n\nRegards,\nLucinda Marsh\nOffice Manager, Penwick Legal Associates"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Ms. Marsh write the e-mail?",
+          "options": [
+            "To book a photography session",
+            "To complain about a late delivery",
+            "To praise a photographer",
+            "To request more photos"
+          ],
+          "answer": 1,
+          "explain_vi": "'I was told that the edited photos would be delivered within one week. It has now been more than three weeks, and we have not received them.' → phàn nàn giao ảnh trễ.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What does Ms. Marsh say about the photography session?",
+          "options": [
+            "It started late.",
+            "It went well.",
+            "It was canceled.",
+            "It took more than a day."
+          ],
+          "answer": 1,
+          "explain_vi": "'The photographer was friendly and efficient, and everyone was pleased with how the session went.'",
+          "type": "detail"
+        },
+        {
+          "q": "What is suggested about Penwick Legal Associates?",
+          "options": [
+            "It is preparing to launch a new Web site.",
+            "It has more than 50 employees.",
+            "It has used Silverframe several times before.",
+            "It moved to a new office in October."
+          ],
+          "answer": 0,
+          "explain_vi": "'We need the photos for our new company Web site, which is scheduled to go live on November 1.' Công ty có 18 nhân viên được chụp.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Email của Lucinda Marsh (Penwick Legal Associates) gửi Silverframe Photography: ngày 2/10 thợ ảnh đến chụp chân dung 18 nhân viên, buổi chụp tốt. Nhưng được hứa giao ảnh trong 1 tuần mà đã hơn 3 tuần chưa nhận, trong khi cần ảnh cho website mới ra mắt 1/11. Đã gọi 2 lần không ai gọi lại. Hỏi khi nào có ảnh; nếu không giao trước 28/10 sẽ đề nghị hoàn tiền một phần."
+    }
+  ]
+}

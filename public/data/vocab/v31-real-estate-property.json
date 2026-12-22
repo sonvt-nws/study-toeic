@@ -1,0 +1,420 @@
+{
+  "id": "v31",
+  "title": "Real Estate & Property",
+  "title_vi": "Bất động sản & nhà đất",
+  "level": 2,
+  "words": [
+    {
+      "word": "realtor",
+      "ipa": "/ˈriːəltər/",
+      "pos": "n",
+      "meaning_vi": "nhân viên môi giới bất động sản",
+      "example": "Our realtor arranged viewings of three office buildings downtown.",
+      "example_vi": "Người môi giới của chúng tôi đã sắp xếp xem ba tòa nhà văn phòng ở trung tâm.",
+      "collocations": [
+        "licensed realtor",
+        "contact a realtor"
+      ],
+      "note_vi": "Đồng nghĩa: real estate agent (AmE), estate agent (BrE).",
+      "audio": "assets/audio/vocab/v31/realtor.mp3",
+      "example_audio": "assets/audio/vocab/v31/realtor-ex.mp3"
+    },
+    {
+      "word": "broker",
+      "ipa": "/ˈbroʊkər/",
+      "pos": "n",
+      "meaning_vi": "người môi giới",
+      "example": "The broker negotiated a lower rent on behalf of the company.",
+      "example_vi": "Người môi giới đã thương lượng mức thuê thấp hơn thay mặt công ty.",
+      "family": "brokerage (n)",
+      "collocations": [
+        "real estate broker",
+        "brokerage fee"
+      ],
+      "note_vi": "brokerage fee = phí môi giới, hay gặp trong Part 7.",
+      "audio": "assets/audio/vocab/v31/broker.mp3",
+      "example_audio": "assets/audio/vocab/v31/broker-ex.mp3"
+    },
+    {
+      "word": "lessee",
+      "ipa": "/leˈsiː/",
+      "pos": "n",
+      "meaning_vi": "bên đi thuê (theo hợp đồng)",
+      "example": "The lessee is responsible for all interior repairs.",
+      "example_vi": "Bên thuê chịu trách nhiệm mọi sửa chữa bên trong.",
+      "family": "lease (n/v), lessor (n)",
+      "note_vi": "Hậu tố -ee chỉ người nhận (bên thuê); -or chỉ người cho (lessor = bên cho thuê).",
+      "audio": "assets/audio/vocab/v31/lessee.mp3",
+      "example_audio": "assets/audio/vocab/v31/lessee-ex.mp3"
+    },
+    {
+      "word": "lessor",
+      "ipa": "/ˈlesɔːr/",
+      "pos": "n",
+      "meaning_vi": "bên cho thuê (theo hợp đồng)",
+      "example": "The lessor agreed to repaint the walls before the new term begins.",
+      "example_vi": "Bên cho thuê đồng ý sơn lại tường trước khi kỳ thuê mới bắt đầu.",
+      "family": "lease (n/v), lessee (n)",
+      "note_vi": "lessor ≈ landlord trong văn bản pháp lý.",
+      "audio": "assets/audio/vocab/v31/lessor.mp3",
+      "example_audio": "assets/audio/vocab/v31/lessor-ex.mp3"
+    },
+    {
+      "word": "rental",
+      "ipa": "/ˈrentl/",
+      "pos": "n",
+      "meaning_vi": "việc thuê; tài sản cho thuê; tiền thuê",
+      "example": "The monthly rental for the warehouse includes water and electricity.",
+      "example_vi": "Tiền thuê hàng tháng của nhà kho đã bao gồm điện nước.",
+      "family": "rent (n/v)",
+      "collocations": [
+        "rental agreement",
+        "rental property",
+        "car rental"
+      ],
+      "note_vi": "Dùng như tính từ trước danh từ: rental fee, rental unit.",
+      "audio": "assets/audio/vocab/v31/rental.mp3",
+      "example_audio": "assets/audio/vocab/v31/rental-ex.mp3"
+    },
+    {
+      "word": "occupant",
+      "ipa": "/ˈɑːkjəpənt/",
+      "pos": "n",
+      "meaning_vi": "người sử dụng, người ở (tòa nhà, phòng)",
+      "example": "All occupants must leave the building during the fire drill.",
+      "example_vi": "Tất cả những người trong tòa nhà phải ra ngoài trong buổi diễn tập chữa cháy.",
+      "family": "occupy (v), occupancy (n)",
+      "collocations": [
+        "previous occupant",
+        "building occupants"
+      ],
+      "note_vi": "occupant (người) ≠ occupancy (tỷ lệ/tình trạng sử dụng) – bẫy từ loại Part 5.",
+      "audio": "assets/audio/vocab/v31/occupant.mp3",
+      "example_audio": "assets/audio/vocab/v31/occupant-ex.mp3"
+    },
+    {
+      "word": "dwelling",
+      "ipa": "/ˈdwelɪŋ/",
+      "pos": "n",
+      "meaning_vi": "nơi ở, nhà ở",
+      "example": "The new development will include 200 single-family dwellings.",
+      "example_vi": "Khu phát triển mới sẽ gồm 200 căn nhà cho một gia đình.",
+      "family": "dwell (v)",
+      "collocations": [
+        "single-family dwelling"
+      ],
+      "note_vi": "Từ trang trọng, hay xuất hiện trong thông báo quy hoạch.",
+      "audio": "assets/audio/vocab/v31/dwelling.mp3",
+      "example_audio": "assets/audio/vocab/v31/dwelling-ex.mp3"
+    },
+    {
+      "word": "condominium",
+      "ipa": "/ˌkɑːndəˈmɪniəm/",
+      "pos": "n",
+      "meaning_vi": "căn hộ chung cư (sở hữu riêng)",
+      "example": "She purchased a two-bedroom condominium near the harbor.",
+      "example_vi": "Cô ấy đã mua một căn hộ hai phòng ngủ gần bến cảng.",
+      "collocations": [
+        "condominium complex",
+        "luxury condominium"
+      ],
+      "note_vi": "Thường viết tắt: condo.",
+      "audio": "assets/audio/vocab/v31/condominium.mp3",
+      "example_audio": "assets/audio/vocab/v31/condominium-ex.mp3"
+    },
+    {
+      "word": "duplex",
+      "ipa": "/ˈduːpleks/",
+      "pos": "n",
+      "meaning_vi": "nhà song lập; căn hộ hai tầng",
+      "example": "The duplex is divided into two separate units with private entrances.",
+      "example_vi": "Ngôi nhà song lập được chia thành hai căn riêng có lối vào riêng.",
+      "audio": "assets/audio/vocab/v31/duplex.mp3",
+      "example_audio": "assets/audio/vocab/v31/duplex-ex.mp3"
+    },
+    {
+      "word": "townhouse",
+      "ipa": "/ˈtaʊnhaʊs/",
+      "pos": "n",
+      "meaning_vi": "nhà phố liền kề",
+      "example": "Each townhouse in the complex comes with a private garage.",
+      "example_vi": "Mỗi căn nhà phố trong khu đều có nhà để xe riêng.",
+      "audio": "assets/audio/vocab/v31/townhouse.mp3",
+      "example_audio": "assets/audio/vocab/v31/townhouse-ex.mp3"
+    },
+    {
+      "word": "unoccupied",
+      "ipa": "/ʌnˈɑːkjəpaɪd/",
+      "pos": "adj",
+      "meaning_vi": "bỏ trống, không có người ở",
+      "example": "The third floor has been unoccupied since the law firm moved out.",
+      "example_vi": "Tầng ba đã bỏ trống kể từ khi công ty luật chuyển đi.",
+      "family": "occupy (v), occupied (adj)",
+      "collocations": [
+        "unoccupied unit",
+        "remain unoccupied"
+      ],
+      "note_vi": "Đồng nghĩa: vacant, empty.",
+      "audio": "assets/audio/vocab/v31/unoccupied.mp3",
+      "example_audio": "assets/audio/vocab/v31/unoccupied-ex.mp3"
+    },
+    {
+      "word": "valuation",
+      "ipa": "/ˌvæljuˈeɪʃn/",
+      "pos": "n",
+      "meaning_vi": "sự định giá",
+      "example": "An independent valuation put the property at $2.4 million.",
+      "example_vi": "Một bản định giá độc lập ước tính tài sản trị giá 2,4 triệu đô la.",
+      "family": "value (n/v), valuable (adj)",
+      "collocations": [
+        "market valuation",
+        "conduct a valuation"
+      ],
+      "audio": "assets/audio/vocab/v31/valuation.mp3",
+      "example_audio": "assets/audio/vocab/v31/valuation-ex.mp3"
+    },
+    {
+      "word": "escrow",
+      "ipa": "/ˈeskroʊ/",
+      "pos": "n",
+      "meaning_vi": "tài khoản ký quỹ (do bên thứ ba giữ)",
+      "example": "The deposit will be held in escrow until the sale is complete.",
+      "example_vi": "Khoản đặt cọc sẽ được giữ trong tài khoản ký quỹ cho đến khi giao dịch hoàn tất.",
+      "collocations": [
+        "held in escrow",
+        "escrow account"
+      ],
+      "audio": "assets/audio/vocab/v31/escrow.mp3",
+      "example_audio": "assets/audio/vocab/v31/escrow-ex.mp3"
+    },
+    {
+      "word": "deed",
+      "ipa": "/diːd/",
+      "pos": "n",
+      "meaning_vi": "chứng thư, giấy tờ sở hữu nhà đất",
+      "example": "The deed to the building was transferred to the new owner on Monday.",
+      "example_vi": "Giấy chứng nhận sở hữu tòa nhà đã được chuyển cho chủ mới vào thứ Hai.",
+      "collocations": [
+        "title deed",
+        "property deed"
+      ],
+      "audio": "assets/audio/vocab/v31/deed.mp3",
+      "example_audio": "assets/audio/vocab/v31/deed-ex.mp3"
+    },
+    {
+      "word": "closing costs",
+      "ipa": "/ˈkloʊzɪŋ kɔːsts/",
+      "pos": "n",
+      "meaning_vi": "chi phí hoàn tất giao dịch mua nhà",
+      "example": "Buyers should budget about three percent of the price for closing costs.",
+      "example_vi": "Người mua nên dự trù khoảng ba phần trăm giá trị cho chi phí hoàn tất giao dịch.",
+      "note_vi": "Luôn ở số nhiều.",
+      "audio": "assets/audio/vocab/v31/closing-costs.mp3",
+      "example_audio": "assets/audio/vocab/v31/closing-costs-ex.mp3"
+    },
+    {
+      "word": "foreclosure",
+      "ipa": "/fɔːrˈkloʊʒər/",
+      "pos": "n",
+      "meaning_vi": "sự tịch biên tài sản thế chấp",
+      "example": "The bank acquired the office tower through foreclosure.",
+      "example_vi": "Ngân hàng đã sở hữu tòa văn phòng thông qua việc tịch biên.",
+      "family": "foreclose (v)",
+      "collocations": [
+        "foreclosure sale"
+      ],
+      "audio": "assets/audio/vocab/v31/foreclosure.mp3",
+      "example_audio": "assets/audio/vocab/v31/foreclosure-ex.mp3"
+    },
+    {
+      "word": "homeowner",
+      "ipa": "/ˈhoʊmoʊnər/",
+      "pos": "n",
+      "meaning_vi": "chủ nhà",
+      "example": "Homeowners in the area can apply for a renovation grant.",
+      "example_vi": "Chủ nhà trong khu vực có thể xin trợ cấp cải tạo.",
+      "collocations": [
+        "homeowners' association",
+        "homeowner's insurance"
+      ],
+      "audio": "assets/audio/vocab/v31/homeowner.mp3",
+      "example_audio": "assets/audio/vocab/v31/homeowner-ex.mp3"
+    },
+    {
+      "word": "vicinity",
+      "ipa": "/vəˈsɪnəti/",
+      "pos": "n",
+      "meaning_vi": "vùng lân cận",
+      "example": "There are several restaurants in the vicinity of the new office.",
+      "example_vi": "Có vài nhà hàng ở khu vực lân cận văn phòng mới.",
+      "collocations": [
+        "in the vicinity of",
+        "immediate vicinity"
+      ],
+      "note_vi": "Cụm cố định: in the vicinity of = near.",
+      "audio": "assets/audio/vocab/v31/vicinity.mp3",
+      "example_audio": "assets/audio/vocab/v31/vicinity-ex.mp3"
+    },
+    {
+      "word": "prime location",
+      "ipa": "/praɪm loʊˈkeɪʃn/",
+      "pos": "n",
+      "meaning_vi": "vị trí đắc địa",
+      "example": "The café is in a prime location across from the train station.",
+      "example_vi": "Quán cà phê nằm ở vị trí đắc địa đối diện ga tàu.",
+      "note_vi": "prime (adj) = hàng đầu, tốt nhất: prime time, prime example.",
+      "audio": "assets/audio/vocab/v31/prime-location.mp3",
+      "example_audio": "assets/audio/vocab/v31/prime-location-ex.mp3"
+    },
+    {
+      "word": "open house",
+      "ipa": "/ˌoʊpən ˈhaʊs/",
+      "pos": "n",
+      "meaning_vi": "buổi mở cửa cho khách xem nhà",
+      "example": "The agency will hold an open house this Saturday from 1 to 4 P.M.",
+      "example_vi": "Công ty sẽ tổ chức buổi xem nhà vào thứ Bảy này từ 1 đến 4 giờ chiều.",
+      "collocations": [
+        "hold an open house"
+      ],
+      "note_vi": "Cũng dùng cho trường học/công ty mở cửa đón khách tham quan.",
+      "audio": "assets/audio/vocab/v31/open-house.mp3",
+      "example_audio": "assets/audio/vocab/v31/open-house-ex.mp3"
+    },
+    {
+      "word": "asking price",
+      "ipa": "/ˈæskɪŋ praɪs/",
+      "pos": "n",
+      "meaning_vi": "giá chào bán",
+      "example": "The house sold for well above the asking price.",
+      "example_vi": "Ngôi nhà được bán với giá cao hơn nhiều so với giá chào bán.",
+      "audio": "assets/audio/vocab/v31/asking-price.mp3",
+      "example_audio": "assets/audio/vocab/v31/asking-price-ex.mp3"
+    },
+    {
+      "word": "security deposit",
+      "ipa": "/sɪˈkjʊrəti dɪˈpɑːzɪt/",
+      "pos": "n",
+      "meaning_vi": "tiền đặt cọc (khi thuê)",
+      "example": "The security deposit will be returned when you move out.",
+      "example_vi": "Tiền đặt cọc sẽ được hoàn lại khi bạn dọn đi.",
+      "collocations": [
+        "refundable security deposit"
+      ],
+      "audio": "assets/audio/vocab/v31/security-deposit.mp3",
+      "example_audio": "assets/audio/vocab/v31/security-deposit-ex.mp3"
+    },
+    {
+      "word": "tenancy",
+      "ipa": "/ˈtenənsi/",
+      "pos": "n",
+      "meaning_vi": "quyền/thời hạn thuê nhà",
+      "example": "The tenancy agreement runs for twelve months.",
+      "example_vi": "Hợp đồng thuê kéo dài mười hai tháng.",
+      "family": "tenant (n)",
+      "collocations": [
+        "tenancy agreement",
+        "end of tenancy"
+      ],
+      "note_vi": "tenant (người thuê) vs tenancy (việc/thời hạn thuê).",
+      "audio": "assets/audio/vocab/v31/tenancy.mp3",
+      "example_audio": "assets/audio/vocab/v31/tenancy-ex.mp3"
+    },
+    {
+      "word": "plot",
+      "ipa": "/plɑːt/",
+      "pos": "n",
+      "meaning_vi": "mảnh đất, lô đất",
+      "example": "The company bought a plot of land to build its new factory.",
+      "example_vi": "Công ty đã mua một lô đất để xây nhà máy mới.",
+      "collocations": [
+        "plot of land",
+        "vacant plot"
+      ],
+      "note_vi": "Nghĩa khác: cốt truyện; plot (v) = vẽ biểu đồ.",
+      "audio": "assets/audio/vocab/v31/plot.mp3",
+      "example_audio": "assets/audio/vocab/v31/plot-ex.mp3"
+    },
+    {
+      "word": "developer",
+      "ipa": "/dɪˈveləpər/",
+      "pos": "n",
+      "meaning_vi": "chủ đầu tư, nhà phát triển (dự án)",
+      "example": "The developer plans to convert the old mill into apartments.",
+      "example_vi": "Chủ đầu tư dự định chuyển đổi nhà máy cũ thành căn hộ.",
+      "family": "develop (v), development (n)",
+      "collocations": [
+        "property developer",
+        "real estate developer"
+      ],
+      "note_vi": "Cũng có nghĩa lập trình viên (software developer).",
+      "audio": "assets/audio/vocab/v31/developer.mp3",
+      "example_audio": "assets/audio/vocab/v31/developer-ex.mp3"
+    },
+    {
+      "word": "high-rise",
+      "ipa": "/ˈhaɪ raɪz/",
+      "pos": "adj",
+      "meaning_vi": "cao tầng",
+      "example": "A new high-rise office building is being constructed on Main Street.",
+      "example_vi": "Một tòa văn phòng cao tầng mới đang được xây trên phố Main.",
+      "collocations": [
+        "high-rise building",
+        "high-rise apartment"
+      ],
+      "note_vi": "Cũng dùng như danh từ: a high-rise.",
+      "audio": "assets/audio/vocab/v31/high-rise.mp3",
+      "example_audio": "assets/audio/vocab/v31/high-rise-ex.mp3"
+    },
+    {
+      "word": "storefront",
+      "ipa": "/ˈstɔːrfrʌnt/",
+      "pos": "n",
+      "meaning_vi": "mặt tiền cửa hàng",
+      "example": "The bakery is renting a storefront on the busiest street in town.",
+      "example_vi": "Tiệm bánh đang thuê một mặt bằng mặt tiền trên con phố đông đúc nhất thị trấn.",
+      "collocations": [
+        "vacant storefront"
+      ],
+      "audio": "assets/audio/vocab/v31/storefront.mp3",
+      "example_audio": "assets/audio/vocab/v31/storefront-ex.mp3"
+    },
+    {
+      "word": "move out",
+      "ipa": "/muːv aʊt/",
+      "pos": "phrv",
+      "meaning_vi": "dọn đi, chuyển đi",
+      "example": "Tenants must give 30 days' notice before they move out.",
+      "example_vi": "Người thuê phải báo trước 30 ngày trước khi dọn đi.",
+      "collocations": [
+        "move out of",
+        "move-out date"
+      ],
+      "note_vi": "Trái nghĩa: move in.",
+      "audio": "assets/audio/vocab/v31/move-out.mp3",
+      "example_audio": "assets/audio/vocab/v31/move-out-ex.mp3"
+    },
+    {
+      "word": "curb appeal",
+      "ipa": "/kɜːrb əˈpiːl/",
+      "pos": "n",
+      "meaning_vi": "vẻ hấp dẫn bên ngoài (của ngôi nhà)",
+      "example": "Fresh paint and new landscaping can greatly improve curb appeal.",
+      "example_vi": "Sơn mới và cảnh quan mới có thể tăng đáng kể vẻ hấp dẫn bên ngoài.",
+      "audio": "assets/audio/vocab/v31/curb-appeal.mp3",
+      "example_audio": "assets/audio/vocab/v31/curb-appeal-ex.mp3"
+    },
+    {
+      "word": "mixed-use",
+      "ipa": "/ˌmɪkst ˈjuːs/",
+      "pos": "adj",
+      "meaning_vi": "đa chức năng (ở + thương mại)",
+      "example": "The mixed-use complex will have shops on the ground floor and apartments above.",
+      "example_vi": "Khu phức hợp đa chức năng sẽ có cửa hàng ở tầng trệt và căn hộ ở trên.",
+      "collocations": [
+        "mixed-use development"
+      ],
+      "audio": "assets/audio/vocab/v31/mixed-use.mp3",
+      "example_audio": "assets/audio/vocab/v31/mixed-use-ex.mp3"
+    }
+  ]
+}
