@@ -33,7 +33,7 @@ export function VocabList() {
               const learned = words.filter((w) => srs[w.word]).length
               const mastered = words.filter((w) => isMastered(srs[w.word])).length
               return (
-                <Col key={v.id} xs={24} sm={12} lg={8}>
+                <Col key={v.id} xs={24} sm={12} lg={8} xxl={6}>
                   <Link to={`/vocab/${v.id}`}>
                     <Card hoverable size="small">
                       <Space style={{ width: '100%', justifyContent: 'space-between' }}><b>{v.title_vi}</b><Tag bordered={false}>{v.id}</Tag></Space>

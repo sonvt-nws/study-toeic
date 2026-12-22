@@ -18,7 +18,7 @@ export function RealList() {
     <div>
       <PageHeader back="/listening" title="🎙️ Nghe giọng người thật" subtitle={data.title_vi} />
       <Alert className="mb" type="success" showIcon message={data.license_vi} description="Bài nghe dài hơn đề thật, rất tốt để luyện tai với tốc độ và ngữ điệu tự nhiên. Câu hỏi đọc hiểu do chúng tôi soạn theo kiểu Part 3/4." />
-      <List grid={{ gutter: 16, xs: 1, md: 2 }} dataSource={data.items} renderItem={(it) => {
+      <List grid={{ gutter: 16, xs: 1, md: 2, xxl: 3 }} dataSource={data.items} renderItem={(it) => {
         const done = answers[`${it.id}:0`]
         return (
           <List.Item>

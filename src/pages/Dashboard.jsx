@@ -74,7 +74,7 @@ export default function Dashboard() {
           <Col xs={24} md={11}>
             <Row gutter={[12, 12]}>
               <Col span={12}><Card size="small"><Statistic title="Chuỗi ngày học" value={streak(s.activity)} prefix={<FireOutlined style={{ color: '#fa541c' }} />} /></Card></Col>
-              <Col span={12}><Card size="small"><Statistic title="Từ đã học" value={stats.learned} suffix="/ 900" /></Card></Col>
+              <Col span={12}><Card size="small"><Statistic title="Từ đã học" value={stats.learned} suffix={`/ ${manifest?.vocab?.reduce((a, v) => a + (v.count || 0), 0) || 1200}`} /></Card></Col>
               <Col span={12}><Card size="small"><Statistic title={`Độ chính xác (${stats.answered} câu)`} value={stats.acc} suffix="%" /></Card></Col>
               <Col span={12}><Card size="small"><Statistic title="Thi thử gần nhất" value={lastTest ? lastTest.scores.total : '—'} suffix={lastTest ? '/ 990' : ''} /></Card></Col>
             </Row>

@@ -44,7 +44,7 @@ export default function Roadmap() {
                 children: (
                   <Row gutter={[12, 12]}>
                     {w.days.map((d) => (
-                      <Col key={d.day} xs={24} md={12} xl={8}>
+                      <Col key={d.day} xs={24} md={12} xl={8} xxl={6}>
                         <Card size="small" title={<Space>Ngày {d.day}{d.day === idx + 1 && <Tag color="orange">Hôm nay</Tag>}</Space>} extra={<Text type="secondary">{d.title_vi}</Text>}
                           style={d.day === idx + 1 ? { borderColor: '#fa8c16' } : undefined}>
                           <DayTasks week={w} day={d} manifest={manifest} compact />
