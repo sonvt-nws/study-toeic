@@ -5,11 +5,20 @@ const cache = new Map()
 
 export const asset = (p) => (p ? BASE + p.replace(/^\/+/, '') : p)
 
+/** Mạng chập chờn (đổi wifi, mất sóng vài giây) → thử lại 2 lần trước khi báo lỗi. */
+async function fetchRetry(url, left = 2) {
+  try { return await fetch(url) } catch (e) {
+    if (!left) throw e
+    await new Promise((r) => setTimeout(r, left === 2 ? 600 : 2000))
+    return fetchRetry(url, left - 1)
+  }
+}
+
 export function loadJSON(path) {
   if (!cache.has(path)) {
     cache.set(
       path,
-      fetch(BASE + 'data/' + path).then((r) => {
+      fetchRetry(BASE + 'data/' + path).then((r) => {
         if (!r.ok) throw new Error(`Không tải được ${path} (${r.status})`)
         return r.json()
       }).catch((e) => { cache.delete(path); throw e })

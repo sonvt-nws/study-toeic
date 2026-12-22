@@ -132,6 +132,11 @@ Part 4: `script` chỉ có một speaker; thêm `"talk_type"`: announcement, voi
 - Part 6: chỗ trống trong text đánh dấu `[1]`, `[2]`, `[3]`, `[4]`; question `q` = `"[1]"`... Một câu là dạng chèn cả câu (`type: "sentence-insert"`).
 - Part 7 multi: `passages` có 2 hoặc 3 phần tử (double / triple passage). `doc_type`: email, letter, memo, notice, advertisement, article, form, invoice, schedule, text-chain, web-page, review.
 
+## Kho đề kiểm tra tuần — `data/exam/*.json`
+Cùng cấu trúc item với Listening/Reading, thêm `"key"` ở đầu file: `"1"`…`"6"`, `"7s"` (đoạn đơn), `"7m"` (đoạn đôi/ba).
+Id bắt đầu bằng `x` (`x2-001`, `x7m-004`…). Các câu này CHỈ xuất hiện trong bài kiểm tra tuần. Câu nghe bắt buộc có audio.
+`explain_vi` không nhắc chữ cái A/B/C/D vì thứ tự đáp án có thể bị xáo.
+
 ## Speaking — `data/speaking/<task>.json`
 ```json
 { "id": "read-aloud", "title": "Read a Text Aloud", "title_vi": "Đọc to đoạn văn",

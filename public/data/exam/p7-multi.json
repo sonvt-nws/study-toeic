@@ -1,0 +1,968 @@
+{
+  "part": 7,
+  "key": "7m",
+  "title": "Exam Bank — Multiple Passages",
+  "title_vi": "Ngân hàng đề – Nhiều đoạn",
+  "items": [
+    {
+      "id": "x7m-001",
+      "level": 2,
+      "doc_type": "advertisement",
+      "passages": [
+        {
+          "title": "Advertisement — Bellweather Language Institute",
+          "text": "Business Language Courses — Autumn Term (September 6–November 26)\n\nCourse A: Business Spanish, beginner — Mondays, 6:00–8:00 P.M. — $360\nCourse B: Business Spanish, intermediate — Wednesdays, 6:00–8:00 P.M. — $380\nCourse C: Business Mandarin, beginner — Tuesdays, 7:00–9:00 P.M. — $400\nCourse D: Professional Writing in English — Saturdays, 10:00 A.M.–noon — $340\n\n• All prices are per person and include a textbook.\n• Groups of five or more from the same company receive 20 percent off the total price.\n• Groups of eight or more may request lessons at their own workplace at no extra cost.\n• Anyone who wishes to join an intermediate course must take a level test first. Tests are free and are given at our center on weekdays between noon and 5:00 P.M.\n\nRegister by August 27 at www.bellweatherlanguage.com."
+        },
+        {
+          "title": "E-mail — To: courses@bellweatherlanguage.com / From: Miroslava Havel, Dunning Freight / Date: August 16 / Subject: Group registration",
+          "text": "Hello,\n\nI am the office manager at Dunning Freight. We recently opened a branch in Valencia, and six of my colleagues would like to improve the Spanish they learned at school. They all finish work at 5:30 P.M., and your Wednesday class would suit them best.\n\nWould it be possible for the teacher to come to our office on Carver Street? We have a quiet meeting room with a large screen. If not, the group will be happy to travel to your center.\n\nTwo of the six, Joon-ho Bae and Philippa Grant, will be at a trade fair during the second week of the term. Could they make up the missed lesson in some way?\n\nFinally, please send me one invoice for the whole group rather than separate bills.\n\nThank you,\n\nMiroslava Havel"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is indicated about all of the courses?",
+          "options": [
+            "The lessons are given in the evening.",
+            "The price covers learning materials.",
+            "Students must take a test before joining.",
+            "They are taught at the students' workplace."
+          ],
+          "answer": 1,
+          "explain_vi": "Quảng cáo: 'All prices are per person and include a textbook.' Không phải khóa nào cũng học buổi tối (Course D học 10:00 A.M.–noon thứ Bảy); bài kiểm tra chỉ dành cho lớp trung cấp.",
+          "type": "detail"
+        },
+        {
+          "q": "What is the regular price per person of the course that Ms. Havel is interested in?",
+          "options": [
+            "$340",
+            "$360",
+            "$380",
+            "$400"
+          ],
+          "answer": 2,
+          "explain_vi": "Email: 'your Wednesday class would suit them best', tiếng Tây Ban Nha → quảng cáo: Course B, thứ Tư, '$380'. $360 là lớp tiếng Tây Ban Nha sơ cấp học thứ Hai.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What will Ms. Havel's colleagues have to do before they join the course?",
+          "options": [
+            "Complete a beginner course",
+            "Visit the Valencia branch",
+            "Take a level test",
+            "Buy their own textbooks"
+          ],
+          "answer": 2,
+          "explain_vi": "Lớp thứ Tư là lớp trung cấp; quảng cáo ghi 'Anyone who wishes to join an intermediate course must take a level test first'. Sách đã gồm trong giá nên không phải mua.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why will the institute most likely be unable to teach at Dunning Freight's office?",
+          "options": [
+            "The class is held on a weekday.",
+            "The meeting room has no equipment.",
+            "The company registered too late.",
+            "The group is not large enough."
+          ],
+          "answer": 3,
+          "explain_vi": "Email có 'six of my colleagues', trong khi quảng cáo yêu cầu 'Groups of eight or more' mới được dạy tại công ty. Phòng họp có 'a large screen'; email gửi 16/8, trước hạn 27/8.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What does Ms. Havel ask the institute to do?",
+          "options": [
+            "Attend a trade fair",
+            "Recommend a hotel in Valencia",
+            "Change the time of a class",
+            "Send a single bill"
+          ],
+          "answer": 3,
+          "explain_vi": "'please send me one invoice for the whole group rather than separate bills.' Hội chợ là nơi hai đồng nghiệp của bà đi, không phải lời mời dành cho trung tâm.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Quảng cáo khóa ngoại ngữ thương mại của Bellweather (6/9–26/11): bốn khóa giá 340–400 đô gồm sách; nhóm từ 5 người giảm 20%, từ 8 người được học tại công ty; lớp trung cấp phải kiểm tra trình độ. Bà Havel (Dunning Freight) muốn cho 6 đồng nghiệp học lớp tiếng Tây Ban Nha thứ Tư, hỏi có thể dạy tại văn phòng không, cách học bù cho hai người đi hội chợ, và xin một hóa đơn chung."
+    },
+    {
+      "id": "x7m-002",
+      "level": 2,
+      "doc_type": "invoice",
+      "passages": [
+        {
+          "title": "INVOICE — Soundwell Event Rentals",
+          "text": "Invoice No.: 7193\nInvoice date: May 17\nCustomer: Kettering Arts Council\nEvent: Spring Awards Evening, Friday, May 14\n\nWireless microphones — 6 x $25 — $150\nSpeakers — 4 x $60 — $240\nProjector and screen — 1 x $180 — $180\nStage lights — 8 x $15 — $120\nSubtotal — $690\nDelivery and setup — $90\nDeposit received April 30 — –$200\nAMOUNT DUE — $580\n\nTerms\n• Payment is due by June 1.\n• Items returned after 10:00 A.M. on the day following the event are charged an additional half-day rate.\n• If an item stops working during your event, call our emergency line at 555-0170. You will not be charged for that item."
+        },
+        {
+          "title": "E-mail — To: accounts@soundwellrentals.com / From: Desmond Achebe, Kettering Arts Council / Date: May 18 / Subject: Invoice 7193",
+          "text": "Hello,\n\nThank you for helping to make our awards evening a success. Your technician, Rosalind, was friendly and efficient, and our guests at the back of the hall could hear every word.\n\nI do have two questions about the invoice, which arrived yesterday. We were billed for six microphones, but one of them stopped working shortly after the first speech. I called your emergency line right away, and Rosalind made a note of the problem. I believe this should be reflected in the amount we owe.\n\nIn addition, we had planned to use eight stage lights, but the hall manager allowed us to plug in only six. The other two never left their boxes. I realize that they were delivered as ordered, so I will understand if that charge stands.\n\nOnce I receive a corrected invoice, I will arrange payment immediately. We would also like to rent the same projector and screen for a film night on September 24. Are they available?\n\nBest regards,\n\nDesmond Achebe"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the main purpose of the e-mail?",
+          "options": [
+            "To report a late delivery",
+            "To recommend a technician",
+            "To question some charges",
+            "To cancel a film night"
+          ],
+          "answer": 2,
+          "explain_vi": "'I do have two questions about the invoice' → thắc mắc về các khoản tính tiền. Lời khen Rosalind chỉ là phần mở đầu, không phải mục đích chính.",
+          "type": "main-idea"
+        },
+        {
+          "q": "According to the terms, how much should be taken off the bill?",
+          "options": [
+            "$15",
+            "$25",
+            "$30",
+            "$60"
+          ],
+          "answer": 1,
+          "explain_vi": "Email: một micro hỏng giữa sự kiện và ông đã gọi đường dây khẩn cấp; hóa đơn: 'You will not be charged for that item', micro giá '$25'. $30 là tiền hai đèn không dùng, nhưng điều khoản không miễn phí khoản này.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "When did Mr. Achebe call the emergency line?",
+          "options": [
+            "On May 14",
+            "On April 30",
+            "On May 17",
+            "On May 18"
+          ],
+          "answer": 0,
+          "explain_vi": "Ông gọi ngay khi micro hỏng 'shortly after the first speech', tức trong sự kiện; hóa đơn ghi sự kiện vào 'Friday, May 14'. 17/5 là ngày lập hóa đơn, 18/5 là ngày viết email.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "The word \"stands\" in paragraph 3 of the e-mail is closest in meaning to",
+          "options": [
+            "remains",
+            "supports",
+            "rises",
+            "waits"
+          ],
+          "answer": 0,
+          "explain_vi": "'I will understand if that charge stands' = khoản phí vẫn được giữ nguyên → 'remains'. 'rises' gợi nghĩa đứng lên, nhưng ông không nói phí tăng.",
+          "type": "vocabulary-in-context"
+        },
+        {
+          "q": "What is indicated about the invoice?",
+          "options": [
+            "It includes a charge for a late return.",
+            "An earlier payment has been subtracted.",
+            "It was issued before the event.",
+            "It must be paid by the end of May."
+          ],
+          "answer": 1,
+          "explain_vi": "'Deposit received April 30 — –$200' → tiền cọc đã được trừ. Hạn trả là 1/6; phí trả đồ muộn chỉ nằm trong điều khoản, không có trong các dòng tính tiền.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Hóa đơn 7193 của Soundwell cho Hội đồng Nghệ thuật Kettering (sự kiện 14/5): tiền thuê 690, giao lắp 90, trừ cọc 200, còn 580 đô; thiết bị hỏng giữa sự kiện sẽ không tính tiền. Ông Achebe viết thư: một micro hỏng nên cần trừ tiền; hai đèn không được dùng nhưng ông hiểu nếu vẫn tính. Ông sẽ trả ngay khi có hóa đơn sửa và muốn thuê lại máy chiếu, màn chiếu ngày 24/9."
+    },
+    {
+      "id": "x7m-003",
+      "level": 2,
+      "doc_type": "memo",
+      "passages": [
+        {
+          "title": "MEMO — To: All Employees, Fairlawn Ceramics / From: Ingeborg Falk, Plant Manager / Date: March 8 / Re: Visit on March 18",
+          "text": "On Thursday, March 18, fourteen buyers from the Kinoshita department store chain will visit our plant. This could lead to our largest contract to date, so I would like everything to run smoothly.\n\n9:30 A.M. — Welcome and coffee, Reception Hall (Ruben Castellanos)\n10:00 A.M. — Tour of the glazing and kiln rooms (Nneka Obi)\n11:15 A.M. — Product presentation, Showroom (Ingeborg Falk)\n12:30 P.M. — Lunch, staff dining room\n1:45 P.M. — Painting demonstration, Studio 2 (Wanda Pietrowski)\n\nTo make room for our guests, the staff dining room will be closed to employees from noon to 1:30 P.M. Free sandwiches will be available in Meeting Room C instead.\n\nEveryone entering the kiln room must wear safety glasses. We currently have ten pairs in the supply room, and more have been ordered.\n\nOur visitors will park in Row A, so please leave those spaces empty."
+        },
+        {
+          "title": "Text-message chain — March 18",
+          "text": "Nneka Obi (9:36 A.M.): Wanda, are you at your desk? I'm in the supply room, and the extra safety glasses haven't arrived.\nWanda Pietrowski (9:38 A.M.): I have a box of them in Studio 2. How many do you need?\nNneka Obi (9:39 A.M.): Five. I have to start in about twenty minutes.\nWanda Pietrowski (9:40 A.M.): I'll bring them over now.\nNneka Obi (9:41 A.M.): Thank you! One more thing. Ruben says that two of the buyers have to catch an early train, so they're leaving at 1:30.\nWanda Pietrowski (9:43 A.M.): They'll miss me, then. What a shame.\nNneka Obi (9:44 A.M.): Could you show them something quickly before that?\nWanda Pietrowski (9:46 A.M.): Sure. I'll bring my paints and catch them right after Ingeborg's talk, before everyone goes to lunch.\nNneka Obi (9:47 A.M.): Perfect. I'll let them know."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the purpose of the memo?",
+          "options": [
+            "To explain changes to safety rules",
+            "To invite employees to a painting class",
+            "To give details about a visit",
+            "To announce a new contract"
+          ],
+          "answer": 2,
+          "explain_vi": "Bản ghi nhớ nêu lịch đón 'fourteen buyers from the Kinoshita department store chain'. Hợp đồng mới chỉ là khả năng ('could lead to'), chưa có để công bố.",
+          "type": "main-idea"
+        },
+        {
+          "q": "Where can employees have lunch at 12:15 P.M. on March 18?",
+          "options": [
+            "In the staff dining room",
+            "In the Showroom",
+            "In the Reception Hall",
+            "In Meeting Room C"
+          ],
+          "answer": 3,
+          "explain_vi": "Nhà ăn 'closed to employees from noon to 1:30 P.M. Free sandwiches will be available in Meeting Room C instead.'",
+          "type": "detail"
+        },
+        {
+          "q": "What will Ms. Obi most likely do at 10:00 A.M.?",
+          "options": [
+            "Show visitors around part of the plant",
+            "Pick up an order of safety glasses",
+            "Drive two buyers to a train station",
+            "Give a presentation about products"
+          ],
+          "answer": 0,
+          "explain_vi": "Lúc 9:39 cô viết 'I have to start in about twenty minutes'; lịch trong memo: 10:00 'Tour of the glazing and kiln rooms (Nneka Obi)' → dẫn khách tham quan. Kính thiếu thì Wanda đang mang sang.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "At 9:43 A.M., what does Ms. Pietrowski mean when she writes, \"They'll miss me, then\"?",
+          "options": [
+            "Some buyers have been looking for her.",
+            "Some buyers will leave before her demonstration.",
+            "She will not be at work in the afternoon.",
+            "She has enjoyed working with the buyers."
+          ],
+          "answer": 1,
+          "explain_vi": "Hai khách 'leaving at 1:30' trong khi phần vẽ của Wanda lúc 1:45 → họ sẽ lỡ phần của cô. 'miss' ở đây là bỏ lỡ, không phải nhớ nhung hay tìm kiếm.",
+          "type": "writer-intent"
+        },
+        {
+          "q": "Where will Ms. Pietrowski most likely meet the two buyers?",
+          "options": [
+            "In the kiln room",
+            "In Studio 2",
+            "In the Showroom",
+            "In the supply room"
+          ],
+          "answer": 2,
+          "explain_vi": "Tin nhắn: 'catch them right after Ingeborg's talk'; memo: phần trình bày của Ingeborg Falk ở 'Showroom'. Studio 2 là nơi trình diễn lúc 1:45, khi hai khách này đã đi.",
+          "type": "cross-reference"
+        }
+      ],
+      "translation_vi": "Memo của giám đốc nhà máy Fairlawn Ceramics: thứ Năm 18/3 có 14 khách mua của chuỗi Kinoshita đến thăm, kèm lịch trình; nhà ăn đóng với nhân viên 12h–13:30, bánh mì miễn phí ở phòng họp C; vào phòng lò phải đeo kính bảo hộ. Tin nhắn hôm đó: thiếu 5 kính, Wanda mang từ Studio 2 sang; hai khách phải về lúc 13:30 nên Wanda sẽ vẽ cho họ xem ngay sau phần trình bày của Ingeborg, trước bữa trưa."
+    },
+    {
+      "id": "x7m-004",
+      "level": 3,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Northmoor Chronicle — Awards Honor Local Firms (November 5)",
+          "text": "Four businesses were honored last night at the Northmoor Chamber of Commerce's annual awards dinner.\n\nThe Innovation Award went to Pinnacle Orthotics, whose 3D-printed shoe inserts are used by clinics in six countries. Greer & Daughters, a family-run bakery, received the Community Award for donating unsold bread to local shelters. The Growth Award was presented to Lumeno, a maker of bicycle lights that has tripled its staff to 75 since moving to Northmoor. Finally, Tidwell Boatyard won the Apprenticeship Award for its work with young people.\n\nEach winner receives $5,000 and a year of free advice from an experienced business mentor. \"We had 118 entries, almost twice as many as last year,\" said chamber president Alasdair Munro. \"The judging was closer than ever.\"\n\nPrevious winners say that the award can open doors. Oakline, an interior design studio that was honored last year, has since signed contracts with two hotel chains.\n\nApplications for next year's awards will open on May 3. Firms must have been operating in Northmoor for at least two years."
+        },
+        {
+          "title": "E-mail — To: newsdesk@northmoorchronicle.com / From: Soledad Ibarra / Date: November 5 / Subject: Awards article",
+          "text": "Dear Editor,\n\nMy colleagues and I enjoyed today's report on the awards dinner and were proud to see our company included. However, I must point out an error. We currently have 57 employees, not 75. The claim that our team has tripled is correct; we had 19 people when we came to Northmoor.\n\nI would be grateful if you could amend the online version as soon as possible. Several job applicants are coming for interviews next week, and they may well read it beforehand.\n\nOn another note, your readers might like to know how we will use the prize money. All of it will go toward a workshop where schoolchildren can build simple electronic devices. The first session is planned for January 22, and we would welcome a reporter. Cornelius Baptiste, who has been assigned to us as part of the award, has kindly offered to give a short talk.\n\nSincerely,\n\nSoledad Ibarra\nHead of Communications"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does Ms. Ibarra work?",
+          "options": [
+            "At Lumeno",
+            "At Pinnacle Orthotics",
+            "At Tidwell Boatyard",
+            "At Greer & Daughters"
+          ],
+          "answer": 0,
+          "explain_vi": "Email: 'We currently have 57 employees, not 75' và đội ngũ 'has tripled'; bài báo: Lumeno 'has tripled its staff to 75'. Các công ty khác không được nêu số nhân viên.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is suggested about this year's awards?",
+          "options": [
+            "They were given for the first time.",
+            "They were open to firms in other towns.",
+            "There were fewer prizes than last year.",
+            "There was more competition than before."
+          ],
+          "answer": 3,
+          "explain_vi": "'118 entries, almost twice as many as last year... The judging was closer than ever' → cạnh tranh hơn. Đây là giải 'annual' và công ty phải hoạt động ở Northmoor ít nhất hai năm.",
+          "type": "inference"
+        },
+        {
+          "q": "How much does Ms. Ibarra's company plan to spend from its award on a project for children?",
+          "options": [
+            "$1,900",
+            "$2,500",
+            "$5,000",
+            "$7,500"
+          ],
+          "answer": 2,
+          "explain_vi": "Bài báo: 'Each winner receives $5,000'; email: 'All of it will go toward a workshop where schoolchildren can build simple electronic devices' → $5,000.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "The word \"amend\" in paragraph 2 of the e-mail is closest in meaning to",
+          "options": [
+            "delete",
+            "correct",
+            "approve",
+            "print"
+          ],
+          "answer": 1,
+          "explain_vi": "Bà vừa chỉ ra lỗi số nhân viên rồi nhờ 'amend the online version' → sửa cho đúng. Bà không yêu cầu xóa bài ('delete') vì công ty tự hào được nhắc tên.",
+          "type": "vocabulary-in-context"
+        },
+        {
+          "q": "Who most likely is Mr. Baptiste?",
+          "options": [
+            "A job applicant",
+            "A schoolteacher",
+            "A newspaper reporter",
+            "A business adviser"
+          ],
+          "answer": 3,
+          "explain_vi": "Email: ông 'has been assigned to us as part of the award'; bài báo: giải gồm 'a year of free advice from an experienced business mentor' → cố vấn kinh doanh. Phóng viên là người bà muốn mời thêm.",
+          "type": "cross-reference"
+        }
+      ],
+      "translation_vi": "Báo Northmoor: bốn công ty được Phòng Thương mại trao giải (Pinnacle Orthotics, Greer & Daughters, Lumeno, Tidwell Boatyard); mỗi bên nhận 5.000 đô và một năm cố vấn miễn phí; 118 hồ sơ, gần gấp đôi năm ngoái. Bà Ibarra viết thư đính chính: công ty có 57 chứ không phải 75 nhân viên (trước là 19), nhờ sửa bản online; tiền thưởng dùng cho xưởng điện tử cho học sinh, buổi đầu 22/1, ông Baptiste sẽ nói chuyện."
+    },
+    {
+      "id": "x7m-005",
+      "level": 3,
+      "doc_type": "web-page",
+      "passages": [
+        {
+          "title": "www.northvalerail.com/compensation — Delay Compensation",
+          "text": "If your Northvale Rail train arrives late, you may be entitled to money back.\n\nLength of delay — Compensation\n30–59 minutes — 25% of the ticket price\n60–119 minutes — 50% of the ticket price\n120 minutes or more — 100% of the ticket price\n\nFor return tickets, the calculation is based on half of the total price.\n\nHOW TO CLAIM\nComplete the online form within 28 days of travel and attach a photo of your ticket. Most claims are settled within 10 working days. You may choose a bank transfer or a travel voucher. Vouchers are worth 20 percent more than the cash amount and are valid for 12 months.\n\nEXCEPTIONS\nNo compensation is paid if the delay was caused by severe weather or if a timetable change was announced at least 48 hours before departure."
+        },
+        {
+          "title": "E-mail — To: claims@northvalerail.com / From: Gwendolyn Sato / Date: October 12 / Subject: Claim NR-30952",
+          "text": "To whom it may concern:\n\nI am writing about my trip from Ashgrove to Port Levan on Friday, September 17. My train was due at 11:20 A.M. but did not arrive until 12:35 P.M. because of a signal problem. I had paid $96 for a return ticket. The train back on Sunday was on time.\n\nI submitted the online form on September 20 and asked for a voucher. On October 4, I received one for $24. The percentage used was right, but it seems that the special rate for vouchers was overlooked. I would appreciate it if you could look into this and send me the difference.\n\nI should add that your staff handled the situation admirably. The conductor, Caspian Reyes, walked through every carriage to keep us informed. He even lent me his phone so that I could call the client I was supposed to meet at noon.\n\nI make this trip twice a month and expect to use the voucher soon.\n\nSincerely,\n\nGwendolyn Sato"
+        }
+      ],
+      "questions": [
+        {
+          "q": "In what situation does Northvale Rail refuse to pay compensation?",
+          "options": [
+            "When a train is only 45 minutes late",
+            "When a claim is made three weeks after travel",
+            "When a delay is caused by a heavy storm",
+            "When a passenger asks for a bank transfer"
+          ],
+          "answer": 2,
+          "explain_vi": "'No compensation is paid if the delay was caused by severe weather'. Ba tuần (21 ngày) vẫn trong hạn 28 ngày; trễ 45 phút vẫn được 25%.",
+          "type": "detail"
+        },
+        {
+          "q": "What percentage was used to calculate Ms. Sato's compensation?",
+          "options": [
+            "20 percent",
+            "25 percent",
+            "50 percent",
+            "100 percent"
+          ],
+          "answer": 2,
+          "explain_vi": "Email: tàu đến 12:35 thay vì 11:20 → trễ 75 phút; trang web: '60–119 minutes — 50%'. Kiểm tra: nửa giá vé khứ hồi là $48, 50% = $24, đúng số bà nhận. 20 percent là phần cộng thêm cho voucher.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What problem does Ms. Sato report?",
+          "options": [
+            "Her claim took too long to process.",
+            "She received cash instead of a voucher.",
+            "The wrong ticket price was used.",
+            "An extra 20 percent was not added."
+          ],
+          "answer": 3,
+          "explain_vi": "Email: 'the special rate for vouchers was overlooked'; trang web: 'Vouchers are worth 20 percent more than the cash amount' → bà đáng được $28.80. Từ 20/9 đến 4/10 đúng 10 ngày làm việc nên không trễ.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is suggested about Ms. Sato?",
+          "options": [
+            "She was traveling on business.",
+            "She used to work for Northvale Rail.",
+            "She missed her train on Sunday.",
+            "She was visiting Port Levan for the first time."
+          ],
+          "answer": 0,
+          "explain_vi": "Bà phải gọi 'the client I was supposed to meet at noon' → đi công tác. Bà đi tuyến này 'twice a month' nên không phải lần đầu; chuyến về Chủ nhật đúng giờ.",
+          "type": "inference"
+        },
+        {
+          "q": "On the Web page, the word \"settled\" is closest in meaning to",
+          "options": [
+            "rejected",
+            "resolved",
+            "located",
+            "calmed"
+          ],
+          "answer": 1,
+          "explain_vi": "'Most claims are settled within 10 working days' = được giải quyết xong → 'resolved'. 'calmed' là nghĩa khác của 'settle' (làm dịu), không dùng cho hồ sơ bồi thường.",
+          "type": "vocabulary-in-context"
+        }
+      ],
+      "translation_vi": "Trang web Northvale Rail: trễ 30–59 phút hoàn 25%, 60–119 phút 50%, từ 120 phút 100%; vé khứ hồi tính trên nửa giá; nộp đơn trong 28 ngày; voucher cao hơn tiền mặt 20%; không bồi thường nếu do thời tiết xấu hoặc đã báo trước 48 giờ. Bà Sato bị trễ 75 phút ngày 17/9 (vé khứ hồi 96 đô), nhận voucher 24 đô, cho rằng thiếu phần cộng thêm 20%; bà khen nhân viên Caspian Reyes đã cho mượn điện thoại."
+    },
+    {
+      "id": "x7m-006",
+      "level": 3,
+      "doc_type": "form",
+      "passages": [
+        {
+          "title": "Supplier Inspection Report — Everglow Cosmetics",
+          "text": "Supplier: Javorski Glassworks (bottles and jars)\nInspection date: Wednesday, April 21\nInspector: Thandeka Mokoena\n\nRatings (1 = poor, 5 = excellent)\nProduct quality: 5 — Fewer than 1 in 1,000 items rejected\nPackaging: 2 — Boxes too thin; several jars broken on arrival\nRecord keeping: 3 — Paper records complete but difficult to search\nWorker safety: 4 — Good equipment; one emergency exit partly blocked\nOn-time delivery: 4 — Two late shipments in the past year\nTOTAL: 18 out of 25\n\nFollow-up\n• 20 or above: next inspection in two years\n• 15 to 19: next inspection in six months\n• Below 15: contract suspended\n\nA written improvement plan must be submitted within 30 days for any area rated 2 or lower."
+        },
+        {
+          "title": "Letter — Javorski Glassworks to Ms. Thandeka Mokoena, May 10",
+          "text": "Dear Ms. Mokoena,\n\nThank you for your thorough and fair report on our plant. As required, I am writing to explain how we will address the area that received your lowest rating.\n\nFrom June 1, all jars will be shipped in double-walled boxes with molded paper dividers. We tested the new boxes last week by dropping them from a height of one meter, and not a single jar broke. The boxes are slightly more expensive, but we will absorb the increase ourselves, so your prices will not change.\n\nWe have also acted on two of your other comments. The shelves near the east door were removed on the day after your visit, and we have begun entering our records into a searchable database. My assistant, Emeric Vasile, expects to finish this task by the end of August.\n\nWe look forward to showing you these improvements when you return.\n\nSincerely,\n\nHalina Javorski"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the main purpose of the letter?",
+          "options": [
+            "To dispute a low inspection score",
+            "To request a different inspector",
+            "To present a plan for better packaging",
+            "To announce an increase in prices"
+          ],
+          "answer": 2,
+          "explain_vi": "Thư nói về 'the area that received your lowest rating'; báo cáo: thấp nhất là 'Packaging: 2'. Bà Javorski gọi báo cáo là 'thorough and fair' nên không phản đối điểm số.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "When will Ms. Mokoena most likely inspect the plant again?",
+          "options": [
+            "In December",
+            "In October",
+            "In June",
+            "In August"
+          ],
+          "answer": 1,
+          "explain_vi": "Báo cáo: tổng 18 điểm → '15 to 19: next inspection in six months'; kiểm tra ngày 21/4 → khoảng tháng 10. Tháng 6 là lúc dùng hộp mới, tháng 8 là hạn nhập xong dữ liệu.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why were some shelves most likely removed?",
+          "options": [
+            "They were blocking an emergency exit.",
+            "They were too weak to hold glass jars.",
+            "They were needed for paper records.",
+            "They were damaged during a test."
+          ],
+          "answer": 0,
+          "explain_vi": "Thư: kệ 'near the east door' được dỡ để xử lý một nhận xét; báo cáo: 'one emergency exit partly blocked' → kệ chắn lối thoát hiểm. Thử nghiệm thả rơi là với hộp, không phải kệ.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "The word \"absorb\" in paragraph 2 of the letter is closest in meaning to",
+          "options": [
+            "delay",
+            "soak up",
+            "understand",
+            "pay for"
+          ],
+          "answer": 3,
+          "explain_vi": "'we will absorb the increase ourselves, so your prices will not change' = tự chịu phần chi phí tăng → 'pay for'. 'soak up' là nghĩa đen (hút nước), không dùng cho chi phí.",
+          "type": "vocabulary-in-context"
+        },
+        {
+          "q": "What is NOT indicated about Javorski Glassworks?",
+          "options": [
+            "It has hired a new delivery company.",
+            "It sent some orders late in the past year.",
+            "It is creating an electronic database.",
+            "It rarely produces defective items."
+          ],
+          "answer": 0,
+          "explain_vi": "Báo cáo có 'Fewer than 1 in 1,000 items rejected' và 'Two late shipments in the past year'; thư có 'searchable database'. Không văn bản nào nói đến việc thuê công ty giao hàng mới.",
+          "type": "not-true"
+        }
+      ],
+      "translation_vi": "Báo cáo kiểm tra nhà cung cấp Javorski Glassworks ngày 21/4: chất lượng 5, đóng gói 2, hồ sơ 3, an toàn 4, giao hàng 4, tổng 18/25 → kiểm tra lại sau 6 tháng; mục từ 2 điểm trở xuống phải nộp kế hoạch cải thiện trong 30 ngày. Bà Javorski viết thư 10/5: từ 1/6 dùng hộp hai lớp có vách giấy, tự chịu chi phí tăng; đã dỡ kệ gần cửa phía đông và đang nhập hồ sơ vào cơ sở dữ liệu, xong cuối tháng 8."
+    },
+    {
+      "id": "x7m-007",
+      "level": 2,
+      "doc_type": "web-page",
+      "passages": [
+        {
+          "title": "www.hazelandhoney.com/corporate-gifts — Corporate Gift Baskets",
+          "text": "Thank your clients and staff with a gift from Hazel & Honey!\n\nThe Morning Basket — coffee, tea, jam, biscuits — $35\nThe Orchard Basket — fresh fruit, nuts, honey — $42\nThe Garden Basket — herb plants, hand cream, candle — $48\nThe Celebration Basket — chocolates, cheese, sparkling juice — $58\n\n• Order 10 or more baskets and receive free ribbons printed with your company name.\n• Order 20 or more and receive 10 percent off as well.\n• Delivery is free within the city of Carrick and $6 per basket elsewhere.\n• Please order at least five working days before your delivery date.\n• Because our fruit is bought fresh from the market, Orchard Baskets cannot be delivered on Mondays."
+        },
+        {
+          "title": "Order Form — Hazel & Honey",
+          "text": "Customer: Vellum Paper Company\nContact: Oluwaseun Bright\nOrder date: Wednesday, December 1\nBasket: Orchard\nQuantity: 24\nDelivery date: Monday, December 13\nDelivery address: 300 Wharf Road, Carrick\nRibbon text: With thanks from Vellum\n\nSpecial instructions: Please leave the baskets at the reception desk. One of the people receiving them is allergic to nuts. Could you leave the nuts out of one basket and put in something else?"
+        },
+        {
+          "title": "E-mail — To: Oluwaseun Bright / From: Marit Solheim, Hazel & Honey / Date: December 2 / Subject: Your order",
+          "text": "Dear Oluwaseun Bright,\n\nThank you for your order. I am happy to confirm the quantity and the wording on the ribbons.\n\nUnfortunately, we cannot deliver on the date you requested. May we bring the baskets on the following day instead? If you must have them on the 13th, we could send Morning Baskets, which would also cost you less.\n\nAs for your colleague with the allergy, we will put dried apple slices in one basket and mark it with a green tag. There is no charge for this.\n\nPlease let me know your decision by noon on Monday, December 6, so that we can plan our purchases. Also, will someone be at your reception desk before 9:00 A.M.? Our driver starts early.\n\nKind regards,\n\nMarit Solheim"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is suggested about Vellum Paper Company's order?",
+          "options": [
+            "It includes a delivery fee.",
+            "It was placed too late.",
+            "It qualifies for a lower price.",
+            "It contains different kinds of baskets."
+          ],
+          "answer": 2,
+          "explain_vi": "Đơn đặt 24 giỏ; trang web: 'Order 20 or more and receive 10 percent off'. Địa chỉ ở Carrick nên giao miễn phí; đặt 1/12 cho 13/12 là đủ 5 ngày làm việc.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why is Hazel & Honey unable to deliver on the requested date?",
+          "options": [
+            "Fruit baskets are not delivered on Mondays.",
+            "The ribbons will not be printed in time.",
+            "The address is outside the delivery area.",
+            "The reception desk will be closed that day."
+          ],
+          "answer": 0,
+          "explain_vi": "Đơn: giỏ Orchard, 'Monday, December 13'; trang web: 'Orchard Baskets cannot be delivered on Mondays'. Địa chỉ nằm trong Carrick nên không phải lý do.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What special request is made on the form?",
+          "options": [
+            "To add extra ribbons",
+            "To replace an ingredient",
+            "To send the bill separately",
+            "To deliver to several offices"
+          ],
+          "answer": 1,
+          "explain_vi": "'Could you leave the nuts out of one basket and put in something else?' → thay một thành phần. Đơn chỉ có một địa chỉ giao hàng.",
+          "type": "detail"
+        },
+        {
+          "q": "What is the price of the basket that Ms. Solheim suggests as an alternative?",
+          "options": [
+            "$35",
+            "$42",
+            "$48",
+            "$58"
+          ],
+          "answer": 0,
+          "explain_vi": "Email đề nghị 'Morning Baskets, which would also cost you less'; trang web: 'The Morning Basket... $35'. $42 là giá giỏ Orchard đã đặt.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is Oluwaseun Bright asked to do by December 6?",
+          "options": [
+            "Pick up a sample basket",
+            "Respond to a proposal",
+            "Pay for the baskets",
+            "Send a list of names"
+          ],
+          "answer": 1,
+          "explain_vi": "'Please let me know your decision by noon on Monday, December 6' → trả lời đề nghị đổi ngày hoặc đổi loại giỏ. Email không nhắc đến thanh toán.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Trang web Hazel & Honey bán giỏ quà doanh nghiệp giá 35–58 đô; từ 10 giỏ in ruy băng miễn phí, từ 20 giỏ giảm thêm 10%; giao miễn phí trong Carrick; giỏ trái cây Orchard không giao thứ Hai. Công ty giấy Vellum đặt 24 giỏ Orchard giao thứ Hai 13/12, một giỏ không có hạt. Bà Solheim đề nghị giao ngày hôm sau hoặc đổi sang giỏ Morning rẻ hơn, thay hạt bằng táo sấy; cần trả lời trước trưa 6/12."
+    },
+    {
+      "id": "x7m-008",
+      "level": 2,
+      "doc_type": "schedule",
+      "passages": [
+        {
+          "title": "Calder Warehousing — Forklift Training Sessions, July",
+          "text": "Session 1: Tuesday, July 6, 8:00 A.M.–noon, North Depot (Ignatius Boyle)\nSession 2: Thursday, July 8, 1:00–5:00 P.M., North Depot (Ignatius Boyle)\nSession 3: Wednesday, July 14, 8:00 A.M.–noon, Harbor Depot (Yuki Tanabe)\nSession 4: Friday, July 23, 1:00–5:00 P.M., Harbor Depot (Yuki Tanabe)\n\n• Employees whose certificates expire in July must attend a session before the expiration date.\n• Employees who have never operated a forklift must complete an online course before their session.\n• Each session is limited to eight people.\n• Steel-toed boots are required.\n\nTo sign up, contact Delphine Moreau in Human Resources."
+        },
+        {
+          "title": "E-mail — To: Delphine Moreau / From: Augustin Reid / Date: June 28 / Subject: Forklift training",
+          "text": "Hi, Delphine,\n\nI'd like to sign up for forklift training. My certificate expires on July 20, so I can't wait for the last session. I work at North Depot until noon every day, and my supervisor can't spare me during those hours. An afternoon session here would be ideal.\n\nMy colleague Paloma Lund would like to attend as well. She joined us in May and has never driven a forklift. She is free on any day except Thursday.\n\nCould you also tell me whether we will be paid for the hours we spend in training?\n\nThanks,\n\nAugustin"
+        },
+        {
+          "title": "Text-message chain — July 8",
+          "text": "Augustin Reid (12:34 P.M.): Hi, Delphine. I'm outside the training room at the depot, but it's locked and nobody's here.\nDelphine Moreau (12:36 P.M.): Didn't you get my message? Mr. Boyle is ill. Ms. Tanabe is teaching today's session instead, but at her own depot.\nAugustin Reid (12:38 P.M.): I see it now. Can I still make it? It's a 15-minute drive.\nDelphine Moreau (12:39 P.M.): You've got plenty of time. I'll tell her you're on your way. Don't forget your boots.\nAugustin Reid (12:41 P.M.): They're in my car. Did you find a place for Paloma?\nDelphine Moreau (12:42 P.M.): Yes, she's all set for the 14th. And to answer your other question, you'll both be paid your normal hourly rate."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which session did Mr. Reid most likely sign up for?",
+          "options": [
+            "Session 1",
+            "Session 3",
+            "Session 4",
+            "Session 2"
+          ],
+          "answer": 3,
+          "explain_vi": "Email: cần buổi chiều tại North Depot, trước 20/7; lịch: chỉ Session 2 (8/7, 1:00–5:00 P.M., North Depot) phù hợp. Session 4 cũng buổi chiều nhưng ngày 23/7, sau khi chứng chỉ hết hạn.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What must Ms. Lund do before she attends a session?",
+          "options": [
+            "Renew her certificate",
+            "Get permission from Mr. Boyle",
+            "Complete an online course",
+            "Work at a different depot"
+          ],
+          "answer": 2,
+          "explain_vi": "Email: cô 'has never driven a forklift'; lịch: người chưa từng lái 'must complete an online course before their session'. Cô chưa có chứng chỉ nên không có gì để gia hạn.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "At 12:39 P.M., what does Ms. Moreau mean when she writes, \"You've got plenty of time\"?",
+          "options": [
+            "Mr. Reid should finish his lunch first.",
+            "Mr. Reid can attend a session later in July.",
+            "Mr. Reid's certificate will not expire soon.",
+            "Mr. Reid can arrive before the training begins."
+          ],
+          "answer": 3,
+          "explain_vi": "Augustin hỏi 'Can I still make it? It's a 15-minute drive'; lúc đó 12:39, buổi học 1:00 mới bắt đầu → vẫn kịp. Bà còn nói sẽ báo rằng anh 'on your way', tức là đi ngay hôm nay chứ không đợi buổi khác.",
+          "type": "writer-intent"
+        },
+        {
+          "q": "Where will Mr. Reid most likely go next?",
+          "options": [
+            "To the Human Resources office",
+            "To Harbor Depot",
+            "To a shoe store",
+            "To North Depot"
+          ],
+          "answer": 1,
+          "explain_vi": "Tin nhắn: cô Tanabe dạy 'at her own depot'; lịch: các buổi của Yuki Tanabe ở 'Harbor Depot'. North Depot là nơi anh đang đứng; ủng đã có sẵn trong xe.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is NOT included in the schedule?",
+          "options": [
+            "How much the training costs",
+            "How many people can attend",
+            "Who will lead each session",
+            "What footwear is needed"
+          ],
+          "answer": 0,
+          "explain_vi": "Lịch có tên người dạy, 'limited to eight people' và 'Steel-toed boots are required', nhưng không nói gì về chi phí khóa học.",
+          "type": "not-true"
+        }
+      ],
+      "translation_vi": "Lịch huấn luyện xe nâng tháng 7 của Calder: 6/7 và 8/7 ở North Depot (ông Boyle), 14/7 và 23/7 ở Harbor Depot (cô Tanabe); người mới phải học online trước. Augustin Reid có chứng chỉ hết hạn 20/7, cần buổi chiều ở North Depot; đồng nghiệp Paloma Lund chưa từng lái, rảnh trừ thứ Năm. Ngày 8/7 ông Boyle ốm nên buổi học chuyển sang chỗ cô Tanabe, lái xe 15 phút; Paloma học ngày 14; cả hai được trả lương bình thường."
+    },
+    {
+      "id": "x7m-009",
+      "level": 2,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Retail Roundup — Suitcase Maker Adds Repair Service",
+          "text": "Travel-goods company Ostrava Trail will open its first repair counter on June 1 at its shop on Gilder Street in Westhaven. Customers may bring in any Ostrava Trail suitcase, regardless of its age, and have wheels, handles, or zippers replaced, often while they wait.\n\nRepairs are free for the first five years after purchase. After that, customers pay only for parts.\n\n\"People kept telling us that they loved their suitcases but had thrown them away because of a broken wheel,\" said founder Radek Novotny. \"We wanted to put an end to that.\"\n\nSimilar counters will open at the company's shops in Linfield and Port Amery in the autumn."
+        },
+        {
+          "title": "www.ostravatrail.com/suitcases — Compare Our Suitcases",
+          "text": "PICO — 32 liters, 2.1 kg — $120\nFits in airplane cabins\n\nSTRIDER — 40 liters, 2.6 kg — $155\nFits in airplane cabins; front pocket for a laptop computer\n\nVOYAGER — 68 liters, 3.4 kg — $190\nChecked baggage; expands by 10 liters\n\nATLAS — 95 liters, 4.2 kg — $230\nChecked baggage; built-in scale\n\nAll models come in black, navy, and green. Delivery is free on orders over $150. Unused items may be returned within 60 days."
+        },
+        {
+          "title": "Customer Review — Ostrava Trail — Posted by Cosima Albrecht, June 19 ★★★★☆",
+          "text": "I bought my suitcase seven years ago and have taken it on more than a hundred business trips. It still fits in the space above my seat, and I love being able to take out my computer at airport security without opening the whole case.\n\nLast week, one of the wheels came off. I took the case to the new repair counter, expecting to be told to buy another one. Instead, a technician replaced both wheels in 20 minutes, and I was charged just $12.\n\nThe only drawback was the line. There was one technician on duty, and I waited nearly an hour for my turn. Go early in the day if you can.\n\nI was so pleased that I also bought a Voyager for my family's summer holiday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which suitcase did Ms. Albrecht have repaired?",
+          "options": [
+            "The Voyager",
+            "The Pico",
+            "The Atlas",
+            "The Strider"
+          ],
+          "answer": 3,
+          "explain_vi": "Đánh giá: vali để vừa ngăn trên ghế và lấy máy tính ra mà không cần mở cả vali; trang web: Strider 'Fits in airplane cabins; front pocket for a laptop computer'. Voyager là chiếc bà mua thêm sau đó.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why did Ms. Albrecht have to pay for the repair?",
+          "options": [
+            "She asked for a faster service.",
+            "Her suitcase was more than five years old.",
+            "Her suitcase was made by another company.",
+            "She did not have a receipt."
+          ],
+          "answer": 1,
+          "explain_vi": "Bài báo: miễn phí 'for the first five years', sau đó 'customers pay only for parts'; đánh giá: 'I bought my suitcase seven years ago'. Không văn bản nào nhắc đến hóa đơn mua hàng.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Where was the suitcase repaired?",
+          "options": [
+            "At an airport",
+            "In Port Amery",
+            "In Westhaven",
+            "In Linfield"
+          ],
+          "answer": 2,
+          "explain_vi": "Bài đánh giá đăng 19/6, việc sửa diễn ra 'Last week'; bài báo: quầy đầu tiên mở 1/6 ở Westhaven, còn Linfield và Port Amery đến mùa thu mới có.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What does Ms. Albrecht complain about?",
+          "options": [
+            "The attitude of a technician",
+            "The price of the parts",
+            "The length of the wait",
+            "The quality of the new wheels"
+          ],
+          "answer": 2,
+          "explain_vi": "'The only drawback was the line... I waited nearly an hour for my turn.' Giá 12 đô được bà nhắc với thái độ hài lòng ('just $12').",
+          "type": "detail"
+        },
+        {
+          "q": "According to the Web page, what is true of every suitcase?",
+          "options": [
+            "It is sold in three colors.",
+            "It is delivered free of charge.",
+            "It has a pocket for a computer.",
+            "It can be taken into an airplane cabin."
+          ],
+          "answer": 0,
+          "explain_vi": "'All models come in black, navy, and green.' Giao miễn phí chỉ cho đơn trên $150, nên Pico ($120) mua riêng không được; chỉ Pico và Strider mang được vào khoang.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Bài báo: Ostrava Trail mở quầy sửa vali đầu tiên ngày 1/6 ở Westhaven, miễn phí trong 5 năm đầu, sau đó chỉ trả tiền linh kiện; Linfield và Port Amery có quầy vào mùa thu. Trang web so sánh bốn mẫu Pico, Strider, Voyager, Atlas (120–230 đô). Cosima Albrecht đánh giá 4 sao: vali mua 7 năm trước rơi bánh, thay cả hai bánh trong 20 phút hết 12 đô; chê chờ gần một tiếng; mua thêm một chiếc Voyager."
+    },
+    {
+      "id": "x7m-010",
+      "level": 3,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "Town of Elderbrook — Request for Proposals: Sycamore Park Playground",
+          "text": "The Town of Elderbrook invites companies to submit proposals to renovate the playground at Sycamore Park.\n\nRequirements\n• At least five years of experience in building public playgrounds\n• A total cost of no more than $140,000, including removal of the old equipment\n• Work to begin no earlier than April 5 and to finish by June 18\n• At least one-third of the equipment to be accessible to children who use wheelchairs\n• A warranty of ten years or more\n\nProposals must be received by January 29. Late proposals will not be considered. Interested companies are encouraged to attend a site visit on January 13 at 10:00 A.M. A decision will be announced on February 26.\n\nQuestions? Contact Lorcan Fitzgibbon, Parks Director, at 555-0126."
+        },
+        {
+          "title": "E-mail — To: Lorcan Fitzgibbon / From: Adaeze Nwachukwu, Merrivale Play Spaces / Date: January 27 / Subject: Sycamore Park proposal",
+          "text": "Dear Mr. Fitzgibbon,\n\nIt was a pleasure to meet you at the site visit. Our full proposal is attached, and the main points are as follows.\n\nWe have built 60 public playgrounds over the past twelve years. For Sycamore Park, we suggest 15 pieces of equipment, six of which can be used by children in wheelchairs. The total cost is $132,500, including removal of the old equipment, and everything carries a twelve-year warranty.\n\nOne point needs your attention. Our crew is committed to another project until the end of April. We could start on May 3 and would need eight weeks. If this is a problem, a second crew could shorten the work to six weeks for an additional $6,000.\n\nSincerely,\n\nAdaeze Nwachukwu"
+        },
+        {
+          "title": "MEMO — To: Town Council Members / From: Lorcan Fitzgibbon / Date: February 26 / Re: Sycamore Park",
+          "text": "The selection committee has reviewed seven proposals and chosen Merrivale Play Spaces. Two firms offered lower prices, but neither met our requirement for accessible equipment. We have also accepted Merrivale's offer of a second crew so that the playground will be ready on time. The contract will be signed on March 5.\n\nThe picnic area and main path will remain open during the work, but the Dell Street entrance will be closed. Signs will go up one week before the work starts.\n\nAn opening ceremony is planned for Saturday, June 26. Ms. Nwachukwu has generously offered to donate two benches, which are not part of the contract."
+        }
+      ],
+      "questions": [
+        {
+          "q": "When did Ms. Nwachukwu most likely meet Mr. Fitzgibbon?",
+          "options": [
+            "On January 27",
+            "On January 13",
+            "On February 26",
+            "On January 29"
+          ],
+          "answer": 1,
+          "explain_vi": "Email: 'It was a pleasure to meet you at the site visit'; thông báo: 'a site visit on January 13 at 10:00 A.M.' 27/1 là ngày bà gửi email, 29/1 là hạn nộp.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why was the original schedule proposed by Merrivale Play Spaces unsuitable?",
+          "options": [
+            "The park would have been closed entirely.",
+            "The work would have ended too late.",
+            "The old equipment could not have been removed.",
+            "The work would have begun before April 5."
+          ],
+          "answer": 1,
+          "explain_vi": "Email: bắt đầu 3/5 và cần tám tuần → xong khoảng 25/6; thông báo yêu cầu 'finish by June 18'. Ngày bắt đầu 3/5 sau mốc 5/4 nên hợp lệ.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "How much will the town most likely pay Merrivale Play Spaces?",
+          "options": [
+            "$126,500",
+            "$132,500",
+            "$138,500",
+            "$140,000"
+          ],
+          "answer": 2,
+          "explain_vi": "Email: '$132,500' cộng 'an additional $6,000' cho đội thứ hai; memo: 'We have also accepted Merrivale's offer of a second crew' → $138,500. $140,000 chỉ là mức trần trong thông báo.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What is suggested about the two lower-priced proposals?",
+          "options": [
+            "They came from firms with less than five years of experience.",
+            "The warranties they offered were shorter than ten years.",
+            "They were received after the closing date for proposals.",
+            "Too little of the equipment was suitable for wheelchair users."
+          ],
+          "answer": 3,
+          "explain_vi": "Memo: 'neither met our requirement for accessible equipment'; thông báo: 'At least one-third of the equipment to be accessible to children who use wheelchairs'. Hồ sơ nộp trễ đã không được xét, và memo không nhắc kinh nghiệm hay bảo hành.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "The word \"committed\" in paragraph 3 of the e-mail is closest in meaning to",
+          "options": [
+            "assigned",
+            "admitted",
+            "limited",
+            "loyal"
+          ],
+          "answer": 0,
+          "explain_vi": "'Our crew is committed to another project until the end of April' = đã được giao/bận dự án khác → 'assigned'. 'loyal' là nghĩa tận tâm của 'committed' khi nói về thái độ, không hợp với mốc thời gian.",
+          "type": "vocabulary-in-context"
+        }
+      ],
+      "translation_vi": "Thị trấn Elderbrook mời thầu cải tạo sân chơi công viên Sycamore: tối đa 140.000 đô, làm từ 5/4 đến 18/6, ít nhất 1/3 thiết bị cho trẻ dùng xe lăn, bảo hành từ 10 năm. Merrivale đề xuất 132.500 đô, 15 thiết bị (6 cho xe lăn), bắt đầu 3/5 và cần 8 tuần, hoặc 6 tuần nếu thêm 6.000 đô cho đội thứ hai. Memo 26/2: chọn Merrivale kèm đội thứ hai; lối vào Dell Street đóng khi thi công; khánh thành thứ Bảy 26/6."
+    },
+    {
+      "id": "x7m-011",
+      "level": 3,
+      "doc_type": "schedule",
+      "passages": [
+        {
+          "title": "Travel Itinerary — Prepared by Kestrel Corporate Travel for Ms. Ottilie Brandvold, Fenwick Turbines",
+          "text": "Monday, November 8\n7:40 A.M. Flight 214, Marlport to Estwick\n2:00 P.M. Meeting, Dunmore Energy\nHotel: The Larch, Estwick (2 nights, breakfast included)\n\nTuesday, November 9\n10:00 A.M. Tour of Estwick Wind Farm\n\nWednesday, November 10\n9:15 A.M. Train, Estwick to Quenby (arrives 11:30 A.M.)\n1:30 P.M. Presentation, Quenby Technical Institute\nHotel: Station House, Quenby (1 night, room only)\n\nThursday, November 11\n8:20 A.M. Flight 377, Quenby to Marlport\n\nChanges: Each flight may be changed once at no charge up to 48 hours before departure. After that, a $75 fee applies. Train tickets cannot be changed or refunded."
+        },
+        {
+          "title": "E-mail — To: Ottilie Brandvold / From: Jarek Zielinski, Quenby Technical Institute / Date: November 5 / Subject: Your presentation",
+          "text": "Dear Ms. Brandvold,\n\nInterest in your presentation has been remarkable. More than 200 students have signed up, so Room 12 is no longer big enough. We would like to use the main auditorium, but it is not available on Wednesday afternoon. Could you possibly speak at 10:00 A.M. on Thursday instead?\n\nI know that this is short notice, and we would of course pay any extra travel costs. If you can stay, our director, Dr. Nomvula Dlamini, would be honored to have lunch with you afterward.\n\nSincerely,\n\nJarek Zielinski"
+        },
+        {
+          "title": "E-mail — To: Kestrel Corporate Travel / From: Ottilie Brandvold / Date: November 9, 3:12 P.M. / Subject: Flight change",
+          "text": "Hello,\n\nMy presentation in Quenby has been moved to Thursday at 10:00 A.M., so I can no longer take Flight 377. Please book me on that evening's flight instead. I understand that there will be a fee. Please list it separately on your invoice, as the institute has agreed to pay it.\n\nI will still travel to Quenby tomorrow as planned, so leave the train and the hotel as they are. I can use the free afternoon to prepare my talk.\n\nBy the way, my current hotel has been wonderful. The breakfast alone is worth the price! Will I get one at Station House as well? If not, please recommend a café nearby.\n\nThank you,\n\nOttilie Brandvold"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why does Mr. Zielinski want to change the time of the presentation?",
+          "options": [
+            "Few students have signed up.",
+            "A flight has been canceled.",
+            "A larger room is needed.",
+            "A director will be away."
+          ],
+          "answer": 2,
+          "explain_vi": "'More than 200 students have signed up, so Room 12 is no longer big enough. We would like to use the main auditorium, but it is not available on Wednesday afternoon.' Số sinh viên đăng ký rất đông, không phải ít.",
+          "type": "detail"
+        },
+        {
+          "q": "Why will a fee be charged for the flight change?",
+          "options": [
+            "The new flight leaves in the evening rather than the morning.",
+            "The ticket was not booked through Kestrel Corporate Travel.",
+            "The flight had already been changed once before.",
+            "The request was made less than 48 hours before departure."
+          ],
+          "answer": 3,
+          "explain_vi": "Lịch trình: đổi miễn phí 'up to 48 hours before departure', sau đó '$75'; chuyến 377 bay 8:20 sáng 11/11, email gửi 3:12 chiều 9/11 → chỉ còn khoảng 41 giờ. Không có dấu hiệu nào cho thấy vé đã từng được đổi.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Where was Ms. Brandvold staying when she wrote to the travel agency?",
+          "options": [
+            "At The Larch",
+            "At her home in Marlport",
+            "At the institute",
+            "At Station House"
+          ],
+          "answer": 0,
+          "explain_vi": "Email gửi 9/11 nhắc 'my current hotel'; lịch trình: từ 8/11 ở The Larch, Estwick 2 đêm. Station House là khách sạn đêm 10/11.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What will the travel agency most likely tell Ms. Brandvold about Station House?",
+          "options": [
+            "It is a long way from the train station.",
+            "Her room is no longer available.",
+            "Breakfast is not part of her booking.",
+            "It charges guests for late changes."
+          ],
+          "answer": 2,
+          "explain_vi": "Bà hỏi 'Will I get one at Station House as well?' (bữa sáng); lịch trình ghi Station House là 'room only' → không kèm bữa sáng. Phí đổi muộn là của chuyến bay, không phải khách sạn.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What does Ms. Brandvold plan to do on Wednesday afternoon?",
+          "options": [
+            "Have lunch with Dr. Dlamini",
+            "Meet with Dunmore Energy",
+            "Get ready for her talk",
+            "Tour a wind farm"
+          ],
+          "answer": 2,
+          "explain_vi": "'I will still travel to Quenby tomorrow... I can use the free afternoon to prepare my talk' (mai là thứ Tư 10/11). Bữa trưa với Dr. Dlamini là sau bài nói hôm thứ Năm.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Lịch công tác của bà Brandvold: 8–9/11 ở Estwick (khách sạn The Larch, có bữa sáng), 10/11 đi tàu đến Quenby, thuyết trình 13:30, ở Station House (chỉ phòng), 11/11 bay về lúc 8:20; đổi vé bay trong vòng 48 giờ mất 75 đô. Ông Zielinski xin dời bài nói sang 10h thứ Năm vì hơn 200 sinh viên đăng ký, viện sẽ trả chi phí phát sinh. Chiều 9/11 bà nhờ đại lý đổi sang chuyến tối thứ Năm, giữ nguyên tàu và khách sạn, hỏi về bữa sáng."
+    },
+    {
+      "id": "x7m-012",
+      "level": 3,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "Product Safety Notice — Kettlebrook Appliances",
+          "text": "Kettlebrook has found that the lid on some RapidBoil electric kettles may open while water is being poured. No injuries have been reported.\n\nWhich kettles are affected?\nModel RB-20 kettles with serial numbers beginning with C or D. Model RB-20 kettles with other serial numbers and all RB-30 kettles are safe to use.\n\nWhat should you do?\nStop using the kettle and contact us at safety@kettlebrook.com. You may choose one of the following:\n• Replacement lid: mailed to you free of charge\n• Full refund: proof of purchase required\n• Exchange for an RB-30: available only at the store where you bought the kettle\n\nPlease do not mail your kettle to us."
+        },
+        {
+          "title": "E-mail — To: safety@kettlebrook.com / From: Evander Pappas / Date: October 6 / Subject: RapidBoil kettles",
+          "text": "Hello,\n\nI manage a small guesthouse with nine rooms. In April, I bought ten RapidBoil RB-20 kettles, one for each room and one spare. After seeing your notice, I checked them all. Seven have serial numbers starting with D, and the other three start with F.\n\nI bought the kettles at a closing-down sale. The store no longer exists, and I am afraid that I did not keep the receipt. My guests use the kettles every day, so I would like to solve this quickly. What do you suggest?\n\nTwo of the kettles have also started to make a strange noise, although I doubt that this is related.\n\nEvander Pappas"
+        },
+        {
+          "title": "E-mail — To: Evander Pappas / From: Saoirse Dunleavy, Kettlebrook Customer Care / Date: October 7 / Subject: RE: RapidBoil kettles",
+          "text": "Dear Mr. Pappas,\n\nThank you for checking your kettles so carefully. In your situation, only one of the three solutions is possible, and I have already arranged it. A package was sent by express mail this morning and should reach you tomorrow. Fitting the parts takes less than a minute, and no tools are needed.\n\nThe noise you describe is usually caused by minerals in the water. I have therefore included ten packets of cleaning powder with our compliments. If the noise persists, please call me at 555-0119, and I will replace those two kettles at no cost.\n\nAs you run a business, you may be interested in our trade program. Members receive 15 percent off and a three-year warranty. You will find a leaflet in the package.\n\nSaoirse Dunleavy"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many of Mr. Pappas's kettles are affected by the safety problem?",
+          "options": [
+            "Seven",
+            "Three",
+            "Ten",
+            "Two"
+          ],
+          "answer": 0,
+          "explain_vi": "Thông báo: chỉ RB-20 có số sê-ri bắt đầu bằng C hoặc D; email: 'Seven have serial numbers starting with D' → bảy chiếc. Ba chiếc bắt đầu bằng F an toàn; hai chiếc kêu lạ là chuyện khác.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "Why is Mr. Pappas unable to receive a refund?",
+          "options": [
+            "He uses the kettles in a business.",
+            "He cannot prove that he bought the kettles.",
+            "He waited too long to contact Kettlebrook.",
+            "He bought the kettles at a reduced price."
+          ],
+          "answer": 1,
+          "explain_vi": "Thông báo: 'Full refund: proof of purchase required'; email: 'I did not keep the receipt'. Ông mua ở đợt thanh lý, nhưng thông báo không loại trừ hàng giảm giá.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "What did Ms. Dunleavy most likely send to Mr. Pappas?",
+          "options": [
+            "RB-30 kettles",
+            "A refund check",
+            "A set of tools",
+            "Replacement lids"
+          ],
+          "answer": 3,
+          "explain_vi": "Thư trả lời: 'only one of the three solutions is possible', gửi 'parts' dễ lắp; thông báo: hoàn tiền cần hóa đơn, đổi RB-30 phải đến cửa hàng cũ (đã đóng cửa) → chỉ còn nắp thay thế. Dụng cụ thì 'no tools are needed'.",
+          "type": "cross-reference"
+        },
+        {
+          "q": "The word \"persists\" in paragraph 2 of the second e-mail is closest in meaning to",
+          "options": [
+            "spreads",
+            "insists",
+            "continues",
+            "improves"
+          ],
+          "answer": 2,
+          "explain_vi": "'If the noise persists, please call me' = nếu tiếng ồn vẫn còn sau khi làm sạch → 'continues'. 'insists' nhìn giống nhưng nghĩa là khăng khăng, chỉ dùng cho người.",
+          "type": "vocabulary-in-context"
+        },
+        {
+          "q": "What is NOT mentioned as being in the package?",
+          "options": [
+            "A list of repair shops",
+            "A leaflet about a program",
+            "Parts for some kettles",
+            "A cleaning product"
+          ],
+          "answer": 0,
+          "explain_vi": "Thư nhắc 'the parts', 'ten packets of cleaning powder' và 'a leaflet in the package' về chương trình thương mại; không có danh sách tiệm sửa chữa nào.",
+          "type": "not-true"
+        }
+      ],
+      "translation_vi": "Kettlebrook cảnh báo ấm RapidBoil RB-20 có sê-ri bắt đầu C hoặc D bị lỗi nắp; lựa chọn: nắp thay miễn phí, hoàn tiền (cần chứng từ), hoặc đổi RB-30 tại nơi mua. Ông Pappas, quản lý nhà khách, có 10 ấm: 7 chiếc D, 3 chiếc F; mua ở cửa hàng đã đóng cửa, không giữ hóa đơn; hai ấm kêu lạ. Bà Dunleavy đã gửi nhanh linh kiện, bột tẩy cặn và tờ giới thiệu chương trình thương mại; nếu còn kêu sẽ đổi hai ấm đó miễn phí."
+    }
+  ]
+}

@@ -1,0 +1,876 @@
+{
+  "part": 6,
+  "key": "6",
+  "title": "Text Completion (Exam Bank)",
+  "title_vi": "Điền vào đoạn văn (Ngân hàng đề kiểm tra)",
+  "items": [
+    {
+      "id": "x6-001",
+      "level": 2,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "Notice — Harlow Bay Ferry Terminal: Boarding Area Change",
+          "text": "Repairs to Pier 2 at Harlow Bay Ferry Terminal will begin on Monday, October 6. While the work is [1] progress, all departures to Linden Island [2] from Pier 5, at the north end of the terminal. [3] Passengers should therefore arrive at least 20 minutes before departure rather than the usual 10.\n\nTicket offices will remain in their current location, and the timetable will stay the same. Signs and staff members will be in place to direct travelers to the correct pier. The repairs are expected to last three weeks. [4] they are finished, boarding at Pier 2 will resume.\n\nWe apologize for any inconvenience."
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "in",
+            "by",
+            "at",
+            "on"
+          ],
+          "answer": 0,
+          "explain_vi": "Cụm cố định 'in progress' = đang được tiến hành. 'on' dễ gây nhầm nhưng tiếng Anh không nói 'on progress'.",
+          "type": "preposition"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "were leaving",
+            "left",
+            "have left",
+            "will leave"
+          ],
+          "answer": 3,
+          "explain_vi": "Câu đầu cho biết việc sửa chữa 'will begin on Monday, October 6' (chưa xảy ra) → việc khởi hành từ Pier 5 cũng ở tương lai: 'will leave'. 'have left' diễn tả việc đã xảy ra nên không khớp mốc thời gian.",
+          "type": "verb-tense"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "Tickets to Linden Island can also be purchased online.",
+            "The island is especially popular with summer visitors.",
+            "The walk there from the ticket offices is longer.",
+            "Pier 2 was built more than forty years ago."
+          ],
+          "answer": 2,
+          "explain_vi": "Câu sau có 'therefore arrive at least 20 minutes before departure rather than the usual 10' → câu trước phải nêu lý do cần đến sớm: quãng đường đi bộ dài hơn; 'there' chỉ Pier 5. Câu 'Tickets... purchased online' không giải thích vì sao phải đến sớm.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "Unless",
+            "Whereas",
+            "Once",
+            "Although"
+          ],
+          "answer": 2,
+          "explain_vi": "'Once they are finished' = ngay khi sửa xong thì bến Pier 2 hoạt động lại. 'Unless' (trừ khi) làm câu vô lý: không sửa xong thì lại mở bến.",
+          "type": "transition"
+        }
+      ],
+      "translation_vi": "Thông báo: từ thứ Hai 6/10, Pier 2 của bến phà Harlow Bay được sửa trong ba tuần. Các chuyến đi đảo Linden sẽ khởi hành từ Pier 5; vì đi bộ xa hơn, hành khách nên đến trước ít nhất 20 phút. Quầy vé và lịch chạy không đổi."
+    },
+    {
+      "id": "x6-002",
+      "level": 2,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: Renata Silva / From: Owen Blake / Subject: Getting started / Date: February 9",
+          "text": "Dear Ms. Silva,\n\nWelcome to Lingua Harbor's network of freelance translators. We are pleased that you have agreed to work with us. Your first [1] will be sent to you this Thursday. It is a twelve-page user manual for a kitchen appliance.\n\nBefore then, please set up your profile on our online portal. [2] Without them, our accounting team cannot transfer your payments. Invoices [3] through the same portal at the end of each month, and most are paid within ten business days.\n\nIf you have questions about a particular project, contact the coordinator [4] name appears at the top of the work order. For anything else, write to me directly.\n\nSincerely,\nOwen Blake"
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "colleague",
+            "contract",
+            "payment",
+            "assignment"
+          ],
+          "answer": 3,
+          "explain_vi": "Câu sau giải thích: 'It is a twelve-page user manual' → thứ được gửi là một bài dịch được giao: 'assignment'. 'payment' sai vì tài liệu hướng dẫn không phải khoản tiền.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "Be sure to enter your bank details there.",
+            "It can also be viewed on a mobile phone.",
+            "It was completely redesigned earlier this year.",
+            "You may choose any password that you like."
+          ],
+          "answer": 0,
+          "explain_vi": "Câu sau: 'Without them, our accounting team cannot transfer your payments' → 'them' phải là danh từ số nhiều cần cho việc chuyển tiền: 'bank details'. Câu về mật khẩu nói đến một thứ số ít và không liên quan đến thanh toán.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "have submitted",
+            "should be submitted",
+            "are submitting",
+            "should submit"
+          ],
+          "answer": 1,
+          "explain_vi": "'Invoices' là vật được nộp → cần bị động: 'should be submitted'. 'should submit' là chủ động, thiếu tân ngữ và khiến hóa đơn tự đi nộp.",
+          "type": "verb-tense"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "who",
+            "whose",
+            "which",
+            "whom"
+          ],
+          "answer": 1,
+          "explain_vi": "Sau chỗ trống là danh từ 'name' thuộc về 'the coordinator' → đại từ quan hệ sở hữu 'whose'. 'who' phải theo sau bởi động từ, không phải danh từ 'name'.",
+          "type": "pronoun"
+        }
+      ],
+      "translation_vi": "Email chào mừng cô Silva gia nhập mạng lưới dịch giả tự do của Lingua Harbor: bài dịch đầu tiên sẽ được gửi vào thứ Năm; cô cần lập hồ sơ và nhập thông tin ngân hàng trên cổng trực tuyến, nộp hóa đơn vào cuối mỗi tháng."
+    },
+    {
+      "id": "x6-003",
+      "level": 2,
+      "doc_type": "letter",
+      "passages": [
+        {
+          "title": "Letter — Calder Maritime Museum to Mr. Tunde Adeyemi",
+          "text": "Dear Mr. Adeyemi,\n\nThank you for supporting the Calder Maritime Museum over the past year. Our records show that your membership will [1] on June 30. To continue enjoying free admission without interruption, please return the enclosed renewal form before that date.\n\nThis year there is an additional reason to stay with us. [2] Members will be invited to view it on July 12, two days [3] it opens to the public.\n\nMembers also receive a 15 percent discount in the museum shop and café. If you would prefer to renew online, visit our Web site and enter the membership number [4] on the back of your card.\n\nWe look forward to welcoming you again.\n\nSincerely,\nHelen Marsh\nMembership Office"
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "improve",
+            "begin",
+            "attend",
+            "expire"
+          ],
+          "answer": 3,
+          "explain_vi": "Câu sau yêu cầu gửi mẫu gia hạn trước ngày đó 'to continue... without interruption' → tư cách hội viên sắp hết hạn: 'expire'. 'begin' sai vì ông đã là hội viên suốt năm qua.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "A new gallery of model ships will open in July.",
+            "The museum café now serves breakfast on weekends.",
+            "Annual fees have increased slightly since last year.",
+            "Our volunteers led more than 300 tours last year."
+          ],
+          "answer": 0,
+          "explain_vi": "Câu trước nói có thêm lý do để gia hạn; câu sau 'Members will be invited to view it on July 12... it opens to the public' → 'it' là phòng trưng bày mới mở vào tháng 7. Việc tăng phí không phải lý do để ở lại và không có gì để 'view'.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "before",
+            "since",
+            "while",
+            "until"
+          ],
+          "answer": 0,
+          "explain_vi": "Hội viên được xem ngày 12/7, sớm hơn công chúng hai ngày → 'two days before it opens to the public'. 'until' không đi sau cụm chỉ khoảng cách thời gian 'two days' theo nghĩa này.",
+          "type": "transition"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "printing",
+            "printed",
+            "prints",
+            "print"
+          ],
+          "answer": 1,
+          "explain_vi": "Mệnh đề quan hệ rút gọn bị động: 'the number (that is) printed on the back' → 'printed'. 'printing' mang nghĩa chủ động, trong khi con số được in.",
+          "type": "word-form"
+        }
+      ],
+      "translation_vi": "Thư của Bảo tàng Hàng hải Calder gửi ông Adeyemi: thẻ hội viên hết hạn ngày 30/6, mời gia hạn bằng mẫu đính kèm hoặc trực tuyến. Hội viên được xem phòng trưng bày mô hình tàu mới vào 12/7, trước công chúng hai ngày, và được giảm 15% ở cửa hàng và quán cà phê."
+    },
+    {
+      "id": "x6-004",
+      "level": 2,
+      "doc_type": "memo",
+      "passages": [
+        {
+          "title": "MEMO — To: All Staff, Marlowe Regional Hospital / From: Ines Duarte, Security Director / Re: Identification badges / Date: March 2",
+          "text": "Beginning March 16, all employees will need a new identification badge to enter the hospital. The new badges contain a chip that is much [1] to copy than the magnetic strip on our current ones, so our restricted areas will be better protected.\n\nBadges will be issued in Room 114 from March 9 to March 13. [2] Employees on the night shift who cannot come at those times should contact my office to make other [3].\n\nPlease keep your current badge until you have received the new one. On March 16, all of the old badges [4] working. They should then be placed in the collection box at the security desk."
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "hardly",
+            "hardest",
+            "harder",
+            "hard"
+          ],
+          "answer": 2,
+          "explain_vi": "Có 'much ... than' → cần so sánh hơn: 'harder'. 'hardly' là trạng từ nghĩa 'hầu như không', không dùng để so sánh ở đây.",
+          "type": "word-form"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "Each of the badges costs the hospital about six dollars.",
+            "The room was recently painted and furnished.",
+            "Visitors must sign in at the front entrance.",
+            "The room will be open daily from 8 A.M. to 5 P.M."
+          ],
+          "answer": 3,
+          "explain_vi": "Câu sau nhắc 'those times' → câu cần chèn phải nêu giờ cụ thể: 'from 8 A.M. to 5 P.M.'. Câu nói phòng vừa được sơn lại cũng nhắc đến 'the room' nhưng không có thời gian nào để 'those times' chỉ tới.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "mistakes",
+            "announcements",
+            "arrangements",
+            "repairs"
+          ],
+          "answer": 2,
+          "explain_vi": "'make other arrangements' = sắp xếp cách khác, hợp với người làm ca đêm không đến được. 'make announcements' đúng ngữ pháp nhưng không giải quyết việc nhận thẻ.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "have stopped",
+            "will stop",
+            "stopped",
+            "were stopping"
+          ],
+          "answer": 1,
+          "explain_vi": "Thông báo viết ngày 2/3, còn 16/3 là tương lai (câu đầu: 'Beginning March 16, all employees will need...') → 'will stop'. 'stopped' chỉ việc đã xảy ra.",
+          "type": "verb-tense"
+        }
+      ],
+      "translation_vi": "Thông báo nội bộ bệnh viện Marlowe: từ 16/3 nhân viên phải dùng thẻ mới có chip khó sao chép hơn. Nhận thẻ tại phòng 114 từ 9–13/3, 8 giờ sáng đến 5 giờ chiều; ca đêm liên hệ để sắp xếp riêng. Thẻ cũ ngừng hoạt động ngày 16/3 và bỏ vào thùng thu ở bàn an ninh."
+    },
+    {
+      "id": "x6-005",
+      "level": 2,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Tilden Observer — Business",
+          "text": "TILDEN (May 8) — Corvane Ceramics announced yesterday that it is planning a second factory, to open in Tilden next spring. The plant [1] on the site of a former paper mill that has been empty since 2019.\n\nThe company, which makes tiles for kitchens and bathrooms, currently employs 140 people at its original factory in Westlake. [2] Recruitment for these positions will start in January.\n\n\"Orders from overseas have doubled in just three years, and our Westlake facility can no longer keep up with [3],\" said company president Mei-Ling Tao. She added that the Westlake factory will not close. [4], it will focus on custom-made tiles, while the Tilden plant will handle standard products."
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "is building",
+            "has been built",
+            "was built",
+            "will be built"
+          ],
+          "answer": 3,
+          "explain_vi": "Nhà máy còn đang được lên kế hoạch ('is planning a second factory, to open... next spring') và khu đất vẫn trống → tương lai bị động 'will be built'. 'has been built' trái với thông tin nhà máy chưa có.",
+          "type": "verb-tense"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "Its tiles are now sold in twelve different countries.",
+            "The new plant is expected to create 90 more jobs.",
+            "Many of them have worked there for over a decade.",
+            "The Westlake factory was founded forty years ago."
+          ],
+          "answer": 1,
+          "explain_vi": "Câu sau nói 'Recruitment for these positions' → câu cần chèn phải nhắc đến các vị trí mới: '90 more jobs'. Câu nói nhiều người đã làm hơn mười năm chỉ nhân viên hiện tại, không cần tuyển.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "demand",
+            "advice",
+            "quality",
+            "traffic"
+          ],
+          "answer": 0,
+          "explain_vi": "Đơn hàng tăng gấp đôi nên nhà máy không 'keep up with demand' (đáp ứng kịp nhu cầu). 'quality' không hợp vì lời phát biểu nói về số lượng đơn hàng.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "Instead",
+            "Similarly",
+            "Otherwise",
+            "For example"
+          ],
+          "answer": 0,
+          "explain_vi": "Câu trước: nhà máy Westlake 'will not close'; câu sau nêu điều sẽ diễn ra thay vào đó → 'Instead'. 'Otherwise' (nếu không thì) cần một điều kiện, ở đây không có.",
+          "type": "transition"
+        }
+      ],
+      "translation_vi": "Bài báo: Corvane Ceramics sẽ mở nhà máy thứ hai tại Tilden vào mùa xuân tới, trên khu đất nhà máy giấy cũ, tạo thêm 90 việc làm, tuyển dụng từ tháng 1. Nhà máy Westlake không đóng cửa mà chuyển sang làm gạch đặt riêng."
+    },
+    {
+      "id": "x6-006",
+      "level": 2,
+      "doc_type": "advertisement",
+      "passages": [
+        {
+          "title": "Advertisement — Leaf & Lobby Office Plants",
+          "text": "Do the plants in your office look tired? Leaf & Lobby can help. We [1] healthy, attractive plants to offices, clinics, and hotels throughout the Dunmore area, and we look after them so that you don't have to.\n\nHere is how it works. First, one of our designers visits your building to check the light and space. [2] Once you have approved it, we deliver everything within a week. [3], a technician comes every two weeks to water, trim, and clean the plants. Any plant that does not stay healthy will be replaced at no [4] cost.\n\nMonthly plans start at $65. Call 555-0142 before April 30, and the designer's first visit will be free."
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "reply",
+            "apply",
+            "supply",
+            "imply"
+          ],
+          "answer": 2,
+          "explain_vi": "'supply something to someone' = cung cấp cây cho văn phòng, khách sạn. 'apply ... to' nghĩa là áp dụng/bôi lên, không hợp với 'plants to offices'.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "Your employees may prefer to water the plants themselves.",
+            "Most indoor plants need very little direct sunlight.",
+            "You will then receive a plan for our proposed design.",
+            "Our designers have studied at leading art schools."
+          ],
+          "answer": 2,
+          "explain_vi": "Câu sau: 'Once you have approved it' → 'it' là thứ khách cần duyệt: 'a plan for our proposed design'. Câu nói về trường các nhà thiết kế đã học không có gì để phê duyệt.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "In contrast",
+            "After that",
+            "For instance",
+            "Even so"
+          ],
+          "answer": 1,
+          "explain_vi": "Đoạn văn kể quy trình theo thứ tự: khảo sát → duyệt → giao cây → chăm sóc định kỳ, nên cần 'After that'. 'For instance' sai vì câu này là bước tiếp theo, không phải ví dụ.",
+          "type": "transition"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "add",
+            "addition",
+            "additionally",
+            "additional"
+          ],
+          "answer": 3,
+          "explain_vi": "Giữa 'no' và danh từ 'cost' cần tính từ: 'at no additional cost' = không tính thêm phí. 'additionally' là trạng từ, không bổ nghĩa cho danh từ.",
+          "type": "word-form"
+        }
+      ],
+      "translation_vi": "Quảng cáo dịch vụ cây xanh văn phòng Leaf & Lobby: nhà thiết kế khảo sát, gửi bản kế hoạch để khách duyệt, giao cây trong một tuần, kỹ thuật viên chăm sóc hai tuần một lần, thay cây hỏng miễn phí. Gói tháng từ 65 đô; gọi trước 30/4 được khảo sát lần đầu miễn phí."
+    },
+    {
+      "id": "x6-007",
+      "level": 2,
+      "doc_type": "web-page",
+      "passages": [
+        {
+          "title": "Brandt Valley Orchestra — Tickets — Exchanges",
+          "text": "If your plans change, the Brandt Valley Orchestra will gladly help you attend a different concert. Tickets may be exchanged up to 48 hours before the performance [1] on them. Exchanges can be made online, by phone, or [2] person at our box office on Keller Street.\n\nThere is no fee for exchanging tickets. [3] In such cases, you will be asked to pay the difference. If the new tickets are less expensive, we will send you a [4] that can be used toward any other concert this season.\n\nPlease note that we never return money to customers unless a concert is canceled."
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "listed",
+            "lists",
+            "listing",
+            "list"
+          ],
+          "answer": 0,
+          "explain_vi": "'the performance (that is) listed on them' – buổi diễn được ghi trên vé → phân từ quá khứ 'listed'. 'listing' mang nghĩa chủ động, trong khi buổi diễn không tự liệt kê.",
+          "type": "word-form"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "by",
+            "at",
+            "in",
+            "with"
+          ],
+          "answer": 2,
+          "explain_vi": "Cụm cố định 'in person' = đến trực tiếp. 'by' dễ nhầm do 'by phone' ngay trước đó, nhưng không nói 'by person' với nghĩa này.",
+          "type": "preposition"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "Several concerts this year will feature guest singers.",
+            "Therefore, exchanges are usually completed the same day.",
+            "However, your new seats may cost more.",
+            "Our box office is closed on Mondays and holidays."
+          ],
+          "answer": 2,
+          "explain_vi": "Câu sau: 'In such cases, you will be asked to pay the difference' → câu cần chèn phải nêu trường hợp có chênh lệch giá: ghế mới 'may cost more'. Việc đổi vé xong trong ngày không tạo ra khoản chênh lệch nào.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "reminder",
+            "refund",
+            "receipt",
+            "credit"
+          ],
+          "answer": 3,
+          "explain_vi": "Thứ có thể dùng 'toward any other concert' là khoản tín dụng: 'credit'. 'refund' sai vì đoạn cuối nói rõ 'we never return money to customers' trừ khi buổi diễn bị hủy.",
+          "type": "vocabulary"
+        }
+      ],
+      "translation_vi": "Trang web Dàn nhạc Brandt Valley về đổi vé: đổi trước buổi diễn ít nhất 48 giờ, trực tuyến, qua điện thoại hoặc tại quầy, không mất phí. Vé mới đắt hơn thì trả phần chênh lệch; rẻ hơn thì nhận tín dụng dùng trong mùa diễn. Không hoàn tiền trừ khi buổi diễn bị hủy."
+    },
+    {
+      "id": "x6-008",
+      "level": 2,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: Farid Haddad / From: Grace Oyelaran, Tarn Valley Rail / Subject: Your interview / Date: September 1",
+          "text": "Dear Mr. Haddad,\n\nThank you for your interest in the signal engineer position at Tarn Valley Rail. After reviewing your application, we [1] to meet you in person. Your interview has been scheduled for Wednesday, September 10, at 10:00 A.M. at our Rowan Street office.\n\nYou will first speak with two members of the engineering team for about 45 minutes. [2] It consists of twenty multiple-choice questions and does not require any special preparation.\n\nPlease bring photo identification and a copy of your engineering [3]. Visitor parking is available behind the building. If this time is not [4] for you, let me know by Friday so that we can find another.\n\nSincerely,\nGrace Oyelaran"
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "would like",
+            "would have liked",
+            "were liking",
+            "had liked"
+          ],
+          "answer": 0,
+          "explain_vi": "Câu sau cho biết buổi phỏng vấn đã được xếp lịch → công ty đang muốn gặp ứng viên: 'would like to meet you'. 'would have liked' ngụ ý việc gặp đã không xảy ra, trái với lịch hẹn.",
+          "type": "verb-tense"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "They look after more than 200 kilometers of track.",
+            "You are welcome to ask them about the job.",
+            "The interview will be conducted entirely by telephone.",
+            "After that, you will take a short written test."
+          ],
+          "answer": 3,
+          "explain_vi": "Câu sau: 'It consists of twenty multiple-choice questions' → 'It' là bài kiểm tra viết ('a short written test'). Câu nói phỏng vấn qua điện thoại mâu thuẫn với việc gặp trực tiếp tại văn phòng Rowan Street.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "equipment",
+            "certificate",
+            "department",
+            "supervisor"
+          ],
+          "answer": 1,
+          "explain_vi": "Thứ có thể nộp bản sao ('a copy of') là chứng chỉ kỹ sư: 'certificate'. Không thể mang bản sao của 'department' hay 'equipment'.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "convenience",
+            "convenient",
+            "conveniently",
+            "conveniences"
+          ],
+          "answer": 1,
+          "explain_vi": "Sau 'is not' cần tính từ mô tả 'this time': 'convenient' (thuận tiện). 'conveniently' là trạng từ nên không làm bổ ngữ cho động từ 'be'.",
+          "type": "word-form"
+        }
+      ],
+      "translation_vi": "Email mời ông Haddad phỏng vấn vị trí kỹ sư tín hiệu tại Tarn Valley Rail lúc 10 giờ sáng thứ Tư 10/9: trao đổi 45 phút với nhóm kỹ thuật rồi làm bài kiểm tra trắc nghiệm ngắn. Mang giấy tờ có ảnh và bản sao chứng chỉ; nếu bận thì báo trước thứ Sáu."
+    },
+    {
+      "id": "x6-009",
+      "level": 3,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Osterville Ledger — Indoor Grower Secures Funding",
+          "text": "OSTERVILLE (November 19) — Verdant Tier, a company that grows salad greens in stacked indoor trays, has raised $18 million from a group of private investors. The money will be used to convert a [1] warehouse near the city's port into its third growing facility.\n\nCritics have long argued that indoor farms consume too much electricity to be profitable. [2] Since it installed more efficient lighting two years ago, its power costs have fallen by nearly half. The firm has also [3] the expense of long-distance transport by selling only to stores within 50 kilometers of its sites.\n\nConstruction is scheduled to begin in February. If all goes well, the first crops from the new site [4] local shelves by the end of next year."
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "vacant",
+            "fluent",
+            "mutual",
+            "verbal"
+          ],
+          "answer": 0,
+          "explain_vi": "Nhà kho được cải tạo thành cơ sở trồng rau → 'a vacant warehouse' = nhà kho bỏ trống. Các từ như 'verbal' (bằng lời) hay 'mutual' (lẫn nhau) không mô tả được tòa nhà.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "Electricity prices are set by the national government.",
+            "The company's founders share this opinion.",
+            "Most of these critics live near the port.",
+            "Verdant Tier's experience suggests otherwise."
+          ],
+          "answer": 3,
+          "explain_vi": "Câu trước nêu lời chê tốn điện, khó có lãi; câu sau đưa bằng chứng ngược lại: 'its power costs have fallen by nearly half' → cần câu phản bác 'suggests otherwise'. Nếu nhà sáng lập 'share this opinion' thì số liệu sau đó mâu thuẫn.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "objected",
+            "complied",
+            "depended",
+            "avoided"
+          ],
+          "answer": 3,
+          "explain_vi": "'avoid the expense' = tránh được chi phí vận chuyển đường dài nhờ chỉ bán gần. 'objected', 'complied', 'depended' cần giới từ (to, with, on) nên không đi thẳng với tân ngữ 'the expense'.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "will be reached",
+            "reached",
+            "will reach",
+            "have reached"
+          ],
+          "answer": 2,
+          "explain_vi": "Việc xây dựng tới tháng 2 mới bắt đầu và có 'by the end of next year' → tương lai chủ động 'will reach local shelves'. 'will be reached' sai vì rau đến kệ hàng, không phải bị kệ hàng đến.",
+          "type": "verb-tense"
+        }
+      ],
+      "translation_vi": "Bài báo: Verdant Tier, công ty trồng rau trong nhà, huy động 18 triệu đô để cải tạo một nhà kho bỏ trống gần cảng thành cơ sở thứ ba. Trái với ý kiến phê bình, chi phí điện của họ giảm gần một nửa nhờ đèn hiệu quả hơn. Khởi công tháng 2, dự kiến có rau bán vào cuối năm sau."
+    },
+    {
+      "id": "x6-010",
+      "level": 3,
+      "doc_type": "letter",
+      "passages": [
+        {
+          "title": "Letter — Sparrow & Finch Facility Services to Mr. Anders Lindqvist",
+          "text": "Dear Mr. Lindqvist,\n\nOur agreement to clean the offices of Nordby Insurance will end on December 31, and we would be delighted to continue serving you. Enclosed are two copies of a [1] contract for the coming year. The terms are largely identical to those now in effect. [2] The monthly fee has been raised by 3 percent to reflect higher wages.\n\nIn recognition of your six years with us, we will also clean your carpets twice a year at no charge, a service for which most clients are billed [3].\n\nIf the contract is acceptable, please sign both copies and return one to us by December 1. If you would like to discuss any of the terms first, I [4] happy to visit your office.\n\nSincerely,\nNadia Petrov"
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "rental",
+            "renewal",
+            "employment",
+            "purchase"
+          ],
+          "answer": 1,
+          "explain_vi": "Câu trước: hợp đồng hiện tại sắp hết và công ty muốn 'continue serving you' → 'renewal contract' = hợp đồng gia hạn. 'employment' sai vì đây là thỏa thuận dịch vụ giữa hai công ty, không phải tuyển dụng.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "There is, however, one exception.",
+            "You have always paid our invoices on time.",
+            "This means that your costs will not change.",
+            "No other company in the area offers similar prices."
+          ],
+          "answer": 0,
+          "explain_vi": "Câu trước: điều khoản 'largely identical'; câu sau: phí tăng 3% → câu nối phải báo có một điểm khác: 'one exception'. Câu 'your costs will not change' mâu thuẫn trực tiếp với việc tăng phí.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "separate",
+            "separation",
+            "separately",
+            "separateness"
+          ],
+          "answer": 2,
+          "explain_vi": "Bổ nghĩa cho động từ bị động 'are billed' cần trạng từ: 'separately' = tính tiền riêng. 'separate' là tính từ (hoặc động từ), không đứng sau 'are billed' để bổ nghĩa.",
+          "type": "word-form"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "have been",
+            "would be",
+            "had been",
+            "was"
+          ],
+          "answer": 1,
+          "explain_vi": "'If you would like to discuss..., I would be happy to visit' – lời đề nghị lịch sự cho một việc có thể xảy ra sắp tới. 'was' và 'had been' chỉ quá khứ, trong khi hợp đồng mới chưa được ký.",
+          "type": "verb-tense"
+        }
+      ],
+      "translation_vi": "Thư của Sparrow & Finch gửi ông Lindqvist: hợp đồng vệ sinh văn phòng hết hạn 31/12, gửi kèm hợp đồng gia hạn. Điều khoản gần như giữ nguyên, trừ phí tháng tăng 3%; tặng giặt thảm hai lần mỗi năm. Vui lòng ký và gửi lại một bản trước 1/12."
+    },
+    {
+      "id": "x6-011",
+      "level": 3,
+      "doc_type": "memo",
+      "passages": [
+        {
+          "title": "MEMO — To: All Department Managers / From: Kwame Asante, Operations / Re: Four-day week trial / Date: July 14",
+          "text": "In April, the design and accounting departments began testing a four-day workweek. The trial concluded on June 30, and the results [1] in detail over the past two weeks. On the whole, they are encouraging: both teams met all of their deadlines, and use of sick leave declined.\n\n[2] Several clients reported difficulty reaching accounting staff on Fridays. We therefore intend to divide each team into two groups, one of [3] will be on duty every Friday.\n\nWith this adjustment in place, the trial will be extended to the sales department on September 1. Managers in other areas who would like their teams to be considered for a [4] phase should contact me by August 15."
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "had analyzed",
+            "are analyzing",
+            "have been analyzed",
+            "will be analyzed"
+          ],
+          "answer": 2,
+          "explain_vi": "'over the past two weeks' đi với hiện tại hoàn thành, và kết quả được phân tích → bị động: 'have been analyzed'. 'will be analyzed' không đi với khoảng thời gian đã qua.",
+          "type": "verb-tense"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "The trial did reveal one problem, though.",
+            "Sales figures are normally released in the fall.",
+            "Both departments have since moved to a new floor.",
+            "Clients seemed equally satisfied with the change."
+          ],
+          "answer": 0,
+          "explain_vi": "Đoạn trước toàn kết quả tốt; câu sau nêu khách 'reported difficulty' → cần câu chuyển sang mặt hạn chế: 'did reveal one problem, though'. Câu 'Clients seemed equally satisfied' trái với phàn nàn của khách hàng.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "them",
+            "what",
+            "that",
+            "which"
+          ],
+          "answer": 3,
+          "explain_vi": "Mệnh đề quan hệ sau dấu phẩy, đứng sau giới từ 'of' và thay cho 'two groups' → 'one of which'. 'one of them' tạo hai mệnh đề độc lập chỉ nối bằng dấu phẩy nên sai; 'that' không đứng sau giới từ.",
+          "type": "pronoun"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "subsequent",
+            "previous",
+            "preliminary",
+            "seasonal"
+          ],
+          "answer": 0,
+          "explain_vi": "Đợt đầu đã xong và đợt tiếp theo ở phòng kinh doanh bắt đầu 1/9 → các phòng khác đăng ký cho giai đoạn sau nữa: 'subsequent phase'. 'preliminary' (sơ bộ) và 'previous' đều chỉ giai đoạn đã qua.",
+          "type": "vocabulary"
+        }
+      ],
+      "translation_vi": "Thông báo nội bộ về thử nghiệm tuần làm việc bốn ngày: kết quả tích cực (đúng hạn, ít nghỉ ốm hơn), nhưng khách khó liên hệ kế toán vào thứ Sáu. Vì vậy mỗi nhóm sẽ chia đôi để luân phiên có người trực, mở rộng sang phòng kinh doanh từ 1/9; phòng khác đăng ký trước 15/8."
+    },
+    {
+      "id": "x6-012",
+      "level": 3,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "Notice of Annual Meeting — Thornbury Energy",
+          "text": "The annual meeting of Thornbury Energy shareholders will be held on Tuesday, May 19, at 2:00 P.M. in the Waverley Conference Center. Shareholders will vote on the [1] of two new directors and on a plan to build a solar farm near Eastmoor.\n\nAll those who held shares as of March 31 are [2] to vote. [3] Ballots sent by mail must reach us no later than May 15; those received after that date will not be counted.\n\nSeating at the conference center is limited. [4], shareholders who intend to come in person should register on our Web site by May 8. Copies of the annual report may be downloaded from the same site or requested by telephone."
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "appointed",
+            "appointment",
+            "appoint",
+            "appointee"
+          ],
+          "answer": 1,
+          "explain_vi": "Giữa 'the' và 'of' cần danh từ chỉ việc bổ nhiệm: 'the appointment of two new directors'. 'appointee' là người được bổ nhiệm, không hợp nghĩa với 'of two new directors'.",
+          "type": "word-form"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "accountable",
+            "memorable",
+            "feasible",
+            "eligible"
+          ],
+          "answer": 3,
+          "explain_vi": "'be eligible to vote' = đủ điều kiện bỏ phiếu, hợp với điều kiện nắm cổ phần đến ngày 31/3. 'accountable' (chịu trách nhiệm) đi với 'for/to someone', không đi với 'to vote'.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "The results of the vote were announced last week.",
+            "They may do so by post or at the meeting itself.",
+            "Attendance at last year's meeting was lower than expected.",
+            "Shares can be purchased through any major brokerage firm."
+          ],
+          "answer": 1,
+          "explain_vi": "Câu trước nói ai được bỏ phiếu, câu sau nói hạn cho 'Ballots sent by mail' → câu nối nêu các cách bỏ phiếu: 'by post or at the meeting itself'; 'do so' = vote. Kết quả không thể đã công bố vì cuộc họp chưa diễn ra.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "By coincidence",
+            "In comparison",
+            "For this reason",
+            "Nevertheless"
+          ],
+          "answer": 2,
+          "explain_vi": "Chỗ ngồi có hạn là nguyên nhân, đăng ký trước là hệ quả → 'For this reason'. 'Nevertheless' diễn tả sự tương phản, không hợp với quan hệ nhân quả này.",
+          "type": "transition"
+        }
+      ],
+      "translation_vi": "Thông báo đại hội cổ đông thường niên của Thornbury Energy lúc 14:00 thứ Ba 19/5: bầu hai giám đốc mới và biểu quyết dự án điện mặt trời. Người nắm cổ phần đến 31/3 được bỏ phiếu, qua thư (đến trước 15/5) hoặc tại đại hội; dự trực tiếp phải đăng ký trước 8/5."
+    },
+    {
+      "id": "x6-013",
+      "level": 3,
+      "doc_type": "review",
+      "passages": [
+        {
+          "title": "Customer Review — Quillon L40 Label Printer (posted by D. Kowalczyk, September 12)",
+          "text": "We ship around 300 parcels a day from our candle workshop, so a good label printer is essential. We bought the Quillon L40 in January to replace a machine that [1] down almost every week.\n\nEight months later, I can say that the L40 is far more [2]. It has not jammed a single time, even during our busiest periods. [3] The printed manual skips several steps, and it took me most of an afternoon to connect the printer to our network. Fortunately, the support team answered my call quickly and guided me through the process.\n\nThe L40 is [4] more expensive than similar models, but given the time it has saved us, I consider it money well spent."
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "will be breaking",
+            "would have broken",
+            "had been breaking",
+            "to be breaking"
+          ],
+          "answer": 2,
+          "explain_vi": "Máy cũ hỏng liên tục trước thời điểm mua máy mới ('bought... in January') → quá khứ hoàn thành tiếp diễn 'had been breaking down'. 'would have broken' là giả định không có thật, trong khi máy cũ thật sự hỏng.",
+          "type": "verb-tense"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "reliable",
+            "adjustable",
+            "portable",
+            "affordable"
+          ],
+          "answer": 0,
+          "explain_vi": "Câu sau: 'It has not jammed a single time' → máy đáng tin cậy: 'reliable'. 'affordable' trái với đoạn cuối, nơi người viết nói máy đắt hơn các mẫu tương tự.",
+          "type": "vocabulary"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "Setting it up, on the other hand, was frustrating.",
+            "We also sell soaps and a range of handmade cards.",
+            "The printer arrived two days earlier than promised.",
+            "Everyone on our team found it easy to install."
+          ],
+          "answer": 0,
+          "explain_vi": "Đoạn trước khen máy; câu sau kể sách hướng dẫn thiếu bước và mất gần cả buổi chiều để kết nối → câu chuyển ý phải nêu mặt trái khi cài đặt: 'on the other hand, was frustrating'. 'easy to install' mâu thuẫn với chi tiết này.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "slight",
+            "slightly",
+            "slightness",
+            "slightest"
+          ],
+          "answer": 1,
+          "explain_vi": "Bổ nghĩa cho cụm so sánh 'more expensive' cần trạng từ: 'slightly more expensive' = đắt hơn một chút. 'slight' là tính từ, chỉ đi trước danh từ.",
+          "type": "word-form"
+        }
+      ],
+      "translation_vi": "Đánh giá máy in nhãn Quillon L40 của một xưởng nến: sau tám tháng máy chạy ổn định, chưa kẹt giấy lần nào, khác hẳn máy cũ hay hỏng. Điểm trừ là cài đặt khó do sách hướng dẫn thiếu bước, nhưng bộ phận hỗ trợ tốt. Giá hơi cao nhưng đáng tiền."
+    },
+    {
+      "id": "x6-014",
+      "level": 3,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: Authorized Dealers / From: Sofia Marchetti, Quality Manager, Velloria Cycles / Subject: Recall of K7 brake levers / Date: August 21",
+          "text": "Dear Partners,\n\nDuring routine testing, our engineers discovered that some K7 brake levers may crack under heavy use. Although no accidents have been reported, we are [1] recalling every lever produced between March and May.\n\nPlease check your stock immediately. The production date is stamped on the underside of each lever. [2] We will cover all shipping costs and send replacements within five business days.\n\nSome of the levers may already have been sold. If so, kindly contact the customers concerned and ask [3] to stop riding until a new lever has been fitted.\n\nLevers manufactured after May are made of a stronger metal and are not [4]. You may therefore continue to sell them with confidence.\n\nSincerely,\nSofia Marchetti"
+        }
+      ],
+      "questions": [
+        {
+          "q": "[1]",
+          "options": [
+            "volunteer",
+            "voluntarily",
+            "volunteered",
+            "voluntary"
+          ],
+          "answer": 1,
+          "explain_vi": "Giữa 'are' và 'recalling' cần trạng từ bổ nghĩa cho động từ: 'voluntarily recalling' = tự nguyện thu hồi. 'voluntary' là tính từ, không đứng giữa trợ động từ và V-ing.",
+          "type": "word-form"
+        },
+        {
+          "q": "[2]",
+          "options": [
+            "Dealers must pay the postage for any returned items.",
+            "Our engineers have now tested hundreds of bicycles.",
+            "The levers are available in black, silver, and dark red.",
+            "Any from this period should be returned to us."
+          ],
+          "answer": 3,
+          "explain_vi": "Câu trước chỉ cách xem ngày sản xuất, câu sau nói công ty chịu phí vận chuyển và gửi hàng thay thế → ở giữa phải là yêu cầu gửi trả: 'should be returned to us'. Câu bắt đại lý trả bưu phí mâu thuẫn với 'We will cover all shipping costs'.",
+          "type": "sentence-insert"
+        },
+        {
+          "q": "[3]",
+          "options": [
+            "it",
+            "themselves",
+            "them",
+            "us"
+          ],
+          "answer": 2,
+          "explain_vi": "Tân ngữ của 'ask' thay cho 'the customers' (số nhiều) → 'them'. 'themselves' sai vì chủ thể được yêu cầu liên hệ là đại lý, không phải chính khách hàng.",
+          "type": "pronoun"
+        },
+        {
+          "q": "[4]",
+          "options": [
+            "reliable",
+            "available",
+            "permitted",
+            "affected"
+          ],
+          "answer": 3,
+          "explain_vi": "Câu sau nói vẫn có thể 'continue to sell them with confidence' → các cần phanh làm sau tháng 5 không bị ảnh hưởng: 'not affected'. 'available' hoặc 'permitted' với 'not' đều trái với việc được bán tiếp.",
+          "type": "vocabulary"
+        }
+      ],
+      "translation_vi": "Email của Velloria Cycles gửi đại lý: tự nguyện thu hồi tay phanh K7 sản xuất từ tháng 3 đến tháng 5 vì có thể nứt. Đại lý kiểm tra kho, gửi trả hàng thuộc đợt này (công ty chịu phí, đổi mới trong năm ngày làm việc) và báo khách ngừng đạp xe. Hàng làm sau tháng 5 không bị ảnh hưởng."
+    }
+  ]
+}

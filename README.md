@@ -18,7 +18,7 @@ Chạy hoàn toàn tĩnh trên **GitHub Pages**: không cần server hay databas
 | 📝 **Writing** | Q1–5 viết câu theo tranh, Q6–7 trả lời email, Q8 bài luận. Có đồng hồ, đếm từ, checklist tự chấm và bài mẫu. |
 | 🏁 **Thi thử** | Mini test LR 50 câu, Full test LR 200 câu (ước tính điểm theo thang 990), thi thử SW đầy đủ. Có lịch sử điểm. |
 | 🔗 **Tài nguyên** | Link đề mẫu chính thức miễn phí của ETS/IIG và các trang luyện đề Việt Nam & quốc tế (làm trực tiếp trên trang gốc), ghi công ảnh. |
-| 📝 **Kiểm tra cuối tuần** | 34 đề (36–52 câu) đúng các part và ngữ pháp đang học. Listening phát một lần, Reading 45 giây/câu như đề thật. Đạt 60–85% (tăng dần) mới mở tuần sau; chưa đạt thì chữa câu sai và thi lại đề khác. Khoảng 1/3 ngân hàng câu hỏi được để dành cho các đề này. |
+| 📝 **Kiểm tra cuối tuần** | 34 đề (36–52 câu) đúng các part và ngữ pháp đang học. Listening phát một lần, Reading 45 giây/câu như đề thật. Đạt 60–85% (tăng dần) mới mở tuần sau; chưa đạt thì chữa câu sai và thi lại đề khác. Có kho riêng 814 câu tự biên soạn chỉ dùng cho các đề này (`data/exam/`), chia đều cho 34 tuần, cộng thêm khoảng 1/3 ngân hàng luyện tập được để dành. |
 | ☁️ **Đồng bộ** | Tự lưu tiến độ trong trình duyệt; dán một token GitHub (quyền gist) ở Cài đặt để dùng chung tiến độ giữa máy tính và điện thoại qua một gist bí mật. |
 | 💾 **Sao lưu** | Xuất/nhập tiến độ ra file JSON để chuyển sang máy khác. |
 
@@ -37,6 +37,7 @@ public/
     grammar/gNN-*.json     ← 24 bài ngữ pháp
     listening/part1*.json … part4*.json   ← mỗi part nhiều bộ (a, -b, -c)
     reading/part5-set1..15.json, part6*.json, part7-single*.json, part7-multi*.json
+    exam/*.json            ← kho riêng của bài kiểm tra tuần (không xuất hiện trong bài luyện)
     speaking/*.json        ← 5 dạng câu Speaking
     writing/*.json         ← 3 dạng câu Writing
   assets/

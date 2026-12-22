@@ -58,7 +58,7 @@ def voice_for(accent, speaker):
 async def tts_wav(text, voice, rate="-4%"):
     """Trả về PCM 16-bit mono 24 kHz."""
     async with SEM:
-        for attempt in range(4):
+        for attempt in range(6):
             try:
                 buf = b""
                 async for chunk in edge_tts.Communicate(text, voice, rate=rate).stream():
@@ -67,9 +67,9 @@ async def tts_wav(text, voice, rate="-4%"):
                 if buf:
                     break
             except Exception as e:  # mạng chập chờn → thử lại
-                if attempt == 3:
+                if attempt == 5:
                     raise
-                await asyncio.sleep(2 + attempt * 3)
+                await asyncio.sleep(3 * 2 ** attempt)  # 3, 6, 12, 24, 48 giây
     proc = await asyncio.create_subprocess_exec(FFMPEG, "-loglevel", "error", "-i", "pipe:0", "-f", "s16le", "-ac", "1", "-ar", str(RATE), "pipe:1",
                                                 stdin=subprocess.PIPE, stdout=subprocess.PIPE)
     pcm, _ = await proc.communicate(buf)
@@ -118,7 +118,7 @@ def listening_segments(item, part):
         rv = voice_for(PARTNER[acc], "M" if "Jenny" in qv or "Sonia" in qv or "Natasha" in qv or "Clara" in qv else "W")
         return [(item["question"], qv, 1.3)] + [(f"({LETTERS[i]}). {o}", rv, 1.0) for i, o in enumerate(item["options"])]
     if part == 4:
-        spk = "W" if int(hashlib.md5(item["id"].encode()).hexdigest(), 16) % 2 else "M"
+        spk = item["script"][0].get("speaker", "W")  # giọng khớp với "she/he says" trong câu hỏi
         v = VOICES.get(acc, VOICES["US"])[spk]
         return [(l["text"], v, 0.45) for l in item["script"]]
     return [(l["text"], voice_for(acc, l.get("speaker", "W")), 0.5) for l in item["script"]]
@@ -126,11 +126,14 @@ def listening_segments(item, part):
 
 async def do_listening():
     skip = set(filter(None, os.environ.get("SKIP", "").split(",")))
-    for f in sorted((DATA / "listening").glob("*.json")):
-        if f.name in skip:
+    only = set(filter(None, os.environ.get("ONLY", "").split(",")))  # ONLY=p2-a.json: chỉ tạo cho các file này
+    for f in sorted((DATA / "listening").glob("*.json")) + sorted((DATA / "exam").glob("*.json")):
+        if f.name in skip or (only and f.name not in only):
             continue
         j = json.loads(f.read_text("utf-8"))
         part = j["part"]
+        if part > 4:  # data/exam có cả phần đọc
+            continue
         jobs = []
         for item in j["items"]:
             out = AUDIO / "listening" / f"{item['id']}.mp3"
@@ -145,6 +148,7 @@ async def do_listening():
 
         for k in range(0, len(jobs), 6):
             await asyncio.gather(*[one(i, o) for i, o in jobs[k:k + 6]])
+            save(f, j)  # lưu từng đợt để đứt mạng giữa chừng không mất tiến độ
             print(f"  {f.name}: {min(k + 6, len(jobs))}/{len(jobs)}", flush=True)
         save(f, j)
         print("✓", f.name)

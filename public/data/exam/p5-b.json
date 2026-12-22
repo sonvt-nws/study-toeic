@@ -1,0 +1,1133 @@
+{
+  "part": 5,
+  "key": "5",
+  "title": "Exam Bank – Part 5 (B)",
+  "title_vi": "Ngân hàng đề kiểm tra – Part 5 (B)",
+  "items": [
+    {
+      "id": "x5-076",
+      "level": 2,
+      "q": "------- of the two hotels has a swimming pool, so we should look elsewhere.",
+      "options": [
+        "Both",
+        "Neither",
+        "Every",
+        "All"
+      ],
+      "answer": 1,
+      "category": "quantifier",
+      "explain_vi": "Hai khách sạn đều không có hồ bơi nên phải tìm chỗ khác → 'Neither' + động từ số ít 'has'. 'Both' đi với động từ số nhiều và trái với vế 'look elsewhere'.",
+      "translation_vi": "Cả hai khách sạn đều không có hồ bơi nên chúng ta nên tìm chỗ khác."
+    },
+    {
+      "id": "x5-077",
+      "level": 2,
+      "q": "The box was ------- heavy for one person to lift, so Ana asked a coworker for help.",
+      "options": [
+        "such",
+        "enough",
+        "much",
+        "too"
+      ],
+      "answer": 3,
+      "category": "adverb",
+      "explain_vi": "'too + tính từ + for somebody + to V' = quá ... để ai làm gì. 'enough' phải đứng sau tính từ ('heavy enough'); 'much' không bổ nghĩa cho tính từ nguyên cấp như 'heavy'.",
+      "translation_vi": "Chiếc thùng quá nặng để một người nhấc nên Ana đã nhờ đồng nghiệp giúp."
+    },
+    {
+      "id": "x5-078",
+      "level": 1,
+      "q": "The restaurant received a bad ------- from a food critic in the local newspaper.",
+      "options": [
+        "view",
+        "review",
+        "habit",
+        "reason"
+      ],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "Nhà phê bình ẩm thực viết 'a bad review' = bài đánh giá chê. 'view' (quan điểm, tầm nhìn) trông giống nhưng không ghép với 'received a bad ... from a critic'.",
+      "translation_vi": "Nhà hàng bị một nhà phê bình ẩm thực đánh giá không tốt trên tờ báo địa phương."
+    },
+    {
+      "id": "x5-079",
+      "level": 1,
+      "q": "The last bus had already left, ------- Ms. Silva took a taxi home.",
+      "options": [
+        "so",
+        "unless",
+        "or",
+        "until"
+      ],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Xe buýt cuối đã chạy → kết quả là đi taxi → 'so' (vì vậy). 'unless' (trừ khi) và 'or' (hoặc) không diễn tả quan hệ kết quả.",
+      "translation_vi": "Chuyến xe buýt cuối đã chạy mất nên cô Silva đi taxi về nhà."
+    },
+    {
+      "id": "x5-080",
+      "level": 2,
+      "q": "As soon as the courier ------- tomorrow, the receptionist will call the design team.",
+      "options": [
+        "arrived",
+        "will arrive",
+        "had arrived",
+        "arrives"
+      ],
+      "answer": 3,
+      "category": "verb-tense",
+      "explain_vi": "Trong mệnh đề thời gian bắt đầu bằng 'As soon as' nói về tương lai, dùng hiện tại đơn → 'arrives'. 'will arrive' sai vì không dùng 'will' sau 'as soon as'; 'arrived' trái với 'tomorrow'.",
+      "translation_vi": "Ngay khi người giao hàng đến vào ngày mai, lễ tân sẽ gọi cho nhóm thiết kế."
+    },
+    {
+      "id": "x5-081",
+      "level": 2,
+      "q": "The architect is used to ------- under pressure, so the short deadline did not worry her.",
+      "options": [
+        "worked",
+        "be working",
+        "working",
+        "work"
+      ],
+      "answer": 2,
+      "category": "gerund-infinitive",
+      "explain_vi": "'be used to' (quen với) + V-ing → 'working'. 'work' chỉ đúng với 'used to' không có 'is' (đã từng làm gì).",
+      "translation_vi": "Nữ kiến trúc sư đã quen làm việc dưới áp lực nên thời hạn gấp không làm cô lo lắng."
+    },
+    {
+      "id": "x5-082",
+      "level": 2,
+      "q": "The council is looking for a ------- solution to the traffic problem near the stadium.",
+      "options": [
+        "practically",
+        "practicality",
+        "practical",
+        "practice"
+      ],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Giữa 'a' và danh từ 'solution' cần tính từ → 'practical'. 'practically' là trạng từ, không bổ nghĩa cho danh từ.",
+      "translation_vi": "Hội đồng đang tìm một giải pháp thiết thực cho vấn đề giao thông gần sân vận động."
+    },
+    {
+      "id": "x5-083",
+      "level": 2,
+      "q": "Each of the apartments on the top floor ------- a private balcony and two bathrooms.",
+      "options": [
+        "has",
+        "include",
+        "have",
+        "offer"
+      ],
+      "answer": 0,
+      "category": "subject-verb",
+      "explain_vi": "'Each of + danh từ số nhiều' vẫn đi với động từ số ít → 'has'. 'have', 'include' và 'offer' đều là dạng số nhiều, bị 'apartments' đánh lừa.",
+      "translation_vi": "Mỗi căn hộ ở tầng trên cùng đều có ban công riêng và hai phòng tắm."
+    },
+    {
+      "id": "x5-084",
+      "level": 1,
+      "q": "Mr. Sato left his umbrella on the bus, so I lent him -------.",
+      "options": [
+        "my",
+        "me",
+        "mine",
+        "I"
+      ],
+      "answer": 2,
+      "category": "pronoun",
+      "explain_vi": "Không có danh từ theo sau, cần đại từ sở hữu thay cho 'my umbrella' → 'mine'. 'my' là tính từ sở hữu, phải có danh từ đi kèm.",
+      "translation_vi": "Ông Sato để quên ô trên xe buýt nên tôi cho ông ấy mượn ô của tôi."
+    },
+    {
+      "id": "x5-085",
+      "level": 2,
+      "q": "Monday is the day ------- the sales team reviews its goals for the week.",
+      "options": [
+        "when",
+        "what",
+        "whose",
+        "which"
+      ],
+      "answer": 0,
+      "category": "relative",
+      "explain_vi": "Chỉ thời gian sau 'the day', mệnh đề phía sau đã đủ chủ ngữ và tân ngữ → 'when'. 'which' cần giới từ ('on which').",
+      "translation_vi": "Thứ Hai là ngày đội kinh doanh rà soát các mục tiêu trong tuần."
+    },
+    {
+      "id": "x5-086",
+      "level": 1,
+      "q": "Ms. Kaya will ------- the meeting because three of the managers are sick today.",
+      "options": [
+        "empty",
+        "cancel",
+        "erase",
+        "borrow"
+      ],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'cancel the meeting' = hủy cuộc họp, hợp lý do ba quản lý bị ốm. 'erase' là xóa chữ hoặc dữ liệu, không kết hợp với 'meeting'.",
+      "translation_vi": "Cô Kaya sẽ hủy cuộc họp vì hôm nay ba quản lý bị ốm."
+    },
+    {
+      "id": "x5-087",
+      "level": 2,
+      "q": "Mr. Haas speaks Portuguese ------- than any other member of the export team.",
+      "options": [
+        "as fluently",
+        "most fluently",
+        "fluently",
+        "more fluently"
+      ],
+      "answer": 3,
+      "category": "comparison",
+      "explain_vi": "Có 'than' → so sánh hơn của trạng từ: 'more fluently'. 'most fluently' là so sánh nhất, 'as fluently' phải đi với 'as'.",
+      "translation_vi": "Anh Haas nói tiếng Bồ Đào Nha trôi chảy hơn bất kỳ thành viên nào khác trong nhóm xuất khẩu."
+    },
+    {
+      "id": "x5-088",
+      "level": 1,
+      "q": "According to the current timetable, the ferry to Halden Island ------- at 8:15 every morning.",
+      "options": [
+        "departed",
+        "was departing",
+        "had departed",
+        "departs"
+      ],
+      "answer": 3,
+      "category": "verb-tense",
+      "explain_vi": "Lịch trình hiện hành ('current timetable') cùng 'every morning' → hiện tại đơn 'departs'. 'departed' nói về quá khứ, trái với 'current'.",
+      "translation_vi": "Theo lịch chạy hiện tại, phà đi đảo Halden khởi hành lúc 8 giờ 15 mỗi sáng."
+    },
+    {
+      "id": "x5-089",
+      "level": 2,
+      "q": "The old theater is ------- into a public library by a team of local architects.",
+      "options": [
+        "been turning",
+        "being turned",
+        "turning",
+        "turn"
+      ],
+      "answer": 1,
+      "category": "passive",
+      "explain_vi": "Nhà hát đang được cải tạo 'by a team of local architects' → bị động tiếp diễn 'is being turned'. 'turning' là chủ động, không đi với 'by' chỉ người thực hiện.",
+      "translation_vi": "Nhà hát cũ đang được một nhóm kiến trúc sư địa phương cải tạo thành thư viện công cộng."
+    },
+    {
+      "id": "x5-090",
+      "level": 2,
+      "q": "------- the noise from the street, the guests in the front rooms slept well.",
+      "options": [
+        "Although",
+        "Unless",
+        "Despite",
+        "Because of"
+      ],
+      "answer": 2,
+      "category": "preposition",
+      "explain_vi": "Ồn ào nhưng vẫn ngủ ngon → tương phản, trước cụm danh từ 'the noise' → 'Despite'. 'Although' cùng nghĩa nhưng phải đi với mệnh đề; 'Because of' ngược logic.",
+      "translation_vi": "Bất chấp tiếng ồn từ đường phố, khách ở các phòng phía trước vẫn ngủ ngon."
+    },
+    {
+      "id": "x5-091",
+      "level": 1,
+      "q": "The new dishwasher is easy to install and comes with ------- instructions.",
+      "options": [
+        "simple",
+        "simplify",
+        "simplicity",
+        "simply"
+      ],
+      "answer": 0,
+      "category": "word-form",
+      "explain_vi": "Trước danh từ 'instructions' cần tính từ → 'simple'. 'simply' là trạng từ, không bổ nghĩa cho danh từ.",
+      "translation_vi": "Máy rửa bát mới dễ lắp đặt và có kèm hướng dẫn đơn giản."
+    },
+    {
+      "id": "x5-092",
+      "level": 2,
+      "q": "The inspectors discovered that someone ------- the safety log before they arrived last Tuesday.",
+      "options": [
+        "has altered",
+        "had altered",
+        "alters",
+        "will alter"
+      ],
+      "answer": 1,
+      "category": "verb-tense",
+      "explain_vi": "Việc sửa sổ xảy ra trước 'arrived last Tuesday' và trước 'discovered' → quá khứ hoàn thành 'had altered'. 'has altered' không dùng để chỉ việc xảy ra trước một mốc quá khứ.",
+      "translation_vi": "Các thanh tra phát hiện có người đã sửa sổ ghi chép an toàn trước khi họ đến hôm thứ Ba tuần trước."
+    },
+    {
+      "id": "x5-093",
+      "level": 1,
+      "q": "Everyone in the sales office ------- a new headset this week.",
+      "options": [
+        "need",
+        "have needed",
+        "needs",
+        "are needing"
+      ],
+      "answer": 2,
+      "category": "subject-verb",
+      "explain_vi": "'Everyone' luôn đi với động từ số ít → 'needs'. 'need' và 'have needed' chia cho số nhiều.",
+      "translation_vi": "Mọi người trong phòng kinh doanh đều cần tai nghe mới trong tuần này."
+    },
+    {
+      "id": "x5-094",
+      "level": 2,
+      "q": "The city plans to ------- funds for the new playground through a series of weekend concerts.",
+      "options": [
+        "reach",
+        "lift",
+        "raise",
+        "climb"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "Cụm cố định 'raise funds' = gây quỹ. 'lift' cũng nghĩa là nâng lên nhưng chỉ dùng cho vật, không đi với 'funds' theo nghĩa quyên góp.",
+      "translation_vi": "Thành phố dự định gây quỹ cho sân chơi mới thông qua một loạt buổi hòa nhạc cuối tuần."
+    },
+    {
+      "id": "x5-095",
+      "level": 2,
+      "q": "Both the chairs ------- the tables must be wiped down after every lunch service.",
+      "options": [
+        "or",
+        "nor",
+        "but",
+        "and"
+      ],
+      "answer": 3,
+      "category": "conjunction",
+      "explain_vi": "Cặp liên từ 'both ... and ...' → 'and'. 'or' đi với 'either', 'nor' đi với 'neither'.",
+      "translation_vi": "Cả ghế lẫn bàn đều phải được lau sạch sau mỗi ca phục vụ bữa trưa."
+    },
+    {
+      "id": "x5-096",
+      "level": 2,
+      "q": "Ms. Gruber works so ------- that she often forgets to take a lunch break.",
+      "options": [
+        "hard",
+        "nearly",
+        "hardly",
+        "lately"
+      ],
+      "answer": 0,
+      "category": "adverb",
+      "explain_vi": "'work hard' = làm việc chăm chỉ; 'hard' vừa là tính từ vừa là trạng từ. 'hardly' nghĩa là 'hầu như không', trái với việc quên cả nghỉ trưa.",
+      "translation_vi": "Cô Gruber làm việc chăm chỉ đến mức thường quên nghỉ trưa."
+    },
+    {
+      "id": "x5-097",
+      "level": 1,
+      "q": "Mr. Castillo enjoys ------- to customers from different parts of the world.",
+      "options": [
+        "talking",
+        "talk",
+        "to talk",
+        "talked"
+      ],
+      "answer": 0,
+      "category": "gerund-infinitive",
+      "explain_vi": "'enjoy' + V-ing → 'talking'. 'to talk' sai vì 'enjoy' không đi với động từ nguyên mẫu có 'to'.",
+      "translation_vi": "Anh Castillo thích trò chuyện với khách hàng từ nhiều nơi trên thế giới."
+    },
+    {
+      "id": "x5-098",
+      "level": 1,
+      "q": "The train was crowded, but the trip was surprisingly -------.",
+      "options": [
+        "comfort",
+        "comfortably",
+        "comforts",
+        "comfortable"
+      ],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Sau 'was' + trạng từ 'surprisingly' cần tính từ mô tả 'the trip' → 'comfortable'. 'comfortably' là trạng từ, không làm vị ngữ sau 'was'.",
+      "translation_vi": "Tàu đông khách nhưng chuyến đi lại thoải mái đến bất ngờ."
+    },
+    {
+      "id": "x5-099",
+      "level": 2,
+      "q": "The technicians ------- the heating system already, so the office is warm again.",
+      "options": [
+        "fix",
+        "have fixed",
+        "were fixing",
+        "will fix"
+      ],
+      "answer": 1,
+      "category": "verb-tense",
+      "explain_vi": "'already' cùng kết quả ở hiện tại 'is warm again' → hiện tại hoàn thành 'have fixed'. 'will fix' sai vì việc sửa đã xong; 'were fixing' chỉ việc còn dở dang.",
+      "translation_vi": "Các kỹ thuật viên đã sửa xong hệ thống sưởi nên văn phòng ấm trở lại rồi."
+    },
+    {
+      "id": "x5-100",
+      "level": 2,
+      "q": "Due to a ------- of parking spaces, employees are encouraged to travel by public transport.",
+      "options": [
+        "shortage",
+        "failure",
+        "damage",
+        "weakness"
+      ],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'a shortage of parking spaces' = thiếu chỗ đỗ xe. 'weakness' là điểm yếu, 'failure' là thất bại, đều không diễn tả việc không đủ số lượng.",
+      "translation_vi": "Do thiếu chỗ đỗ xe, nhân viên được khuyến khích đi lại bằng phương tiện công cộng."
+    },
+    {
+      "id": "x5-101",
+      "level": 2,
+      "q": "The two brothers rarely see ------- because they work in different countries.",
+      "options": [
+        "their own",
+        "itself",
+        "themselves",
+        "each other"
+      ],
+      "answer": 3,
+      "category": "pronoun",
+      "explain_vi": "Hai người gặp qua lại với nhau → 'each other'. 'themselves' nghĩa là tự nhìn thấy chính mình, không hợp với lý do làm việc ở hai nước khác nhau.",
+      "translation_vi": "Hai anh em hiếm khi gặp nhau vì họ làm việc ở hai nước khác nhau."
+    },
+    {
+      "id": "x5-102",
+      "level": 1,
+      "q": "This is the hotel ------- we stayed during our first trip to Vienna.",
+      "options": [
+        "what",
+        "where",
+        "which",
+        "who"
+      ],
+      "answer": 1,
+      "category": "relative",
+      "explain_vi": "Chỉ nơi chốn, mệnh đề 'we stayed' đã đủ ý → 'where' (= at which). 'which' chỉ đúng nếu có giới từ 'at'.",
+      "translation_vi": "Đây là khách sạn nơi chúng tôi đã ở trong chuyến đi Vienna đầu tiên."
+    },
+    {
+      "id": "x5-103",
+      "level": 1,
+      "q": "The keys to the storage room ------- on the hook behind the door.",
+      "options": [
+        "was",
+        "is",
+        "has been",
+        "are"
+      ],
+      "answer": 3,
+      "category": "subject-verb",
+      "explain_vi": "Chủ ngữ chính là 'The keys' (số nhiều), không phải 'the storage room' → 'are'. 'is', 'was' và 'has been' đều chia cho số ít.",
+      "translation_vi": "Chìa khóa phòng kho ở trên móc phía sau cánh cửa."
+    },
+    {
+      "id": "x5-104",
+      "level": 1,
+      "q": "Please be quiet because Ms. Duarte ------- a client in the next room right now.",
+      "options": [
+        "had interviewed",
+        "is interviewing",
+        "interviews",
+        "interviewed"
+      ],
+      "answer": 1,
+      "category": "verb-tense",
+      "explain_vi": "'right now' chỉ việc đang diễn ra lúc nói → hiện tại tiếp diễn 'is interviewing'. 'interviews' diễn tả thói quen, không hợp với 'right now'.",
+      "translation_vi": "Xin giữ yên lặng vì cô Duarte đang phỏng vấn một khách hàng ở phòng bên cạnh ngay lúc này."
+    },
+    {
+      "id": "x5-105",
+      "level": 1,
+      "q": "This armchair is not as ------- as the one in the waiting room.",
+      "options": [
+        "softer",
+        "softly",
+        "soft",
+        "softest"
+      ],
+      "answer": 2,
+      "category": "comparison",
+      "explain_vi": "Giữa 'as ... as' dùng tính từ nguyên cấp → 'soft'. 'softer' đi với 'than'; 'softly' là trạng từ, không đứng sau 'is' để mô tả ghế.",
+      "translation_vi": "Chiếc ghế bành này không êm bằng chiếc trong phòng chờ."
+    },
+    {
+      "id": "x5-106",
+      "level": 2,
+      "q": "Ms. Tran's ------- to the volunteer program was recognized at the annual awards dinner.",
+      "options": [
+        "dedication",
+        "dedicated",
+        "dedicate",
+        "dedicating"
+      ],
+      "answer": 0,
+      "category": "word-form",
+      "explain_vi": "Sau sở hữu cách 'Ms. Tran's' cần danh từ làm chủ ngữ của 'was recognized' → 'dedication' (sự tận tụy). 'dedicated' là tính từ.",
+      "translation_vi": "Sự tận tụy của cô Trần với chương trình tình nguyện đã được ghi nhận tại tiệc trao giải thường niên."
+    },
+    {
+      "id": "x5-107",
+      "level": 2,
+      "q": "Applications that arrive after the deadline cannot ------- by the scholarship committee.",
+      "options": [
+        "have considered",
+        "considering",
+        "be considered",
+        "consider"
+      ],
+      "answer": 2,
+      "category": "passive",
+      "explain_vi": "Hồ sơ được xem xét 'by the scholarship committee' → sau 'cannot' dùng 'be' + quá khứ phân từ: 'be considered'. 'consider' là chủ động.",
+      "translation_vi": "Hồ sơ đến sau hạn chót không thể được ủy ban học bổng xem xét."
+    },
+    {
+      "id": "x5-108",
+      "level": 2,
+      "q": "The landlord agreed to ------- the lease for another year at the same monthly price.",
+      "options": [
+        "renew",
+        "restore",
+        "repeat",
+        "refresh"
+      ],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'renew the lease' = gia hạn hợp đồng thuê. 'refresh' là làm tươi mới, 'restore' là khôi phục, không kết hợp với 'lease'.",
+      "translation_vi": "Chủ nhà đồng ý gia hạn hợp đồng thuê thêm một năm với giá hằng tháng không đổi."
+    },
+    {
+      "id": "x5-109",
+      "level": 2,
+      "q": "Candidates must submit all of their documents ------- March 31 at the latest.",
+      "options": [
+        "until",
+        "by",
+        "since",
+        "within"
+      ],
+      "answer": 1,
+      "category": "preposition",
+      "explain_vi": "Hạn chót cho hành động hoàn tất 'submit' ('at the latest') → 'by'. 'until' dùng cho hành động kéo dài liên tục; 'within' đi với khoảng thời gian.",
+      "translation_vi": "Ứng viên phải nộp tất cả giấy tờ chậm nhất là ngày 31 tháng 3."
+    },
+    {
+      "id": "x5-110",
+      "level": 2,
+      "q": "------- the lobby is being repainted, all visitors should use the entrance on Pine Street.",
+      "options": [
+        "During",
+        "So that",
+        "While",
+        "Despite"
+      ],
+      "answer": 2,
+      "category": "conjunction",
+      "explain_vi": "Trước mệnh đề 'the lobby is being repainted' cần liên từ chỉ thời gian → 'While'. 'During' cùng nghĩa 'trong khi' nhưng là giới từ, chỉ đi với danh từ.",
+      "translation_vi": "Trong khi sảnh đang được sơn lại, tất cả khách nên dùng lối vào trên đường Pine."
+    },
+    {
+      "id": "x5-111",
+      "level": 1,
+      "q": "Mr. Farouk ------- dinner with a supplier when the office called him about the delay.",
+      "options": [
+        "is having",
+        "has had",
+        "was having",
+        "will have"
+      ],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "Hành động đang diễn ra thì việc khác ở quá khứ xen vào ('when the office called') → quá khứ tiếp diễn 'was having'. 'is having' là hiện tại, lệch với 'called'.",
+      "translation_vi": "Ông Farouk đang ăn tối với một nhà cung cấp thì văn phòng gọi cho ông về việc chậm trễ."
+    },
+    {
+      "id": "x5-112",
+      "level": 2,
+      "q": "The bank refused ------- the loan until the company provided more detailed sales figures.",
+      "options": [
+        "approve",
+        "to approve",
+        "approved",
+        "approving"
+      ],
+      "answer": 1,
+      "category": "gerund-infinitive",
+      "explain_vi": "'refuse' + to V → 'to approve'. 'approving' sai vì 'refuse' không đi với V-ing.",
+      "translation_vi": "Ngân hàng từ chối duyệt khoản vay cho đến khi công ty cung cấp số liệu bán hàng chi tiết hơn."
+    },
+    {
+      "id": "x5-113",
+      "level": 2,
+      "q": "Thirty minutes ------- enough time to travel from the hotel to the convention hall.",
+      "options": [
+        "are",
+        "have been",
+        "were",
+        "is"
+      ],
+      "answer": 3,
+      "category": "subject-verb",
+      "explain_vi": "Khoảng thời gian 'Thirty minutes' được xem như một lượng duy nhất ('enough time') → động từ số ít 'is'. 'are' chia theo đuôi -s của 'minutes' là sai.",
+      "translation_vi": "Ba mươi phút là đủ thời gian để đi từ khách sạn đến hội trường."
+    },
+    {
+      "id": "x5-114",
+      "level": 1,
+      "q": "How ------- sugar would you like in your coffee, Ms. Bianchi?",
+      "options": [
+        "much",
+        "any",
+        "many",
+        "few"
+      ],
+      "answer": 0,
+      "category": "quantifier",
+      "explain_vi": "'sugar' là danh từ không đếm được → 'How much'. 'many' chỉ đi với danh từ đếm được số nhiều.",
+      "translation_vi": "Cô Bianchi muốn cho bao nhiêu đường vào cà phê?"
+    },
+    {
+      "id": "x5-115",
+      "level": 1,
+      "q": "I have ------- tried the new Thai restaurant, but I hope to go soon.",
+      "options": [
+        "yet",
+        "still",
+        "ever",
+        "never"
+      ],
+      "answer": 3,
+      "category": "adverb",
+      "explain_vi": "'but I hope to go soon' cho thấy chưa từng đến → 'never'. 'ever' chỉ dùng trong câu hỏi, phủ định hoặc so sánh nhất; 'yet' cần 'not' và thường đứng cuối câu.",
+      "translation_vi": "Tôi chưa bao giờ thử nhà hàng Thái mới, nhưng tôi hy vọng sẽ sớm đến đó."
+    },
+    {
+      "id": "x5-116",
+      "level": 2,
+      "q": "Visitors may not enter the production area without ------- from the plant manager.",
+      "options": [
+        "permissive",
+        "permission",
+        "permissible",
+        "permitted"
+      ],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "Sau giới từ 'without' cần danh từ → 'permission'. 'permissible' (được phép) và 'permissive' (dễ dãi) là tính từ.",
+      "translation_vi": "Khách không được vào khu vực sản xuất nếu không có sự cho phép của giám đốc nhà máy."
+    },
+    {
+      "id": "x5-117",
+      "level": 2,
+      "q": "Ms. Abara ------- three novels since she retired from teaching, and a fourth is on the way.",
+      "options": [
+        "will write",
+        "was writing",
+        "has written",
+        "writes"
+      ],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "'since she retired' tính từ quá khứ đến nay, kết quả là 'three novels' → 'has written'. 'was writing' chỉ việc dở dang ở một lúc trong quá khứ, không đi với 'since' theo nghĩa này.",
+      "translation_vi": "Bà Abara đã viết ba cuốn tiểu thuyết kể từ khi nghỉ dạy, và cuốn thứ tư sắp ra đời."
+    },
+    {
+      "id": "x5-118",
+      "level": 2,
+      "q": "The warranty is ------- for two years from the date on the original invoice.",
+      "options": [
+        "accurate",
+        "valid",
+        "legal",
+        "punctual"
+      ],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'valid for two years' = có hiệu lực trong hai năm. 'legal' (hợp pháp) không đi với 'for' + khoảng thời gian để chỉ thời hạn hiệu lực.",
+      "translation_vi": "Bảo hành có hiệu lực trong hai năm kể từ ngày ghi trên hóa đơn gốc."
+    },
+    {
+      "id": "x5-119",
+      "level": 1,
+      "q": "Mr. Nakagawa ------- at the city hospital for twenty years and still enjoys his job.",
+      "options": [
+        "will work",
+        "was working",
+        "works",
+        "has worked"
+      ],
+      "answer": 3,
+      "category": "verb-tense",
+      "explain_vi": "'for twenty years' cộng với 'still enjoys his job' cho thấy việc kéo dài từ quá khứ đến nay → 'has worked'. 'works' không đi với 'for' + khoảng thời gian tính đến hiện tại.",
+      "translation_vi": "Ông Nakagawa đã làm việc ở bệnh viện thành phố hai mươi năm và vẫn yêu thích công việc của mình."
+    },
+    {
+      "id": "x5-120",
+      "level": 1,
+      "q": "Dr. Molina called this morning and asked ------- to change her appointment time.",
+      "options": [
+        "us",
+        "our",
+        "ours",
+        "we"
+      ],
+      "answer": 0,
+      "category": "pronoun",
+      "explain_vi": "Sau động từ 'asked' cần đại từ tân ngữ → 'us'. 'we' là đại từ chủ ngữ, 'our' phải có danh từ theo sau.",
+      "translation_vi": "Sáng nay bác sĩ Molina gọi đến và nhờ chúng tôi đổi giờ hẹn của cô ấy."
+    },
+    {
+      "id": "x5-121",
+      "level": 1,
+      "q": "The woman ------- car is blocking the exit should move it immediately.",
+      "options": [
+        "who",
+        "whom",
+        "which",
+        "whose"
+      ],
+      "answer": 3,
+      "category": "relative",
+      "explain_vi": "Chỉ quan hệ sở hữu (xe của người phụ nữ), theo sau là danh từ 'car' → 'whose'. 'who' phải đứng trước động từ, không đứng trước danh từ.",
+      "translation_vi": "Người phụ nữ có xe đang chắn lối ra nên dời xe ngay."
+    },
+    {
+      "id": "x5-122",
+      "level": 1,
+      "q": "It ------- about forty minutes to drive from the factory to the port.",
+      "options": [
+        "costs",
+        "lasts",
+        "takes",
+        "spends"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "Cấu trúc 'It takes + thời gian + to do something'. 'spends' cần chủ ngữ chỉ người; 'lasts' không đi với 'to drive'; 'costs' đi với số tiền.",
+      "translation_vi": "Lái xe từ nhà máy đến cảng mất khoảng bốn mươi phút."
+    },
+    {
+      "id": "x5-123",
+      "level": 2,
+      "q": "The two departments have worked ------- to improve the way complaints are handled.",
+      "options": [
+        "cooperatively",
+        "cooperation",
+        "cooperate",
+        "cooperative"
+      ],
+      "answer": 0,
+      "category": "word-form",
+      "explain_vi": "Bổ nghĩa cho động từ 'have worked' cần trạng từ → 'cooperatively'. 'cooperative' là tính từ, không bổ nghĩa cho động từ thường.",
+      "translation_vi": "Hai phòng ban đã phối hợp làm việc để cải thiện cách xử lý khiếu nại."
+    },
+    {
+      "id": "x5-124",
+      "level": 1,
+      "q": "The blue sofa is ------- than the gray one, so it suits our little lobby.",
+      "options": [
+        "smallest",
+        "small",
+        "smaller",
+        "as small"
+      ],
+      "answer": 2,
+      "category": "comparison",
+      "explain_vi": "Có 'than' → so sánh hơn 'smaller'. 'as small' phải đi với 'as', không đi với 'than'.",
+      "translation_vi": "Chiếc ghế sofa màu xanh nhỏ hơn chiếc màu xám nên hợp với sảnh nhỏ của chúng tôi."
+    },
+    {
+      "id": "x5-125",
+      "level": 2,
+      "q": "Mr. Dube wore safety glasses ------- the dust from the drill would not hurt his eyes.",
+      "options": [
+        "unless",
+        "whereas",
+        "so that",
+        "because"
+      ],
+      "answer": 2,
+      "category": "conjunction",
+      "explain_vi": "Mục đích của việc đeo kính là để bụi không làm hại mắt → 'so that' + 'would'. 'because' chỉ nguyên nhân: nếu bụi không gây hại thì không cần đeo kính.",
+      "translation_vi": "Ông Dube đeo kính bảo hộ để bụi từ máy khoan không làm hại mắt."
+    },
+    {
+      "id": "x5-126",
+      "level": 2,
+      "q": "The boxes of printed brochures in the hallway ------- too heavy for one person to carry.",
+      "options": [
+        "are",
+        "has been",
+        "is",
+        "was"
+      ],
+      "answer": 0,
+      "category": "subject-verb",
+      "explain_vi": "Chủ ngữ chính là 'The boxes' (số nhiều); 'the hallway' đứng sát chỗ trống chỉ để đánh lừa → 'are'. 'is' chia theo 'hallway' là sai.",
+      "translation_vi": "Những thùng tờ quảng cáo in sẵn ở hành lang quá nặng để một người có thể bê."
+    },
+    {
+      "id": "x5-127",
+      "level": 1,
+      "q": "The stolen bicycle ------- near the river by two students yesterday.",
+      "options": [
+        "has found",
+        "was found",
+        "was finding",
+        "found"
+      ],
+      "answer": 1,
+      "category": "passive",
+      "explain_vi": "Chiếc xe được tìm thấy 'by two students' → bị động quá khứ 'was found'. 'found' là chủ động: chiếc xe không thể tự đi tìm.",
+      "translation_vi": "Hôm qua, chiếc xe đạp bị mất cắp được hai sinh viên tìm thấy gần bờ sông."
+    },
+    {
+      "id": "x5-128",
+      "level": 1,
+      "q": "The dentist told Ms. Meyer ------- cold drinks for the rest of the day.",
+      "options": [
+        "avoided",
+        "avoiding",
+        "avoid",
+        "to avoid"
+      ],
+      "answer": 3,
+      "category": "gerund-infinitive",
+      "explain_vi": "'tell somebody to do something' → 'to avoid'. 'avoid' thiếu 'to'; 'avoiding' không dùng sau 'told' + người.",
+      "translation_vi": "Nha sĩ dặn cô Meyer tránh đồ uống lạnh trong thời gian còn lại của ngày."
+    },
+    {
+      "id": "x5-129",
+      "level": 1,
+      "q": "Dinner is served ------- 6:30 P.M. and 10:00 P.M. in the main restaurant.",
+      "options": [
+        "from",
+        "between",
+        "until",
+        "during"
+      ],
+      "answer": 1,
+      "category": "preposition",
+      "explain_vi": "Hai mốc giờ nối bằng 'and' → 'between ... and ...'. 'from' phải đi với 'to' hoặc 'until'.",
+      "translation_vi": "Bữa tối được phục vụ từ 6 giờ 30 đến 10 giờ tối tại nhà hàng chính."
+    },
+    {
+      "id": "x5-130",
+      "level": 1,
+      "q": "The north elevator is out of service today because two engineers ------- it at the moment.",
+      "options": [
+        "are repairing",
+        "repaired",
+        "repair",
+        "had repaired"
+      ],
+      "answer": 0,
+      "category": "verb-tense",
+      "explain_vi": "'at the moment' = ngay lúc này → hiện tại tiếp diễn 'are repairing'. 'repair' là hiện tại đơn, chỉ thói quen chứ không chỉ việc đang làm.",
+      "translation_vi": "Thang máy phía bắc hôm nay ngừng hoạt động vì hai kỹ sư đang sửa nó."
+    },
+    {
+      "id": "x5-131",
+      "level": 1,
+      "q": "Could you ------- me how to connect my laptop to the projector?",
+      "options": [
+        "say",
+        "explain",
+        "describe",
+        "show"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "Cấu trúc 'show somebody how to do something'. 'explain', 'say' và 'describe' không nhận thẳng tân ngữ chỉ người: phải nói 'explain to me'.",
+      "translation_vi": "Anh có thể chỉ cho tôi cách kết nối máy tính xách tay với máy chiếu không?"
+    },
+    {
+      "id": "x5-132",
+      "level": 1,
+      "q": "The chef will ------- how to prepare the dish in less than ten minutes.",
+      "options": [
+        "demonstrative",
+        "demonstrate",
+        "demonstration",
+        "demonstrating"
+      ],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "Sau 'will' cần động từ nguyên mẫu → 'demonstrate'. 'demonstration' là danh từ, không đứng ngay sau 'will'.",
+      "translation_vi": "Đầu bếp sẽ trình diễn cách nấu món ăn này trong chưa đầy mười phút."
+    },
+    {
+      "id": "x5-133",
+      "level": 2,
+      "q": "The research team ------- a new packaging material these days, so its members are rarely available.",
+      "options": [
+        "tested",
+        "is testing",
+        "will test",
+        "had tested"
+      ],
+      "answer": 1,
+      "category": "verb-tense",
+      "explain_vi": "'these days' (dạo này) chỉ việc tạm thời đang diễn ra quanh hiện tại → 'is testing'. 'tested' là quá khứ, không hợp với 'these days' và 'are rarely available'.",
+      "translation_vi": "Dạo này nhóm nghiên cứu đang thử nghiệm một loại vật liệu đóng gói mới nên các thành viên hiếm khi rảnh."
+    },
+    {
+      "id": "x5-134",
+      "level": 1,
+      "q": "The bookstore has not opened -------, so please wait outside for a few minutes.",
+      "options": [
+        "just",
+        "already",
+        "yet",
+        "soon"
+      ],
+      "answer": 2,
+      "category": "adverb",
+      "explain_vi": "Câu phủ định hiện tại hoàn thành, đứng cuối mệnh đề → 'yet' (chưa). 'already' (đã rồi) dùng trong câu khẳng định.",
+      "translation_vi": "Hiệu sách chưa mở cửa, vì vậy xin vui lòng đợi bên ngoài vài phút."
+    },
+    {
+      "id": "x5-135",
+      "level": 2,
+      "q": "The number of visitors to the botanical garden ------- sharply every summer.",
+      "options": [
+        "rises",
+        "have risen",
+        "are rising",
+        "rise"
+      ],
+      "answer": 0,
+      "category": "subject-verb",
+      "explain_vi": "'The number of ...' (con số) là chủ ngữ số ít → 'rises'. 'rise' chia nhầm theo 'visitors'; chỉ 'A number of' mới đi với số nhiều.",
+      "translation_vi": "Lượng khách đến vườn bách thảo tăng mạnh vào mỗi mùa hè."
+    },
+    {
+      "id": "x5-136",
+      "level": 1,
+      "q": "The meeting room has a ------- of twelve people, so we need a larger one.",
+      "options": [
+        "permission",
+        "distance",
+        "quantity",
+        "capacity"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'a capacity of twelve people' = sức chứa mười hai người, hợp với 'we need a larger one'. 'quantity' là số lượng hàng hóa, không chỉ sức chứa của phòng.",
+      "translation_vi": "Phòng họp có sức chứa mười hai người nên chúng ta cần một phòng lớn hơn."
+    },
+    {
+      "id": "x5-137",
+      "level": 1,
+      "q": "Would you like to pay in cash ------- by credit card today?",
+      "options": [
+        "or",
+        "because",
+        "so",
+        "but"
+      ],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Hỏi lựa chọn giữa hai cách thanh toán 'in cash' và 'by credit card' → 'or'. 'but' chỉ sự tương phản, không dùng để đưa ra lựa chọn.",
+      "translation_vi": "Hôm nay quý khách muốn trả bằng tiền mặt hay thẻ tín dụng?"
+    },
+    {
+      "id": "x5-138",
+      "level": 2,
+      "q": "At this time yesterday, the volunteers ------- chairs for the charity concert in Linden Park.",
+      "options": [
+        "will be arranging",
+        "arrange",
+        "were arranging",
+        "have arranged"
+      ],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "'At this time yesterday' = đúng một thời điểm trong quá khứ → quá khứ tiếp diễn 'were arranging'. 'have arranged' không dùng với 'yesterday'; 'will be arranging' là tương lai.",
+      "translation_vi": "Vào giờ này hôm qua, các tình nguyện viên đang xếp ghế cho buổi hòa nhạc từ thiện ở công viên Linden."
+    },
+    {
+      "id": "x5-139",
+      "level": 2,
+      "q": "The ------- growth of online sales has forced many small retailers to change their strategies.",
+      "options": [
+        "rapidness",
+        "rapidity",
+        "rapidly",
+        "rapid"
+      ],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Giữa 'The' và danh từ 'growth' cần tính từ → 'rapid'. 'rapidly' là trạng từ, chỉ bổ nghĩa cho động từ như 'grow'.",
+      "translation_vi": "Sự tăng trưởng nhanh của doanh số trực tuyến đã buộc nhiều nhà bán lẻ nhỏ phải thay đổi chiến lược."
+    },
+    {
+      "id": "x5-140",
+      "level": 2,
+      "q": "Some guests prefer a quiet room, while ------- ask for one near the elevator.",
+      "options": [
+        "another",
+        "others",
+        "other",
+        "the other"
+      ],
+      "answer": 1,
+      "category": "pronoun",
+      "explain_vi": "'Some ... others ...' = một số..., số khác...; 'others' là đại từ số nhiều, hợp với 'ask'. 'other' phải có danh từ theo sau; 'another' là số ít.",
+      "translation_vi": "Một số khách thích phòng yên tĩnh, trong khi những khách khác muốn phòng gần thang máy."
+    },
+    {
+      "id": "x5-141",
+      "level": 2,
+      "q": "The engineers ------- we met at the conference have invited us to visit their laboratory.",
+      "options": [
+        "whose",
+        "what",
+        "whom",
+        "which"
+      ],
+      "answer": 2,
+      "category": "relative",
+      "explain_vi": "Thay cho người ('The engineers') và làm tân ngữ của 'met' → 'whom'. 'which' chỉ vật; 'whose' phải có danh từ theo sau.",
+      "translation_vi": "Các kỹ sư mà chúng tôi gặp ở hội nghị đã mời chúng tôi đến thăm phòng thí nghiệm của họ."
+    },
+    {
+      "id": "x5-142",
+      "level": 2,
+      "q": "Ms. Okoro is looking forward to ------- her former classmates at the alumni reception.",
+      "options": [
+        "meeting",
+        "have met",
+        "met",
+        "meet"
+      ],
+      "answer": 0,
+      "category": "gerund-infinitive",
+      "explain_vi": "Trong 'look forward to', 'to' là giới từ nên theo sau là V-ing → 'meeting'. 'meet' sai do nhầm 'to' này với 'to' của động từ nguyên mẫu.",
+      "translation_vi": "Cô Okoro rất mong được gặp lại các bạn học cũ tại buổi tiệc cựu sinh viên."
+    },
+    {
+      "id": "x5-143",
+      "level": 2,
+      "q": "The sooner we receive your deposit, the ------- we can confirm your reservation.",
+      "options": [
+        "early",
+        "earliest",
+        "earlier",
+        "most early"
+      ],
+      "answer": 2,
+      "category": "comparison",
+      "explain_vi": "Cấu trúc 'The + so sánh hơn ..., the + so sánh hơn ...' → 'earlier' song song với 'sooner'. 'earliest' là so sánh nhất, không dùng trong cấu trúc này.",
+      "translation_vi": "Chúng tôi nhận được tiền đặt cọc của quý khách càng sớm thì càng xác nhận đặt chỗ sớm."
+    },
+    {
+      "id": "x5-144",
+      "level": 1,
+      "q": "Lunch ------- in the garden at noon if the weather is nice.",
+      "options": [
+        "serves",
+        "will be served",
+        "has been serving",
+        "will serve"
+      ],
+      "answer": 1,
+      "category": "passive",
+      "explain_vi": "Bữa trưa được phục vụ → bị động; điều kiện 'if the weather is nice' → tương lai: 'will be served'. 'will serve' là chủ động, bữa trưa không tự phục vụ.",
+      "translation_vi": "Bữa trưa sẽ được phục vụ trong vườn lúc mười hai giờ nếu thời tiết đẹp."
+    },
+    {
+      "id": "x5-145",
+      "level": 2,
+      "q": "When the company moved downtown in 2019, it ------- over forty new employees.",
+      "options": [
+        "has hired",
+        "hires",
+        "will hire",
+        "hired"
+      ],
+      "answer": 3,
+      "category": "verb-tense",
+      "explain_vi": "Mốc 'in 2019' và động từ 'moved' ở quá khứ → quá khứ đơn 'hired'. 'has hired' không dùng khi có mốc thời gian quá khứ đã kết thúc.",
+      "translation_vi": "Khi công ty chuyển vào trung tâm thành phố năm 2019, họ đã tuyển hơn bốn mươi nhân viên mới."
+    },
+    {
+      "id": "x5-146",
+      "level": 2,
+      "q": "Because the vases are extremely -------, each one is wrapped in several layers of soft paper.",
+      "options": [
+        "fragile",
+        "flexible",
+        "fluent",
+        "faithful"
+      ],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "Phải bọc nhiều lớp giấy mềm vì bình 'fragile' (dễ vỡ). 'flexible' (dẻo, linh hoạt) trái nghĩa với lý do cần bọc kỹ.",
+      "translation_vi": "Vì những chiếc bình rất dễ vỡ nên mỗi chiếc được bọc trong nhiều lớp giấy mềm."
+    },
+    {
+      "id": "x5-147",
+      "level": 1,
+      "q": "The children walked ------- the bridge to reach the other side of the river.",
+      "options": [
+        "among",
+        "during",
+        "between",
+        "across"
+      ],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "Đi từ bên này sang bên kia cầu → 'across'. 'between' cần hai vật để ở giữa; 'during' chỉ thời gian.",
+      "translation_vi": "Bọn trẻ đi bộ qua cầu để sang bờ bên kia của con sông."
+    },
+    {
+      "id": "x5-148",
+      "level": 1,
+      "q": "There ------- several good restaurants within walking distance of the conference center.",
+      "options": [
+        "has been",
+        "are",
+        "is",
+        "was"
+      ],
+      "answer": 1,
+      "category": "subject-verb",
+      "explain_vi": "Với 'There + be', động từ hòa hợp với danh từ theo sau: 'several good restaurants' số nhiều → 'are'. 'is' chỉ dùng với danh từ số ít.",
+      "translation_vi": "Có vài nhà hàng ngon trong khoảng cách đi bộ từ trung tâm hội nghị."
+    },
+    {
+      "id": "x5-149",
+      "level": 1,
+      "q": "Please speak ------- so that everyone at the back of the hall can hear you.",
+      "options": [
+        "clarity",
+        "clearly",
+        "clearance",
+        "clarify"
+      ],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "Bổ nghĩa cho động từ 'speak' cần trạng từ → 'clearly'. 'clarity' là danh từ, 'clarify' là động từ.",
+      "translation_vi": "Xin hãy nói rõ để mọi người ở cuối hội trường có thể nghe thấy."
+    },
+    {
+      "id": "x5-150",
+      "level": 1,
+      "q": "The gallery ------- nearly nine hundred visitors during the opening weekend last month.",
+      "options": [
+        "will welcome",
+        "welcomes",
+        "welcomed",
+        "has welcomed"
+      ],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "'last month' → quá khứ đơn 'welcomed'. 'has welcomed' không đi với mốc quá khứ đã kết thúc như 'last month'.",
+      "translation_vi": "Phòng tranh đã đón gần chín trăm lượt khách trong dịp cuối tuần khai trương tháng trước."
+    }
+  ]
+}

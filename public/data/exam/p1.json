@@ -1,0 +1,848 @@
+{
+  "part": 1,
+  "key": "1",
+  "title": "Photographs (Exam Bank)",
+  "title_vi": "Mô tả tranh (Ngân hàng đề kiểm tra)",
+  "items": [
+    {
+      "id": "x1-001",
+      "level": 1,
+      "image": "assets/images/photos/p01-office-typing.jpg",
+      "accent": "US",
+      "options": [
+        "The man is standing by the window.",
+        "There is a small plant on the table.",
+        "The man is watering some flowers.",
+        "The man is closing the laptop."
+      ],
+      "answer": 1,
+      "explain_vi": "Trên bàn có một chậu cây nhỏ đặt cạnh máy tính nên 'a small plant on the table' đúng. 'watering some flowers' là bẫy đúng vật – sai hành động: có bình hoa nhưng người đàn ông đang gõ máy, không tưới. Anh ấy ngồi chứ không đứng, và máy tính đang mở.",
+      "audio_marks": [
+        0.3,
+        4.71,
+        9.44,
+        14.16
+      ],
+      "audio": "assets/audio/listening/x1-001.mp3"
+    },
+    {
+      "id": "x1-002",
+      "level": 1,
+      "image": "assets/images/photos/p26-airport-checkin.jpg",
+      "accent": "UK",
+      "options": [
+        "A man is carrying a bag over his shoulder.",
+        "A pilot is greeting some passengers.",
+        "Some travelers are walking down the stairs.",
+        "A woman is riding an escalator."
+      ],
+      "answer": 0,
+      "explain_vi": "Người đàn ông ở giữa đeo một chiếc túi qua vai → 'carrying a bag over his shoulder'. 'A pilot is greeting' là bẫy: phi công chỉ xuất hiện trên tấm quảng cáo bên phải. Trong ảnh không có cầu thang bộ hay thang cuốn.",
+      "audio_marks": [
+        0.3,
+        5.46,
+        10.37,
+        15.6
+      ],
+      "audio": "assets/audio/listening/x1-002.mp3"
+    },
+    {
+      "id": "x1-003",
+      "level": 1,
+      "image": "assets/images/photos/p40-mechanic.jpg",
+      "accent": "AU",
+      "options": [
+        "The hood of the car is open.",
+        "The man is driving a car.",
+        "The man is taking off his gloves.",
+        "The man is changing a tire."
+      ],
+      "answer": 0,
+      "explain_vi": "Nắp ca-pô (hood) đang được mở lên → 'The hood of the car is open' đúng. 'taking off his gloves' sai vì anh ấy vẫn đang đeo găng và làm việc. Lốp xe chỉ xếp ở phía sau, không ai đang thay.",
+      "audio_marks": [
+        0.3,
+        4.57,
+        8.88,
+        13.66
+      ],
+      "audio": "assets/audio/listening/x1-003.mp3"
+    },
+    {
+      "id": "x1-004",
+      "level": 1,
+      "image": "assets/images/photos/p63-stocking-shelves.jpg",
+      "accent": "CA",
+      "options": [
+        "The man is carrying a box to a truck.",
+        "The man is standing at a cash register.",
+        "The man is opening a can of paint.",
+        "The man is kneeling on the floor."
+      ],
+      "answer": 3,
+      "explain_vi": "Người đàn ông đang quỳ trên sàn cạnh kệ hàng → 'kneeling on the floor'. 'opening a can of paint' là bẫy đúng vật – sai hành động: anh ấy cầm thùng sơn còn đậy nắp. Không có quầy tính tiền hay xe tải.",
+      "audio_marks": [
+        0.3,
+        5.05,
+        9.84,
+        14.33
+      ],
+      "audio": "assets/audio/listening/x1-004.mp3"
+    },
+    {
+      "id": "x1-005",
+      "level": 1,
+      "image": "assets/images/photos/p02-man-laptop.jpg",
+      "accent": "US",
+      "options": [
+        "The man is writing in a notebook.",
+        "The man is opening a glass door.",
+        "Some pictures are hanging on the wall.",
+        "The man is resting on a sofa."
+      ],
+      "answer": 2,
+      "explain_vi": "Trên bức tường phía sau có nhiều khung tranh → 'pictures are hanging on the wall'. 'resting on a sofa' sai vì ghế sofa ở phía sau, còn anh ấy ngồi ở bàn gỗ. Cửa kính đóng và anh ấy đang dùng laptop, không viết.",
+      "audio_marks": [
+        0.3,
+        4.74,
+        9.24,
+        13.7
+      ],
+      "audio": "assets/audio/listening/x1-005.mp3"
+    },
+    {
+      "id": "x1-006",
+      "level": 1,
+      "image": "assets/images/photos/p29-double-decker.jpg",
+      "accent": "UK",
+      "options": [
+        "A woman is pushing a stroller.",
+        "A woman is holding a child.",
+        "A child is getting on a bicycle.",
+        "A child is running across the street."
+      ],
+      "answer": 1,
+      "explain_vi": "Bên phải ảnh, một phụ nữ đứng trên vỉa hè bế một em bé → 'holding a child'. 'pushing a stroller' (đẩy xe nôi) dễ nhầm vì cũng có trẻ em, nhưng không có xe nôi nào. Em bé được bế, không chạy và không đi xe đạp.",
+      "audio_marks": [
+        0.3,
+        4.3,
+        8.36,
+        12.67
+      ],
+      "audio": "assets/audio/listening/x1-006.mp3"
+    },
+    {
+      "id": "x1-007",
+      "level": 1,
+      "image": "assets/images/photos/p79-computer-monitors.jpg",
+      "accent": "AU",
+      "options": [
+        "The men are facing each other.",
+        "The men are carrying a computer.",
+        "One man is standing behind the other.",
+        "One man is plugging in a keyboard."
+      ],
+      "answer": 2,
+      "explain_vi": "Người mặc áo xanh đứng cúi phía sau người đang ngồi → 'standing behind the other'. 'facing each other' sai vì cả hai cùng nhìn vào màn hình, không nhìn nhau. Không ai khiêng máy tính hay cắm bàn phím.",
+      "audio_marks": [
+        0.3,
+        4.35,
+        8.84,
+        13.56
+      ],
+      "audio": "assets/audio/listening/x1-007.mp3"
+    },
+    {
+      "id": "x1-008",
+      "level": 1,
+      "image": "assets/images/photos/p10-facade-platform.jpg",
+      "accent": "CA",
+      "options": [
+        "The workers are sweeping the ground.",
+        "The workers are repairing a truck.",
+        "The workers are carrying a window.",
+        "The workers are wearing hard hats."
+      ],
+      "answer": 3,
+      "explain_vi": "Cả hai công nhân đội mũ bảo hộ màu cam → 'wearing hard hats' (trạng thái đang đội). 'carrying a window' là bẫy: cửa sổ đã nằm trên tường, không ai khiêng. Họ ở trên sàn treo, không quét đất và không có xe tải.",
+      "audio_marks": [
+        0.3,
+        4.57,
+        8.98,
+        13.46
+      ],
+      "audio": "assets/audio/listening/x1-008.mp3"
+    },
+    {
+      "id": "x1-009",
+      "level": 1,
+      "image": "assets/images/photos/p52-cashier-receipt.jpg",
+      "accent": "US",
+      "options": [
+        "The woman is mopping the floor.",
+        "The woman is filling a cup.",
+        "The man is sitting at a counter.",
+        "The woman is wearing a cap."
+      ],
+      "answer": 3,
+      "explain_vi": "Người phụ nữ sau quầy đội mũ lưỡi trai → 'wearing a cap'. 'filling a cup' là bẫy âm gần giống cap/cup: cô ấy đang đưa tờ giấy cho khách, không rót đồ uống. Người đàn ông đứng chứ không ngồi.",
+      "audio_marks": [
+        0.3,
+        4.59,
+        8.72,
+        13.13
+      ],
+      "audio": "assets/audio/listening/x1-009.mp3"
+    },
+    {
+      "id": "x1-010",
+      "level": 1,
+      "image": "assets/images/photos/p33-library-browsing.jpg",
+      "accent": "UK",
+      "options": [
+        "A woman is paying for some books.",
+        "Two men are sitting at a table.",
+        "A woman is sitting on the floor.",
+        "Two men are moving a bookcase."
+      ],
+      "answer": 1,
+      "explain_vi": "Bên trái có hai người đàn ông ngồi ở bàn → 'sitting at a table'. 'paying for some books' sai vì người phụ nữ chỉ đứng trước kệ sách, không có quầy thanh toán. Cô ấy đứng, không ngồi, và không ai di chuyển tủ sách.",
+      "audio_marks": [
+        0.3,
+        4.42,
+        8.55,
+        12.65
+      ],
+      "audio": "assets/audio/listening/x1-010.mp3"
+    },
+    {
+      "id": "x1-011",
+      "level": 1,
+      "image": "assets/images/photos/p04-cafe-meeting.jpg",
+      "accent": "AU",
+      "options": [
+        "The woman is picking up a cup.",
+        "The man is putting on a tie.",
+        "They're shaking hands over the table.",
+        "They're sitting across from each other."
+      ],
+      "answer": 3,
+      "explain_vi": "Hai người ngồi hai bên bàn, đối diện nhau → 'sitting across from each other'. 'putting on a tie' là bẫy hành động/trạng thái: người đàn ông đã thắt cà vạt sẵn (is wearing), không phải đang thắt. Người phụ nữ cầm bút, không cầm tách.",
+      "audio_marks": [
+        0.3,
+        4.45,
+        8.74,
+        13.2
+      ],
+      "audio": "assets/audio/listening/x1-011.mp3"
+    },
+    {
+      "id": "x1-012",
+      "level": 1,
+      "image": "assets/images/photos/p43-library-desk.jpg",
+      "accent": "CA",
+      "options": [
+        "A man is pushing a cart.",
+        "A man is standing on a ladder.",
+        "A clock is hanging on the wall.",
+        "A man is repairing a printer."
+      ],
+      "answer": 2,
+      "explain_vi": "Đồng hồ tròn treo trên tường phía sau người đàn ông → 'A clock is hanging on the wall'. 'pushing a cart' là bẫy: có xe đẩy sách màu xanh nhưng không ai đẩy; người đàn ông ngồi sau bàn, không sửa máy in và không có thang.",
+      "audio_marks": [
+        0.3,
+        4.45,
+        8.74,
+        13.01
+      ],
+      "audio": "assets/audio/listening/x1-012.mp3"
+    },
+    {
+      "id": "x1-013",
+      "level": 1,
+      "image": "assets/images/photos/p48-worker-beam.jpg",
+      "accent": "US",
+      "options": [
+        "The man is measuring a wall.",
+        "The man is wearing sunglasses.",
+        "The man is hammering a nail.",
+        "The man is adjusting his hard hat."
+      ],
+      "answer": 1,
+      "explain_vi": "Người công nhân đeo kính râm → 'wearing sunglasses'. 'adjusting his hard hat' sai vì cả hai tay anh ấy đang giữ thanh gỗ, không chạm vào mũ. Không thấy búa hay thước đo.",
+      "audio_marks": [
+        0.3,
+        4.52,
+        9.1,
+        13.44
+      ],
+      "audio": "assets/audio/listening/x1-013.mp3"
+    },
+    {
+      "id": "x1-014",
+      "level": 1,
+      "image": "assets/images/photos/p20-chefs-kitchen.jpg",
+      "accent": "UK",
+      "options": [
+        "Some pans are hanging in the kitchen.",
+        "The chefs are sitting at a table.",
+        "The man is putting trays in the oven.",
+        "The woman is stirring some soup."
+      ],
+      "answer": 0,
+      "explain_vi": "Phía trên đầu hai đầu bếp có nhiều chảo và nồi treo → 'pans are hanging in the kitchen'. 'putting trays in the oven' là bẫy đúng vật: khay nằm trên bàn, lò ở phía sau và không ai dùng. Hai người đứng, không ngồi; không ai khuấy súp.",
+      "audio_marks": [
+        0.3,
+        5.02,
+        9.51,
+        14.47
+      ],
+      "audio": "assets/audio/listening/x1-014.mp3"
+    },
+    {
+      "id": "x1-015",
+      "level": 1,
+      "image": "assets/images/photos/p59-crosswalk-phone.jpg",
+      "accent": "AU",
+      "options": [
+        "Some lines are painted on the road.",
+        "A driver is standing next to his car.",
+        "A woman is parking a car.",
+        "A woman is running after a bus."
+      ],
+      "answer": 0,
+      "explain_vi": "Trên mặt đường có các vạch trắng của lối qua đường → 'lines are painted on the road'. 'standing next to his car' sai vì người lái xe trắng đang ngồi trong xe. Người phụ nữ đi bộ và nhìn điện thoại, không chạy theo xe buýt.",
+      "audio_marks": [
+        0.3,
+        4.95,
+        10.13,
+        14.54
+      ],
+      "audio": "assets/audio/listening/x1-015.mp3"
+    },
+    {
+      "id": "x1-016",
+      "level": 1,
+      "image": "assets/images/photos/p32-library-newspaper.jpg",
+      "accent": "CA",
+      "options": [
+        "A man is drinking from a bottle.",
+        "People are standing around the table.",
+        "There are some magazines on the table.",
+        "A man is putting books in a box."
+      ],
+      "answer": 2,
+      "explain_vi": "Trước mặt người đàn ông đọc báo có một chồng tạp chí trên bàn → 'magazines on the table'. 'drinking from a bottle' là bẫy đúng vật: chai nước ở trên bàn nhưng không ai uống. Mọi người đều ngồi, và không ai cho sách vào thùng.",
+      "audio_marks": [
+        0.3,
+        4.5,
+        8.93,
+        13.56
+      ],
+      "audio": "assets/audio/listening/x1-016.mp3"
+    },
+    {
+      "id": "x1-017",
+      "level": 2,
+      "image": "assets/images/photos/p03-conference-room.jpg",
+      "accent": "US",
+      "options": [
+        "The carpet has been rolled up against a wall.",
+        "Some chairs are being wheeled out of a room.",
+        "A projector has been mounted on the ceiling.",
+        "A cover has been placed over the table."
+      ],
+      "answer": 2,
+      "explain_vi": "Máy chiếu gắn sẵn trên trần → 'has been mounted on the ceiling' (hoàn thành bị động tả trạng thái). 'are being wheeled out' sai vì phòng không có ai; 'is/are being + V3' cần người đang thực hiện. Thảm vẫn trải kín sàn và bàn không bị phủ.",
+      "audio_marks": [
+        0.3,
+        5.12,
+        9.96,
+        14.71
+      ],
+      "audio": "assets/audio/listening/x1-017.mp3"
+    },
+    {
+      "id": "x1-018",
+      "level": 2,
+      "image": "assets/images/photos/p12-self-checkout.jpg",
+      "accent": "UK",
+      "options": [
+        "Some bags are being folded on a counter.",
+        "A shopping cart has been left near some machines.",
+        "A customer is handing cash to a clerk.",
+        "The screens on the machines have been turned off."
+      ],
+      "answer": 1,
+      "explain_vi": "Xe đẩy trống đứng bên phải, cạnh các máy thanh toán và không ai giữ → 'has been left near some machines'. 'have been turned off' sai vì các màn hình đều đang sáng. Không có nhân viên thu ngân, và túi treo trên móc chứ không ai gấp.",
+      "audio_marks": [
+        0.3,
+        4.74,
+        9.56,
+        14.18
+      ],
+      "audio": "assets/audio/listening/x1-018.mp3"
+    },
+    {
+      "id": "x1-019",
+      "level": 2,
+      "image": "assets/images/photos/p38-watering-planter.jpg",
+      "accent": "AU",
+      "options": [
+        "The planter is being loaded onto a truck.",
+        "A worker is kneeling beside a flower bed.",
+        "Some flowers are being arranged in a vase.",
+        "A hose is stretched out on the pavement."
+      ],
+      "answer": 3,
+      "explain_vi": "Vòi nước dài nằm trên mặt đường lát đá → 'stretched out on the pavement'. 'kneeling beside a flower bed' sai tư thế: người công nhân đang đứng cạnh chậu cây. Không ai bốc chậu lên xe hay cắm hoa vào bình.",
+      "audio_marks": [
+        0.3,
+        4.88,
+        9.75,
+        14.66
+      ],
+      "audio": "assets/audio/listening/x1-019.mp3"
+    },
+    {
+      "id": "x1-020",
+      "level": 2,
+      "image": "assets/images/photos/p08-forklift-boxes.jpg",
+      "accent": "CA",
+      "options": [
+        "Some boxes have been stacked on a pallet.",
+        "A vehicle has been parked outside a warehouse.",
+        "A worker is taping a box shut.",
+        "Some crates are being opened with a tool."
+      ],
+      "answer": 0,
+      "explain_vi": "Xe nâng chở một chồng thùng xếp ngay ngắn trên pallet xanh → 'have been stacked on a pallet'. 'parked outside a warehouse' sai vì xe ở bên trong nhà kho và có người lái. Không ai mở thùng hay dán băng keo.",
+      "audio_marks": [
+        0.3,
+        5.1,
+        10.42,
+        15.07
+      ],
+      "audio": "assets/audio/listening/x1-020.mp3"
+    },
+    {
+      "id": "x1-021",
+      "level": 2,
+      "image": "assets/images/photos/p35-doctor-xray.jpg",
+      "accent": "US",
+      "options": [
+        "Some papers are being passed across the table.",
+        "The woman is writing on a clipboard.",
+        "The woman is seated between two men.",
+        "One of the men is putting on a stethoscope."
+      ],
+      "answer": 2,
+      "explain_vi": "Người phụ nữ áo xanh lá ngồi giữa bác sĩ và người đàn ông lớn tuổi → 'seated between two men'. 'putting on a stethoscope' là bẫy hành động/trạng thái: ống nghe đã ở trên cổ bác sĩ. Kẹp hồ sơ nằm trên bàn, cô ấy không viết và không ai chuyền giấy.",
+      "audio_marks": [
+        0.3,
+        5.34,
+        9.87,
+        14.57
+      ],
+      "audio": "assets/audio/listening/x1-021.mp3"
+    },
+    {
+      "id": "x1-022",
+      "level": 2,
+      "image": "assets/images/photos/p14-supermarket-aisle.jpg",
+      "accent": "UK",
+      "options": [
+        "A clerk is stacking cans on a cart.",
+        "Rows of flags are hanging above an aisle.",
+        "The shelves have been cleared of merchandise.",
+        "Price tags are being attached to some goods."
+      ],
+      "answer": 1,
+      "explain_vi": "Nhiều dãy cờ nhỏ treo phía trên lối đi của siêu thị → 'flags are hanging above an aisle'. 'have been cleared of merchandise' sai vì các kệ đầy hàng. Trong ảnh không có người nên không thể có ai xếp lon hay đang gắn thẻ giá.",
+      "audio_marks": [
+        0.3,
+        5.24,
+        10.25,
+        15.34
+      ],
+      "audio": "assets/audio/listening/x1-022.mp3"
+    },
+    {
+      "id": "x1-023",
+      "level": 2,
+      "image": "assets/images/photos/p42-hotel-receptionists.jpg",
+      "accent": "AU",
+      "options": [
+        "A floral arrangement is on display on a counter.",
+        "The women are shaking hands with a guest.",
+        "Some artwork is being taken off a wall.",
+        "A vase is being filled with water."
+      ],
+      "answer": 0,
+      "explain_vi": "Bình hoa lớn đặt ở đầu quầy → 'A floral arrangement is on display on a counter'. 'A vase is being filled' là bẫy đúng vật: bình có trong ảnh nhưng không ai đổ nước. Trước quầy không có khách nào, và hình cá trang trí vẫn ở trên tường.",
+      "audio_marks": [
+        0.3,
+        5.46,
+        10.16,
+        15.07
+      ],
+      "audio": "assets/audio/listening/x1-023.mp3"
+    },
+    {
+      "id": "x1-024",
+      "level": 2,
+      "image": "assets/images/photos/p49-workers-insulation.jpg",
+      "accent": "CA",
+      "options": [
+        "The workers are sweeping up some dust.",
+        "The workers are measuring a doorway.",
+        "A wall is being covered with wallpaper.",
+        "Some material is being spread on the floor."
+      ],
+      "answer": 3,
+      "explain_vi": "Hai công nhân đang trải và ép tấm vật liệu xuống sàn → 'is being spread on the floor' đúng vì có người đang làm. 'measuring a doorway' là bẫy: có thước cuộn nhưng nó nằm trên tấm vật liệu, không ai dùng. Không ai dán tường hay quét bụi.",
+      "audio_marks": [
+        0.3,
+        4.95,
+        9.36,
+        14.09
+      ],
+      "audio": "assets/audio/listening/x1-024.mp3"
+    },
+    {
+      "id": "x1-025",
+      "level": 2,
+      "image": "assets/images/photos/p17-outdoor-market.jpg",
+      "accent": "US",
+      "options": [
+        "Small signs have been placed among the vegetables.",
+        "The stalls have been set up inside a building.",
+        "A shopper is taking off her red coat.",
+        "Some crates are being loaded onto a truck."
+      ],
+      "answer": 0,
+      "explain_vi": "Nhiều bảng nhỏ ghi giá cắm giữa các loại rau củ → 'signs have been placed among the vegetables'. 'taking off her red coat' là bẫy hành động/trạng thái: người phụ nữ đang mặc áo đỏ, không cởi. Các gian hàng ở ngoài trời và thùng nhựa nằm yên dưới đất.",
+      "audio_marks": [
+        0.3,
+        5.55,
+        10.37,
+        15.19
+      ],
+      "audio": "assets/audio/listening/x1-025.mp3"
+    },
+    {
+      "id": "x1-026",
+      "level": 2,
+      "image": "assets/images/photos/p36-hotel-lobby.jpg",
+      "accent": "UK",
+      "options": [
+        "Some cushions have been piled on the floor.",
+        "The desk lamps have been switched on.",
+        "The chairs are being moved into a hallway.",
+        "A telephone is being placed on a desk."
+      ],
+      "answer": 1,
+      "explain_vi": "Đèn trên cả hai bàn đều sáng → 'have been switched on'. 'A telephone is being placed' sai vì điện thoại đã nằm sẵn trên bàn và phòng không có ai; 'is being + V3' cần người đang làm. Gối nằm trên ghế, không phải trên sàn.",
+      "audio_marks": [
+        0.3,
+        4.71,
+        8.91,
+        13.49
+      ],
+      "audio": "assets/audio/listening/x1-026.mp3"
+    },
+    {
+      "id": "x1-027",
+      "level": 2,
+      "image": "assets/images/photos/p07-photocopiers.jpg",
+      "accent": "AU",
+      "options": [
+        "Paper is being loaded into a tray.",
+        "The machines have been covered with sheets.",
+        "A trash bin is being emptied by a worker.",
+        "The lid of one machine has been left open."
+      ],
+      "answer": 3,
+      "explain_vi": "Nắp của máy photocopy ở giữa đang dựng lên → 'has been left open' tả trạng thái. 'Paper is being loaded' sai vì trong phòng không có ai đang nạp giấy. Các máy không bị phủ gì và thùng rác đỏ đứng yên trong góc.",
+      "audio_marks": [
+        0.3,
+        4.86,
+        9.48,
+        14.42
+      ],
+      "audio": "assets/audio/listening/x1-027.mp3"
+    },
+    {
+      "id": "x1-028",
+      "level": 2,
+      "image": "assets/images/photos/p19-sidewalk-cafe.jpg",
+      "accent": "CA",
+      "options": [
+        "Customers are lined up at a food truck.",
+        "A pedestrian is walking past a café.",
+        "Some chairs have been stacked on the tables.",
+        "An awning is being taken down."
+      ],
+      "answer": 1,
+      "explain_vi": "Bên trái, một người đàn ông áo xanh đi bộ dưới lòng đường, ngang qua quán → 'walking past a café'. 'chairs have been stacked on the tables' sai vì khách đang ngồi kín ghế. Mái hiên vẫn căng, không ai tháo; không có xe bán đồ ăn.",
+      "audio_marks": [
+        0.3,
+        5.1,
+        10.01,
+        14.9
+      ],
+      "audio": "assets/audio/listening/x1-028.mp3"
+    },
+    {
+      "id": "x1-029",
+      "level": 2,
+      "image": "assets/images/photos/p22-kitchen-salads.jpg",
+      "accent": "US",
+      "options": [
+        "A stack of plates is sitting on a counter.",
+        "The counters have been cleared of food.",
+        "Some meals are being served to diners.",
+        "A stove is being installed by a wall."
+      ],
+      "answer": 0,
+      "explain_vi": "Ở quầy bên phải có một chồng đĩa sạch → 'A stack of plates is sitting on a counter'. 'have been cleared of food' trái ngược với ảnh vì các quầy đầy đĩa salad. Đây là khu bếp, không có thực khách, và không ai lắp bếp.",
+      "audio_marks": [
+        0.3,
+        4.93,
+        9.48,
+        14.3
+      ],
+      "audio": "assets/audio/listening/x1-029.mp3"
+    },
+    {
+      "id": "x1-030",
+      "level": 2,
+      "image": "assets/images/photos/p23-platform-waiting.jpg",
+      "accent": "UK",
+      "options": [
+        "A suitcase is being lifted onto a rack.",
+        "A ticket machine is being repaired.",
+        "Some posters are on display along a wall.",
+        "Some travelers are crossing the tracks."
+      ],
+      "answer": 2,
+      "explain_vi": "Trên tường gạch có dãy áp phích đóng khung → 'posters are on display along a wall'. 'crossing the tracks' là bẫy đúng vật – sai hành động: có đường ray nhưng mọi người đều đứng hoặc ngồi trên sân ga. Va li đứng trên sàn, và không có máy bán vé nào đang được sửa.",
+      "audio_marks": [
+        0.3,
+        4.9,
+        9.17,
+        14.11
+      ],
+      "audio": "assets/audio/listening/x1-030.mp3"
+    },
+    {
+      "id": "x1-031",
+      "level": 2,
+      "image": "assets/images/photos/p66-outdoor-cafe-chairs.jpg",
+      "accent": "AU",
+      "options": [
+        "The outdoor furniture has been covered with sheets.",
+        "Some potted plants are being loaded onto a cart.",
+        "Shoppers are crowded around a market stall.",
+        "Some tables have been set up along a street."
+      ],
+      "answer": 3,
+      "explain_vi": "Các bàn tròn cùng ghế nhiều màu được bày trên phố → 'tables have been set up along a street'. 'has been covered with sheets' sai vì thấy rõ bàn ghế, không bị che phủ. Phố vắng, không có đám đông, và chậu cây đứng yên.",
+      "audio_marks": [
+        0.3,
+        5.79,
+        11.48,
+        16.61
+      ],
+      "audio": "assets/audio/listening/x1-031.mp3"
+    },
+    {
+      "id": "x1-032",
+      "level": 2,
+      "image": "assets/images/photos/p16-fruit-stall.jpg",
+      "accent": "CA",
+      "options": [
+        "The women are carrying baskets of vegetables.",
+        "A pumpkin is being cut in half.",
+        "A scale is suspended above some produce.",
+        "The fruit has been packed into cardboard boxes."
+      ],
+      "answer": 2,
+      "explain_vi": "Chiếc cân có đĩa kim loại treo phía trên các đống trái cây → 'suspended above some produce' (suspended = được treo). 'packed into cardboard boxes' sai vì trái cây được bày thành từng đống. Bí ngô còn nguyên, và không ai xách giỏ rau.",
+      "audio_marks": [
+        0.3,
+        5.36,
+        9.8,
+        14.74
+      ],
+      "audio": "assets/audio/listening/x1-032.mp3"
+    },
+    {
+      "id": "x1-033",
+      "level": 3,
+      "image": "assets/images/photos/p18-courtyard-cafe.jpg",
+      "accent": "US",
+      "options": [
+        "A wooden platform is being built around a tree.",
+        "The umbrellas have been folded and put away.",
+        "Shadows are being cast on the ground.",
+        "Fallen leaves are being swept into a pile."
+      ],
+      "answer": 2,
+      "explain_vi": "Cây lớn và ô đổ bóng xuống sân → 'Shadows are being cast' là trường hợp đặc biệt: 'being + V3' vẫn đúng dù không có người thực hiện. 'is being built around a tree' sai vì bệ gỗ đã có sẵn. Các ô đang mở, và nhân viên cúi bên bàn chứ không quét lá.",
+      "audio_marks": [
+        0.3,
+        5.34,
+        10.25,
+        14.93
+      ],
+      "audio": "assets/audio/listening/x1-033.mp3"
+    },
+    {
+      "id": "x1-034",
+      "level": 3,
+      "image": "assets/images/photos/p45-waiter-terrace.jpg",
+      "accent": "UK",
+      "options": [
+        "The diners are rising from their seats.",
+        "Beverages are being unloaded from a cart.",
+        "A cloth is draped over a server's arm.",
+        "A server is folding napkins at a table."
+      ],
+      "answer": 2,
+      "explain_vi": "Người phục vụ vắt khăn trắng trên cánh tay → 'draped over a server's arm' (draped = vắt, phủ). 'folding napkins' là bẫy đúng vật – sai hành động: chiếc khăn chỉ vắt trên tay, không ai gấp. Ba thực khách vẫn ngồi và không có xe đẩy đồ uống.",
+      "audio_marks": [
+        0.3,
+        4.66,
+        9.2,
+        13.78
+      ],
+      "audio": "assets/audio/listening/x1-034.mp3"
+    },
+    {
+      "id": "x1-035",
+      "level": 3,
+      "image": "assets/images/photos/p31-library-reading-room.jpg",
+      "accent": "AU",
+      "options": [
+        "Most of the seats are occupied by readers.",
+        "The lamps are being removed from the desks.",
+        "The bookcases have been emptied for cleaning.",
+        "A walkway separates the rows of desks."
+      ],
+      "answer": 3,
+      "explain_vi": "Lối đi ở giữa chia các dãy bàn thành hai bên → 'A walkway separates the rows of desks'. 'are being removed' sai vì không có ai trong phòng, đèn vẫn ở trên bàn. Kệ đầy sách và tất cả ghế đều trống.",
+      "audio_marks": [
+        0.3,
+        5.5,
+        10.66,
+        15.55
+      ],
+      "audio": "assets/audio/listening/x1-035.mp3"
+    },
+    {
+      "id": "x1-036",
+      "level": 3,
+      "image": "assets/images/photos/p74-wooden-boat-dock.jpg",
+      "accent": "CA",
+      "options": [
+        "A row of tires lines the edge of a dock.",
+        "A sailor is pulling a rope onto the deck.",
+        "Some tires are being loaded onto a ship.",
+        "A boat is being lowered into the water."
+      ],
+      "answer": 0,
+      "explain_vi": "Dãy lốp xe treo dọc mép bến phía sau → 'A row of tires lines the edge of a dock' (line là động từ: xếp dọc theo). 'Some tires are being loaded' là bẫy đúng vật: lốp gắn cố định vào bến. Dây đã buộc sẵn, không ai kéo; thuyền đang nổi trên nước.",
+      "audio_marks": [
+        0.3,
+        5.48,
+        10.37,
+        15.34
+      ],
+      "audio": "assets/audio/listening/x1-036.mp3"
+    },
+    {
+      "id": "x1-037",
+      "level": 3,
+      "image": "assets/images/photos/p56-lecture-room.jpg",
+      "accent": "US",
+      "options": [
+        "Some text is being projected on a screen.",
+        "The speaker is distributing handouts to the audience.",
+        "The lights have been dimmed for a presentation.",
+        "The seats have been arranged in a circle."
+      ],
+      "answer": 0,
+      "explain_vi": "Màn chiếu đang hiện một dòng chữ → 'is being projected' đúng vì máy chiếu đang hoạt động. 'have been dimmed' sai vì đèn trần đều sáng rõ. Diễn giả đứng ở bục cầm giấy chứ không phát tài liệu, và ghế xếp thành hàng hướng lên trước.",
+      "audio_marks": [
+        0.3,
+        5.29,
+        10.68,
+        15.55
+      ],
+      "audio": "assets/audio/listening/x1-037.mp3"
+    },
+    {
+      "id": "x1-038",
+      "level": 3,
+      "image": "assets/images/photos/p25-platform-benches.jpg",
+      "accent": "UK",
+      "options": [
+        "Passengers are stepping down from a train car.",
+        "The paint on a bench has partly worn off.",
+        "The plants have been lined up on the seats.",
+        "A bench is being given a fresh coat of paint."
+      ],
+      "answer": 1,
+      "explain_vi": "Băng ghế gần nhất bị tróc sơn nhiều chỗ → 'has partly worn off' (wear off = mòn, tróc). 'is being given a fresh coat of paint' là bẫy lặp từ paint: không ai đang sơn. Cây trồng dọc tường, không nằm trên ghế, và không có khách bước xuống tàu.",
+      "audio_marks": [
+        0.3,
+        4.9,
+        9.39,
+        13.87
+      ],
+      "audio": "assets/audio/listening/x1-038.mp3"
+    },
+    {
+      "id": "x1-039",
+      "level": 3,
+      "image": "assets/images/photos/p69-painting-wall.jpg",
+      "accent": "AU",
+      "options": [
+        "Some paint has been spilled across the carpet.",
+        "A framed picture is propped against the wall.",
+        "A ladder is being carried through a doorway.",
+        "A ladder has been positioned near a doorway."
+      ],
+      "answer": 3,
+      "explain_vi": "Chiếc thang nhôm dựng sẵn gần khung cửa bên phải → 'has been positioned near a doorway'. 'is being carried through' lặp lại ladder và doorway nhưng không ai khiêng thang; người thợ đang lăn sơn tường. Thảm không có vệt sơn đổ và không có tranh dựng cạnh tường.",
+      "audio_marks": [
+        0.3,
+        5.07,
+        9.99,
+        14.88
+      ],
+      "audio": "assets/audio/listening/x1-039.mp3"
+    },
+    {
+      "id": "x1-040",
+      "level": 3,
+      "image": "assets/images/photos/p80-ferry-pier.jpg",
+      "accent": "CA",
+      "options": [
+        "A railing is being welded along the pier.",
+        "Some vehicles are on the deck of a ferry.",
+        "Passengers are waving from an upper deck.",
+        "Some cars are lined up behind a closed gate."
+      ],
+      "answer": 1,
+      "explain_vi": "Qua cửa mũi tàu đang mở thấy hai chiếc ô tô trong khoang → 'vehicles are on the deck of a ferry'. 'behind a closed gate' sai vì cổng lên phà đang mở và xe đã ở trên phà. Lan can đã có sẵn, không ai hàn; boong trên không có hành khách vẫy tay.",
+      "audio_marks": [
+        0.3,
+        5.14,
+        9.89,
+        14.59
+      ],
+      "audio": "assets/audio/listening/x1-040.mp3"
+    }
+  ]
+}

@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import { loadJSON, loadPartItems, shuffle, useManifest } from '../lib/data'
 import { localDate, pickItems, recordAnswer, update, useStore } from '../lib/store'
 import { stop } from '../lib/tts'
-import { answerOf, nQ } from '../lib/exam'
+import { answerOf, loadAllItems, nQ } from '../lib/exam'
 import { PART_NAMES, useTask } from '../lib/tasks'
 import { Collapse, Loading, PageHeader, Timer } from '../components/ui'
 import { App as AntApp, Button, Card, Col, Result, Row, Space, Statistic, Table, Tabs as AntTabs, Typography } from 'antd'
@@ -243,12 +243,7 @@ export function TestReview() {
   useEffect(() => {
     if (!m || !test) return
     const files = [...new Set(test.wrong.map((x) => `${x.kind}|${x.part}`))]
-    Promise.all(files.map(async (f) => {
-      const [kind, part] = f.split('|')
-      if (kind === 'L') return [f, await loadPartItems(m, 'listening', part)]
-      const rs = m.reading.filter((r) => r.key === part)
-      return [f, (await Promise.all(rs.map((r) => loadPartItems({ reading: [r] }, 'reading', r.part)))).flat()]
-    })).then((loaded) => {
+    Promise.all(files.map(async (f) => [f, await loadAllItems(m, f.split('|')[1])])).then((loaded) => {
       const by = Object.fromEntries(loaded)
       setList(test.wrong.map((x) => ({ ...x, item: by[`${x.kind}|${x.part}`].find((i) => i.id === x.id) })).filter((x) => x.item))
     })

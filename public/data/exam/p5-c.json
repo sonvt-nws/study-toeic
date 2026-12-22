@@ -1,0 +1,983 @@
+{
+  "part": 5,
+  "key": "5",
+  "title": "Part 5 – Incomplete Sentences: Exam Bank C",
+  "title_vi": "Part 5 – Hoàn thành câu: Ngân hàng đề C",
+  "items": [
+    {
+      "id": "x5-201",
+      "level": 3,
+      "q": "The auditors found no evidence that company funds had been -------, despite rumors circulating among shareholders.",
+      "options": [
+        "evaded",
+        "defected",
+        "trespassed",
+        "embezzled"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'embezzle funds' = biển thủ công quỹ. 'evaded' cũng nói về sai phạm tài chính nhưng đi với 'taxes' (trốn thuế), không đi với 'funds'.",
+      "translation_vi": "Các kiểm toán viên không tìm thấy bằng chứng nào cho thấy tiền của công ty bị biển thủ, bất chấp những tin đồn lan truyền trong giới cổ đông."
+    },
+    {
+      "id": "x5-202",
+      "level": 2,
+      "q": "Although the job is physically -------, most of the warehouse staff say they find it rewarding.",
+      "options": [
+        "demanded",
+        "demanding",
+        "demandingly",
+        "demand"
+      ],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "Sau 'is' + trạng từ 'physically' cần tính từ: 'demanding' = đòi hỏi nhiều sức lực. 'demanded' là phân từ bị động (được yêu cầu), không mô tả tính chất vất vả của công việc.",
+      "translation_vi": "Mặc dù công việc đòi hỏi nhiều thể lực, hầu hết nhân viên kho nói rằng họ thấy nó đáng làm."
+    },
+    {
+      "id": "x5-203",
+      "level": 3,
+      "q": "Not until the final invoice arrived ------- that the contractor had charged for some materials twice.",
+      "options": [
+        "Ms. Moreau did realize",
+        "has Ms. Moreau realized",
+        "did Ms. Moreau realize",
+        "Ms. Moreau realized"
+      ],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "'Not until ...' đứng đầu câu thì mệnh đề chính phải đảo ngữ: 'did + S + V'. 'has Ms. Moreau realized' có đảo ngữ nhưng sai thì vì 'arrived' ở quá khứ.",
+      "translation_vi": "Mãi đến khi hóa đơn cuối cùng được gửi tới, cô Moreau mới nhận ra nhà thầu đã tính tiền một số vật liệu hai lần."
+    },
+    {
+      "id": "x5-204",
+      "level": 3,
+      "q": "The speaker's fee is $2,000, ------- travel expenses, which the organizer will reimburse separately.",
+      "options": [
+        "in charge of",
+        "on behalf of",
+        "by means of",
+        "exclusive of"
+      ],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "'exclusive of' = chưa bao gồm; manh mối là chi phí đi lại sẽ được 'reimburse separately'. 'by means of' nghĩa là bằng phương tiện, không nói về việc tính gộp chi phí.",
+      "translation_vi": "Thù lao của diễn giả là 2.000 đô la, chưa bao gồm chi phí đi lại, khoản mà ban tổ chức sẽ hoàn trả riêng."
+    },
+    {
+      "id": "x5-205",
+      "level": 3,
+      "q": "The manager had ------- finished reading the contract when the client called to request further changes.",
+      "options": [
+        "barely",
+        "seldom",
+        "shortly",
+        "rarely"
+      ],
+      "answer": 0,
+      "category": "adverb",
+      "explain_vi": "'had barely V3 when ...' = vừa mới ... thì. 'rarely' và 'seldom' chỉ tần suất (hiếm khi) nên không hợp với một sự việc xảy ra một lần.",
+      "translation_vi": "Người quản lý vừa mới đọc xong hợp đồng thì khách hàng gọi điện yêu cầu thay đổi thêm."
+    },
+    {
+      "id": "x5-206",
+      "level": 2,
+      "q": "Because the conference center can hold only 200 people, early registration is strongly -------.",
+      "options": [
+        "admitted",
+        "advanced",
+        "advised",
+        "adapted"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'strongly advised' = được khuyến khích mạnh mẽ, hợp với lý do chỗ có hạn. 'advanced' dễ gây nhầm vì gợi đến 'in advance', nhưng 'strongly advanced' không có nghĩa ở đây.",
+      "translation_vi": "Vì trung tâm hội nghị chỉ chứa được 200 người, quý vị rất nên đăng ký sớm."
+    },
+    {
+      "id": "x5-207",
+      "level": 2,
+      "q": "The ------- rise in shipping fees caught many online retailers off guard during the holiday season.",
+      "options": [
+        "expectation",
+        "unexpected",
+        "expecting",
+        "unexpectedly"
+      ],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "Giữa 'The' và danh từ 'rise' cần tính từ: 'unexpected' = bất ngờ. 'unexpectedly' là trạng từ nên không đứng trước danh từ để bổ nghĩa.",
+      "translation_vi": "Việc phí vận chuyển tăng bất ngờ khiến nhiều nhà bán lẻ trực tuyến trở tay không kịp trong mùa lễ."
+    },
+    {
+      "id": "x5-208",
+      "level": 2,
+      "q": "------- Mr. Oyelaran has completed his certification, he is eligible to lead safety inspections on his own.",
+      "options": [
+        "Now that",
+        "So that",
+        "As though",
+        "Even if"
+      ],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "'Now that' = giờ đây vì đã; việc hoàn thành chứng chỉ là lý do khiến ông đủ điều kiện. 'Even if' diễn tả sự nhượng bộ nên trái logic của câu.",
+      "translation_vi": "Giờ đây khi đã hoàn thành chứng chỉ, ông Oyelaran đủ điều kiện tự mình phụ trách các đợt kiểm tra an toàn."
+    },
+    {
+      "id": "x5-209",
+      "level": 2,
+      "q": "Passengers are reminded to keep their belongings within ------- and report unattended bags to station staff.",
+      "options": [
+        "extent",
+        "length",
+        "reach",
+        "touch"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'within reach' = trong tầm với. 'touch' chỉ xuất hiện trong các cụm khác như 'keep in touch'; không có cụm 'within touch'.",
+      "translation_vi": "Hành khách được nhắc để đồ đạc trong tầm tay và báo cho nhân viên nhà ga về những túi đồ không có người trông."
+    },
+    {
+      "id": "x5-210",
+      "level": 3,
+      "q": "------- any unforeseen delays, the renovated terminal will reopen to passengers on the first of May.",
+      "options": [
+        "Including",
+        "Regarding",
+        "Barring",
+        "Among"
+      ],
+      "answer": 2,
+      "category": "preposition",
+      "explain_vi": "'Barring' = trừ khi có, nếu không xảy ra; hợp với 'any unforeseen delays' và kế hoạch mở lại. 'Regarding' (về vấn đề) không tạo quan hệ điều kiện mà câu cần.",
+      "translation_vi": "Nếu không có sự chậm trễ ngoài dự kiến nào, nhà ga được cải tạo sẽ mở cửa lại cho hành khách vào ngày 1 tháng 5."
+    },
+    {
+      "id": "x5-211",
+      "level": 2,
+      "q": "The architect ------- firm designed the concert hall will give a guided tour on Sunday afternoon.",
+      "options": [
+        "who",
+        "which",
+        "whom",
+        "whose"
+      ],
+      "answer": 3,
+      "category": "relative",
+      "explain_vi": "Trước danh từ 'firm' không có mạo từ và có quan hệ sở hữu (công ty của kiến trúc sư) nên dùng 'whose'. 'who' phải theo sau bởi động từ.",
+      "translation_vi": "Kiến trúc sư có công ty thiết kế phòng hòa nhạc sẽ hướng dẫn một chuyến tham quan vào chiều Chủ nhật."
+    },
+    {
+      "id": "x5-212",
+      "level": 3,
+      "q": "The documentary offers a ------- account of how a family-run bakery survived three economic recessions.",
+      "options": [
+        "compelling",
+        "compelled",
+        "compels",
+        "compulsion"
+      ],
+      "answer": 0,
+      "category": "word-form",
+      "explain_vi": "Trước danh từ 'account' cần tính từ; 'compelling' = lôi cuốn, thuyết phục. 'compelled' nghĩa là bị ép buộc, chỉ dùng cho người nên không bổ nghĩa cho 'account'.",
+      "translation_vi": "Bộ phim tài liệu kể lại một cách lôi cuốn câu chuyện một tiệm bánh gia đình vượt qua ba cuộc suy thoái kinh tế."
+    },
+    {
+      "id": "x5-213",
+      "level": 3,
+      "q": "Ms. Okafor's proposal to relocate the warehouse ------- serious consideration, given the rising cost of the current lease.",
+      "options": [
+        "honors",
+        "praises",
+        "credits",
+        "merits"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'merit consideration' = đáng được cân nhắc. 'credits', 'praises', 'honors' đều gợi ý khen ngợi nhưng cần chủ ngữ là người và không kết hợp với 'consideration'.",
+      "translation_vi": "Đề xuất di dời nhà kho của cô Okafor đáng được cân nhắc nghiêm túc, xét đến chi phí thuê hiện tại đang tăng."
+    },
+    {
+      "id": "x5-214",
+      "level": 3,
+      "q": "Attendance at the trade fair was ------- affected by the rail strike, with visitor numbers falling by half.",
+      "options": [
+        "sternly",
+        "severely",
+        "strictly",
+        "rigidly"
+      ],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'severely affected' = bị ảnh hưởng nghiêm trọng, khớp với 'falling by half'. 'strictly' nghĩa là nghiêm ngặt, đi với 'prohibited', 'enforced', không đi với 'affected'.",
+      "translation_vi": "Lượng người dự hội chợ thương mại bị ảnh hưởng nghiêm trọng bởi cuộc đình công đường sắt, số khách tham quan giảm một nửa."
+    },
+    {
+      "id": "x5-215",
+      "level": 3,
+      "q": "The negotiations, though -------, resulted in a contract that satisfied both the union and the management.",
+      "options": [
+        "lengthen",
+        "lengthy",
+        "lengthily",
+        "length"
+      ],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "Mệnh đề rút gọn 'though (they were) + tính từ': 'lengthy' = kéo dài. 'lengthily' là trạng từ, không làm bổ ngữ cho 'the negotiations' được.",
+      "translation_vi": "Cuộc đàm phán tuy kéo dài nhưng đã đi đến một hợp đồng làm hài lòng cả công đoàn lẫn ban lãnh đạo."
+    },
+    {
+      "id": "x5-216",
+      "level": 2,
+      "q": "------- the parking garage is being repaved, employees should use the lot behind the cafeteria.",
+      "options": [
+        "While",
+        "Meanwhile",
+        "Despite",
+        "During"
+      ],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Sau chỗ trống là mệnh đề 'the parking garage is being repaved' nên cần liên từ 'While' = trong khi. 'During' cùng nghĩa thời gian nhưng là giới từ, chỉ đi với cụm danh từ.",
+      "translation_vi": "Trong thời gian nhà để xe được trải lại mặt đường, nhân viên nên dùng bãi đỗ phía sau căng tin."
+    },
+    {
+      "id": "x5-217",
+      "level": 2,
+      "q": "If the supplier had notified us about the shortage earlier, we ------- the materials from another source.",
+      "options": [
+        "would have ordered",
+        "will be ordering",
+        "had been ordering",
+        "have ordered"
+      ],
+      "answer": 0,
+      "category": "verb-tense",
+      "explain_vi": "Câu điều kiện loại 3: 'If + had V3' đi với 'would have V3'. 'will be ordering' nói về tương lai, không khớp với giả định trái với quá khứ.",
+      "translation_vi": "Nếu nhà cung cấp báo cho chúng tôi về tình trạng thiếu hàng sớm hơn, chúng tôi đã đặt vật liệu từ nguồn khác."
+    },
+    {
+      "id": "x5-218",
+      "level": 2,
+      "q": "Any employee who discovers a safety hazard has an ------- to report it to a supervisor without delay.",
+      "options": [
+        "obligation",
+        "observation",
+        "objection",
+        "occupation"
+      ],
+      "answer": 0,
+      "category": "vocabulary",
+      "explain_vi": "'have an obligation to do' = có nghĩa vụ làm gì. 'objection' đi với 'to + danh từ/V-ing' và mang nghĩa phản đối, trái với ý của câu.",
+      "translation_vi": "Bất kỳ nhân viên nào phát hiện nguy cơ mất an toàn đều có nghĩa vụ báo ngay cho người giám sát."
+    },
+    {
+      "id": "x5-219",
+      "level": 3,
+      "q": "Our delivery times are shorter than ------- of any other furniture retailer in the region.",
+      "options": [
+        "them",
+        "that",
+        "those",
+        "these"
+      ],
+      "answer": 2,
+      "category": "pronoun",
+      "explain_vi": "'those of' thay cho danh từ số nhiều 'delivery times' trong so sánh. 'that of' chỉ thay cho danh từ số ít; 'them' không đi với cụm 'of' bổ nghĩa phía sau.",
+      "translation_vi": "Thời gian giao hàng của chúng tôi ngắn hơn thời gian giao hàng của bất kỳ nhà bán lẻ nội thất nào khác trong vùng."
+    },
+    {
+      "id": "x5-220",
+      "level": 3,
+      "q": "The mayor has ------- to announce whether the downtown music festival will take place this year.",
+      "options": [
+        "ever",
+        "once",
+        "already",
+        "yet"
+      ],
+      "answer": 3,
+      "category": "adverb",
+      "explain_vi": "'have yet to do' = vẫn chưa làm; mang nghĩa phủ định dù không có 'not'. 'already' phải đi với quá khứ phân từ ('has already announced'), không đi với 'to announce'.",
+      "translation_vi": "Thị trưởng vẫn chưa thông báo liệu lễ hội âm nhạc ở trung tâm thành phố có diễn ra trong năm nay hay không."
+    },
+    {
+      "id": "x5-221",
+      "level": 2,
+      "q": "The items ------- in the attached invoice were shipped from our Rotterdam warehouse on March 3.",
+      "options": [
+        "list",
+        "listed",
+        "are listed",
+        "listing"
+      ],
+      "answer": 1,
+      "category": "passive",
+      "explain_vi": "Rút gọn từ 'the items (which are) listed': mặt hàng được liệt kê nên dùng 'listed'. 'are listed' sai vì câu đã có động từ chính 'were shipped'.",
+      "translation_vi": "Các mặt hàng được liệt kê trong hóa đơn đính kèm đã được gửi từ kho Rotterdam của chúng tôi vào ngày 3 tháng 3."
+    },
+    {
+      "id": "x5-222",
+      "level": 2,
+      "q": "Employees may not accept gifts from vendors ------- the prior written consent of the compliance office.",
+      "options": [
+        "besides",
+        "unless",
+        "except",
+        "without"
+      ],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "'without the consent of' = khi chưa có sự đồng ý của, theo sau là cụm danh từ. 'unless' gần nghĩa nhưng là liên từ, phải có mệnh đề theo sau.",
+      "translation_vi": "Nhân viên không được nhận quà từ nhà cung cấp nếu chưa có văn bản đồng ý trước của phòng tuân thủ."
+    },
+    {
+      "id": "x5-223",
+      "level": 2,
+      "q": "The instructions for assembling the bookshelf are ------- complicated for a product designed for beginners.",
+      "options": [
+        "surprise",
+        "surprisingly",
+        "surprising",
+        "surprised"
+      ],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "Trước tính từ 'complicated' cần trạng từ bổ nghĩa: 'surprisingly complicated' = phức tạp một cách đáng ngạc nhiên. 'surprising' là tính từ, không bổ nghĩa cho tính từ khác.",
+      "translation_vi": "Hướng dẫn lắp ráp giá sách phức tạp đến ngạc nhiên đối với một sản phẩm dành cho người mới bắt đầu."
+    },
+    {
+      "id": "x5-224",
+      "level": 2,
+      "q": "The hotel ------- a small surcharge on guests who check out after noon without prior approval.",
+      "options": [
+        "entitles",
+        "persuades",
+        "imposes",
+        "obliges"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "Cụm cố định 'impose a surcharge on somebody' = áp phụ phí lên ai. 'obliges' cũng mang nghĩa bắt buộc nhưng tân ngữ phải là người ('oblige guests to pay'), không đi với khoản phí.",
+      "translation_vi": "Khách sạn áp một khoản phụ phí nhỏ đối với khách trả phòng sau 12 giờ trưa mà không được chấp thuận trước."
+    },
+    {
+      "id": "x5-225",
+      "level": 2,
+      "q": "With revenue already declining, the sales team cannot afford ------- another key client to a competitor.",
+      "options": [
+        "to lose",
+        "lost",
+        "lose",
+        "losing"
+      ],
+      "answer": 0,
+      "category": "gerund-infinitive",
+      "explain_vi": "'can/cannot afford + to V' nên chọn 'to lose'. 'losing' sai vì 'afford' không đi với V-ing.",
+      "translation_vi": "Khi doanh thu vốn đang giảm, đội bán hàng không thể để mất thêm một khách hàng quan trọng nào vào tay đối thủ."
+    },
+    {
+      "id": "x5-226",
+      "level": 3,
+      "q": "The bakery has managed to ------- rising flour prices by reducing the amount of packaging it uses.",
+      "options": [
+        "overtake",
+        "overturn",
+        "outnumber",
+        "offset"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'offset rising prices' = bù đắp cho giá tăng, đúng với cách làm 'by reducing the amount of packaging'. 'overturn' là lật đổ, đảo ngược một quyết định, không dùng với giá cả.",
+      "translation_vi": "Tiệm bánh đã bù đắp được giá bột mì tăng bằng cách giảm lượng bao bì sử dụng."
+    },
+    {
+      "id": "x5-227",
+      "level": 2,
+      "q": "Neither the supplier ------- the courier could explain why the shipment had been sent to Lisbon.",
+      "options": [
+        "or",
+        "and",
+        "nor",
+        "but"
+      ],
+      "answer": 2,
+      "category": "conjunction",
+      "explain_vi": "Cặp liên từ tương quan 'neither ... nor' = cả hai đều không. 'or' đi với 'either', không đi với 'neither'.",
+      "translation_vi": "Cả nhà cung cấp lẫn đơn vị chuyển phát đều không thể giải thích vì sao lô hàng lại được gửi đến Lisbon."
+    },
+    {
+      "id": "x5-228",
+      "level": 2,
+      "q": "Residents living near the airport have become ------- more vocal about the noise caused by overnight cargo flights.",
+      "options": [
+        "notice",
+        "noticeably",
+        "noticed",
+        "noticeable"
+      ],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "Cần trạng từ bổ nghĩa cho cụm so sánh 'more vocal': 'noticeably' = rõ rệt. 'noticeable' là tính từ, dễ chọn nhầm vì đứng sau 'become', nhưng bổ ngữ ở đây đã là 'vocal'.",
+      "translation_vi": "Cư dân sống gần sân bay đã lên tiếng mạnh mẽ hơn rõ rệt về tiếng ồn do các chuyến bay chở hàng ban đêm gây ra."
+    },
+    {
+      "id": "x5-229",
+      "level": 2,
+      "q": "The new tram line runs ------- the river before turning inland toward the university campus.",
+      "options": [
+        "amid",
+        "aboard",
+        "among",
+        "along"
+      ],
+      "answer": 3,
+      "category": "preposition",
+      "explain_vi": "'run along the river' = chạy dọc theo con sông. 'among' dùng cho vị trí giữa nhiều vật thể số nhiều, không hợp với một con sông.",
+      "translation_vi": "Tuyến xe điện mới chạy dọc bờ sông trước khi rẽ vào phía trong hướng tới khuôn viên trường đại học."
+    },
+    {
+      "id": "x5-230",
+      "level": 3,
+      "q": "The new accounting software is ------- with features that smaller firms will probably never use.",
+      "options": [
+        "ample",
+        "copious",
+        "replete",
+        "numerous"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'be replete with' = đầy ắp, có rất nhiều. 'copious', 'numerous', 'ample' đều nói về số lượng lớn nhưng đứng trước danh từ, không đi với cấu trúc 'be ... with'.",
+      "translation_vi": "Phần mềm kế toán mới đầy ắp những tính năng mà các công ty nhỏ có lẽ sẽ không bao giờ dùng đến."
+    },
+    {
+      "id": "x5-231",
+      "level": 2,
+      "q": "Applicants must submit their portfolios ------- through the recruitment portal rather than by regular mail.",
+      "options": [
+        "electronic",
+        "electronically",
+        "electronics",
+        "electron"
+      ],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "Câu đã đủ động từ và tân ngữ, chỗ trống bổ nghĩa cho 'submit' nên cần trạng từ 'electronically'. 'electronic' là tính từ, phải đứng trước danh từ.",
+      "translation_vi": "Ứng viên phải nộp hồ sơ năng lực dưới dạng điện tử qua cổng tuyển dụng thay vì gửi qua đường bưu điện."
+    },
+    {
+      "id": "x5-232",
+      "level": 3,
+      "q": "The company has six regional offices, two of ------- are scheduled to close at the end of the year.",
+      "options": [
+        "which",
+        "whom",
+        "that",
+        "them"
+      ],
+      "answer": 0,
+      "category": "relative",
+      "explain_vi": "Mệnh đề quan hệ 'two of which are ...' nối với 'offices' (vật). 'them' khiến câu có hai mệnh đề độc lập chỉ ngăn bằng dấu phẩy, sai ngữ pháp; 'whom' chỉ dùng cho người.",
+      "translation_vi": "Công ty có sáu văn phòng khu vực, trong đó hai văn phòng dự kiến đóng cửa vào cuối năm."
+    },
+    {
+      "id": "x5-233",
+      "level": 2,
+      "q": "The director's comments were taken out of ------- in the article, so the newspaper printed a clarification.",
+      "options": [
+        "content",
+        "contact",
+        "context",
+        "contest"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'take something out of context' = trích dẫn tách khỏi ngữ cảnh, nên báo phải đính chính. 'content' (nội dung) trông gần giống nhưng không có cụm 'out of content'.",
+      "translation_vi": "Phát biểu của giám đốc bị trích dẫn sai ngữ cảnh trong bài báo, vì vậy tờ báo đã đăng lời đính chính."
+    },
+    {
+      "id": "x5-234",
+      "level": 3,
+      "q": "The safety inspector recommended that the emergency exit ------- repainted before the building reopens to the public.",
+      "options": [
+        "will be",
+        "being",
+        "be",
+        "to be"
+      ],
+      "answer": 2,
+      "category": "verb-tense",
+      "explain_vi": "Sau 'recommend that' dùng thức giả định: S + động từ nguyên mẫu, ở đây là bị động 'be repainted'. 'will be' sai vì mệnh đề khuyến nghị không dùng thì tương lai.",
+      "translation_vi": "Thanh tra an toàn khuyến nghị sơn lại lối thoát hiểm trước khi tòa nhà mở cửa lại cho công chúng."
+    },
+    {
+      "id": "x5-235",
+      "level": 2,
+      "q": "The new café is ------- located near two subway stations, making it popular with commuters.",
+      "options": [
+        "eventually",
+        "conveniently",
+        "mutually",
+        "urgently"
+      ],
+      "answer": 1,
+      "category": "adverb",
+      "explain_vi": "'conveniently located' = có vị trí thuận tiện, hợp với 'near two subway stations'. 'eventually' (cuối cùng thì) không mô tả vị trí.",
+      "translation_vi": "Quán cà phê mới có vị trí thuận tiện gần hai ga tàu điện ngầm nên rất được người đi làm ưa chuộng."
+    },
+    {
+      "id": "x5-236",
+      "level": 2,
+      "q": "The security deposit becomes nonrefundable ------- the reservation has been confirmed by e-mail.",
+      "options": [
+        "following",
+        "upon",
+        "then",
+        "once"
+      ],
+      "answer": 3,
+      "category": "conjunction",
+      "explain_vi": "Sau chỗ trống là mệnh đề hoàn chỉnh nên cần liên từ 'once' = một khi. 'upon' và 'following' gần nghĩa nhưng là giới từ, chỉ đi với cụm danh từ.",
+      "translation_vi": "Tiền đặt cọc sẽ không được hoàn lại một khi việc đặt chỗ đã được xác nhận qua e-mail."
+    },
+    {
+      "id": "x5-237",
+      "level": 3,
+      "q": "The spokesperson's vague replies were ------- of the company's reluctance to discuss the product recall.",
+      "options": [
+        "indicating",
+        "indication",
+        "indicator",
+        "indicative"
+      ],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "'be indicative of' = cho thấy, là dấu hiệu của. 'indication' cần mạo từ 'an' và không hợp với chủ ngữ số nhiều; 'indicating' là ngoại động từ nên không có 'of' theo sau.",
+      "translation_vi": "Những câu trả lời mơ hồ của người phát ngôn cho thấy công ty ngần ngại bàn về việc thu hồi sản phẩm."
+    },
+    {
+      "id": "x5-238",
+      "level": 2,
+      "q": "After months of negotiation, the two airlines ------- an agreement to share airport lounges across Southeast Asia.",
+      "options": [
+        "consented",
+        "reached",
+        "arrived",
+        "concurred"
+      ],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "'reach an agreement' = đạt được thỏa thuận; chỗ trống cần ngoại động từ vì theo sau là tân ngữ 'an agreement'. 'arrived' phải có 'at', 'consented' phải có 'to' nên đều sai.",
+      "translation_vi": "Sau nhiều tháng đàm phán, hai hãng hàng không đã đạt được thỏa thuận dùng chung phòng chờ sân bay trên khắp Đông Nam Á."
+    },
+    {
+      "id": "x5-239",
+      "level": 3,
+      "q": "The more frequently the machine is serviced, the ------- it is to break down during production.",
+      "options": [
+        "less likely",
+        "likely",
+        "unlikely",
+        "least likely"
+      ],
+      "answer": 0,
+      "category": "comparison",
+      "explain_vi": "Cấu trúc so sánh kép 'the more ..., the less ...' cần dạng so sánh hơn ở cả hai vế. 'unlikely' hợp nghĩa nhưng không phải dạng so sánh hơn.",
+      "translation_vi": "Máy càng được bảo dưỡng thường xuyên thì càng ít có khả năng hỏng trong quá trình sản xuất."
+    },
+    {
+      "id": "x5-240",
+      "level": 2,
+      "q": "------- the exception of the gift shop, all areas of the castle are accessible by wheelchair.",
+      "options": [
+        "With",
+        "In",
+        "By",
+        "On"
+      ],
+      "answer": 0,
+      "category": "preposition",
+      "explain_vi": "Cụm cố định 'with the exception of' = ngoại trừ. 'By', 'In', 'On' không kết hợp với 'the exception of'.",
+      "translation_vi": "Ngoại trừ cửa hàng quà tặng, tất cả các khu vực của lâu đài đều có lối đi cho xe lăn."
+    },
+    {
+      "id": "x5-241",
+      "level": 3,
+      "q": "The city council voted to ------- the outdated parking ordinance, which had been in force since 1974.",
+      "options": [
+        "resign",
+        "refute",
+        "recede",
+        "repeal"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'repeal an ordinance/a law' = bãi bỏ một quy định, luật. 'refute' là bác bỏ một lập luận hay cáo buộc, không dùng cho văn bản luật đang có hiệu lực.",
+      "translation_vi": "Hội đồng thành phố đã bỏ phiếu bãi bỏ quy định đỗ xe lỗi thời, vốn có hiệu lực từ năm 1974."
+    },
+    {
+      "id": "x5-242",
+      "level": 2,
+      "q": "All laboratory equipment ------- thoroughly after each use in accordance with the hygiene guidelines.",
+      "options": [
+        "must have cleaned",
+        "must be cleaned",
+        "must clean",
+        "must be cleaning"
+      ],
+      "answer": 1,
+      "category": "passive",
+      "explain_vi": "Thiết bị được con người lau chùi nên cần bị động với động từ khuyết thiếu: 'must be cleaned'. 'must clean' là chủ động và thiếu tân ngữ.",
+      "translation_vi": "Mọi thiết bị phòng thí nghiệm phải được làm sạch kỹ lưỡng sau mỗi lần sử dụng theo hướng dẫn vệ sinh."
+    },
+    {
+      "id": "x5-243",
+      "level": 2,
+      "q": "Ms. Adeyemi's ------- with local suppliers has helped the restaurant secure better prices for fresh produce.",
+      "options": [
+        "familiar",
+        "familiarly",
+        "familiarize",
+        "familiarity"
+      ],
+      "answer": 3,
+      "category": "word-form",
+      "explain_vi": "Sau sở hữu cách 'Ms. Adeyemi's' và trước 'with' cần danh từ làm chủ ngữ: 'familiarity with' = sự quen thuộc với. 'familiar' cũng đi với 'with' nhưng là tính từ nên không làm chủ ngữ được.",
+      "translation_vi": "Việc cô Adeyemi quen biết các nhà cung cấp địa phương đã giúp nhà hàng có được giá tốt hơn cho nông sản tươi."
+    },
+    {
+      "id": "x5-244",
+      "level": 2,
+      "q": "Sales of the portable heater fell ------- of expectations, largely because of an unusually warm winter.",
+      "options": [
+        "less",
+        "short",
+        "low",
+        "under"
+      ],
+      "answer": 1,
+      "category": "vocabulary",
+      "explain_vi": "Thành ngữ 'fall short of expectations' = không đạt kỳ vọng. 'low' và 'under' cùng gợi ý mức thấp nhưng không kết hợp với 'of' trong cấu trúc này.",
+      "translation_vi": "Doanh số máy sưởi di động không đạt kỳ vọng, phần lớn do mùa đông ấm bất thường."
+    },
+    {
+      "id": "x5-245",
+      "level": 3,
+      "q": "Staff were asked not to discuss the merger ------- the news affect the share price before the announcement.",
+      "options": [
+        "lest",
+        "whereas",
+        "although",
+        "because"
+      ],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "'lest + S + động từ nguyên mẫu' = kẻo, để tránh việc; động từ 'affect' không chia dù chủ ngữ 'the news' số ít chính là dấu hiệu. Sau 'because' động từ phải được chia.",
+      "translation_vi": "Nhân viên được yêu cầu không bàn về vụ sáp nhập, kẻo tin tức ảnh hưởng đến giá cổ phiếu trước khi có thông báo."
+    },
+    {
+      "id": "x5-246",
+      "level": 2,
+      "q": "Mr. Takeda was the only ------- in the pilot program who completed all eight modules on schedule.",
+      "options": [
+        "participated",
+        "participating",
+        "participant",
+        "participation"
+      ],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Mệnh đề 'who completed' cho thấy cần danh từ chỉ người: 'participant' = người tham gia. 'participation' cũng là danh từ nhưng chỉ sự tham gia, không thể đi với 'who'.",
+      "translation_vi": "Ông Takeda là người tham gia duy nhất trong chương trình thí điểm hoàn thành đúng hạn cả tám học phần."
+    },
+    {
+      "id": "x5-247",
+      "level": 2,
+      "q": "The pharmaceutical firm has ------- a reputation for developing affordable treatments for rare diseases.",
+      "options": [
+        "performed",
+        "reached",
+        "earned",
+        "awarded"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'earn a reputation for' = tạo dựng được danh tiếng về. 'awarded' là trao thưởng cho người khác, còn 'reached' đi với mục tiêu, thỏa thuận chứ không đi với 'reputation'.",
+      "translation_vi": "Công ty dược phẩm này đã tạo dựng được danh tiếng nhờ phát triển các phương pháp điều trị giá phải chăng cho bệnh hiếm gặp."
+    },
+    {
+      "id": "x5-248",
+      "level": 3,
+      "q": "The building's heating system must be inspected ------- intervals of no more than twelve months.",
+      "options": [
+        "at",
+        "for",
+        "in",
+        "on"
+      ],
+      "answer": 0,
+      "category": "preposition",
+      "explain_vi": "Cụm cố định 'at intervals of' = theo từng khoảng cách thời gian. 'in' dễ nhầm vì hay đi với tháng ('in twelve months') nhưng danh từ ngay sau chỗ trống là 'intervals'.",
+      "translation_vi": "Hệ thống sưởi của tòa nhà phải được kiểm tra định kỳ, mỗi lần cách nhau không quá mười hai tháng."
+    },
+    {
+      "id": "x5-249",
+      "level": 2,
+      "q": "By the time the new stadium opens next spring, the city ------- more than $90 million on the project.",
+      "options": [
+        "will have spent",
+        "has been spending",
+        "is spending",
+        "had spent"
+      ],
+      "answer": 0,
+      "category": "verb-tense",
+      "explain_vi": "'By the time + hiện tại đơn' chỉ mốc tương lai ('next spring') nên mệnh đề chính dùng tương lai hoàn thành 'will have spent'. 'had spent' chỉ dùng khi mốc thời gian ở quá khứ.",
+      "translation_vi": "Đến khi sân vận động mới mở cửa vào mùa xuân tới, thành phố sẽ đã chi hơn 90 triệu đô la cho dự án."
+    },
+    {
+      "id": "x5-250",
+      "level": 2,
+      "q": "The board has granted the interim director full ------- to approve purchases of up to $50,000.",
+      "options": [
+        "dominance",
+        "influence",
+        "mastery",
+        "authority"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'full authority to do something' = toàn quyền làm việc gì. 'influence' (ảnh hưởng) đi với 'over/on' chứ không theo sau bởi 'to approve', và không phải thứ hội đồng 'grant'.",
+      "translation_vi": "Hội đồng quản trị đã trao cho giám đốc tạm quyền toàn quyền phê duyệt các khoản mua sắm tối đa 50.000 đô la."
+    },
+    {
+      "id": "x5-251",
+      "level": 2,
+      "q": "The architect's design received praise for its ------- of traditional materials and modern construction techniques.",
+      "options": [
+        "combined",
+        "combinable",
+        "combination",
+        "combines"
+      ],
+      "answer": 2,
+      "category": "word-form",
+      "explain_vi": "Sau tính từ sở hữu 'its' và trước 'of' cần danh từ: 'combination of A and B' = sự kết hợp giữa A và B. 'combined' là phân từ, không thể đứng một mình trước 'of'.",
+      "translation_vi": "Thiết kế của kiến trúc sư được khen ngợi nhờ sự kết hợp giữa vật liệu truyền thống và kỹ thuật xây dựng hiện đại."
+    },
+    {
+      "id": "x5-252",
+      "level": 2,
+      "q": "Because the assistant was on leave, Mr. Rahimi had to prepare the presentation slides -------.",
+      "options": [
+        "he",
+        "his",
+        "himself",
+        "him"
+      ],
+      "answer": 2,
+      "category": "pronoun",
+      "explain_vi": "Câu đã đủ chủ ngữ và tân ngữ; đại từ phản thân 'himself' nhấn mạnh tự ông ấy làm. 'him' là tân ngữ nhưng vị trí tân ngữ đã có 'the presentation slides'.",
+      "translation_vi": "Vì trợ lý đang nghỉ phép, ông Rahimi phải tự mình chuẩn bị các trang trình chiếu."
+    },
+    {
+      "id": "x5-253",
+      "level": 2,
+      "q": "The evening ferry was ------- full, with only a handful of seats left on the lower deck.",
+      "options": [
+        "nearly",
+        "closely",
+        "highly",
+        "shortly"
+      ],
+      "answer": 0,
+      "category": "adverb",
+      "explain_vi": "'nearly full' = gần như kín chỗ, khớp với 'only a handful of seats left'. 'closely' nghĩa là chặt chẽ, kỹ lưỡng, không mang nghĩa gần như.",
+      "translation_vi": "Chuyến phà buổi tối gần như kín chỗ, chỉ còn một vài ghế ở boong dưới."
+    },
+    {
+      "id": "x5-254",
+      "level": 3,
+      "q": "Scarcely had the doors opened ------- shoppers began lining up at the electronics counter.",
+      "options": [
+        "then",
+        "when",
+        "unless",
+        "that"
+      ],
+      "answer": 1,
+      "category": "conjunction",
+      "explain_vi": "Cấu trúc đảo ngữ 'Scarcely had S + V3 when ...' = vừa mới ... thì. 'then' cũng gợi ý trình tự nhưng là trạng từ, không nối được hai mệnh đề.",
+      "translation_vi": "Cửa vừa mở thì khách mua sắm đã bắt đầu xếp hàng ở quầy điện tử."
+    },
+    {
+      "id": "x5-255",
+      "level": 3,
+      "q": "The prize will be given to ------- submits the most innovative design before the end of September.",
+      "options": [
+        "whom",
+        "whoever",
+        "whose",
+        "whomever"
+      ],
+      "answer": 1,
+      "category": "relative",
+      "explain_vi": "Đại từ quan hệ phải làm chủ ngữ của 'submits' nên dùng 'whoever' = bất cứ ai. 'whomever' hấp dẫn vì đứng sau 'to', nhưng nó là dạng tân ngữ, không làm chủ ngữ được.",
+      "translation_vi": "Giải thưởng sẽ được trao cho người nộp thiết kế sáng tạo nhất trước cuối tháng Chín."
+    },
+    {
+      "id": "x5-256",
+      "level": 3,
+      "q": "The city's transportation department has ------- $4 million for repairs to the Harbor Street bridge.",
+      "options": [
+        "commissioned",
+        "enlisted",
+        "nominated",
+        "earmarked"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'earmark money for something' = dành riêng một khoản tiền cho mục đích nào đó. 'nominated' dùng cho người được đề cử; 'commissioned' là đặt làm một công trình, không đi với số tiền.",
+      "translation_vi": "Sở giao thông thành phố đã dành riêng 4 triệu đô la để sửa chữa cầu Harbor Street."
+    },
+    {
+      "id": "x5-257",
+      "level": 2,
+      "q": "Residents strongly object to ------- the historic theater in order to make room for a parking structure.",
+      "options": [
+        "demolishing",
+        "be demolished",
+        "have demolished",
+        "demolish"
+      ],
+      "answer": 0,
+      "category": "gerund-infinitive",
+      "explain_vi": "'object to' có 'to' là giới từ nên theo sau là V-ing: 'demolishing'. 'demolish' là bẫy vì nhiều người tưởng 'to' là dấu hiệu động từ nguyên mẫu.",
+      "translation_vi": "Cư dân phản đối mạnh mẽ việc phá dỡ nhà hát lịch sử để lấy chỗ xây bãi đỗ xe nhiều tầng."
+    },
+    {
+      "id": "x5-258",
+      "level": 2,
+      "q": "The ------- seats for Saturday's performance will be offered to theater subscribers at half price.",
+      "options": [
+        "remaining",
+        "remained",
+        "remains",
+        "remainder"
+      ],
+      "answer": 0,
+      "category": "word-form",
+      "explain_vi": "'remaining' là tính từ nghĩa là còn lại, đứng trước 'seats'. 'remained' sai vì 'remain' là nội động từ, không có dạng phân từ bị động làm tính từ.",
+      "translation_vi": "Những ghế còn lại cho buổi diễn thứ Bảy sẽ được bán cho khách đăng ký dài hạn của nhà hát với nửa giá."
+    },
+    {
+      "id": "x5-259",
+      "level": 2,
+      "q": "The bridge was completed on time ------- several design changes requested late in the construction phase.",
+      "options": [
+        "even though",
+        "as if",
+        "in spite of",
+        "nevertheless"
+      ],
+      "answer": 2,
+      "category": "preposition",
+      "explain_vi": "Sau chỗ trống là cụm danh từ 'several design changes' (có 'requested' là phân từ rút gọn) nên cần giới từ 'in spite of'. 'even though' cùng nghĩa nhượng bộ nhưng phải theo sau bởi mệnh đề.",
+      "translation_vi": "Cây cầu được hoàn thành đúng hạn bất chấp một số thay đổi thiết kế được yêu cầu vào cuối giai đoạn thi công."
+    },
+    {
+      "id": "x5-260",
+      "level": 2,
+      "q": "Only ------- damage was done to the shipment, so the client accepted it at the original price.",
+      "options": [
+        "artificial",
+        "elementary",
+        "superficial",
+        "introductory"
+      ],
+      "answer": 2,
+      "category": "vocabulary",
+      "explain_vi": "'superficial damage' = hư hại nhẹ ở bề mặt, nên khách vẫn nhận hàng đúng giá. 'elementary' nghĩa là cơ bản, sơ cấp (kiến thức, khóa học), không mô tả mức độ hư hại.",
+      "translation_vi": "Lô hàng chỉ bị hư hại nhẹ bên ngoài, vì vậy khách hàng đã nhận hàng với giá ban đầu."
+    },
+    {
+      "id": "x5-261",
+      "level": 2,
+      "q": "------- of the equipment stored in the basement was damaged when a water pipe burst.",
+      "options": [
+        "Several",
+        "Many",
+        "Few",
+        "Much"
+      ],
+      "answer": 3,
+      "category": "quantifier",
+      "explain_vi": "'equipment' là danh từ không đếm được và động từ là 'was' nên dùng 'Much'. 'Many', 'Few', 'Several' đều cần danh từ đếm được số nhiều.",
+      "translation_vi": "Phần lớn thiết bị cất dưới tầng hầm đã bị hư hỏng khi một ống nước bị vỡ."
+    },
+    {
+      "id": "x5-262",
+      "level": 3,
+      "q": "The board regards the acquisition of Penrose Media as ------- to its long-term growth strategy.",
+      "options": [
+        "integration",
+        "integral",
+        "integrity",
+        "integrate"
+      ],
+      "answer": 1,
+      "category": "word-form",
+      "explain_vi": "'regard something as + tính từ'; 'integral to' = không thể thiếu đối với. 'integration' là danh từ, đi với 'into/with' và không diễn đạt được tầm quan trọng ở đây.",
+      "translation_vi": "Hội đồng quản trị coi việc mua lại Penrose Media là phần không thể thiếu trong chiến lược tăng trưởng dài hạn."
+    },
+    {
+      "id": "x5-263",
+      "level": 3,
+      "q": "Heavy snowfall ------- the delivery of construction materials, pushing the opening of the clinic back to April.",
+      "options": [
+        "abstained",
+        "hesitated",
+        "intruded",
+        "impeded"
+      ],
+      "answer": 3,
+      "category": "vocabulary",
+      "explain_vi": "'impede' là ngoại động từ nghĩa là cản trở, có thể nhận tân ngữ 'the delivery'. 'intruded' phải có 'on', 'abstained' phải có 'from', 'hesitated' không có tân ngữ.",
+      "translation_vi": "Tuyết rơi dày đã cản trở việc giao vật liệu xây dựng, khiến ngày khai trương phòng khám bị lùi đến tháng Tư."
+    },
+    {
+      "id": "x5-264",
+      "level": 3,
+      "q": "------- in both English and Korean, the user manual is suitable for customers in several markets.",
+      "options": [
+        "To write",
+        "Written",
+        "Having written",
+        "Writing"
+      ],
+      "answer": 1,
+      "category": "passive",
+      "explain_vi": "Mệnh đề rút gọn có chủ ngữ 'the user manual' (được viết) nên dùng quá khứ phân từ 'Written'. 'Having written' là chủ động, hàm ý quyển hướng dẫn tự viết.",
+      "translation_vi": "Được viết bằng cả tiếng Anh và tiếng Hàn, sách hướng dẫn sử dụng phù hợp với khách hàng ở nhiều thị trường."
+    },
+    {
+      "id": "x5-265",
+      "level": 2,
+      "q": "The prototype performed well in every test; -------, the engineers want to modify its cooling system.",
+      "options": [
+        "even so",
+        "even though",
+        "in spite of",
+        "whereas"
+      ],
+      "answer": 0,
+      "category": "conjunction",
+      "explain_vi": "Giữa dấu chấm phẩy và dấu phẩy cần trạng từ liên kết: 'even so' = dù vậy. 'even though' là liên từ nên không thể đứng riêng trước dấu phẩy.",
+      "translation_vi": "Nguyên mẫu hoạt động tốt trong mọi thử nghiệm; dù vậy, các kỹ sư vẫn muốn điều chỉnh hệ thống làm mát của nó."
+    }
+  ]
+}

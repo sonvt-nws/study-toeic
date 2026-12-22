@@ -123,12 +123,13 @@ export function WeekExam() {
       <PageHeader back="/" title={`📝 Bài kiểm tra tuần ${week}`} subtitle={w.title_vi} />
       {p.isLocked(week)
         ? <Card><Result status="warning" title="Tuần này đang khoá" subTitle={`Hãy đạt bài kiểm tra tuần ${p.openWeek} trước.`} extra={<Link to={`/test/week/${p.openWeek}`}><Button type="primary">Bài kiểm tra tuần {p.openWeek}</Button></Link>} /></Card>
-        : <Exam key={week} w={w} last={week === roadmap.weeks.length} />}
+        : <Exam key={week} w={w} upcoming={roadmap.weeks.filter((x) => x.week >= week && x.exam).map((x) => x.exam)} />}
     </div>
   )
 }
 
-function Exam({ w, last }) {
+function Exam({ w, upcoming }) {
+  const last = upcoming.length === 1
   const { exam, week } = w
   const { data: m } = useManifest()
   const { data: strat } = useData('strategies.json')
@@ -149,7 +150,7 @@ function Exam({ w, last }) {
     if (!m) return
     let alive = true
     setSections(null); setErr(null)
-    buildWeekExam(m, exam).then((x) => alive && setSections(x)).catch((x) => alive && setErr(x))
+    buildWeekExam(m, exam, upcoming).then((x) => alive && setSections(x)).catch((x) => alive && setErr(x))
     return () => { alive = false }
   }, [m, round]) // eslint-disable-line
 

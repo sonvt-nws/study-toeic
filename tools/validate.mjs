@@ -52,8 +52,7 @@ for (const f of files('grammar')) {
   if (!j.sections?.length) err(f, 'thiếu sections')
   j.exercises?.forEach((e, i) => mcq(f, `bài tập ${i + 1}`, e, 4))
 }
-for (const f of files('listening')) {
-  const j = read('listening/' + f); if (!j) continue
+function checkListening(f, j) {
   audioRefs(f, j)
   j.items.forEach((it) => {
     uniq(f, it.id)
@@ -64,8 +63,7 @@ for (const f of files('listening')) {
     }
   })
 }
-for (const f of files('reading')) {
-  const j = read('reading/' + f); if (!j) continue
+function checkReading(f, j) {
   j.items.forEach((it) => {
     uniq(f, it.id)
     if (j.part === 5) mcq(f, it.id, it, 4)
@@ -74,6 +72,14 @@ for (const f of files('reading')) {
       it.questions?.forEach((q, k) => mcq(f, `${it.id} Q${k + 1}`, q, 4))
     }
   })
+}
+for (const f of files('listening')) { const j = read('listening/' + f); if (j) checkListening(f, j) }
+for (const f of files('reading')) { const j = read('reading/' + f); if (j) checkReading(f, j) }
+// kho riêng của bài kiểm tra tuần: câu nghe bắt buộc phải có audio
+for (const f of files('exam')) {
+  const j = read('exam/' + f); if (!j) continue
+  if (!['1', '2', '3', '4', '5', '6', '7s', '7m'].includes(j.key)) err(f, `key lạ ${j.key}`)
+  if (j.part <= 4) { checkListening(f, j); j.items.forEach((it) => { if (!it.audio) err(f, it.id + ': thiếu audio') }) } else checkReading(f, j)
 }
 for (const d of ['speaking', 'writing']) {
   for (const f of files(d)) {

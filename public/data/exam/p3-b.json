@@ -1,0 +1,1703 @@
+{
+  "part": 3,
+  "key": "3",
+  "title": "Conversations (Exam Set B)",
+  "title_vi": "Hội thoại (Đề kiểm tra – Bộ B)",
+  "directions_vi": "Bạn sẽ nghe các đoạn hội thoại giữa hai hoặc ba người. Mỗi đoạn có 3 câu hỏi, mỗi câu có 4 lựa chọn. Hãy chọn đáp án đúng nhất.",
+  "items": [
+    {
+      "id": "x3-019",
+      "level": 2,
+      "accent": "AU",
+      "topic": "real estate",
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Welcome to Juniper Shared Offices. Are you here for the tour?"
+        },
+        {
+          "speaker": "W",
+          "text": "Yes, I'm Tala Reyes. I've been doing bookkeeping at my kitchen table for three years, and it's getting hard to concentrate at home."
+        },
+        {
+          "speaker": "M",
+          "text": "We hear that a lot. We've got two plans: an open desk you book by the day, or a private room on a monthly contract."
+        },
+        {
+          "speaker": "W",
+          "text": "My clients' financial records are confidential, so I'd want a door I can lock."
+        },
+        {
+          "speaker": "M",
+          "text": "The private room, then. There's one on the second floor, facing the garden. Members also get five free hours a month in our meeting rooms."
+        },
+        {
+          "speaker": "W",
+          "text": "That's generous. Can I see the room now?"
+        },
+        {
+          "speaker": "M",
+          "text": "The last tenant was moving out this morning, so let me make sure it's empty first. Take a seat for a moment."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What does the woman say about working at home?",
+          "options": [
+            "It is difficult to focus.",
+            "Her clients dislike visiting.",
+            "The Internet is slow.",
+            "It costs too much."
+          ],
+          "answer": 0,
+          "explain_vi": "\"it's getting hard to concentrate at home\" → khó tập trung. Cô không phàn nàn về chi phí hay Internet."
+        },
+        {
+          "q": "Why does the woman want a private room?",
+          "options": [
+            "To hold weekly staff meetings",
+            "To enjoy a view of the garden",
+            "To protect sensitive information",
+            "To store some large equipment"
+          ],
+          "answer": 2,
+          "explain_vi": "\"My clients' financial records are confidential, so I'd want a door I can lock\" → bảo vệ thông tin mật. Hướng nhìn ra vườn chỉ là chi tiết người đàn ông thêm vào."
+        },
+        {
+          "q": "What will the man most likely do next?",
+          "options": [
+            "Introduce a tenant",
+            "Print a contract",
+            "Move some boxes",
+            "Check on a room"
+          ],
+          "answer": 3,
+          "explain_vi": "\"let me make sure it's empty first\" → đi kiểm tra căn phòng đã trống chưa. Người thuê cũ tự chuyển đồ, anh không khuân giúp."
+        }
+      ],
+      "translation_vi": "M: Chào mừng đến Juniper Shared Offices. Cô đến để tham quan phải không? W: Vâng, tôi là Tala Reyes. Ba năm nay tôi làm kế toán ngay ở bàn bếp, và ở nhà ngày càng khó tập trung. M: Nhiều người cũng nói vậy. Chúng tôi có hai gói: bàn mở đặt theo ngày, hoặc phòng riêng hợp đồng theo tháng. W: Hồ sơ tài chính của khách tôi là tài liệu mật nên tôi muốn có cửa khóa được. M: Vậy là phòng riêng. Có một phòng ở tầng hai nhìn ra vườn. Thành viên còn được dùng phòng họp miễn phí năm giờ mỗi tháng. W: Hào phóng quá. Tôi xem phòng ngay được không? M: Sáng nay người thuê trước đang dọn đi, để tôi xem phòng đã trống chưa. Cô ngồi chờ một lát nhé.",
+      "audio_marks": [
+        0.3,
+        6.37,
+        16.68,
+        25.49,
+        31.82,
+        42.74,
+        47.6
+      ],
+      "audio": "assets/audio/listening/x3-019.mp3"
+    },
+    {
+      "id": "x3-020",
+      "level": 2,
+      "accent": "CA",
+      "topic": "tourism",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Hello, Seabright Boat Tours."
+        },
+        {
+          "speaker": "M",
+          "text": "Hi, I'd like to arrange a boat trip for five clients from Brazil on the fourteenth. I'm looking at your schedule."
+        },
+        {
+          "speaker": "W",
+          "text": "Wonderful. All of our tours still have space that day. When are your guests available?"
+        },
+        {
+          "speaker": "M",
+          "text": "They're visiting our factory first, and that finishes at ten thirty. Then they have to be at the airport by four."
+        },
+        {
+          "speaker": "W",
+          "text": "I see one tour that fits between those times."
+        },
+        {
+          "speaker": "M",
+          "text": "So do I. Is food served on board?"
+        },
+        {
+          "speaker": "W",
+          "text": "Just snacks, but our passengers get fifteen percent off at the Anchor Café by the dock."
+        },
+        {
+          "speaker": "M",
+          "text": "Great. Let's go ahead and book, then."
+        },
+        {
+          "speaker": "W",
+          "text": "Sure. I'll need everyone's full name for our safety records."
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Seabright Boat Tours",
+        "rows": [
+          [
+            "Tour",
+            "Departs",
+            "Returns"
+          ],
+          [
+            "Whale Tour",
+            "8:00 A.M.",
+            "12:00 P.M."
+          ],
+          [
+            "Lighthouse Tour",
+            "9:00 A.M.",
+            "11:00 A.M."
+          ],
+          [
+            "Island Tour",
+            "11:30 A.M.",
+            "1:30 P.M."
+          ],
+          [
+            "Sunset Tour",
+            "5:00 P.M.",
+            "7:30 P.M."
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "q": "Who is the trip for?",
+          "options": [
+            "A group of students",
+            "The man's family",
+            "Some overseas clients",
+            "Some factory workers"
+          ],
+          "answer": 2,
+          "explain_vi": "\"a boat trip for five clients from Brazil\" → khách hàng nước ngoài. Nhà máy là nơi các khách này đến thăm."
+        },
+        {
+          "q": "Look at the graphic. Which tour will the man most likely book?",
+          "options": [
+            "Whale Tour",
+            "Island Tour",
+            "Sunset Tour",
+            "Lighthouse Tour"
+          ],
+          "answer": 1,
+          "explain_vi": "Khách rảnh sau mười giờ rưỡi và phải có mặt ở sân bay trước bốn giờ → chỉ Island Tour (11:30 A.M. – 1:30 P.M.) nằm gọn trong khoảng đó. Sunset Tour khởi hành lúc 5 giờ là quá muộn."
+        },
+        {
+          "q": "What does the woman ask the man to provide?",
+          "options": [
+            "The guests' flight details",
+            "The passengers' names",
+            "A credit card number",
+            "A choice of snacks"
+          ],
+          "answer": 1,
+          "explain_vi": "\"I'll need everyone's full name for our safety records\" → họ tên hành khách. Cô không hỏi chi tiết chuyến bay."
+        }
+      ],
+      "translation_vi": "W: Xin chào, Seabright Boat Tours. M: Chào cô, tôi muốn đặt chuyến đi thuyền cho năm khách hàng từ Brazil vào ngày mười bốn. Tôi đang xem lịch của bên cô. W: Tuyệt vời. Hôm đó mọi tour đều còn chỗ. Khi nào khách của anh rảnh? M: Họ thăm nhà máy trước, mười rưỡi xong. Sau đó họ phải có mặt ở sân bay trước bốn giờ. W: Tôi thấy có một tour vừa khoảng thời gian đó. M: Tôi cũng thấy. Trên thuyền có phục vụ đồ ăn không? W: Chỉ có đồ ăn nhẹ, nhưng hành khách được giảm mười lăm phần trăm ở quán Anchor Café cạnh bến. M: Tốt quá. Vậy ta đặt luôn nhé. W: Vâng. Tôi cần họ tên đầy đủ của mọi người để lưu hồ sơ an toàn.",
+      "audio_marks": [
+        0.3,
+        3.9,
+        12.32,
+        20.45,
+        28.94,
+        33.09,
+        37.84,
+        44.34,
+        48.94
+      ],
+      "audio": "assets/audio/listening/x3-020.mp3"
+    },
+    {
+      "id": "x3-021",
+      "level": 3,
+      "accent": "US",
+      "topic": "architecture",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Thanks for bringing the revised drawings. I'm eager to see what you've done with the reading room."
+        },
+        {
+          "speaker": "M",
+          "text": "As you requested, we've kept the original wooden ceiling. The big change is the south wall, which is now almost entirely glass."
+        },
+        {
+          "speaker": "W",
+          "text": "It's stunning. My worry is the rare book collection, though. Wouldn't all that sunlight fade the pages?"
+        },
+        {
+          "speaker": "W2",
+          "text": "We thought about that. The glass has a coating that blocks ultraviolet light."
+        },
+        {
+          "speaker": "M",
+          "text": "We've used the same material at two museums, and neither has reported any issues."
+        },
+        {
+          "speaker": "W",
+          "text": "That's reassuring. The trustees vote on the design next Thursday, and they'll raise exactly the same question. Could one of you come along and explain it?"
+        },
+        {
+          "speaker": "W2",
+          "text": "I'd be glad to. I'll bring a sample of the glass so they can see it for themselves."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "Who most likely is the man?",
+          "options": [
+            "A museum guide",
+            "A librarian",
+            "A book dealer",
+            "An architect"
+          ],
+          "answer": 3,
+          "explain_vi": "Anh trình bày \"the revised drawings\" và giải thích thay đổi ở bức tường phía nam → kiến trúc sư. Bảo tàng chỉ là nơi nhóm anh từng dùng loại kính này."
+        },
+        {
+          "q": "What concern is raised about the design?",
+          "options": [
+            "It could cause damage to books.",
+            "It does not follow safety rules.",
+            "It would reduce the space for readers.",
+            "It would hide an original ceiling."
+          ],
+          "answer": 0,
+          "explain_vi": "\"Wouldn't all that sunlight fade the pages?\" → lo ánh nắng làm hỏng sách quý. Trần gỗ gốc được giữ lại nên không phải mối lo."
+        },
+        {
+          "q": "What is scheduled for next Thursday?",
+          "options": [
+            "A delivery of glass",
+            "A visit to a museum",
+            "A vote by a board",
+            "The opening of a library"
+          ],
+          "answer": 2,
+          "explain_vi": "\"The trustees vote on the design next Thursday\" → hội đồng quản trị bỏ phiếu. Kính chỉ là mẫu mang đến cho họ xem."
+        }
+      ],
+      "translation_vi": "W: Cảm ơn hai bạn mang bản vẽ đã sửa đến. Tôi háo hức muốn xem phòng đọc thế nào. M: Theo yêu cầu của cô, chúng tôi giữ trần gỗ nguyên bản. Thay đổi lớn là bức tường phía nam, giờ gần như toàn kính. W: Đẹp quá. Nhưng tôi lo cho bộ sưu tập sách quý. Nắng nhiều vậy có làm phai trang sách không? W2: Chúng tôi đã tính đến. Kính có lớp phủ chặn tia cực tím. M: Chúng tôi đã dùng vật liệu này ở hai bảo tàng và chưa nơi nào báo có vấn đề. W: Vậy tôi yên tâm. Thứ Năm tới hội đồng quản trị bỏ phiếu về thiết kế và họ sẽ hỏi đúng câu này. Một trong hai bạn đến giải thích được không? W2: Rất sẵn lòng. Tôi sẽ mang mẫu kính để họ tận mắt xem.",
+      "audio_marks": [
+        0.3,
+        7.11,
+        16.54,
+        25.32,
+        31.99,
+        38.13,
+        49.5
+      ],
+      "audio": "assets/audio/listening/x3-021.mp3"
+    },
+    {
+      "id": "x3-022",
+      "level": 2,
+      "accent": "UK",
+      "topic": "publishing",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Morning, Rhys. Have you got the cover designs for Mr. Adeyemi's cookbook?"
+        },
+        {
+          "speaker": "M",
+          "text": "Yes, here are all three. I'm leaning towards the one with the painted bowl."
+        },
+        {
+          "speaker": "W",
+          "text": "The bowl's lovely, but look at the author's name. I had to put my glasses on."
+        },
+        {
+          "speaker": "M",
+          "text": "Fair point. I'll ask the illustrator to make the lettering bigger. Should she change the background as well?"
+        },
+        {
+          "speaker": "W",
+          "text": "No, the dark blue works. It'll stand out on a shelf."
+        },
+        {
+          "speaker": "M",
+          "text": "Good. When do the printers need the final file?"
+        },
+        {
+          "speaker": "W",
+          "text": "By the twentieth, but Mr. Adeyemi has to see it first, and he's filming in Lagos next week."
+        },
+        {
+          "speaker": "M",
+          "text": "Then I'd better get it to him before he flies out on Saturday."
+        },
+        {
+          "speaker": "W",
+          "text": "Please do. His assistant can give you the best e-mail address to use."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What are the speakers discussing?",
+          "options": [
+            "A restaurant menu",
+            "A cooking show",
+            "A book cover",
+            "A shop display"
+          ],
+          "answer": 2,
+          "explain_vi": "\"Have you got the cover designs for Mr. Adeyemi's cookbook?\" → bìa sách. Kệ hàng chỉ được nhắc khi nói màu bìa sẽ nổi bật."
+        },
+        {
+          "q": "What does the woman imply when she says, \"I had to put my glasses on\"?",
+          "options": [
+            "Some text is difficult to read.",
+            "A color is too bright.",
+            "A name is spelled incorrectly.",
+            "A picture has too many details."
+          ],
+          "answer": 0,
+          "explain_vi": "Cô vừa bảo nhìn tên tác giả, và anh đáp sẽ \"make the lettering bigger\" → chữ quá nhỏ, khó đọc. Không ai nói tên viết sai chính tả."
+        },
+        {
+          "q": "What does the man plan to do before Saturday?",
+          "options": [
+            "Deliver a file to the printers",
+            "Travel to a film location",
+            "Hire a different illustrator",
+            "Send a design to an author"
+          ],
+          "answer": 3,
+          "explain_vi": "\"I'd better get it to him before he flies out on Saturday\" → gửi thiết kế cho tác giả Adeyemi. File cho nhà in thì hạn là ngày hai mươi, sau khi tác giả xem."
+        }
+      ],
+      "translation_vi": "W: Chào Rhys. Anh có mẫu bìa cho cuốn sách nấu ăn của ông Adeyemi chưa? M: Rồi, đây là cả ba mẫu. Tôi nghiêng về mẫu có cái bát vẽ tay. W: Cái bát đẹp đấy, nhưng nhìn tên tác giả xem. Tôi phải đeo kính vào mới thấy. M: Đúng thật. Tôi sẽ nhờ họa sĩ làm chữ to hơn. Có cần đổi nền luôn không? W: Không, màu xanh đậm ổn rồi, sẽ nổi bật trên kệ. M: Tốt. Khi nào nhà in cần file cuối? W: Chậm nhất ngày hai mươi, nhưng ông Adeyemi phải xem trước, mà tuần sau ông ấy quay phim ở Lagos. M: Vậy tôi nên gửi cho ông ấy trước khi ông bay vào thứ Bảy. W: Anh làm thế nhé. Trợ lý của ông ấy sẽ cho anh địa chỉ email phù hợp nhất.",
+      "audio_marks": [
+        0.3,
+        7.42,
+        13.37,
+        20.06,
+        27.5,
+        33.78,
+        37.84,
+        45.44,
+        49.56
+      ],
+      "audio": "assets/audio/listening/x3-022.mp3"
+    },
+    {
+      "id": "x3-023",
+      "level": 3,
+      "accent": "AU",
+      "topic": "laboratory",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Hello, is that Samir? It's Yolanda from Westgate Calibration. I'm due to service your laboratory scales on the ninth, but our testing equipment won't be available that week."
+        },
+        {
+          "speaker": "M",
+          "text": "Oh, that's awkward. We've got an inspection on the twenty-second, and our certificates have to be up to date by then."
+        },
+        {
+          "speaker": "W",
+          "text": "I could come on the sixteenth instead, although it would have to be in the evening."
+        },
+        {
+          "speaker": "M",
+          "text": "Evening's better for us, actually. The scales are in constant use during the day."
+        },
+        {
+          "speaker": "W",
+          "text": "Good. Allow about three hours for all six. Please leave them switched on so they stay at a stable temperature."
+        },
+        {
+          "speaker": "M",
+          "text": "Will do. How soon do we get the certificates?"
+        },
+        {
+          "speaker": "W",
+          "text": "I'll upload them before I leave."
+        },
+        {
+          "speaker": "M",
+          "text": "Perfect. Security will need your vehicle registration number, so please text it to me."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "Why is the woman calling?",
+          "options": [
+            "To report the results of an inspection",
+            "To reschedule a service visit",
+            "To sell some laboratory equipment",
+            "To request a missing certificate"
+          ],
+          "answer": 1,
+          "explain_vi": "Lịch ngày chín không làm được vì \"our testing equipment won't be available that week\" và cô đề nghị ngày mười sáu → đổi lịch bảo dưỡng. Cuộc thanh tra là chuyện sắp tới của phòng thí nghiệm."
+        },
+        {
+          "q": "Why does the man prefer an evening appointment?",
+          "options": [
+            "The building is cooler after sunset.",
+            "The security team works at night.",
+            "An inspector will be leaving at five.",
+            "Some equipment is busy in the daytime."
+          ],
+          "answer": 3,
+          "explain_vi": "\"Evening's better for us, actually. The scales are in constant use during the day\" → ban ngày cân luôn có người dùng. Nhiệt độ ổn định đạt được bằng cách để máy bật, không phải do trời tối."
+        },
+        {
+          "q": "What does the man ask the woman to send?",
+          "options": [
+            "Details about her vehicle",
+            "The names of her coworkers",
+            "A temperature record",
+            "A printed invoice"
+          ],
+          "answer": 0,
+          "explain_vi": "\"Security will need your vehicle registration number, so please text it to me\" → thông tin về xe của cô."
+        }
+      ],
+      "translation_vi": "W: Xin chào, anh Samir phải không? Yolanda ở Westgate Calibration đây. Tôi có lịch bảo dưỡng cân phòng thí nghiệm của anh ngày mùng chín, nhưng tuần đó thiết bị kiểm định của chúng tôi không dùng được. M: Ồ, khó xử nhỉ. Ngày hai mươi hai chúng tôi có đợt thanh tra và giấy chứng nhận phải còn hiệu lực trước đó. W: Tôi có thể đến ngày mười sáu, nhưng phải là buổi tối. M: Thật ra buổi tối tốt hơn cho chúng tôi. Ban ngày cân được dùng liên tục. W: Tốt. Anh dành khoảng ba tiếng cho cả sáu cái. Nhớ để máy bật để giữ nhiệt độ ổn định. M: Vâng. Bao lâu thì có giấy chứng nhận? W: Tôi sẽ tải lên trước khi về. M: Hoàn hảo. Bảo vệ cần biển số xe của cô, cô nhắn cho tôi nhé.",
+      "audio_marks": [
+        0.3,
+        14.19,
+        22.76,
+        28.39,
+        35.47,
+        45.4,
+        50.72,
+        54.3
+      ],
+      "audio": "assets/audio/listening/x3-023.mp3"
+    },
+    {
+      "id": "x3-024",
+      "level": 2,
+      "accent": "CA",
+      "topic": "food industry",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Thanks for visiting the farm today. What did you think of the cheeses?"
+        },
+        {
+          "speaker": "M",
+          "text": "The goat cheese with herbs was my favorite. I'm sure our shoppers would love it."
+        },
+        {
+          "speaker": "M2",
+          "text": "Same here. My only question is about volume. We have nine stores, so we'd need around four hundred pieces a week."
+        },
+        {
+          "speaker": "W",
+          "text": "Right now we produce about three hundred. But we're adding a second production room in March, so that'll double."
+        },
+        {
+          "speaker": "M",
+          "text": "Then why don't we start with our five downtown stores and expand in the spring?"
+        },
+        {
+          "speaker": "M2",
+          "text": "That makes sense. What about labels? Ours need to show nutrition facts in English and French."
+        },
+        {
+          "speaker": "W",
+          "text": "My daughter designs our packaging, and she's already working on that. I'll send you her draft on Monday."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "Who most likely are the men?",
+          "options": [
+            "Packaging designers",
+            "Grocery store buyers",
+            "Restaurant critics",
+            "Dairy farmers"
+          ],
+          "answer": 1,
+          "explain_vi": "\"I'm sure our shoppers would love it\" và \"We have nine stores\" → người thu mua cho chuỗi cửa hàng thực phẩm. Chủ trang trại là người phụ nữ; người thiết kế bao bì là con gái bà."
+        },
+        {
+          "q": "What will happen in March?",
+          "options": [
+            "A facility will be expanded.",
+            "A new store will open.",
+            "A price will increase.",
+            "A farm will offer tours."
+          ],
+          "answer": 0,
+          "explain_vi": "\"we're adding a second production room in March\" → cơ sở sản xuất được mở rộng. Các cửa hàng của hai người đàn ông đã có sẵn, không phải mở mới."
+        },
+        {
+          "q": "What will the woman send on Monday?",
+          "options": [
+            "A delivery schedule",
+            "A list of stores",
+            "A label design",
+            "Some cheese samples"
+          ],
+          "answer": 2,
+          "explain_vi": "Khi được hỏi về nhãn, bà nói con gái đang làm và \"I'll send you her draft on Monday\" → bản nháp thiết kế nhãn."
+        }
+      ],
+      "translation_vi": "W: Cảm ơn hai anh đã đến thăm trang trại hôm nay. Các anh thấy phô mai thế nào? M: Tôi thích nhất phô mai dê với thảo mộc. Tôi chắc khách mua hàng của chúng tôi sẽ mê. M2: Tôi cũng vậy. Tôi chỉ băn khoăn về sản lượng. Chúng tôi có chín cửa hàng nên cần khoảng bốn trăm miếng mỗi tuần. W: Hiện chúng tôi làm khoảng ba trăm. Nhưng tháng Ba chúng tôi thêm phòng sản xuất thứ hai nên sẽ tăng gấp đôi. M: Vậy sao ta không bắt đầu với năm cửa hàng ở trung tâm rồi mở rộng vào mùa xuân? M2: Hợp lý. Còn nhãn thì sao? Nhãn phải ghi thông tin dinh dưỡng bằng tiếng Anh và tiếng Pháp. W: Con gái tôi thiết kế bao bì và đang làm rồi. Thứ Hai tôi sẽ gửi các anh bản nháp.",
+      "audio_marks": [
+        0.3,
+        6.27,
+        12.75,
+        22.85,
+        31.1,
+        36.81,
+        45.56
+      ],
+      "audio": "assets/audio/listening/x3-024.mp3"
+    },
+    {
+      "id": "x3-025",
+      "level": 3,
+      "accent": "US",
+      "topic": "transportation",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Victor, I've been comparing electric vans to replace our bakery's old delivery trucks. Here's what's available to lease."
+        },
+        {
+          "speaker": "M",
+          "text": "Good. Remember, the Lakeside route is a hundred and seventy-five miles there and back, and the drivers have no time to stop and recharge."
+        },
+        {
+          "speaker": "W",
+          "text": "I know. That rules one of them out right away."
+        },
+        {
+          "speaker": "M",
+          "text": "And finance won't go above five hundred and fifty dollars a month per vehicle. I asked twice."
+        },
+        {
+          "speaker": "W",
+          "text": "Then it looks like our decision's been made for us. What about charging stations? We don't have any at the depot."
+        },
+        {
+          "speaker": "M",
+          "text": "The city's offering grants for that, but applications close at the end of the month."
+        },
+        {
+          "speaker": "W",
+          "text": "I'll start on the paperwork this afternoon. Can you send me last year's mileage reports? They'll want to see them."
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Electric Vans for Lease",
+        "rows": [
+          [
+            "Model",
+            "Range (miles)",
+            "Monthly Cost"
+          ],
+          [
+            "Condor",
+            "260",
+            "$720"
+          ],
+          [
+            "Heron",
+            "210",
+            "$590"
+          ],
+          [
+            "Kestrel",
+            "150",
+            "$480"
+          ],
+          [
+            "Osprey",
+            "190",
+            "$530"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "q": "What type of business do the speakers work for?",
+          "options": [
+            "A power company",
+            "A car dealership",
+            "A travel agency",
+            "A bakery"
+          ],
+          "answer": 3,
+          "explain_vi": "\"to replace our bakery's old delivery trucks\" → tiệm bánh. Xe điện chỉ là phương tiện họ định thuê."
+        },
+        {
+          "q": "Look at the graphic. Which model will the speakers most likely choose?",
+          "options": [
+            "Heron",
+            "Osprey",
+            "Condor",
+            "Kestrel"
+          ],
+          "answer": 1,
+          "explain_vi": "Tuyến Lakeside dài 175 dặm khứ hồi mà không được sạc giữa đường → loại Kestrel (150). Chi phí không quá 550 đô mỗi tháng → loại Condor ($720) và Heron ($590). Còn Osprey: 190 dặm, $530."
+        },
+        {
+          "q": "What does the woman say she will do this afternoon?",
+          "options": [
+            "Meet with some drivers",
+            "Begin applying for funding",
+            "Review some mileage reports",
+            "Visit a charging station"
+          ],
+          "answer": 1,
+          "explain_vi": "Thành phố có \"grants\" và cô nói \"I'll start on the paperwork this afternoon\" → bắt đầu làm hồ sơ xin tài trợ. Báo cáo số dặm là thứ cô nhờ Victor gửi để kèm hồ sơ."
+        }
+      ],
+      "translation_vi": "W: Victor, tôi đang so sánh các xe tải điện để thay xe giao hàng cũ của tiệm bánh. Đây là những mẫu cho thuê. M: Tốt. Nhớ là tuyến Lakeside cả đi lẫn về một trăm bảy mươi lăm dặm, tài xế không có thời gian dừng sạc. W: Tôi biết. Riêng điều đó loại ngay một mẫu. M: Còn phòng tài chính không duyệt quá năm trăm năm mươi đô mỗi tháng cho một xe. Tôi hỏi hai lần rồi. W: Vậy coi như đã có quyết định sẵn cho mình. Còn trạm sạc? Ở bãi xe mình chưa có. M: Thành phố đang cấp tiền hỗ trợ việc đó, nhưng cuối tháng là hết hạn nộp đơn. W: Chiều nay tôi sẽ bắt đầu làm hồ sơ. Anh gửi tôi báo cáo số dặm năm ngoái nhé? Họ sẽ muốn xem.",
+      "audio_marks": [
+        0.3,
+        9.34,
+        19.28,
+        24.12,
+        31.53,
+        40.55,
+        46.26
+      ],
+      "audio": "assets/audio/listening/x3-025.mp3"
+    },
+    {
+      "id": "x3-026",
+      "level": 2,
+      "accent": "UK",
+      "topic": "customer service",
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Good morning, Tailwind Uniforms. This is Piotr."
+        },
+        {
+          "speaker": "W",
+          "text": "Hello. I ordered thirty aprons for my hotel's kitchen team. They've arrived, but the logo's been printed on the wrong side."
+        },
+        {
+          "speaker": "M",
+          "text": "I'm terribly sorry. Could you tell me the order number?"
+        },
+        {
+          "speaker": "W",
+          "text": "It's seven seven one four. We need it on the left, as shown in the drawing I sent."
+        },
+        {
+          "speaker": "M",
+          "text": "Yes, I can see the drawing here. It's definitely our mistake. We'll make a new set straight away."
+        },
+        {
+          "speaker": "W",
+          "text": "Thank you, but we've got a big wedding on Saturday, and I'd like everyone to look smart."
+        },
+        {
+          "speaker": "M",
+          "text": "We'll use an express courier at our own cost, so you'll have them by Thursday."
+        },
+        {
+          "speaker": "W",
+          "text": "That's a relief. And what should I do with the others?"
+        },
+        {
+          "speaker": "M",
+          "text": "Just keep them. They might be handy for training new staff."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What is the problem?",
+          "options": [
+            "Some aprons are the wrong size.",
+            "A courier went to the wrong hotel.",
+            "An order is incomplete.",
+            "A logo is in the wrong place."
+          ],
+          "answer": 3,
+          "explain_vi": "\"the logo's been printed on the wrong side\" → logo in sai vị trí. Đủ ba mươi chiếc đã đến, không thiếu hàng."
+        },
+        {
+          "q": "What does the woman say will happen on Saturday?",
+          "options": [
+            "A new chef will start work.",
+            "A delivery will be made.",
+            "A celebration will be held.",
+            "A training course will begin."
+          ],
+          "answer": 2,
+          "explain_vi": "\"we've got a big wedding on Saturday\" → tiệc cưới, tức một buổi lễ. Hàng mới sẽ tới chậm nhất thứ Năm, không phải thứ Bảy."
+        },
+        {
+          "q": "What does the man suggest doing with the original aprons?",
+          "options": [
+            "Finding another use for them",
+            "Having the logos removed",
+            "Giving them to a charity",
+            "Sending them back by courier"
+          ],
+          "answer": 0,
+          "explain_vi": "\"Just keep them. They might be handy for training new staff\" → giữ lại dùng vào việc khác. Chuyển phát nhanh là để gửi bộ mới."
+        }
+      ],
+      "translation_vi": "M: Chào buổi sáng, Tailwind Uniforms, tôi là Piotr. W: Chào anh. Tôi đặt ba mươi chiếc tạp dề cho đội bếp của khách sạn. Hàng đến rồi nhưng logo in sai bên. M: Tôi vô cùng xin lỗi. Cô cho tôi mã đơn hàng nhé? W: Bảy bảy một bốn. Chúng tôi cần logo bên trái như trong bản vẽ tôi gửi. M: Vâng, tôi thấy bản vẽ đây. Đúng là lỗi của chúng tôi. Chúng tôi sẽ làm bộ mới ngay. W: Cảm ơn anh, nhưng thứ Bảy chúng tôi có đám cưới lớn và tôi muốn mọi người trông chỉn chu. M: Chúng tôi sẽ gửi chuyển phát nhanh và chịu chi phí, nên chậm nhất thứ Năm cô sẽ có. W: Nhẹ cả người. Còn số kia tôi làm gì? M: Cô cứ giữ. Có thể tiện dùng khi đào tạo nhân viên mới.",
+      "audio_marks": [
+        0.3,
+        5.14,
+        15.58,
+        19.9,
+        27.26,
+        34.98,
+        41.68,
+        47.02,
+        52.23
+      ],
+      "audio": "assets/audio/listening/x3-026.mp3"
+    },
+    {
+      "id": "x3-027",
+      "level": 3,
+      "accent": "AU",
+      "topic": "management",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Come in, Declan. I've gone through your proposal to merge our Perth and Adelaide customer service teams."
+        },
+        {
+          "speaker": "M",
+          "text": "And? I know the savings look modest in the first year."
+        },
+        {
+          "speaker": "W",
+          "text": "It isn't the savings that bother me. When we merged the warehouses, half of our experienced people resigned."
+        },
+        {
+          "speaker": "M",
+          "text": "That's why I've included the option to work remotely. So, may I present it to the board on Friday?"
+        },
+        {
+          "speaker": "W",
+          "text": "There's no employee survey in here."
+        },
+        {
+          "speaker": "M",
+          "text": "Understood. I could run one next week and take the plan to the October meeting instead."
+        },
+        {
+          "speaker": "W",
+          "text": "That would be wiser. Keep it anonymous, or people won't be honest."
+        },
+        {
+          "speaker": "M",
+          "text": "Of course. I'll draft the questions tonight. Would you mind looking them over?"
+        },
+        {
+          "speaker": "W",
+          "text": "Not at all. Just send them before ten tomorrow. After that, I'm travelling."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What does the man propose?",
+          "options": [
+            "Opening a branch in Perth",
+            "Closing a warehouse",
+            "Combining two teams",
+            "Raising some salaries"
+          ],
+          "answer": 2,
+          "explain_vi": "\"your proposal to merge our Perth and Adelaide customer service teams\" → gộp hai đội. Việc với nhà kho là chuyện đã xảy ra trước đây."
+        },
+        {
+          "q": "What does the woman mean when she says, \"There's no employee survey in here\"?",
+          "options": [
+            "The man has given her the wrong file.",
+            "A plan is not ready to be presented.",
+            "The staff refused to answer some questions.",
+            "A survey would be a waste of time."
+          ],
+          "answer": 1,
+          "explain_vi": "Anh xin trình bày với hội đồng vào thứ Sáu; cô chỉ ra kế hoạch thiếu khảo sát nhân viên → chưa sẵn sàng. Anh hiểu ý và dời sang cuộc họp tháng Mười; cô nói \"That would be wiser\"."
+        },
+        {
+          "q": "What does the man ask the woman to do?",
+          "options": [
+            "Contact a board member",
+            "Postpone a trip",
+            "Speak to some employees",
+            "Review some questions"
+          ],
+          "answer": 3,
+          "explain_vi": "\"I'll draft the questions tonight. Would you mind looking them over?\" → xem lại các câu hỏi khảo sát. Chuyến đi chỉ là lý do cô cần nhận trước mười giờ."
+        }
+      ],
+      "translation_vi": "W: Vào đi, Declan. Tôi đã đọc đề xuất của anh về việc gộp hai đội chăm sóc khách hàng ở Perth và Adelaide. M: Cô thấy sao? Tôi biết năm đầu tiết kiệm không được nhiều. W: Tôi không băn khoăn về khoản tiết kiệm. Hồi gộp các nhà kho, một nửa số người có kinh nghiệm đã nghỉ việc. M: Vì thế tôi đưa vào lựa chọn làm việc từ xa. Vậy thứ Sáu tôi trình bày trước hội đồng được không? W: Trong này không có khảo sát nhân viên. M: Tôi hiểu. Tuần sau tôi có thể làm khảo sát rồi đưa kế hoạch ra cuộc họp tháng Mười. W: Như vậy khôn ngoan hơn. Nhớ để ẩn danh, không thì mọi người sẽ không nói thật. M: Tất nhiên. Tối nay tôi soạn câu hỏi. Cô xem qua giúp tôi được không? W: Được chứ. Gửi trước mười giờ sáng mai nhé, sau đó tôi đi công tác.",
+      "audio_marks": [
+        0.3,
+        9.15,
+        14.72,
+        23.62,
+        31.41,
+        35.27,
+        42.54,
+        49.04,
+        56.57
+      ],
+      "audio": "assets/audio/listening/x3-027.mp3"
+    },
+    {
+      "id": "x3-028",
+      "level": 3,
+      "accent": "CA",
+      "topic": "film",
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Hello, this is Rafael Monteiro from Blue Lantern Pictures. I'm scouting locations for a historical drama, and I came across your textile mill on a heritage website."
+        },
+        {
+          "speaker": "W",
+          "text": "Oh, the old mill. It's been empty for decades, although we do open it for school tours."
+        },
+        {
+          "speaker": "M",
+          "text": "We'd need it for roughly two weeks in September."
+        },
+        {
+          "speaker": "W",
+          "text": "I'm open to it in principle, but the upper floor isn't safe for heavy equipment. An engineer looked at it last spring."
+        },
+        {
+          "speaker": "M",
+          "text": "We'd only film on the ground level. Could I see the engineer's report, though? Our insurance company will ask for it."
+        },
+        {
+          "speaker": "W",
+          "text": "Certainly. You'd also have to get a permit from the town council. That can take two months, so I wouldn't wait."
+        },
+        {
+          "speaker": "M",
+          "text": "I'll look into that today. Could I come and take some photos on Wednesday?"
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "Why is the man interested in the building?",
+          "options": [
+            "He hopes to use it in a movie.",
+            "He wants to turn it into a hotel.",
+            "He is planning a school visit.",
+            "He is writing a book about local history."
+          ],
+          "answer": 0,
+          "explain_vi": "\"I'm scouting locations for a historical drama\" → tìm bối cảnh quay phim. Tham quan của trường học là hoạt động sẵn có của nhà máy."
+        },
+        {
+          "q": "What does the woman say about the upper floor?",
+          "options": [
+            "It cannot support much weight.",
+            "It is currently used for storage.",
+            "It is popular with visitors.",
+            "It was rebuilt last spring."
+          ],
+          "answer": 0,
+          "explain_vi": "\"the upper floor isn't safe for heavy equipment\" → không chịu được nhiều trọng lượng. Mùa xuân vừa rồi chỉ có kỹ sư đến kiểm tra, không xây lại."
+        },
+        {
+          "q": "What does the woman encourage the man to do soon?",
+          "options": [
+            "Change insurance companies",
+            "Hire a structural engineer",
+            "Choose a different month",
+            "Request official permission"
+          ],
+          "answer": 3,
+          "explain_vi": "\"You'd also have to get a permit from the town council. That can take two months, so I wouldn't wait\" → sớm xin giấy phép. Kỹ sư đã kiểm tra rồi nên không cần thuê."
+        }
+      ],
+      "translation_vi": "M: Xin chào, tôi là Rafael Monteiro ở Blue Lantern Pictures. Tôi đang tìm bối cảnh cho một phim lịch sử và thấy nhà máy dệt của cô trên một trang web về di sản. W: À, nhà máy cũ. Nó bỏ trống mấy chục năm rồi, dù chúng tôi vẫn mở cho học sinh tham quan. M: Chúng tôi cần dùng khoảng hai tuần trong tháng Chín. W: Về nguyên tắc tôi đồng ý, nhưng tầng trên không an toàn cho thiết bị nặng. Mùa xuân vừa rồi có kỹ sư đến xem. M: Chúng tôi chỉ quay ở tầng trệt. Nhưng tôi xem báo cáo của kỹ sư được không? Công ty bảo hiểm sẽ hỏi. W: Tất nhiên. Anh cũng phải xin giấy phép của hội đồng thị trấn. Có thể mất hai tháng nên đừng chần chừ. M: Hôm nay tôi sẽ tìm hiểu. Thứ Tư tôi đến chụp vài tấm ảnh được không?",
+      "audio_marks": [
+        0.3,
+        12.42,
+        19.76,
+        23.81,
+        32.92,
+        42.54,
+        51.95
+      ],
+      "audio": "assets/audio/listening/x3-028.mp3"
+    },
+    {
+      "id": "x3-029",
+      "level": 2,
+      "accent": "US",
+      "topic": "training",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Hi, Tomasz. How's the online safety training going? Everyone in the warehouse has to finish by Friday."
+        },
+        {
+          "speaker": "M",
+          "text": "I did the fire safety module yesterday, but I've been unloading trucks all morning."
+        },
+        {
+          "speaker": "W",
+          "text": "Well, the next truck isn't due for another forty minutes. Could you do one now?"
+        },
+        {
+          "speaker": "M",
+          "text": "Let me look at the list. Yes, there's one I can finish in that time. The others will have to wait until tomorrow."
+        },
+        {
+          "speaker": "W",
+          "text": "That's fine. You don't have to do them in order. Just be sure to take the quiz at the end, or the system won't record it."
+        },
+        {
+          "speaker": "M",
+          "text": "Got it. Can I use the computer in the break room?"
+        },
+        {
+          "speaker": "W",
+          "text": "It's being repaired, so take the tablet from my office instead."
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Safety Training Modules",
+        "rows": [
+          [
+            "Module",
+            "Topic",
+            "Length"
+          ],
+          [
+            "1",
+            "Fire Safety",
+            "20 minutes"
+          ],
+          [
+            "2",
+            "Lifting Techniques",
+            "45 minutes"
+          ],
+          [
+            "3",
+            "Chemical Storage",
+            "30 minutes"
+          ],
+          [
+            "4",
+            "First Aid",
+            "60 minutes"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "q": "What does the woman remind the man about?",
+          "options": [
+            "A staff meeting",
+            "A change of shift",
+            "A training deadline",
+            "A late delivery"
+          ],
+          "answer": 2,
+          "explain_vi": "\"Everyone in the warehouse has to finish by Friday\" → hạn hoàn thành khóa đào tạo. Xe tải kế tiếp vẫn đúng lịch, không trễ."
+        },
+        {
+          "q": "Look at the graphic. Which topic will the man most likely study next?",
+          "options": [
+            "First Aid",
+            "Chemical Storage",
+            "Fire Safety",
+            "Lifting Techniques"
+          ],
+          "answer": 1,
+          "explain_vi": "Anh có bốn mươi phút trước khi xe tải kế tiếp đến và chọn bài \"I can finish in that time\". Fire Safety đã học hôm qua; Lifting Techniques (45 phút) và First Aid (60 phút) đều quá dài → Chemical Storage (30 phút)."
+        },
+        {
+          "q": "What does the woman tell the man to do?",
+          "options": [
+            "Use a different device",
+            "Repair a computer",
+            "Clean the break room",
+            "Skip a quiz"
+          ],
+          "answer": 0,
+          "explain_vi": "Máy tính phòng nghỉ \"being repaired, so take the tablet from my office instead\" → dùng thiết bị khác. Bài kiểm tra thì bắt buộc phải làm, không được bỏ."
+        }
+      ],
+      "translation_vi": "W: Chào Tomasz. Khóa an toàn trực tuyến đến đâu rồi? Mọi người trong kho phải học xong chậm nhất thứ Sáu. M: Hôm qua tôi học xong bài an toàn cháy nổ, nhưng cả sáng nay tôi dỡ hàng từ xe tải. W: Bốn mươi phút nữa xe tiếp theo mới đến. Anh học một bài bây giờ được không? M: Để tôi xem danh sách. Được, có một bài tôi học kịp trong thời gian đó. Các bài khác phải để ngày mai. W: Không sao. Anh không cần học theo thứ tự. Chỉ cần nhớ làm bài kiểm tra ở cuối, không thì hệ thống không ghi nhận. M: Tôi hiểu. Tôi dùng máy tính ở phòng nghỉ được không? W: Máy đó đang sửa, anh lấy máy tính bảng trong văn phòng tôi nhé.",
+      "audio_marks": [
+        0.3,
+        9.51,
+        15.58,
+        22.34,
+        31.46,
+        40.98,
+        45.97
+      ],
+      "audio": "assets/audio/listening/x3-029.mp3"
+    },
+    {
+      "id": "x3-030",
+      "level": 3,
+      "accent": "UK",
+      "topic": "technology",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Right, Hassan, Callum, you've watched all twelve user tests of our budgeting app. What stood out?"
+        },
+        {
+          "speaker": "M",
+          "text": "Nearly everyone liked the spending charts. But nine people couldn't work out how to add a second bank account."
+        },
+        {
+          "speaker": "M2",
+          "text": "The button's buried in the settings menu. One man gave up after four minutes."
+        },
+        {
+          "speaker": "W",
+          "text": "That's worrying. Adding accounts is the main reason people pay for the premium version."
+        },
+        {
+          "speaker": "M2",
+          "text": "I could move the button to the home screen. It's about two days' work."
+        },
+        {
+          "speaker": "M",
+          "text": "I'd also replace the icon with a plain text label."
+        },
+        {
+          "speaker": "W",
+          "text": "Let's do both. The release isn't until the thirtieth, so there's time to test it again. Hassan, could you recruit five new participants?"
+        },
+        {
+          "speaker": "M",
+          "text": "Certainly. I'll contact the agency we used last time."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What are the speakers mainly discussing?",
+          "options": [
+            "The cost of developing an app",
+            "The opening of a bank account",
+            "The results of some user tests",
+            "The hiring of a software designer"
+          ],
+          "answer": 2,
+          "explain_vi": "\"you've watched all twelve user tests of our budgeting app. What stood out?\" → kết quả thử nghiệm người dùng. Tài khoản ngân hàng chỉ là chức năng trong ứng dụng."
+        },
+        {
+          "q": "What problem do the men describe?",
+          "options": [
+            "An app runs too slowly.",
+            "A feature is difficult to find.",
+            "Some charts contain errors.",
+            "A subscription is overpriced."
+          ],
+          "answer": 1,
+          "explain_vi": "Chín người không thêm được tài khoản thứ hai vì \"The button's buried in the settings menu\" → chức năng khó tìm. Biểu đồ thì hầu như ai cũng thích."
+        },
+        {
+          "q": "What does the woman ask Hassan to do?",
+          "options": [
+            "Find people for another trial",
+            "Delay the release of a product",
+            "Move a button to a new place",
+            "Negotiate a fee with an agency"
+          ],
+          "answer": 0,
+          "explain_vi": "\"Hassan, could you recruit five new participants?\" → tìm người cho đợt thử nghiệm mới. Chuyển nút bấm là việc người kia nhận làm; ngày phát hành vẫn giữ nguyên."
+        }
+      ],
+      "translation_vi": "W: Nào, Hassan, Callum, hai anh đã xem cả mười hai buổi thử nghiệm người dùng của ứng dụng quản lý ngân sách. Có gì nổi bật? M: Gần như ai cũng thích biểu đồ chi tiêu. Nhưng chín người không biết cách thêm tài khoản ngân hàng thứ hai. M2: Nút đó nằm khuất trong menu cài đặt. Một người bỏ cuộc sau bốn phút. W: Đáng lo đấy. Thêm tài khoản là lý do chính người ta trả tiền cho bản cao cấp. M2: Tôi có thể chuyển nút ra màn hình chính, mất khoảng hai ngày. M: Tôi cũng muốn thay biểu tượng bằng nhãn chữ đơn giản. W: Làm cả hai nhé. Đến ngày ba mươi mới phát hành nên còn thời gian thử lại. Hassan, anh tuyển năm người tham gia mới được không? M: Được chứ. Tôi sẽ liên hệ công ty lần trước mình thuê.",
+      "audio_marks": [
+        0.3,
+        8.89,
+        15.99,
+        22.85,
+        30.21,
+        36.33,
+        40.33,
+        52.02
+      ],
+      "audio": "assets/audio/listening/x3-030.mp3"
+    },
+    {
+      "id": "x3-031",
+      "level": 3,
+      "accent": "AU",
+      "topic": "nonprofit",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Oliver, did you hear back from Brightwater Bank about sponsoring our river clean-up programme?"
+        },
+        {
+          "speaker": "M",
+          "text": "I met their community manager yesterday. She's enthusiastic, but they want their logo on our volunteers' shirts and on the boats."
+        },
+        {
+          "speaker": "W",
+          "text": "On the boats? Those belong to the rowing club."
+        },
+        {
+          "speaker": "M",
+          "text": "I thought you might say that. I told her the shirts would be fine and that we'd get back to her about the rest."
+        },
+        {
+          "speaker": "W",
+          "text": "Good. Offer them a page in our annual report instead. It reaches four thousand supporters."
+        },
+        {
+          "speaker": "M",
+          "text": "That could appeal to her. We're speaking again on Monday."
+        },
+        {
+          "speaker": "W",
+          "text": "Excellent. If they agree, when would we receive the money?"
+        },
+        {
+          "speaker": "M",
+          "text": "By February, so we could buy new water-testing kits before the spring season."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What did the man do yesterday?",
+          "options": [
+            "He opened an account at a bank.",
+            "He cleaned up part of a river.",
+            "He met with a possible sponsor.",
+            "He handed out shirts to volunteers."
+          ],
+          "answer": 2,
+          "explain_vi": "\"I met their community manager yesterday\" để bàn việc ngân hàng tài trợ → gặp nhà tài trợ tiềm năng. Anh đến ngân hàng không phải để mở tài khoản."
+        },
+        {
+          "q": "What does the woman imply when she says, \"Those belong to the rowing club\"?",
+          "options": [
+            "A logo is already in use.",
+            "The bank's request may be a problem.",
+            "A club has offered to help.",
+            "Some boats should be returned."
+          ],
+          "answer": 1,
+          "explain_vi": "Ngân hàng muốn dán logo lên thuyền, nhưng thuyền là của câu lạc bộ chèo thuyền → tổ chức không có quyền tự đồng ý. Sau đó cô đề nghị \"a page in our annual report instead\"."
+        },
+        {
+          "q": "How would the organization use the money?",
+          "options": [
+            "To hire more staff",
+            "To print a report",
+            "To repair some boats",
+            "To purchase equipment"
+          ],
+          "answer": 3,
+          "explain_vi": "\"we could buy new water-testing kits before the spring season\" → mua bộ dụng cụ kiểm tra nước. Báo cáo thường niên chỉ là nơi quảng bá nhà tài trợ."
+        }
+      ],
+      "translation_vi": "W: Oliver, Ngân hàng Brightwater trả lời chưa về việc tài trợ chương trình làm sạch sông của mình? M: Hôm qua tôi gặp quản lý cộng đồng của họ. Cô ấy rất nhiệt tình, nhưng họ muốn có logo trên áo tình nguyện viên và trên thuyền. W: Trên thuyền à? Thuyền đó là của câu lạc bộ chèo thuyền mà. M: Tôi đoán cô sẽ nói vậy. Tôi bảo cô ấy là áo thì được, phần còn lại mình sẽ trả lời sau. W: Tốt. Thay vào đó hãy đề nghị họ một trang trong báo cáo thường niên. Báo cáo đến tay bốn nghìn người ủng hộ. M: Có thể cô ấy sẽ thích. Thứ Hai chúng tôi nói chuyện lại. W: Tuyệt. Nếu họ đồng ý thì khi nào mình nhận tiền? M: Chậm nhất tháng Hai, nên mình có thể mua bộ kiểm tra nước mới trước mùa xuân.",
+      "audio_marks": [
+        0.3,
+        7.06,
+        16.71,
+        21.86,
+        29.59,
+        38.42,
+        43.91,
+        49.62
+      ],
+      "audio": "assets/audio/listening/x3-031.mp3"
+    },
+    {
+      "id": "x3-032",
+      "level": 2,
+      "accent": "CA",
+      "topic": "office",
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Hi, Nadine. I'm putting together the July staff newsletter, and I still have an empty page."
+        },
+        {
+          "speaker": "W",
+          "text": "What about a story on the new recycling program? Our department cut its waste by half."
+        },
+        {
+          "speaker": "M",
+          "text": "I like it. Could you write something short by Thursday, maybe three hundred words?"
+        },
+        {
+          "speaker": "W",
+          "text": "I'm flying to Winnipeg tonight for a client visit. But Farid ran the whole program, and he's a great writer."
+        },
+        {
+          "speaker": "M",
+          "text": "OK, I'll ask him. Do you have any pictures?"
+        },
+        {
+          "speaker": "W",
+          "text": "Lots. We took some when the new bins were delivered. They're in the team's shared folder."
+        },
+        {
+          "speaker": "M",
+          "text": "Perfect. I'll go through them now."
+        },
+        {
+          "speaker": "W",
+          "text": "Make sure you talk to Farid today, though. He's off tomorrow."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What is the man working on?",
+          "options": [
+            "A travel itinerary",
+            "A recycling campaign",
+            "A client presentation",
+            "A company publication"
+          ],
+          "answer": 3,
+          "explain_vi": "\"I'm putting together the July staff newsletter\" → bản tin nội bộ. Chương trình tái chế chỉ là đề tài cho một bài viết."
+        },
+        {
+          "q": "What does the woman mean when she says, \"I'm flying to Winnipeg tonight for a client visit\"?",
+          "options": [
+            "She is unable to do a task.",
+            "She wants to change a deadline.",
+            "She has an idea for a travel story.",
+            "She needs help with a booking."
+          ],
+          "answer": 0,
+          "explain_vi": "Anh nhờ cô viết bài trước thứ Năm; cô nói tối nay bay đi gặp khách rồi giới thiệu Farid viết thay → cô không làm được. Cô không xin lùi hạn."
+        },
+        {
+          "q": "Why should the man contact Farid today?",
+          "options": [
+            "Farid will be away tomorrow.",
+            "Farid is leaving the company.",
+            "Farid will meet a client tonight.",
+            "Farid has lost some photos."
+          ],
+          "answer": 0,
+          "explain_vi": "\"Make sure you talk to Farid today, though. He's off tomorrow\" → ngày mai Farid nghỉ. Người đi gặp khách hàng là Nadine."
+        }
+      ],
+      "translation_vi": "M: Chào Nadine. Tôi đang làm bản tin nhân viên tháng Bảy mà vẫn trống một trang. W: Hay viết về chương trình tái chế mới? Phòng tôi đã giảm một nửa lượng rác. M: Tôi thích đấy. Cô viết ngắn thôi trước thứ Năm được không, khoảng ba trăm từ? W: Tối nay tôi bay đi Winnipeg gặp khách hàng. Nhưng Farid điều hành cả chương trình và viết rất hay. M: Được, tôi sẽ hỏi anh ấy. Cô có ảnh không? W: Nhiều lắm. Chúng tôi chụp khi thùng rác mới được giao đến. Ảnh ở thư mục chung của nhóm. M: Hoàn hảo. Tôi xem ngay đây. W: Nhưng nhớ nói chuyện với Farid hôm nay nhé. Mai anh ấy nghỉ.",
+      "audio_marks": [
+        0.3,
+        8.07,
+        15.41,
+        22.34,
+        30.76,
+        35.94,
+        43.93,
+        48.3
+      ],
+      "audio": "assets/audio/listening/x3-032.mp3"
+    },
+    {
+      "id": "x3-033",
+      "level": 3,
+      "accent": "US",
+      "topic": "international trade",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Dmitri, the customs broker in Rotterdam just e-mailed. Our coffee shipment's being held at the port."
+        },
+        {
+          "speaker": "M",
+          "text": "Again? I double-checked the invoice myself."
+        },
+        {
+          "speaker": "W",
+          "text": "It isn't the invoice. The certificate of origin lists only Colombia, but two of the pallets contain beans from Ethiopia."
+        },
+        {
+          "speaker": "M",
+          "text": "That's the new blend. We changed the recipe after the forms were filled out. How quickly can we get a corrected certificate?"
+        },
+        {
+          "speaker": "W",
+          "text": "The trade office can issue one today if somebody goes in person. Meanwhile, the port's charging us two hundred dollars a day for storage."
+        },
+        {
+          "speaker": "M",
+          "text": "Then I'll drive over there now. Can you let the customer know?"
+        },
+        {
+          "speaker": "W",
+          "text": "I will. And from now on, nobody should change a recipe without telling the shipping team."
+        },
+        {
+          "speaker": "M",
+          "text": "Agreed. I'll add that step to our checklist."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "Why is a shipment being held?",
+          "options": [
+            "A customer refused an order.",
+            "A document is inaccurate.",
+            "Some goods were damaged at sea.",
+            "An invoice has not been paid."
+          ],
+          "answer": 1,
+          "explain_vi": "\"The certificate of origin lists only Colombia, but two of the pallets contain beans from Ethiopia\" → giấy chứng nhận ghi sai xuất xứ. Cô nói rõ \"It isn't the invoice\"."
+        },
+        {
+          "q": "What does the woman say about the port?",
+          "options": [
+            "It will be closed tomorrow.",
+            "It has misplaced two pallets.",
+            "It is charging a daily fee.",
+            "It is short of storage space."
+          ],
+          "answer": 2,
+          "explain_vi": "\"the port's charging us two hundred dollars a day for storage\" → thu phí lưu kho theo ngày. Kho không hề hết chỗ."
+        },
+        {
+          "q": "What will the man most likely do next?",
+          "options": [
+            "Meet with the shipping team",
+            "Telephone a customer overseas",
+            "Create a different coffee blend",
+            "Request a document in person"
+          ],
+          "answer": 3,
+          "explain_vi": "Văn phòng thương mại cấp giấy ngay hôm nay \"if somebody goes in person\" và anh nói \"I'll drive over there now\". Báo cho khách hàng là việc của người phụ nữ."
+        }
+      ],
+      "translation_vi": "W: Dmitri, đại lý hải quan ở Rotterdam vừa gửi email. Lô cà phê của mình đang bị giữ ở cảng. M: Lại nữa à? Chính tôi đã kiểm tra hóa đơn hai lần. W: Không phải hóa đơn. Giấy chứng nhận xuất xứ chỉ ghi Colombia, nhưng hai pallet có hạt từ Ethiopia. M: Đó là loại pha trộn mới. Mình đổi công thức sau khi đã điền giấy tờ. Bao lâu thì có giấy chứng nhận đã sửa? W: Văn phòng thương mại có thể cấp trong hôm nay nếu có người đến trực tiếp. Trong khi đó cảng tính mình hai trăm đô một ngày phí lưu kho. M: Vậy tôi lái xe đến đó ngay. Cô báo cho khách được không? W: Được. Và từ giờ không ai được đổi công thức mà không báo đội vận chuyển. M: Đồng ý. Tôi sẽ thêm bước đó vào danh sách kiểm tra.",
+      "audio_marks": [
+        0.3,
+        8.31,
+        13.25,
+        22.61,
+        32.4,
+        42.06,
+        47.51,
+        54.87
+      ],
+      "audio": "assets/audio/listening/x3-033.mp3"
+    },
+    {
+      "id": "x3-034",
+      "level": 3,
+      "accent": "UK",
+      "topic": "marketing",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Crafted Homes magazine, advertising desk. Siobhan speaking."
+        },
+        {
+          "speaker": "M",
+          "text": "Hello. My company makes handmade tiles, and we'd like to advertise in your autumn issue. I've got your price list in front of me."
+        },
+        {
+          "speaker": "W",
+          "text": "Lovely. Do you have artwork ready, or should our designers prepare something?"
+        },
+        {
+          "speaker": "M",
+          "text": "We'd need your help with that."
+        },
+        {
+          "speaker": "W",
+          "text": "That's fine. Design work is a flat fee of two hundred and fifty pounds, on top of the price of the space."
+        },
+        {
+          "speaker": "M",
+          "text": "I see. My total budget's a thousand pounds, so I'd like the largest space I can get within that."
+        },
+        {
+          "speaker": "W",
+          "text": "Then I know exactly which one to reserve. I'd also suggest including a discount code. That way, you can see how many sales the advert brings in."
+        },
+        {
+          "speaker": "M",
+          "text": "Good idea. When do you need our photos?"
+        },
+        {
+          "speaker": "W",
+          "text": "The second of August at the latest."
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Advertising Prices",
+        "rows": [
+          [
+            "Size",
+            "Price per Issue"
+          ],
+          [
+            "Quarter page",
+            "£400"
+          ],
+          [
+            "Half page",
+            "£700"
+          ],
+          [
+            "Full page",
+            "£950"
+          ],
+          [
+            "Back cover",
+            "£1,600"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "q": "What does the man's company produce?",
+          "options": [
+            "Kitchen appliances",
+            "Home magazines",
+            "Garden furniture",
+            "Decorative tiles"
+          ],
+          "answer": 3,
+          "explain_vi": "\"My company makes handmade tiles\" → gạch trang trí thủ công. Tạp chí là của bên người phụ nữ."
+        },
+        {
+          "q": "Look at the graphic. What size advertisement will the man most likely buy?",
+          "options": [
+            "Full page",
+            "Half page",
+            "Back cover",
+            "Quarter page"
+          ],
+          "answer": 1,
+          "explain_vi": "Ngân sách một nghìn bảng trừ phí thiết kế hai trăm năm mươi còn £750. Anh muốn chỗ lớn nhất trong mức đó → Half page (£700). Full page £950 cộng phí thiết kế thành £1,200, vượt ngân sách."
+        },
+        {
+          "q": "According to the woman, why is a discount code useful?",
+          "options": [
+            "It lowers the cost of printing.",
+            "It makes a design look modern.",
+            "It helps measure an ad's success.",
+            "It attracts new magazine subscribers."
+          ],
+          "answer": 2,
+          "explain_vi": "\"That way, you can see how many sales the advert brings in\" → đo hiệu quả quảng cáo. Mã giảm giá dành cho người mua gạch, không phải để có thêm người đặt tạp chí."
+        }
+      ],
+      "translation_vi": "W: Tạp chí Crafted Homes, bộ phận quảng cáo, Siobhan nghe đây. M: Chào cô. Công ty tôi làm gạch thủ công và muốn quảng cáo trong số mùa thu. Tôi đang có bảng giá trước mặt. W: Hay quá. Anh có sẵn hình ảnh thiết kế chưa, hay để nhà thiết kế của chúng tôi làm? M: Chúng tôi cần bên cô giúp. W: Được ạ. Phí thiết kế trọn gói hai trăm năm mươi bảng, cộng thêm vào giá chỗ quảng cáo. M: Tôi hiểu. Tổng ngân sách của tôi là một nghìn bảng, nên tôi muốn chỗ lớn nhất trong mức đó. W: Vậy tôi biết chính xác nên giữ chỗ nào. Tôi cũng gợi ý thêm mã giảm giá. Như vậy anh sẽ thấy quảng cáo mang lại bao nhiêu đơn hàng. M: Ý hay. Khi nào cô cần ảnh? W: Muộn nhất là ngày hai tháng Tám.",
+      "audio_marks": [
+        0.3,
+        6.94,
+        16.08,
+        22.94,
+        25.39,
+        34.19,
+        41.17,
+        53.62,
+        57.48
+      ],
+      "audio": "assets/audio/listening/x3-034.mp3"
+    },
+    {
+      "id": "x3-035",
+      "level": 3,
+      "accent": "AU",
+      "topic": "hiring",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Thanks for coming back for a second interview, Mr. Fonoti. This is Priyanka Nair, who heads our operations division."
+        },
+        {
+          "speaker": "W2",
+          "text": "Good to meet you. I was impressed that you cut energy costs by a fifth at your current plant. How did you manage it?"
+        },
+        {
+          "speaker": "M",
+          "text": "Mainly by moving our ovens to night production, when electricity's cheaper."
+        },
+        {
+          "speaker": "W",
+          "text": "Clever. Now, as you know, this role is based in Townsville. Would relocating be difficult?"
+        },
+        {
+          "speaker": "M",
+          "text": "Not for me, but my partner's a nurse, and she'd want to find a position there first."
+        },
+        {
+          "speaker": "W2",
+          "text": "I may be able to assist. I know the head of recruitment at the regional hospital, and I could put them in touch."
+        },
+        {
+          "speaker": "M",
+          "text": "That would be wonderful."
+        },
+        {
+          "speaker": "W",
+          "text": "Now, the factory's running today. Shall we walk over so you can see it in action?"
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What did the man do at his current workplace?",
+          "options": [
+            "He designed a new type of oven.",
+            "He recruited several nurses.",
+            "He opened a second plant.",
+            "He reduced some expenses."
+          ],
+          "answer": 3,
+          "explain_vi": "\"you cut energy costs by a fifth at your current plant\" → giảm chi phí năng lượng. Lò nung chỉ được chuyển sang chạy ban đêm, không phải thiết kế mới."
+        },
+        {
+          "q": "What does Ms. Nair offer to do?",
+          "options": [
+            "Help the man look for a house",
+            "Arrange a professional contact",
+            "Extend an application deadline",
+            "Pay for the man's moving costs"
+          ],
+          "answer": 1,
+          "explain_vi": "Bà Nair quen trưởng bộ phận tuyển dụng của bệnh viện và \"I could put them in touch\" → kết nối cho bạn đời của anh. Không ai hứa trả phí chuyển nhà."
+        },
+        {
+          "q": "What will the speakers most likely do next?",
+          "options": [
+            "Tour a production site",
+            "Call a hospital",
+            "Discuss a salary",
+            "Have a meal together"
+          ],
+          "answer": 0,
+          "explain_vi": "\"the factory's running today. Shall we walk over so you can see it in action?\" → đi thăm nhà máy."
+        }
+      ],
+      "translation_vi": "W: Cảm ơn anh Fonoti đã trở lại phỏng vấn vòng hai. Đây là Priyanka Nair, phụ trách bộ phận vận hành. W2: Rất vui được gặp anh. Tôi ấn tượng việc anh giảm một phần năm chi phí năng lượng ở nhà máy hiện tại. Anh làm thế nào? M: Chủ yếu là chuyển lò sang chạy ban đêm, khi giá điện rẻ hơn. W: Khéo thật. Như anh biết, vị trí này ở Townsville. Chuyển chỗ ở có khó cho anh không? M: Với tôi thì không, nhưng bạn đời tôi là y tá và cô ấy muốn tìm được việc ở đó trước. W2: Có lẽ tôi giúp được. Tôi quen trưởng bộ phận tuyển dụng của bệnh viện vùng, tôi có thể kết nối họ với nhau. M: Thế thì tuyệt quá. W: Hôm nay nhà máy đang chạy. Ta đi bộ sang để anh xem hoạt động thực tế nhé?",
+      "audio_marks": [
+        0.3,
+        9.73,
+        19.44,
+        24.98,
+        33.98,
+        39.86,
+        48.42,
+        51.39
+      ],
+      "audio": "assets/audio/listening/x3-035.mp3"
+    },
+    {
+      "id": "x3-036",
+      "level": 2,
+      "accent": "CA",
+      "topic": "museum",
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Hi, Joaquin. The wildlife photography exhibition opens tomorrow night. How does the gallery look?"
+        },
+        {
+          "speaker": "M",
+          "text": "The frames are all up, but I'm not happy with the lights. There's a reflection on every picture along the back wall."
+        },
+        {
+          "speaker": "W",
+          "text": "Could you turn the lamps toward the ceiling?"
+        },
+        {
+          "speaker": "M",
+          "text": "I tried, but then the photos look too dark. What we need is non-reflective glass. Can we afford that?"
+        },
+        {
+          "speaker": "W",
+          "text": "Well, ticket sales were double what we expected."
+        },
+        {
+          "speaker": "M",
+          "text": "Great! I'll call the frame shop now. They can deliver the same day."
+        },
+        {
+          "speaker": "W",
+          "text": "Good. Also, the photographer's coming at four to check the labels. Can you show her around?"
+        },
+        {
+          "speaker": "M",
+          "text": "Sure. I'd like to ask her about the polar bear shots anyway."
+        }
+      ],
+      "graphic": null,
+      "questions": [
+        {
+          "q": "What problem does the man mention?",
+          "options": [
+            "A wall needs to be repainted.",
+            "Some lights are causing a glare.",
+            "A photograph is missing.",
+            "Some frames have not been delivered."
+          ],
+          "answer": 1,
+          "explain_vi": "\"I'm not happy with the lights. There's a reflection on every picture along the back wall\" → đèn gây lóa. Khung ảnh thì \"all up\", đã treo đủ."
+        },
+        {
+          "q": "What does the woman imply when she says, \"ticket sales were double what we expected\"?",
+          "options": [
+            "Ticket prices are too low.",
+            "An exhibition will be extended.",
+            "There is enough money for a purchase.",
+            "An event should be moved to a larger gallery."
+          ],
+          "answer": 2,
+          "explain_vi": "Anh hỏi \"Can we afford that?\" về loại kính không phản chiếu; cô nói vé bán gấp đôi dự kiến → có đủ tiền mua, nên anh gọi đặt ngay."
+        },
+        {
+          "q": "What does the woman ask the man to do at four o'clock?",
+          "options": [
+            "Take some photographs",
+            "Print some labels",
+            "Guide a visitor",
+            "Pick up some glass"
+          ],
+          "answer": 2,
+          "explain_vi": "\"the photographer's coming at four to check the labels. Can you show her around?\" → dẫn nhiếp ảnh gia đi xem. Nhãn đã có, cô ấy chỉ đến kiểm tra; kính sẽ được giao tới."
+        }
+      ],
+      "translation_vi": "W: Chào Joaquin. Tối mai triển lãm ảnh động vật hoang dã khai mạc. Phòng trưng bày thế nào rồi? M: Khung treo xong hết, nhưng tôi chưa ưng phần đèn. Ảnh nào dọc bức tường phía sau cũng bị phản chiếu. W: Anh xoay đèn lên trần được không? M: Tôi thử rồi, nhưng ảnh lại tối quá. Mình cần loại kính chống phản chiếu. Có đủ tiền mua không? W: À, vé bán được gấp đôi dự kiến. M: Tuyệt! Tôi gọi cửa hàng khung ngay. Họ giao được trong ngày. W: Tốt. Ngoài ra, bốn giờ nhiếp ảnh gia đến kiểm tra nhãn. Anh dẫn cô ấy đi xem nhé? M: Được chứ. Đằng nào tôi cũng muốn hỏi cô ấy về mấy tấm chụp gấu Bắc Cực.",
+      "audio_marks": [
+        0.3,
+        9.68,
+        17.86,
+        21.36,
+        30.81,
+        34.94,
+        42.04,
+        50.46
+      ],
+      "audio": "assets/audio/listening/x3-036.mp3"
+    }
+  ]
+}

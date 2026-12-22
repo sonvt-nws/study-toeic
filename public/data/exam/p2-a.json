@@ -1,0 +1,1268 @@
+{
+  "part": 2,
+  "key": "2",
+  "title": "Question-Response (Exam Bank A)",
+  "title_vi": "Hỏi – đáp (Ngân hàng đề A)",
+  "items": [
+    {
+      "id": "x2-001",
+      "level": 2,
+      "accent": "US",
+      "question": "Can you send me the directions to the warehouse?",
+      "options": [
+        "They sent two trucks this morning.",
+        "The director is out today.",
+        "I'll text them to you now."
+      ],
+      "answer": 2,
+      "explain_vi": "Lời NHỜ gửi chỉ dẫn đường tới kho → \"I'll text them to you now\" (tôi nhắn cho bạn ngay). \"The director is out today\" là bẫy âm directions/director; \"They sent two trucks this morning\" là bẫy send/sent.",
+      "type": "suggestion",
+      "audio_marks": [
+        0.3,
+        4.84,
+        8.7,
+        12.46
+      ],
+      "audio": "assets/audio/listening/x2-001.mp3"
+    },
+    {
+      "id": "x2-002",
+      "level": 1,
+      "accent": "UK",
+      "question": "What time does the pharmacy open?",
+      "options": [
+        "Not until nine.",
+        "Yes, it's open to everyone.",
+        "It's next to the bank."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi MẤY GIỜ mở cửa → \"Not until nine\" (đến chín giờ mới mở) nêu đúng giờ. \"Yes, it's open to everyone\" lặp từ open và dùng Yes cho câu hỏi What; \"It's next to the bank\" trả lời Where.",
+      "type": "wh-what",
+      "audio_marks": [
+        0.3,
+        4.58,
+        8.17,
+        12.36
+      ],
+      "audio": "assets/audio/listening/x2-002.mp3"
+    },
+    {
+      "id": "x2-003",
+      "level": 2,
+      "accent": "AU",
+      "question": "Will the hotel let us check in early?",
+      "options": [
+        "Only if a room is ready.",
+        "By check or credit card.",
+        "Yes, I checked the spelling."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi khách sạn có cho nhận phòng sớm không → \"Only if a room is ready\" (chỉ khi có phòng sẵn) nêu điều kiện. \"Yes, I checked the spelling\" và \"By check or credit card\" đều lặp check với nghĩa khác (kiểm tra, tấm séc).",
+      "type": "yes-no",
+      "audio_marks": [
+        0.3,
+        4.74,
+        8.7,
+        12.74
+      ],
+      "audio": "assets/audio/listening/x2-003.mp3"
+    },
+    {
+      "id": "x2-004",
+      "level": 1,
+      "accent": "CA",
+      "question": "How about taking a short break?",
+      "options": [
+        "No, the table is too short.",
+        "The window broke last night.",
+        "Good idea. I need some coffee."
+      ],
+      "answer": 2,
+      "explain_vi": "\"How about...?\" là lời RỦ nghỉ giải lao → \"Good idea. I need some coffee\" đồng ý. \"No, the table is too short\" lặp từ short nhưng nói về cái bàn, không đáp lại lời rủ; \"The window broke last night\" là bẫy break/broke.",
+      "type": "suggestion",
+      "audio_marks": [
+        0.3,
+        4.34,
+        9.25,
+        13.75
+      ],
+      "audio": "assets/audio/listening/x2-004.mp3"
+    },
+    {
+      "id": "x2-005",
+      "level": 1,
+      "accent": "UK",
+      "question": "Who designed the new company logo?",
+      "options": [
+        "Yes, I like the colors.",
+        "An agency in Toronto did the work.",
+        "It goes on the front door."
+      ],
+      "answer": 1,
+      "explain_vi": "Hỏi AI thiết kế logo → \"An agency in Toronto\" (một công ty ở Toronto) nêu đúng người/đơn vị thực hiện. \"Yes, I like the colors\" sai vì câu hỏi Who không trả lời bằng Yes; \"It goes on the front door\" nói vị trí đặt logo.",
+      "type": "wh-who",
+      "audio_marks": [
+        0.3,
+        4.77,
+        8.74,
+        13.3
+      ],
+      "audio": "assets/audio/listening/x2-005.mp3"
+    },
+    {
+      "id": "x2-006",
+      "level": 1,
+      "accent": "US",
+      "question": "How much is this desk lamp?",
+      "options": [
+        "We have two more in the back room.",
+        "It's on sale for thirty dollars.",
+        "It's very bright and easy to use."
+      ],
+      "answer": 1,
+      "explain_vi": "Hỏi GIÁ của đèn bàn → \"thirty dollars\" (ba mươi đô la, đang giảm giá). \"We have two more in the back room\" có số lượng nên dễ nhầm, nhưng đó là số đèn còn lại chứ không phải giá; \"It's very bright and easy to use\" chỉ mô tả đèn.",
+      "type": "wh-how",
+      "audio_marks": [
+        0.3,
+        4.12,
+        8.07,
+        12.1
+      ],
+      "audio": "assets/audio/listening/x2-006.mp3"
+    },
+    {
+      "id": "x2-007",
+      "level": 1,
+      "accent": "AU",
+      "question": "When does your new job start?",
+      "options": [
+        "The first of next month.",
+        "At a law firm downtown.",
+        "Yes, I really enjoy my job."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi KHI NÀO bắt đầu việc mới → \"The first of next month\" (mùng một tháng sau). \"At a law firm downtown\" trả lời Where; \"Yes, I really enjoy my job\" lặp từ job và dùng Yes cho câu hỏi When.",
+      "type": "wh-when",
+      "audio_marks": [
+        0.3,
+        4.36,
+        8.19,
+        12.24
+      ],
+      "audio": "assets/audio/listening/x2-007.mp3"
+    },
+    {
+      "id": "x2-008",
+      "level": 2,
+      "accent": "CA",
+      "question": "The new security software is difficult to use.",
+      "options": [
+        "He works as a security guard at the bank.",
+        "There's a training session tomorrow.",
+        "It's softer than the old one."
+      ],
+      "answer": 1,
+      "explain_vi": "Phàn nàn phần mềm khó dùng → \"There's a training session tomorrow\" (mai có buổi hướng dẫn) là thông tin hữu ích. \"It's softer than the old one\" là bẫy âm software/softer; \"He works as a security guard\" lặp security nhưng nói về bảo vệ.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        5.46,
+        9.73,
+        13.56
+      ],
+      "audio": "assets/audio/listening/x2-008.mp3"
+    },
+    {
+      "id": "x2-009",
+      "level": 2,
+      "accent": "US",
+      "question": "Where can I get my identification badge renewed?",
+      "options": [
+        "Every two years, usually.",
+        "At the security desk on the ground floor.",
+        "It's a five-dollar fee."
+      ],
+      "answer": 1,
+      "explain_vi": "Hỏi gia hạn thẻ Ở ĐÂU → \"At the security desk\" (ở bàn an ninh). \"Every two years, usually\" trả lời How often; \"It's a five-dollar fee\" trả lời How much.",
+      "type": "wh-where",
+      "audio_marks": [
+        0.3,
+        5.42,
+        9.87,
+        14.95
+      ],
+      "audio": "assets/audio/listening/x2-009.mp3"
+    },
+    {
+      "id": "x2-010",
+      "level": 1,
+      "accent": "UK",
+      "question": "Who's picking up the guests from the airport?",
+      "options": [
+        "Luis is, in the van.",
+        "They picked a nice hotel.",
+        "At gate fourteen."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi AI đón khách → \"Luis is\" nêu đúng người. \"They picked a nice hotel\" là bẫy lặp picking/picked (pick = chọn); \"At gate fourteen\" trả lời cho câu hỏi Where.",
+      "type": "wh-who",
+      "audio_marks": [
+        0.3,
+        4.12,
+        8.1,
+        12.17
+      ],
+      "audio": "assets/audio/listening/x2-010.mp3"
+    },
+    {
+      "id": "x2-011",
+      "level": 2,
+      "accent": "CA",
+      "question": "Should we meet in my office or in yours?",
+      "options": [
+        "The officer gave us directions.",
+        "Yes, we've met before.",
+        "Mine has more space."
+      ],
+      "answer": 2,
+      "explain_vi": "Hỏi gặp ở phòng tôi hay phòng bạn → \"Mine has more space\" (phòng tôi rộng hơn) ngụ ý chọn phòng của người trả lời. \"Yes, we've met before\" là bẫy meet/met; \"The officer gave us directions\" là bẫy âm office/officer.",
+      "type": "choice",
+      "audio_marks": [
+        0.3,
+        4.89,
+        9.49,
+        13.78
+      ],
+      "audio": "assets/audio/listening/x2-011.mp3"
+    },
+    {
+      "id": "x2-012",
+      "level": 1,
+      "accent": "AU",
+      "question": "What color should we paint the waiting room?",
+      "options": [
+        "Yes, we've been waiting here.",
+        "About twenty minutes.",
+        "How about light green?"
+      ],
+      "answer": 2,
+      "explain_vi": "Hỏi nên sơn MÀU gì → \"How about light green?\" (xanh lá nhạt thì sao?) đề xuất một màu. \"About twenty minutes\" trả lời How long; \"Yes, we've been waiting here\" lặp từ waiting và dùng Yes cho câu hỏi What.",
+      "type": "wh-what",
+      "audio_marks": [
+        0.3,
+        4.65,
+        8.86,
+        12.65
+      ],
+      "audio": "assets/audio/listening/x2-012.mp3"
+    },
+    {
+      "id": "x2-013",
+      "level": 2,
+      "accent": "CA",
+      "question": "Do you need a hand with that box?",
+      "options": [
+        "Yes, the leather handbag is mine.",
+        "The manager was here earlier.",
+        "Thanks, but I can manage."
+      ],
+      "answer": 2,
+      "explain_vi": "\"Need a hand\" = cần giúp một tay; đây là lời ĐỀ NGHỊ giúp → \"Thanks, but I can manage\" (cảm ơn, tôi tự lo được) từ chối lịch sự. \"Yes, the leather handbag is mine\" là bẫy âm hand/handbag; \"The manager was here earlier\" không liên quan tới lời đề nghị.",
+      "type": "suggestion",
+      "audio_marks": [
+        0.3,
+        4.48,
+        8.91,
+        12.72
+      ],
+      "audio": "assets/audio/listening/x2-013.mp3"
+    },
+    {
+      "id": "x2-014",
+      "level": 1,
+      "accent": "US",
+      "question": "This seat is free, isn't it?",
+      "options": [
+        "Yes, go ahead and sit down.",
+        "The city is beautiful at night.",
+        "I'm free after four o'clock."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi ghế này còn trống phải không → \"Yes, go ahead and sit down\" (vâng, mời ngồi). \"I'm free after four o'clock\" dùng free với nghĩa \"rảnh\"; \"The city is beautiful at night\" là bẫy âm seat/city.",
+      "type": "tag",
+      "audio_marks": [
+        0.3,
+        4.43,
+        8.84,
+        12.91
+      ],
+      "audio": "assets/audio/listening/x2-014.mp3"
+    },
+    {
+      "id": "x2-015",
+      "level": 2,
+      "accent": "UK",
+      "question": "Who keeps the key for the storage closet?",
+      "options": [
+        "Try asking the building manager.",
+        "It's very close to the elevator, actually.",
+        "Some pens and folders."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi AI giữ chìa khóa → \"Try asking the building manager\" (thử hỏi quản lý tòa nhà) chỉ ra người có thể giữ. \"It's very close to the elevator\" là bẫy âm closet/close và trả lời Where; \"Some pens and folders\" chỉ liên tưởng tới đồ cất trong kho.",
+      "type": "wh-who",
+      "audio_marks": [
+        0.3,
+        4.91,
+        9.01,
+        14.14
+      ],
+      "audio": "assets/audio/listening/x2-015.mp3"
+    },
+    {
+      "id": "x2-016",
+      "level": 1,
+      "accent": "AU",
+      "question": "The train to Brighton has been delayed.",
+      "options": [
+        "The training was very useful.",
+        "How long will we have to wait?",
+        "I like the brighter color better, too."
+      ],
+      "answer": 1,
+      "explain_vi": "Thông báo tàu bị trễ → \"How long will we have to wait?\" (phải chờ bao lâu?) là phản ứng hợp lý. \"The training was very useful\" là bẫy âm train/training; \"I like the brighter color\" là bẫy âm Brighton/brighter.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        4.77,
+        8.86,
+        12.94
+      ],
+      "audio": "assets/audio/listening/x2-016.mp3"
+    },
+    {
+      "id": "x2-017",
+      "level": 1,
+      "accent": "CA",
+      "question": "Who is teaching the first-aid class?",
+      "options": [
+        "In the second classroom.",
+        "A nurse from the clinic.",
+        "It lasts about three hours."
+      ],
+      "answer": 1,
+      "explain_vi": "Hỏi AI dạy lớp sơ cứu → \"A nurse from the clinic\" (một y tá) nêu đúng người. \"In the second classroom\" trả lời Where và là bẫy class/classroom; \"It lasts about three hours\" trả lời How long.",
+      "type": "wh-who",
+      "audio_marks": [
+        0.3,
+        4.65,
+        8.22,
+        11.74
+      ],
+      "audio": "assets/audio/listening/x2-017.mp3"
+    },
+    {
+      "id": "x2-018",
+      "level": 2,
+      "accent": "US",
+      "question": "The cafeteria closes at three, doesn't it?",
+      "options": [
+        "Yes, I bought three of them.",
+        "It's quite close to the office.",
+        "No, at four now, since the hours changed."
+      ],
+      "answer": 2,
+      "explain_vi": "Hỏi xác nhận căng tin đóng cửa lúc ba giờ → \"No, at four now\" (không, giờ là bốn giờ) đính chính giờ. \"It's quite close to the office\" dùng close với nghĩa \"gần\"; \"Yes, I bought three of them\" lặp three nhưng nói về số lượng mua.",
+      "type": "tag",
+      "audio_marks": [
+        0.3,
+        5.3,
+        9.18,
+        12.94
+      ],
+      "audio": "assets/audio/listening/x2-018.mp3"
+    },
+    {
+      "id": "x2-019",
+      "level": 2,
+      "accent": "UK",
+      "question": "Are you flying to Montreal or driving?",
+      "options": [
+        "He's an excellent driver.",
+        "Yes, I've been there twice.",
+        "Flying. It's much faster."
+      ],
+      "answer": 2,
+      "explain_vi": "Hỏi đi máy bay hay lái xe → \"Flying. It's much faster\" chọn máy bay và nêu lý do. \"Yes, I've been there twice\" không chọn phương tiện nào; \"He's an excellent driver\" là bẫy driving/driver và sai ngôi.",
+      "type": "choice",
+      "audio_marks": [
+        0.3,
+        4.31,
+        8.26,
+        12.55
+      ],
+      "audio": "assets/audio/listening/x2-019.mp3"
+    },
+    {
+      "id": "x2-020",
+      "level": 1,
+      "accent": "AU",
+      "question": "I can't find my reading glasses.",
+      "options": [
+        "Aren't they on your head?",
+        "A glass of water, please.",
+        "Yes, I finished reading it."
+      ],
+      "answer": 0,
+      "explain_vi": "Người nói không tìm thấy kính đọc sách → \"Aren't they on your head?\" (chẳng phải trên đầu bạn sao?) giúp tìm kính. \"A glass of water\" dùng glass với nghĩa \"cái ly\"; \"Yes, I finished reading it\" lặp reading nhưng nói về việc đọc xong.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        4.6,
+        8.19,
+        12.48
+      ],
+      "audio": "assets/audio/listening/x2-020.mp3"
+    },
+    {
+      "id": "x2-021",
+      "level": 2,
+      "accent": "UK",
+      "question": "Has the mail been delivered yet?",
+      "options": [
+        "No, it usually comes after lunch.",
+        "Yes, he's a very good driver.",
+        "To the address on the envelope, please."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi thư đã được giao chưa → \"No, it usually comes after lunch\" (chưa, thường sau bữa trưa mới tới). \"Yes, he's a very good driver\" bắt đầu bằng Yes nhưng nói về một người không được nhắc tới; \"To the address on the envelope\" trả lời câu hỏi gửi đến đâu.",
+      "type": "yes-no",
+      "audio_marks": [
+        0.3,
+        3.83,
+        8.7,
+        13.1
+      ],
+      "audio": "assets/audio/listening/x2-021.mp3"
+    },
+    {
+      "id": "x2-022",
+      "level": 2,
+      "accent": "AU",
+      "question": "Didn't you bring a copy of the contract?",
+      "options": [
+        "He contacted us by phone.",
+        "Sorry, I left it on my desk at home.",
+        "Yes, the coffee is fresh."
+      ],
+      "answer": 1,
+      "explain_vi": "Hỏi bạn không mang bản hợp đồng à → \"I left it on my desk\" (tôi để quên trên bàn) nghĩa là không mang theo. \"Yes, the coffee is fresh\" là bẫy âm copy/coffee; \"He contacted us by phone\" là bẫy âm contract/contacted.",
+      "type": "negative",
+      "audio_marks": [
+        0.3,
+        4.65,
+        8.86,
+        13.7
+      ],
+      "audio": "assets/audio/listening/x2-022.mp3"
+    },
+    {
+      "id": "x2-023",
+      "level": 2,
+      "accent": "US",
+      "question": "How often do you back up your computer files?",
+      "options": [
+        "They're at the back of the cabinet.",
+        "At the end of every week.",
+        "With an external drive."
+      ],
+      "answer": 1,
+      "explain_vi": "Hỏi BAO LÂU MỘT LẦN → \"At the end of every week\" (cuối mỗi tuần) nêu tần suất. \"They're at the back of the cabinet\" lặp từ back và trả lời Where; \"With an external drive\" trả lời cách thực hiện.",
+      "type": "wh-how",
+      "audio_marks": [
+        0.3,
+        5.03,
+        9.42,
+        13.49
+      ],
+      "audio": "assets/audio/listening/x2-023.mp3"
+    },
+    {
+      "id": "x2-024",
+      "level": 2,
+      "accent": "CA",
+      "question": "You've worked with this supplier before, haven't you?",
+      "options": [
+        "No, after the meeting.",
+        "The supplies are in the closet.",
+        "Yes, on several projects."
+      ],
+      "answer": 2,
+      "explain_vi": "Hỏi xác nhận từng làm việc với nhà cung cấp này → \"Yes, on several projects\" (rồi, trong vài dự án). \"No, after the meeting\" đánh lừa bằng cặp before/after, không nói về kinh nghiệm hợp tác; \"The supplies are in the closet\" là bẫy supplier/supplies.",
+      "type": "tag",
+      "audio_marks": [
+        0.3,
+        5.3,
+        9.15,
+        13.13
+      ],
+      "audio": "assets/audio/listening/x2-024.mp3"
+    },
+    {
+      "id": "x2-025",
+      "level": 2,
+      "accent": "US",
+      "question": "When will the elevator be fixed?",
+      "options": [
+        "The technician said by noon.",
+        "Only six people at a time.",
+        "On the left side of the lobby."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi KHI NÀO thang máy sửa xong → \"by noon\" (trước buổi trưa) cho biết thời hạn. \"On the left side of the lobby\" trả lời Where; \"Only six people at a time\" có từ time nhưng nói về sức chứa.",
+      "type": "wh-when",
+      "audio_marks": [
+        0.3,
+        4.36,
+        8.22,
+        12.14
+      ],
+      "audio": "assets/audio/listening/x2-025.mp3"
+    },
+    {
+      "id": "x2-026",
+      "level": 2,
+      "accent": "AU",
+      "question": "I just moved into a new apartment.",
+      "options": [
+        "The department store is closed.",
+        "Yes, I was moved by the story.",
+        "Do you like the neighborhood?"
+      ],
+      "answer": 2,
+      "explain_vi": "Người nói vừa chuyển nhà → \"Do you like the neighborhood?\" (bạn có thích khu đó không?) hỏi tiếp tự nhiên. \"Yes, I was moved by the story\" dùng moved với nghĩa \"cảm động\"; \"The department store is closed\" là bẫy âm apartment/department.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        5.06,
+        9.39,
+        13.85
+      ],
+      "audio": "assets/audio/listening/x2-026.mp3"
+    },
+    {
+      "id": "x2-027",
+      "level": 1,
+      "accent": "CA",
+      "question": "How do you usually get to work?",
+      "options": [
+        "I usually work until six.",
+        "At a software company.",
+        "I take the subway."
+      ],
+      "answer": 2,
+      "explain_vi": "Hỏi đi làm BẰNG CÁCH NÀO → \"I take the subway\" (tôi đi tàu điện ngầm). \"I usually work until six\" lặp usually và work nhưng nói về giờ làm; \"At a software company\" trả lời Where.",
+      "type": "wh-how",
+      "audio_marks": [
+        0.3,
+        4.46,
+        8.98,
+        12.96
+      ],
+      "audio": "assets/audio/listening/x2-027.mp3"
+    },
+    {
+      "id": "x2-028",
+      "level": 1,
+      "accent": "UK",
+      "question": "Do you have this jacket in a smaller size?",
+      "options": [
+        "No, the smaller office is fine.",
+        "Let me check the stockroom.",
+        "It has two deep pockets."
+      ],
+      "answer": 1,
+      "explain_vi": "Khách hỏi có áo cỡ nhỏ hơn không → \"Let me check the stockroom\" (để tôi xem trong kho) là phản hồi tự nhiên. \"No, the smaller office is fine\" lặp từ smaller nhưng nói về văn phòng; \"It has two deep pockets\" là bẫy âm jacket/pocket, không nói về cỡ.",
+      "type": "yes-no",
+      "audio_marks": [
+        0.3,
+        5.1,
+        9.34,
+        13.18
+      ],
+      "audio": "assets/audio/listening/x2-028.mp3"
+    },
+    {
+      "id": "x2-029",
+      "level": 1,
+      "accent": "CA",
+      "question": "When did you buy your bicycle?",
+      "options": [
+        "Because I ride it to work.",
+        "Just last weekend, for my birthday.",
+        "From a shop on Elm Street."
+      ],
+      "answer": 1,
+      "explain_vi": "Hỏi mua KHI NÀO → \"Just last weekend\" (mới cuối tuần trước). \"From a shop on Elm Street\" trả lời Where; \"Because I ride it to work\" trả lời Why.",
+      "type": "wh-when",
+      "audio_marks": [
+        0.3,
+        4.14,
+        7.76,
+        12.36
+      ],
+      "audio": "assets/audio/listening/x2-029.mp3"
+    },
+    {
+      "id": "x2-030",
+      "level": 1,
+      "accent": "UK",
+      "question": "What's the weather going to be like on Saturday?",
+      "options": [
+        "Sunny and quite warm.",
+        "On Saturday afternoon, I think.",
+        "Yes, I like it a lot."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi thời tiết NHƯ THẾ NÀO → \"Sunny and quite warm\" (nắng và khá ấm). \"Yes, I like it a lot\" lặp từ like nhưng ở đây like nghĩa là \"thích\" và Yes không hợp với What; \"On Saturday afternoon\" trả lời When.",
+      "type": "wh-what",
+      "audio_marks": [
+        0.3,
+        4.43,
+        8.29,
+        12.91
+      ],
+      "audio": "assets/audio/listening/x2-030.mp3"
+    },
+    {
+      "id": "x2-031",
+      "level": 1,
+      "accent": "US",
+      "question": "Is there a cash machine in this building?",
+      "options": [
+        "Yes, beside the gift shop on the first floor.",
+        "I paid by credit card, thanks.",
+        "The building has ten floors."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi trong tòa nhà CÓ máy rút tiền không → \"Yes, beside the gift shop\" (có, cạnh cửa hàng quà tặng). \"The building has ten floors\" chỉ lặp từ building; \"I paid by credit card\" chỉ liên tưởng tới cash.",
+      "type": "yes-no",
+      "audio_marks": [
+        0.3,
+        4.43,
+        10.09,
+        15.02
+      ],
+      "audio": "assets/audio/listening/x2-031.mp3"
+    },
+    {
+      "id": "x2-032",
+      "level": 1,
+      "accent": "AU",
+      "question": "How many people are coming to the picnic?",
+      "options": [
+        "Around forty, I believe.",
+        "In the park on Lake Road.",
+        "They're coming by bus, as usual."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi BAO NHIÊU người → \"Around forty\" (khoảng bốn mươi). \"They're coming by bus\" lặp từ coming nhưng nói về phương tiện; \"In the park on Lake Road\" trả lời Where.",
+      "type": "wh-how",
+      "audio_marks": [
+        0.3,
+        4.79,
+        9.1,
+        13.03
+      ],
+      "audio": "assets/audio/listening/x2-032.mp3"
+    },
+    {
+      "id": "x2-033",
+      "level": 1,
+      "accent": "UK",
+      "question": "Could you turn off the lights, please?",
+      "options": [
+        "My suitcase is quite light.",
+        "Turn left at the light.",
+        "Of course, right away."
+      ],
+      "answer": 2,
+      "explain_vi": "Lời NHỜ tắt đèn → \"Of course, right away\" (tất nhiên, tôi làm ngay). \"Turn left at the light\" lặp turn và light nhưng là chỉ đường; \"My suitcase is quite light\" dùng light với nghĩa \"nhẹ\".",
+      "type": "suggestion",
+      "audio_marks": [
+        0.3,
+        4.14,
+        8.46,
+        12.43
+      ],
+      "audio": "assets/audio/listening/x2-033.mp3"
+    },
+    {
+      "id": "x2-034",
+      "level": 1,
+      "accent": "AU",
+      "question": "Why are you carrying an umbrella?",
+      "options": [
+        "I bought it at the station.",
+        "It's supposed to rain later.",
+        "No, it isn't very heavy."
+      ],
+      "answer": 1,
+      "explain_vi": "Hỏi TẠI SAO mang ô → \"It's supposed to rain later\" (lát nữa có thể mưa) là lý do. \"No, it isn't very heavy\" liên tưởng tới carrying nhưng dùng No cho câu hỏi Why; \"I bought it at the station\" trả lời Where.",
+      "type": "wh-why",
+      "audio_marks": [
+        0.3,
+        4.48,
+        8.34,
+        12.38
+      ],
+      "audio": "assets/audio/listening/x2-034.mp3"
+    },
+    {
+      "id": "x2-035",
+      "level": 2,
+      "accent": "CA",
+      "question": "What did you order for the team lunch?",
+      "options": [
+        "At twelve thirty, in the lounge.",
+        "In alphabetical order, please.",
+        "Sandwiches and a fruit tray."
+      ],
+      "answer": 2,
+      "explain_vi": "Hỏi đã đặt MÓN gì → \"Sandwiches and a fruit tray\" (bánh mì kẹp và khay trái cây). \"In alphabetical order\" lặp từ order nhưng nghĩa là thứ tự; \"At twelve thirty, in the lounge\" trả lời When/Where.",
+      "type": "wh-what",
+      "audio_marks": [
+        0.3,
+        4.43,
+        9.25,
+        14.06
+      ],
+      "audio": "assets/audio/listening/x2-035.mp3"
+    },
+    {
+      "id": "x2-036",
+      "level": 2,
+      "accent": "US",
+      "question": "Who's collecting the signed permission forms?",
+      "options": [
+        "Yes, they've been signed already.",
+        "Just leave them with the receptionist.",
+        "Two forms of identification, please."
+      ],
+      "answer": 1,
+      "explain_vi": "Hỏi AI thu mẫu đơn → \"leave them with the receptionist\" (cứ để ở chỗ lễ tân) cho biết người nhận. \"Two forms of identification\" lặp từ forms nhưng nghĩa là hai loại giấy tờ tùy thân; \"Yes, they've been signed already\" dùng Yes cho câu hỏi Who.",
+      "type": "wh-who",
+      "audio_marks": [
+        0.3,
+        4.89,
+        9.15,
+        13.3
+      ],
+      "audio": "assets/audio/listening/x2-036.mp3"
+    },
+    {
+      "id": "x2-037",
+      "level": 2,
+      "accent": "UK",
+      "question": "Ms. Lindqvist speaks Japanese, doesn't she?",
+      "options": [
+        "He enjoyed his trip to Japan last year.",
+        "Yes, she lived in Osaka for several years.",
+        "Yes, the speakers are too loud."
+      ],
+      "answer": 1,
+      "explain_vi": "Hỏi xác nhận cô Lindqvist nói được tiếng Nhật → \"Yes, she lived in Osaka\" (có, cô ấy từng sống ở Osaka) vừa xác nhận vừa giải thích. \"He enjoyed his trip to Japan\" sai ngôi (he thay vì she); \"the speakers are too loud\" là bẫy speaks/speakers (loa).",
+      "type": "tag",
+      "audio_marks": [
+        0.3,
+        5.73,
+        10.35,
+        15.41
+      ],
+      "audio": "assets/audio/listening/x2-037.mp3"
+    },
+    {
+      "id": "x2-038",
+      "level": 2,
+      "accent": "US",
+      "question": "Why did Ms. Haddad leave the office early?",
+      "options": [
+        "On her desk, next to the phone.",
+        "She had a dental appointment.",
+        "At about three o'clock."
+      ],
+      "answer": 1,
+      "explain_vi": "Hỏi TẠI SAO về sớm → \"She had a dental appointment\" (cô ấy có hẹn nha sĩ) là lý do. \"At about three o'clock\" trả lời When; \"On her desk, next to the phone\" hiểu nhầm leave thành \"để lại\" và trả lời Where.",
+      "type": "wh-why",
+      "audio_marks": [
+        0.3,
+        4.72,
+        8.94,
+        12.77
+      ],
+      "audio": "assets/audio/listening/x2-038.mp3"
+    },
+    {
+      "id": "x2-039",
+      "level": 2,
+      "accent": "AU",
+      "question": "What's wrong with the printer in the copy room?",
+      "options": [
+        "It keeps jamming when I use both sides.",
+        "There's plenty of room for everyone.",
+        "About fifty copies, please."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi máy in bị gì → \"It keeps jamming\" (cứ bị kẹt giấy) nêu đúng sự cố. \"About fifty copies\" là bẫy copy/copies và trả lời How many; \"There's plenty of room\" dùng room với nghĩa \"chỗ trống\".",
+      "type": "wh-what",
+      "audio_marks": [
+        0.3,
+        4.98,
+        9.92,
+        14.21
+      ],
+      "audio": "assets/audio/listening/x2-039.mp3"
+    },
+    {
+      "id": "x2-040",
+      "level": 1,
+      "accent": "CA",
+      "question": "Why is the front entrance locked?",
+      "options": [
+        "He looked in the front room.",
+        "With a key from the front desk.",
+        "They're repairing the door this morning."
+      ],
+      "answer": 2,
+      "explain_vi": "Hỏi TẠI SAO cửa trước bị khóa → \"They're repairing the door\" (người ta đang sửa cửa) là lý do. \"He looked in the front room\" là bẫy âm locked/looked; \"With a key from the front desk\" trả lời How.",
+      "type": "wh-why",
+      "audio_marks": [
+        0.3,
+        4.5,
+        8.58,
+        12.94
+      ],
+      "audio": "assets/audio/listening/x2-040.mp3"
+    },
+    {
+      "id": "x2-041",
+      "level": 1,
+      "accent": "US",
+      "question": "Did you enjoy the movie last night?",
+      "options": [
+        "Two tickets for tonight, please.",
+        "They're moving next month.",
+        "Yes, it was very funny from start to finish."
+      ],
+      "answer": 2,
+      "explain_vi": "Hỏi xem phim tối qua có thích không → \"Yes, it was very funny\" (có, phim rất hài). \"They're moving next month\" là bẫy âm movie/moving; \"Two tickets for tonight\" là câu nói khi mua vé, không trả lời cảm nhận về tối qua.",
+      "type": "yes-no",
+      "audio_marks": [
+        0.3,
+        4.41,
+        8.74,
+        12.29
+      ],
+      "audio": "assets/audio/listening/x2-041.mp3"
+    },
+    {
+      "id": "x2-042",
+      "level": 2,
+      "accent": "CA",
+      "question": "How about inviting the interns to lunch?",
+      "options": [
+        "They'd really appreciate that.",
+        "The soup was delicious, thanks.",
+        "It's for internal use only."
+      ],
+      "answer": 0,
+      "explain_vi": "Lời GỢI Ý mời thực tập sinh ăn trưa → \"They'd really appreciate that\" (họ sẽ rất cảm kích) ngụ ý ủng hộ. \"It's for internal use only\" là bẫy âm interns/internal; \"The soup was delicious\" chỉ liên tưởng tới lunch và nói về quá khứ.",
+      "type": "suggestion",
+      "audio_marks": [
+        0.3,
+        4.94,
+        8.7,
+        13.01
+      ],
+      "audio": "assets/audio/listening/x2-042.mp3"
+    },
+    {
+      "id": "x2-043",
+      "level": 1,
+      "accent": "AU",
+      "question": "Where did you put the stapler?",
+      "options": [
+        "In the top drawer.",
+        "Yesterday afternoon, I think.",
+        "To fasten these pages."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi để cái dập ghim Ở ĐÂU → \"In the top drawer\" (trong ngăn kéo trên cùng). \"Yesterday afternoon\" trả lời When; \"To fasten these pages\" trả lời Why, chỉ liên tưởng tới stapler.",
+      "type": "wh-where",
+      "audio_marks": [
+        0.3,
+        4.17,
+        7.86,
+        12.38
+      ],
+      "audio": "assets/audio/listening/x2-043.mp3"
+    },
+    {
+      "id": "x2-044",
+      "level": 2,
+      "accent": "UK",
+      "question": "This conference room is too small for our group.",
+      "options": [
+        "There were some interesting talks at the conference.",
+        "He joined the group in June.",
+        "Let's see if the auditorium is free."
+      ],
+      "answer": 2,
+      "explain_vi": "Phàn nàn phòng họp quá nhỏ → \"Let's see if the auditorium is free\" (xem hội trường có trống không) đưa ra giải pháp. \"There were some interesting talks at the conference\" lặp conference nhưng nói về hội nghị; \"He joined the group in June\" chỉ lặp group.",
+      "type": "statement",
+      "audio_marks": [
+        0.3,
+        5.3,
+        10.18,
+        14.23
+      ],
+      "audio": "assets/audio/listening/x2-044.mp3"
+    },
+    {
+      "id": "x2-045",
+      "level": 2,
+      "accent": "CA",
+      "question": "Do you want to pay now or when the order arrives?",
+      "options": [
+        "Yes, alphabetical order is best.",
+        "I'll pay now, thanks.",
+        "It arrived in good condition."
+      ],
+      "answer": 1,
+      "explain_vi": "Hỏi trả tiền ngay hay khi nhận hàng → \"I'll pay now\" chọn rõ một phương án. \"It arrived in good condition\" nói như thể hàng đã đến, sai thì; \"Yes, alphabetical order is best\" lặp từ order với nghĩa \"thứ tự\".",
+      "type": "choice",
+      "audio_marks": [
+        0.3,
+        5.1,
+        10.21,
+        14.59
+      ],
+      "audio": "assets/audio/listening/x2-045.mp3"
+    },
+    {
+      "id": "x2-046",
+      "level": 1,
+      "accent": "US",
+      "question": "Isn't the library open today?",
+      "options": [
+        "No, it's a public holiday, so it's closed.",
+        "Yes, please open the window.",
+        "I borrowed three books last month."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi hôm nay thư viện không mở cửa à → \"No, it's a public holiday\" (không mở, hôm nay nghỉ lễ). \"Yes, please open the window\" lặp open nhưng nói về cửa sổ; \"I borrowed three books last month\" chỉ liên tưởng tới library.",
+      "type": "negative",
+      "audio_marks": [
+        0.3,
+        4.19,
+        9.22,
+        13.44
+      ],
+      "audio": "assets/audio/listening/x2-046.mp3"
+    },
+    {
+      "id": "x2-047",
+      "level": 2,
+      "accent": "UK",
+      "question": "Where is the farmers market held?",
+      "options": [
+        "Every Sunday from eight to one.",
+        "In the square outside city hall.",
+        "Mostly fruit, cheese, and fresh flowers."
+      ],
+      "answer": 1,
+      "explain_vi": "Hỏi chợ họp Ở ĐÂU → \"In the square outside city hall\" (ở quảng trường ngoài tòa thị chính). \"Every Sunday from eight to one\" trả lời When; \"Mostly fruit, cheese, and fresh flowers\" nói chợ bán gì.",
+      "type": "wh-where",
+      "audio_marks": [
+        0.3,
+        4.05,
+        8.58,
+        13.13
+      ],
+      "audio": "assets/audio/listening/x2-047.mp3"
+    },
+    {
+      "id": "x2-048",
+      "level": 2,
+      "accent": "AU",
+      "question": "Aren't these boxes supposed to go downstairs?",
+      "options": [
+        "The stairs were cleaned this morning.",
+        "I suppose she's still on vacation.",
+        "Yes, to the storage area next to the garage."
+      ],
+      "answer": 2,
+      "explain_vi": "Hỏi những thùng này phải chuyển xuống tầng dưới chứ → \"Yes, to the storage area\" (đúng, xuống khu kho). \"The stairs were cleaned this morning\" là bẫy downstairs/stairs; \"I suppose she's still on vacation\" là bẫy supposed/suppose và nói về người khác.",
+      "type": "negative",
+      "audio_marks": [
+        0.3,
+        5.27,
+        9.51,
+        14.02
+      ],
+      "audio": "assets/audio/listening/x2-048.mp3"
+    },
+    {
+      "id": "x2-049",
+      "level": 1,
+      "accent": "US",
+      "question": "When do the spring classes begin?",
+      "options": [
+        "In the first week of March.",
+        "There are ten students in each class.",
+        "Painting and pottery."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi KHI NÀO lớp học bắt đầu → \"In the first week of March\" (tuần đầu tháng Ba). \"There are ten students in each class\" lặp từ class nhưng trả lời How many; \"Painting and pottery\" trả lời What.",
+      "type": "wh-when",
+      "audio_marks": [
+        0.3,
+        4.5,
+        8.72,
+        13.54
+      ],
+      "audio": "assets/audio/listening/x2-049.mp3"
+    },
+    {
+      "id": "x2-050",
+      "level": 1,
+      "accent": "AU",
+      "question": "Do you know how to use this scanner?",
+      "options": [
+        "Sure, I'll show you.",
+        "No, I haven't seen her.",
+        "It used to be cheaper."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi có biết dùng máy quét không → \"Sure, I'll show you\" (biết chứ, để tôi chỉ cho). \"No, I haven't seen her\" là bẫy âm scanner/seen her; \"It used to be cheaper\" lặp use/used nhưng nói về giá.",
+      "type": "yes-no",
+      "audio_marks": [
+        0.3,
+        4.46,
+        8.36,
+        12.46
+      ],
+      "audio": "assets/audio/listening/x2-050.mp3"
+    },
+    {
+      "id": "x2-051",
+      "level": 1,
+      "accent": "UK",
+      "question": "Would you like tea or coffee?",
+      "options": [
+        "The team arrived this morning.",
+        "It's copied on both sides.",
+        "Coffee, please, with milk."
+      ],
+      "answer": 2,
+      "explain_vi": "Hỏi chọn trà hay cà phê → \"Coffee, please, with milk\" chọn một trong hai. \"It's copied on both sides\" là bẫy âm coffee/copied; \"The team arrived this morning\" là bẫy âm tea/team.",
+      "type": "choice",
+      "audio_marks": [
+        0.3,
+        3.83,
+        7.95,
+        12.31
+      ],
+      "audio": "assets/audio/listening/x2-051.mp3"
+    },
+    {
+      "id": "x2-052",
+      "level": 2,
+      "accent": "CA",
+      "question": "Why was the outdoor concert canceled?",
+      "options": [
+        "In the park by the river.",
+        "Yes, the band played very well.",
+        "Because of the strong winds."
+      ],
+      "answer": 2,
+      "explain_vi": "Hỏi TẠI SAO hủy buổi hòa nhạc → \"Because of the strong winds\" (vì gió mạnh). \"Yes, the band played very well\" dùng Yes cho câu hỏi Why và mâu thuẫn với việc đã hủy; \"In the park by the river\" trả lời Where.",
+      "type": "wh-why",
+      "audio_marks": [
+        0.3,
+        4.84,
+        8.34,
+        12.72
+      ],
+      "audio": "assets/audio/listening/x2-052.mp3"
+    },
+    {
+      "id": "x2-053",
+      "level": 2,
+      "accent": "AU",
+      "question": "How did you hear about this job opening?",
+      "options": [
+        "It opens at half past eight.",
+        "A former classmate told me.",
+        "I can't hear you very well."
+      ],
+      "answer": 1,
+      "explain_vi": "Hỏi biết tin tuyển dụng BẰNG CÁCH NÀO → \"A former classmate told me\" (một bạn học cũ kể cho tôi) nêu nguồn tin. \"It opens at half past eight\" là bẫy opening/opens; \"I can't hear you very well\" lặp từ hear với nghĩa nghe thấy âm thanh.",
+      "type": "wh-how",
+      "audio_marks": [
+        0.3,
+        4.79,
+        9.1,
+        13.18
+      ],
+      "audio": "assets/audio/listening/x2-053.mp3"
+    },
+    {
+      "id": "x2-054",
+      "level": 2,
+      "accent": "US",
+      "question": "When are we meeting the architect?",
+      "options": [
+        "At her studio in Riverside.",
+        "Right after lunch, at one fifteen.",
+        "Yes, we met at a conference."
+      ],
+      "answer": 1,
+      "explain_vi": "Hỏi KHI NÀO gặp kiến trúc sư → \"Right after lunch\" (ngay sau bữa trưa). \"At her studio in Riverside\" trả lời Where; \"Yes, we met at a conference\" là bẫy meeting/met, sai thì và dùng Yes cho câu hỏi When.",
+      "type": "wh-when",
+      "audio_marks": [
+        0.3,
+        4.22,
+        8.22,
+        12.84
+      ],
+      "audio": "assets/audio/listening/x2-054.mp3"
+    },
+    {
+      "id": "x2-055",
+      "level": 2,
+      "accent": "UK",
+      "question": "Are you going to the retirement party on Friday?",
+      "options": [
+        "I wouldn't miss it for anything.",
+        "No, I'm not tired at all.",
+        "Last Friday, at the restaurant."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi có dự tiệc nghỉ hưu không → \"I wouldn't miss it\" (tôi không thể bỏ lỡ) nghĩa là chắc chắn đi. \"No, I'm not tired at all\" là bẫy âm retirement/tired; \"Last Friday, at the restaurant\" nói về quá khứ trong khi bữa tiệc chưa diễn ra.",
+      "type": "yes-no",
+      "audio_marks": [
+        0.3,
+        5.25,
+        9.15,
+        13.51
+      ],
+      "audio": "assets/audio/listening/x2-055.mp3"
+    },
+    {
+      "id": "x2-056",
+      "level": 1,
+      "accent": "CA",
+      "question": "You ordered the paper cups, didn't you?",
+      "options": [
+        "A cup of soup, please.",
+        "I read it in the morning paper.",
+        "Yes, they'll be here tomorrow."
+      ],
+      "answer": 2,
+      "explain_vi": "Hỏi xác nhận đã đặt cốc giấy chưa → \"Yes, they'll be here tomorrow\" (rồi, mai hàng tới). \"I read it in the morning paper\" dùng paper với nghĩa \"tờ báo\"; \"A cup of soup, please\" lặp cup nhưng là câu gọi món.",
+      "type": "tag",
+      "audio_marks": [
+        0.3,
+        4.55,
+        8.72,
+        13.03
+      ],
+      "audio": "assets/audio/listening/x2-056.mp3"
+    },
+    {
+      "id": "x2-057",
+      "level": 1,
+      "accent": "AU",
+      "question": "Where's the nearest bus stop?",
+      "options": [
+        "It stopped raining an hour ago.",
+        "Right across the street from the bakery.",
+        "Every fifteen minutes or so."
+      ],
+      "answer": 1,
+      "explain_vi": "Hỏi trạm xe buýt Ở ĐÂU → \"Right across the street\" (ngay bên kia đường). \"It stopped raining an hour ago\" là bẫy stop/stopped; \"Every fifteen minutes or so\" trả lời How often.",
+      "type": "wh-where",
+      "audio_marks": [
+        0.3,
+        4.29,
+        8.48,
+        12.84
+      ],
+      "audio": "assets/audio/listening/x2-057.mp3"
+    },
+    {
+      "id": "x2-058",
+      "level": 2,
+      "accent": "CA",
+      "question": "How long does the factory tour take?",
+      "options": [
+        "About two kilometers from here.",
+        "A little over an hour.",
+        "Tour guides wear yellow vests."
+      ],
+      "answer": 1,
+      "explain_vi": "Hỏi mất BAO LÂU → \"A little over an hour\" (hơn một tiếng một chút). \"About two kilometers from here\" trả lời How far, dễ nhầm với How long; \"Tour guides wear yellow vests\" chỉ lặp từ tour.",
+      "type": "wh-how",
+      "audio_marks": [
+        0.3,
+        4.62,
+        8.5,
+        11.98
+      ],
+      "audio": "assets/audio/listening/x2-058.mp3"
+    },
+    {
+      "id": "x2-059",
+      "level": 1,
+      "accent": "UK",
+      "question": "Is the dentist appointment this week or next week?",
+      "options": [
+        "Yes, a very good dentist.",
+        "It lasted about a week.",
+        "It's next Tuesday at ten o'clock."
+      ],
+      "answer": 2,
+      "explain_vi": "Hỏi lịch hẹn tuần này hay tuần sau → \"It's next Tuesday\" (thứ Ba tuần sau) chọn rõ thời điểm. \"Yes, a very good dentist\" dùng Yes cho câu hỏi lựa chọn và lặp dentist; \"It lasted about a week\" lặp week nhưng nói về khoảng thời gian trong quá khứ.",
+      "type": "choice",
+      "audio_marks": [
+        0.3,
+        4.6,
+        8.84,
+        12.86
+      ],
+      "audio": "assets/audio/listening/x2-059.mp3"
+    },
+    {
+      "id": "x2-060",
+      "level": 1,
+      "accent": "US",
+      "question": "Where can I hang my coat?",
+      "options": [
+        "There's a closet by the entrance.",
+        "It's made of wool.",
+        "Yes, you can wear it anywhere you like."
+      ],
+      "answer": 0,
+      "explain_vi": "Hỏi treo áo Ở ĐÂU → \"There's a closet by the entrance\" (có tủ áo cạnh lối vào). \"Yes, you can wear it anywhere\" là bẫy where/wear/anywhere và dùng Yes cho câu hỏi Where; \"It's made of wool\" nói về chất liệu.",
+      "type": "wh-where",
+      "audio_marks": [
+        0.3,
+        3.93,
+        7.66,
+        10.99
+      ],
+      "audio": "assets/audio/listening/x2-060.mp3"
+    }
+  ]
+}

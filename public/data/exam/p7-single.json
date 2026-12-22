@@ -1,0 +1,1008 @@
+{
+  "part": 7,
+  "key": "7s",
+  "title": "Exam Bank — Single Passages",
+  "title_vi": "Ngân hàng đề – Đoạn đơn",
+  "items": [
+    {
+      "id": "x7s-001",
+      "level": 2,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: Kwabena Asante / From: Ilse Vandermeer, Tolland Language Services / Date: October 4 / Subject: Interpreter for your factory tour",
+          "text": "Dear Mr. Asante,\n\nThank you for choosing Tolland Language Services for your factory tour on Thursday, October 14. [1] We have assigned Ms. Haruka Endo, who has worked with manufacturing clients for more than nine years.\n\nMs. Endo will meet you and your visitors at the main entrance at 8:45 A.M., fifteen minutes before the tour begins. [2] Because parts of your plant are noisy, she will bring a portable headset system that allows up to twelve guests to hear her clearly. [3]\n\nTo help her prepare, please send us any presentation slides and a list of technical terms by Friday, October 8. [4] These materials will be treated as confidential and deleted after the event.\n\nIf your schedule changes, please let us know at least 48 hours in advance. Otherwise, the full fee will apply.\n\nSincerely,\n\nIlse Vandermeer\nClient Coordinator"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the purpose of the e-mail?",
+          "options": [
+            "To announce an increase in fees",
+            "To invite a client to visit a factory",
+            "To recruit an experienced interpreter",
+            "To confirm arrangements for a service"
+          ],
+          "answer": 3,
+          "explain_vi": "Email xác nhận người phiên dịch ('We have assigned Ms. Haruka Endo'), giờ và nơi gặp cho buổi tham quan. 'To invite a client to visit a factory' sai vì chuyến tham quan là của chính ông Asante, công ty ngôn ngữ không mời ai.",
+          "type": "main-idea"
+        },
+        {
+          "q": "What is Mr. Asante asked to do by October 8?",
+          "options": [
+            "Test a headset system",
+            "Confirm the final number of guests",
+            "Provide some reference materials",
+            "Pay the full fee"
+          ],
+          "answer": 2,
+          "explain_vi": "'please send us any presentation slides and a list of technical terms by Friday, October 8' → gửi tài liệu tham khảo. 'Pay the full fee' chỉ áp dụng khi báo đổi lịch muộn hơn 48 giờ.",
+          "type": "detail"
+        },
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"There is no extra charge for this equipment.\"",
+          "options": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 2,
+          "explain_vi": "'this equipment' phải đứng ngay sau thiết bị vừa được nhắc: 'she will bring a portable headset system...' → vị trí [3]. Ở [4], câu trước nói về slide và danh sách thuật ngữ, không phải thiết bị.",
+          "type": "sentence-position"
+        }
+      ],
+      "translation_vi": "Công ty dịch thuật Tolland xác nhận với ông Asante: cô Haruka Endo sẽ phiên dịch cho buổi tham quan nhà máy thứ Năm 14/10, gặp ở cổng chính lúc 8:45, mang theo bộ tai nghe cho tối đa 12 khách. Ông cần gửi slide và danh sách thuật ngữ trước thứ Sáu 8/10. Đổi lịch phải báo trước 48 giờ, nếu không vẫn tính đủ phí."
+    },
+    {
+      "id": "x7s-002",
+      "level": 2,
+      "doc_type": "text-chain",
+      "passages": [
+        {
+          "title": "Text-message chain",
+          "text": "Renata Soares (10:31 A.M.): Hi, Owen. I'm at the Linwood Hotel with the flowers for tonight's banquet, but the loading dock is blocked by a construction truck.\nOwen Pritchard (10:33 A.M.): Is there another way in?\nRenata Soares (10:34 A.M.): The guard says I can use the front entrance, but only if someone from the hotel signs a form.\nOwen Pritchard (10:36 A.M.): Ms. Takeda is the events manager there. She placed the order, so I'll give her a call.\nOwen Pritchard (10:41 A.M.): Her assistant says she's in a meeting until 11:00.\nRenata Soares (10:42 A.M.): That's cutting it close. I'm due at Marsh Street Dental at 11:15.\nOwen Pritchard (10:43 A.M.): Don't worry about that one. Felipe is nearby in the other van, and he has an extra arrangement with him. He'll cover it.\nRenata Soares (10:45 A.M.): Great. Then I'll wait in the lobby until Ms. Takeda is free."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where do the writers most likely work?",
+          "options": [
+            "At a hotel",
+            "At a dental office",
+            "At a construction company",
+            "At a flower shop"
+          ],
+          "answer": 3,
+          "explain_vi": "Renata mang 'the flowers for tonight's banquet', Felipe có 'an extra arrangement' (lẵng hoa) trên xe giao hàng → tiệm hoa. Khách sạn chỉ là nơi nhận hàng, bà Takeda mới làm ở đó.",
+          "type": "inference"
+        },
+        {
+          "q": "At 10:42 A.M., what does Ms. Soares mean when she writes, \"That's cutting it close\"?",
+          "options": [
+            "The banquet is about to begin.",
+            "The flower stems need to be trimmed.",
+            "She may not have enough time for her next stop.",
+            "The truck is parked too near the hotel entrance."
+          ],
+          "answer": 2,
+          "explain_vi": "Bà Takeda họp đến 11:00 trong khi Renata viết tiếp 'I'm due at Marsh Street Dental at 11:15' → thời gian quá sát. Cụm này không liên quan đến việc cắt hoa ('trimmed') hay khoảng cách đỗ xe.",
+          "type": "writer-intent"
+        },
+        {
+          "q": "What will Felipe most likely do next?",
+          "options": [
+            "Make a delivery to a dental office",
+            "Move a truck from the loading dock",
+            "Bring a form to the hotel",
+            "Meet Ms. Takeda in the lobby"
+          ],
+          "answer": 0,
+          "explain_vi": "'Don't worry about that one. Felipe is nearby... He'll cover it' – 'that one' là điểm giao Marsh Street Dental. Người chờ bà Takeda ở sảnh là Renata, không phải Felipe.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Renata chở hoa đến khách sạn Linwood nhưng bến bốc hàng bị xe tải chắn; muốn vào cửa trước phải có người của khách sạn ký giấy. Bà Takeda (quản lý sự kiện) họp đến 11h, mà Renata phải có mặt ở nha khoa Marsh Street lúc 11:15. Owen nhờ Felipe ở gần đó giao thay, Renata ở lại sảnh chờ."
+    },
+    {
+      "id": "x7s-003",
+      "level": 3,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Halverton Business Weekly — Toy Maker Brings Production to Town",
+          "text": "HALVERTON (May 12)—Toy maker Pellworth announced yesterday that it will move production of its wooden train sets from overseas to a former furniture factory on Halverton's east side. [1] The company expects to hire about 80 workers by the end of the year.\n\nChief Executive Officer Marguerite Oyelaran said that the decision was driven by speed rather than cost. [2] \"When a design takes off, we need to restock stores in days, not months,\" she explained. \"Shipping by sea simply doesn't allow that.\" [3]\n\nNot everything will change. Pellworth's plush animals, which account for roughly a third of its sales, will continue to be made abroad by its longtime partners. [4]\n\nThe company will begin renovating the building in June and hopes to ship the first locally made train sets in October, in time for the holiday shopping season. Residents interested in working at the plant can attend an information session at Halverton Community College on May 26."
+        }
+      ],
+      "questions": [
+        {
+          "q": "The phrase \"takes off\" in paragraph 2 is closest in meaning to",
+          "options": [
+            "becomes popular",
+            "is copied",
+            "is removed",
+            "leaves early"
+          ],
+          "answer": 0,
+          "explain_vi": "'When a design takes off, we need to restock stores in days' – phải nhập hàng gấp vì mẫu bán chạy → 'becomes popular'. 'is removed' là nghĩa 'cởi/bỏ ra', không giải thích được vì sao cần bổ sung hàng.",
+          "type": "vocabulary-in-context"
+        },
+        {
+          "q": "What is indicated about Pellworth's plush animals?",
+          "options": [
+            "They were designed in Halverton.",
+            "They will still be produced overseas.",
+            "They make up most of the company's sales.",
+            "They will first go on sale in October."
+          ],
+          "answer": 1,
+          "explain_vi": "'Pellworth's plush animals... will continue to be made abroad' → vẫn sản xuất ở nước ngoài. 'make up most of the company's sales' sai vì chỉ chiếm 'roughly a third'.",
+          "type": "detail"
+        },
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"In fact, labor expenses are expected to rise slightly.\"",
+          "options": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 1,
+          "explain_vi": "Câu nhấn mạnh thêm ý 'driven by speed rather than cost' (không phải vì chi phí – thậm chí chi phí nhân công còn tăng) → vị trí [2]. Ở [3], câu trước nói về vận chuyển đường biển nên 'In fact, labor expenses' không nối ý.",
+          "type": "sentence-position"
+        }
+      ],
+      "translation_vi": "Hãng đồ chơi Pellworth chuyển sản xuất bộ tàu hỏa gỗ từ nước ngoài về một nhà máy cũ ở Halverton, dự kiến tuyển khoảng 80 người. Lý do là tốc độ chứ không phải chi phí. Thú nhồi bông (khoảng 1/3 doanh số) vẫn làm ở nước ngoài. Sửa nhà xưởng từ tháng 6, xuất lô đầu tháng 10; buổi giới thiệu việc làm ngày 26/5."
+    },
+    {
+      "id": "x7s-004",
+      "level": 2,
+      "doc_type": "memo",
+      "passages": [
+        {
+          "title": "MEMO — To: All Field Representatives, Corvane Medical Supply / From: Tobias Lindgren, Finance / Date: February 8 / Re: Travel expense claims",
+          "text": "Beginning March 1, all travel expenses must be claimed through our new mobile application, ClaimPoint. Paper forms will no longer be accepted from that date, with one exception: expenses for trips completed in February may still be claimed on paper until March 12.\n\nThe application offers several advantages. You can photograph receipts as soon as you get them, check the status of a claim at any time, and receive your money faster. Approved claims will be paid within five working days instead of the current three weeks.\n\nPlease note that spending limits have not changed. Meals are covered up to $55 per day, and hotel stays of more than $180 per night still require a supervisor's approval in advance.\n\nShort training videos are available on the staff portal. If you would rather learn in person, Priscilla Nakagawa will hold drop-in sessions in Room 210 every Tuesday in February from noon to 1:00 P.M."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is NOT mentioned as an advantage of ClaimPoint?",
+          "options": [
+            "Saving pictures of receipts",
+            "Booking hotels at reduced rates",
+            "Receiving payments more quickly",
+            "Following the progress of claims"
+          ],
+          "answer": 1,
+          "explain_vi": "Đoạn 2 nêu ba lợi ích: 'photograph receipts', 'check the status of a claim', 'receive your money faster'. Khách sạn chỉ được nhắc ở phần giới hạn chi phí, không hề có chuyện đặt phòng giảm giá.",
+          "type": "not-true"
+        },
+        {
+          "q": "What is true about expenses for trips taken in February?",
+          "options": [
+            "They can be claimed on a paper form.",
+            "They will all be paid on March 1.",
+            "They are subject to lower limits.",
+            "They must be approved by Ms. Nakagawa."
+          ],
+          "answer": 0,
+          "explain_vi": "'expenses for trips completed in February may still be claimed on paper until March 12'. Bà Nakagawa chỉ hướng dẫn sử dụng ứng dụng, không duyệt chi phí.",
+          "type": "detail"
+        },
+        {
+          "q": "When do employees need to get approval beforehand?",
+          "options": [
+            "When a trip lasts over three weeks",
+            "When a room costs over $180 a night",
+            "When a receipt has been lost",
+            "When meals cost less than $55 a day"
+          ],
+          "answer": 1,
+          "explain_vi": "'hotel stays of more than $180 per night still require a supervisor's approval in advance'. 'three weeks' trong bài là thời gian thanh toán hiện nay, không phải độ dài chuyến đi.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Từ 1/3, mọi chi phí đi lại phải khai qua ứng dụng ClaimPoint; riêng chuyến đi trong tháng 2 còn được nộp giấy đến 12/3. Lợi ích: chụp hóa đơn, theo dõi tình trạng, nhận tiền trong 5 ngày làm việc thay vì 3 tuần. Hạn mức giữ nguyên: ăn 55 đô/ngày, khách sạn trên 180 đô/đêm phải được duyệt trước. Có video và buổi hướng dẫn trực tiếp các thứ Ba tháng 2."
+    },
+    {
+      "id": "x7s-005",
+      "level": 2,
+      "doc_type": "advertisement",
+      "passages": [
+        {
+          "title": "Advertisement — Marrow & Pine Furniture Restoration",
+          "text": "Don't throw away a chair with a story! Marrow & Pine has been repairing and refinishing wooden furniture in the Dunmore area since 1998.\n\nHow it works\n• E-mail us two or three photos, and we will send you a free estimate within one business day.\n• We collect your furniture at no cost if you live within 20 miles of our workshop. A fee applies beyond that distance.\n• Most jobs are finished in two to three weeks. Fabric work may take up to six.\n\nThis autumn only\nBook any repair before October 31 and receive 15 percent off. Have a full dining set refinished (one table and at least four chairs), and we will also deliver it back to you free of charge.\n\nWant to learn the craft yourself?\nOur master carpenter, Anselm Dreyer, teaches a one-day class on the first Saturday of each month. Classes are limited to eight people, so early registration is recommended.\n\nMarrow & Pine, 62 Tannery Lane, Dunmore\nClosed Sundays and Mondays"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is stated about the estimates?",
+          "options": [
+            "They take two to three weeks.",
+            "They cost more beyond 20 miles.",
+            "They require a visit to the workshop.",
+            "They are based on photographs."
+          ],
+          "answer": 3,
+          "explain_vi": "'E-mail us two or three photos, and we will send you a free estimate' → báo giá dựa trên ảnh. 'two to three weeks' là thời gian sửa chữa; mốc 20 dặm áp dụng cho việc đến lấy đồ.",
+          "type": "detail"
+        },
+        {
+          "q": "How can customers have furniture returned to them for free?",
+          "options": [
+            "By having a dining set refinished",
+            "By booking after October 31",
+            "By signing up for the monthly class",
+            "By living near the workshop"
+          ],
+          "answer": 0,
+          "explain_vi": "'Have a full dining set refinished... and we will also deliver it back to you free of charge.' Sống trong vòng 20 dặm chỉ được miễn phí khâu đến lấy ('collect'), không nói đến khâu trả.",
+          "type": "detail"
+        },
+        {
+          "q": "What is NOT mentioned about the classes?",
+          "options": [
+            "How often they are held",
+            "Who teaches them",
+            "How many people can attend",
+            "How much they cost"
+          ],
+          "answer": 3,
+          "explain_vi": "Quảng cáo có tên người dạy 'Anselm Dreyer', giới hạn 'eight people' và lịch 'first Saturday of each month', nhưng không nêu học phí.",
+          "type": "not-true"
+        }
+      ],
+      "translation_vi": "Xưởng Marrow & Pine sửa và làm mới đồ gỗ ở Dunmore từ 1998. Gửi ảnh để nhận báo giá miễn phí trong 1 ngày làm việc; đến lấy đồ miễn phí trong 20 dặm; phần lớn xong sau 2–3 tuần. Mùa thu này: giảm 15% nếu đặt trước 31/10, làm mới cả bộ bàn ăn được giao trả miễn phí. Thợ cả Anselm Dreyer dạy lớp một ngày vào thứ Bảy đầu tháng, tối đa 8 người."
+    },
+    {
+      "id": "x7s-006",
+      "level": 3,
+      "doc_type": "letter",
+      "passages": [
+        {
+          "title": "Letter — Selwyn Hotel Group to Ms. Kowalczyk, March 5",
+          "text": "Dear Ms. Kowalczyk,\n\nThank you for submitting a proposal to supply uniforms for our twelve hotels. Our committee reviewed nine bids, and yours was among the final three. [1]\n\nAfter careful consideration, we have awarded the contract to another company. [2] Your fabric samples were judged to be the best we received, and your prices were competitive. However, we need all uniforms to be delivered by April 15, and your proposal stated that production would take until early May. [3]\n\nWe do hope to work with you in the future. In September, we will be seeking a supplier of towels and bed linens, and a firm with your standards would be a strong candidate. [4] With your permission, we will keep your details on file and notify you when that process opens.\n\nPlease let me know by March 19 whether you would like your samples returned.\n\nSincerely,\n\nDominic Achterberg\nPurchasing Director, Selwyn Hotel Group"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why was Ms. Kowalczyk's proposal not accepted?",
+          "options": [
+            "It arrived after the deadline.",
+            "The fabric was of poor quality.",
+            "Production would have taken too long.",
+            "Its prices were higher than the others."
+          ],
+          "answer": 2,
+          "explain_vi": "'we need all uniforms to be delivered by April 15, and your proposal stated that production would take until early May' → sản xuất quá lâu. Giá được khen 'competitive' và vải là 'the best we received'.",
+          "type": "detail"
+        },
+        {
+          "q": "What is suggested about Selwyn Hotel Group?",
+          "options": [
+            "It plans to open twelve hotels in September.",
+            "It has ordered uniforms from Ms. Kowalczyk in the past.",
+            "It will need other fabric products later in the year.",
+            "It received only three proposals."
+          ],
+          "answer": 2,
+          "explain_vi": "'In September, we will be seeking a supplier of towels and bed linens' → cuối năm sẽ cần thêm hàng vải. Con số ba là số hồ sơ vào vòng cuối; tổng cộng có chín hồ sơ.",
+          "type": "inference"
+        },
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Unfortunately, that timeline does not meet our needs.\"",
+          "options": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 2,
+          "explain_vi": "'that timeline' chỉ mốc thời gian vừa nêu: 'production would take until early May' so với hạn 15/4 → vị trí [3]. Ở [4], câu trước đang khen công ty là ứng viên mạnh nên 'Unfortunately' không hợp.",
+          "type": "sentence-position"
+        }
+      ],
+      "translation_vi": "Tập đoàn khách sạn Selwyn báo bà Kowalczyk không trúng thầu cung cấp đồng phục cho 12 khách sạn: vải tốt nhất, giá cạnh tranh, nhưng sản xuất đến đầu tháng 5 trong khi cần hàng trước 15/4. Tháng 9 họ sẽ tìm nhà cung cấp khăn và ga giường, muốn giữ thông tin của bà. Bà cần báo trước 19/3 có muốn nhận lại mẫu vải không."
+    },
+    {
+      "id": "x7s-007",
+      "level": 2,
+      "doc_type": "schedule",
+      "passages": [
+        {
+          "title": "Tarnbrook Business Library — Free Evening Seminars, April",
+          "text": "All seminars run from 6:00 to 7:30 P.M. in the Ellison Room unless otherwise noted.\n\nTuesday, April 6 — Writing a Business Plan\nSpeaker: Colette Marchand, small-business adviser\n\nTuesday, April 13 — Bookkeeping Basics\nSpeaker: Hassan Qureshi, accountant. Please bring a laptop.\n\nTuesday, April 20 — Selling Online\nSpeaker: Wendy Thorsen, owner of Thorsen Candles. Held in the Computer Lab (16 seats, computers provided).\n\nTuesday, April 27 — Meet the Lenders\nRepresentatives from three local banks will answer questions about loans. Ends at 8:30 P.M.\n\nBecause of limited seating, registration is required for April 20. For all other sessions, simply arrive early; the Ellison Room holds 60 people.\n\nRefreshments will be provided by the Tarnbrook Merchants' Association. You do not need a library card to attend. Videos of all sessions except the one on April 27 will be posted on our Web site within one week."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is indicated about the April 20 seminar?",
+          "options": [
+            "It will last longer than the others.",
+            "Participants must sign up in advance.",
+            "Participants must bring a computer.",
+            "It will not be shown on the Web site."
+          ],
+          "answer": 1,
+          "explain_vi": "'Because of limited seating, registration is required for April 20.' Phòng máy đã có sẵn máy ('computers provided'); buổi phải mang laptop là 13/4, còn buổi dài hơn và không có video là 27/4.",
+          "type": "detail"
+        },
+        {
+          "q": "Who would most likely benefit from the April 27 seminar?",
+          "options": [
+            "An accountant looking for a job",
+            "A resident who wants a library card",
+            "A writer looking for a publisher",
+            "A shop owner who needs financing"
+          ],
+          "answer": 3,
+          "explain_vi": "Ngày 27/4: 'three local banks will answer questions about loans' → hợp với chủ cửa hàng cần vay vốn. Kế toán chỉ là nghề của diễn giả ngày 13/4.",
+          "type": "inference"
+        },
+        {
+          "q": "What is NOT true about the seminar series?",
+          "options": [
+            "It is offered at no cost.",
+            "It is held mainly in one room.",
+            "It is only for library members.",
+            "It includes food or drinks."
+          ],
+          "answer": 2,
+          "explain_vi": "'You do not need a library card to attend' → không chỉ dành cho thành viên thư viện. Các ý còn lại đều có trong bài: tiêu đề ghi 'Free', có 'Refreshments', và hầu hết ở 'the Ellison Room'.",
+          "type": "not-true"
+        }
+      ],
+      "translation_vi": "Thư viện kinh doanh Tarnbrook tổ chức hội thảo miễn phí các tối thứ Ba tháng 4 (18:00–19:30, phòng Ellison): 6/4 viết kế hoạch kinh doanh, 13/4 kế toán cơ bản (mang laptop), 20/4 bán hàng online (phòng máy, 16 chỗ, phải đăng ký), 27/4 gặp ba ngân hàng về vay vốn (đến 20:30). Có đồ ăn nhẹ, không cần thẻ thư viện; video đăng trong 1 tuần, trừ buổi 27/4."
+    },
+    {
+      "id": "x7s-008",
+      "level": 2,
+      "doc_type": "invoice",
+      "passages": [
+        {
+          "title": "INVOICE — Larkspur Linen & Laundry Service",
+          "text": "Invoice No.: 40618\nInvoice date: November 30\nBill to: Osteria Fiume, 14 Quay Street\nService period: November 1–30\n\nTablecloths, washed and pressed — 120 x $2.50 — $300.00\nNapkins, washed and pressed — 800 x $0.30 — $240.00\nChef jackets, washed — 45 x $4.00 — $180.00\nStain treatment (tablecloths) — 6 x $5.00 — $30.00\nSubtotal — $750.00\nRegular-customer discount (10%) — –$75.00\nRush service, November 19 — $40.00\nTOTAL DUE — $715.00\n\nPayment is due within 15 days of the invoice date. A late fee of 2 percent will be added after that.\n\nNotes\n• We were unable to get two of your tablecloths completely clean. They have been returned separately in a blue bag. We have not charged you for these items.\n• Starting January 1, we will pick up laundry on Mondays and Thursdays instead of Tuesdays and Fridays.\n\nQuestions? Please contact Yusuf Demirel at 555-0137."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is suggested about Osteria Fiume?",
+          "options": [
+            "It bought new chef jackets.",
+            "It uses Larkspur's services often.",
+            "It has just opened for business.",
+            "It paid its last bill late."
+          ],
+          "answer": 1,
+          "explain_vi": "Hóa đơn có 'Regular-customer discount (10%)' → là khách quen. Áo đầu bếp chỉ được giặt ('washed'), không phải mua mới; phí trả chậm chỉ là quy định chung.",
+          "type": "inference"
+        },
+        {
+          "q": "Why was the customer not charged for two items?",
+          "options": [
+            "They were returned to the wrong address.",
+            "Some stains could not be removed.",
+            "They were washed in October.",
+            "They were damaged during delivery."
+          ],
+          "answer": 1,
+          "explain_vi": "'We were unable to get two of your tablecloths completely clean... We have not charged you for these items.' Bài không nói chúng bị hỏng hay giao nhầm, chỉ để riêng trong túi màu xanh.",
+          "type": "detail"
+        },
+        {
+          "q": "What will change in January?",
+          "options": [
+            "The price charged for rush service",
+            "The person to contact",
+            "The days for collecting laundry",
+            "The deadline for payment"
+          ],
+          "answer": 2,
+          "explain_vi": "'Starting January 1, we will pick up laundry on Mondays and Thursdays instead of Tuesdays and Fridays.' Giá giặt gấp, hạn thanh toán và người liên hệ không được nói là sẽ đổi.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Hóa đơn tháng 11 của tiệm giặt Larkspur cho nhà hàng Osteria Fiume: khăn trải bàn 300, khăn ăn 240, áo đầu bếp 180, xử lý vết bẩn 30, giảm 10% khách quen (–75), phí giặt gấp 40, tổng 715 đô, trả trong 15 ngày. Hai khăn trải bàn không tẩy sạch được nên không tính tiền. Từ 1/1 lấy đồ vào thứ Hai và thứ Năm."
+    },
+    {
+      "id": "x7s-009",
+      "level": 2,
+      "doc_type": "text-chain",
+      "passages": [
+        {
+          "title": "Online Chat — Harbour Food Monthly, Editorial Team",
+          "text": "Gareth Whitcombe (2:03 P.M.): Quick check on the March issue. The files go to the printer at five.\nAnjali Deshmukh (2:05 P.M.): My soup feature is done, but the photos for the third recipe look dark. I've asked Lucien to brighten them.\nLucien Fabre (2:06 P.M.): Already on it. You'll have them by three.\nGareth Whitcombe (2:08 P.M.): What about the chef interview on page 22? It's still eight lines too long.\nAnjali Deshmukh (2:10 P.M.): I could cut the last question, but it's the one about her new cookbook.\nGareth Whitcombe (2:11 P.M.): That stays. We promised her publisher that we'd mention the book.\nAnjali Deshmukh (2:13 P.M.): Fair enough. I'll shorten the introduction instead.\nLucien Fabre (2:14 P.M.): If it helps, I can make the chef's portrait smaller. That would free up four lines.\nGareth Whitcombe (2:16 P.M.): Perfect. Do that, Lucien. Anjali, please trim the rest and send me page 22 by four so that I can read it once more."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What are the writers mainly discussing?",
+          "options": [
+            "Choosing a new printing company",
+            "Planning an interview with a chef",
+            "Testing recipes for a cookbook",
+            "Preparing a magazine for printing"
+          ],
+          "answer": 3,
+          "explain_vi": "Mở đầu 'Quick check on the March issue. The files go to the printer at five' → hoàn thiện số tạp chí trước khi in. Bài phỏng vấn đầu bếp đã làm xong, chỉ còn cắt cho vừa trang.",
+          "type": "main-idea"
+        },
+        {
+          "q": "At 2:11 P.M., what does Mr. Whitcombe mean when he writes, \"That stays\"?",
+          "options": [
+            "A question should not be removed.",
+            "An introduction is already short enough.",
+            "A photograph should not be made smaller.",
+            "A deadline cannot be changed."
+          ],
+          "answer": 0,
+          "explain_vi": "Anjali vừa đề nghị 'cut the last question' (về sách nấu ăn); Gareth đáp 'That stays' vì đã hứa với nhà xuất bản → giữ lại câu hỏi đó. Phần giới thiệu sau đó mới bị rút ngắn nên không phải thứ được giữ.",
+          "type": "writer-intent"
+        },
+        {
+          "q": "How much text does Ms. Deshmukh need to remove from page 22?",
+          "options": [
+            "Four lines",
+            "Twenty-two lines",
+            "Eight lines",
+            "Three lines"
+          ],
+          "answer": 0,
+          "explain_vi": "Bài thừa 'eight lines'; thu nhỏ ảnh chân dung 'would free up four lines', nên Anjali 'trim the rest' = 8 – 4 = 4 dòng. 'Eight lines' là tổng số thừa trước khi Lucien thu nhỏ ảnh.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Nhóm biên tập tạp chí ẩm thực rà soát số tháng 3, gửi in lúc 17h. Lucien đang làm sáng ảnh công thức thứ ba. Bài phỏng vấn đầu bếp ở trang 22 thừa 8 dòng; câu hỏi về sách nấu ăn phải giữ vì đã hứa với nhà xuất bản. Lucien thu nhỏ ảnh được 4 dòng, Anjali cắt phần còn lại và gửi Gareth trước 16h."
+    },
+    {
+      "id": "x7s-010",
+      "level": 2,
+      "doc_type": "notice",
+      "passages": [
+        {
+          "title": "NOTICE — Wexcombe Town Hall, Passport Office",
+          "text": "The passport counter on the ground floor of Town Hall will close permanently at 5:00 P.M. on Friday, June 11. It will reopen on Wednesday, June 16, at 8 Foundry Street, opposite the central bus station.\n\nThe move will increase the number of service windows from four to seven. The new office will also feature a photo booth and a children's play area. Opening hours will remain the same: 9:00 A.M. to 5:00 P.M., Monday through Friday.\n\nAppointments scheduled for June 14 and 15 have been moved to the following week. The applicants affected have been notified by text message. Those who cannot come at the new time should call 555-0162.\n\nDuring the closure, passports that are ready for collection may be picked up from the information desk at Town Hall. Please bring your receipt and one form of identification.\n\nOther Town Hall services, including business licenses and parking permits, are not affected by this change."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the purpose of the notice?",
+          "options": [
+            "To introduce longer opening hours",
+            "To announce the relocation of an office",
+            "To advertise jobs at Town Hall",
+            "To explain how to apply for a passport"
+          ],
+          "answer": 1,
+          "explain_vi": "Quầy hộ chiếu 'will close permanently' ở Town Hall và 'reopen... at 8 Foundry Street' → chuyển địa điểm. 'longer opening hours' sai vì 'Opening hours will remain the same'.",
+          "type": "main-idea"
+        },
+        {
+          "q": "Where can a completed passport be collected on June 15?",
+          "options": [
+            "At the central bus station",
+            "At the photo booth",
+            "At the information desk in Town Hall",
+            "At the passport office on Foundry Street"
+          ],
+          "answer": 2,
+          "explain_vi": "15/6 nằm trong thời gian đóng cửa (11–16/6): 'During the closure, passports... may be picked up from the information desk at Town Hall'. Văn phòng ở Foundry Street đến 16/6 mới mở.",
+          "type": "detail"
+        },
+        {
+          "q": "The word \"feature\" in paragraph 2 is closest in meaning to",
+          "options": [
+            "advertise",
+            "describe",
+            "resemble",
+            "include"
+          ],
+          "answer": 3,
+          "explain_vi": "'The new office will also feature a photo booth and a children's play area' = văn phòng mới có/bao gồm các tiện ích đó → 'include'. 'advertise' là một liên tưởng thường gặp (giới thiệu nổi bật) nhưng văn phòng không quảng cáo buồng chụp ảnh.",
+          "type": "vocabulary-in-context"
+        }
+      ],
+      "translation_vi": "Quầy hộ chiếu ở Town Hall đóng hẳn lúc 17h thứ Sáu 11/6 và mở lại thứ Tư 16/6 tại 8 Foundry Street, đối diện bến xe trung tâm. Số cửa phục vụ tăng từ 4 lên 7, có buồng chụp ảnh và khu trẻ em; giờ mở cửa giữ nguyên. Lịch hẹn 14–15/6 dời sang tuần sau. Trong lúc đóng cửa, nhận hộ chiếu ở quầy thông tin Town Hall. Dịch vụ khác không đổi."
+    },
+    {
+      "id": "x7s-011",
+      "level": 3,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: Camille Rousseau / From: Stefan Petrescu, Larchmont Property Group / Date: August 10 / Subject: Lobby renovation",
+          "text": "Dear Ms. Rousseau,\n\nThe tenants' committee met last night to review your three designs for the lobby. [1] The second one, with the curved reception desk and the wall of living plants, was the clear favorite.\n\nThat said, two concerns were raised. The first is upkeep. Our maintenance crew consists of only two people, and the plants would need attention every week. [2] Could you suggest an alternative that gives a similar look but demands less care? The second concern is lighting. Several members felt that the hanging lamps would be too dim for older visitors, so we would like to see a brighter option.\n\nWe are prepared to stretch the budget by up to 5 percent to cover these revisions. [3] Anything above that would have to go back to the owners, which could delay the project by a month or more.\n\nCould you send a revised drawing by August 20? [4] I will be away from August 23 to 27, and I would like to have the committee's response before I leave.\n\nBest regards,\n\nStefan Petrescu"
+        }
+      ],
+      "questions": [
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Moreover, neither of them has any experience with gardening.\"",
+          "options": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 1,
+          "explain_vi": "'neither of them' = hai người trong 'maintenance crew consists of only two people', và 'Moreover' bổ sung thêm khó khăn chăm cây → vị trí [2]. Ở [1], câu trước nói về ba bản thiết kế nên 'neither' (chỉ hai đối tượng) không khớp.",
+          "type": "sentence-position"
+        },
+        {
+          "q": "The word \"stretch\" in paragraph 3 is closest in meaning to",
+          "options": [
+            "increase",
+            "examine",
+            "divide",
+            "relax"
+          ],
+          "answer": 0,
+          "explain_vi": "'stretch the budget by up to 5 percent to cover these revisions' = nới ngân sách thêm tối đa 5% → 'increase'. 'relax' gần với nghĩa giãn cơ thể nhưng không đi với 'by up to 5 percent' ở đây.",
+          "type": "vocabulary-in-context"
+        },
+        {
+          "q": "What is suggested about the renovation project?",
+          "options": [
+            "Its owners must approve a large cost increase.",
+            "It has been designed mainly for older tenants.",
+            "It will be carried out by the maintenance crew.",
+            "It is already a month behind schedule."
+          ],
+          "answer": 0,
+          "explain_vi": "Vượt quá 5% thì 'would have to go back to the owners' → chủ sở hữu phải duyệt. 'a month' là độ trễ có thể xảy ra nếu phải xin duyệt, chưa phải tình trạng hiện tại.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Ông Petrescu báo bà Rousseau: ủy ban cư dân thích mẫu sảnh thứ hai (quầy cong, tường cây xanh) nhưng lo việc chăm cây vì đội bảo trì chỉ có hai người, và đèn treo quá mờ cho khách lớn tuổi. Ngân sách có thể tăng tối đa 5%; vượt quá phải xin chủ sở hữu, có thể trễ một tháng trở lên. Cần bản vẽ sửa trước 20/8 vì ông vắng mặt 23–27/8."
+    },
+    {
+      "id": "x7s-012",
+      "level": 3,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Trade Winds Quarterly — Small Ports, Big Plans",
+          "text": "For decades, the harbor at Castlemere handled little more than fishing boats. Last year, however, 64 cargo ships docked there, up from 41 the year before. Similar growth has been reported at other small ports along the coast.\n\nThe reason lies partly in crowding elsewhere. Ships arriving at major ports may wait four or five days to unload, whereas smaller harbors can often serve them within hours. \"We can't compete on size, so we compete on time,\" says Castlemere harbor master Ines Caldeira.\n\nThere are limits to this strategy. Small ports cannot accept the largest container ships, and their roads were not built for heavy trucks. In Castlemere, residents have complained about traffic on Harbor Road, and the town council has responded by banning trucks between 10:00 P.M. and 6:00 A.M.\n\nMs. Caldeira hopes that a proposed rail link will ease the pressure. The regional government is expected to decide in the spring whether to fund it. Until then, she says, the port will turn down new contracts rather than test the patience of its neighbors."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the article mainly about?",
+          "options": [
+            "How fishing towns are losing residents",
+            "Why major ports are being rebuilt",
+            "Why small ports are attracting more ships",
+            "How rail links have reduced road traffic"
+          ],
+          "answer": 2,
+          "explain_vi": "Bài nêu số tàu tăng (41 → 64), 'Similar growth... at other small ports' và lý do 'crowding elsewhere'. Đường sắt mới chỉ là 'a proposed rail link', chưa hề giảm giao thông.",
+          "type": "main-idea"
+        },
+        {
+          "q": "The word \"ease\" in paragraph 4 is closest in meaning to",
+          "options": [
+            "postpone",
+            "reduce",
+            "comfort",
+            "explain"
+          ],
+          "answer": 1,
+          "explain_vi": "'a proposed rail link will ease the pressure' = làm giảm áp lực giao thông → 'reduce'. 'comfort' là an ủi người, không dùng với áp lực.",
+          "type": "vocabulary-in-context"
+        },
+        {
+          "q": "What is suggested about the port at Castlemere?",
+          "options": [
+            "It receives trucks at all hours of the day.",
+            "It has received money from the government.",
+            "It can now serve the largest container ships.",
+            "It is not taking on new business for now."
+          ],
+          "answer": 3,
+          "explain_vi": "'Until then... the port will turn down new contracts' → tạm thời không nhận thêm hợp đồng. Tiền của chính quyền vùng chưa có: đến mùa xuân mới 'decide... whether to fund it'; xe tải bị cấm ban đêm.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Cảng nhỏ Castlemere trước chủ yếu đón tàu cá, năm ngoái có 64 tàu hàng (năm trước 41). Lý do: cảng lớn quá tải, tàu phải chờ 4–5 ngày. Hạn chế: không nhận được tàu container lớn nhất, đường không hợp xe tải nặng; hội đồng thị trấn cấm xe tải 22h–6h. Bà Caldeira hy vọng tuyến đường sắt được cấp vốn vào mùa xuân; trước đó cảng từ chối hợp đồng mới."
+    },
+    {
+      "id": "x7s-013",
+      "level": 2,
+      "doc_type": "web-page",
+      "passages": [
+        {
+          "title": "www.fennimoretoollibrary.org/membership — How Membership Works",
+          "text": "Why buy a drill that you will use only once a year? The Fennimore Tool Library lets members borrow more than 900 items, from ladders to sewing machines.\n\nMEMBERSHIP (one year)\nIndividual: $40 — up to 4 items at a time\nHousehold: $65 — up to 8 items at a time\nBusiness: $150 — up to 15 items at a time\n\nBORROWING\nItems may be kept for seven days and renewed once online, as long as no other member has reserved them. The late fee is $2 per item per day. Items marked with a red tag, such as chain saws, can be borrowed only after you have completed a 30-minute safety lesson. Lessons are free and are held every Saturday at 11:00 A.M.\n\nCLEANING AND REPAIRS\nPlease return tools clean. You will not be charged for normal wear. If something breaks, do not try to fix it. Simply tell us when you bring it back.\n\nNot ready to join? Come to our open house on Sunday, May 16, to see the collection and meet our volunteers."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is required in order to borrow a chain saw?",
+          "options": [
+            "A reservation made on the Web site",
+            "Attendance at a safety lesson",
+            "A business membership",
+            "An additional payment"
+          ],
+          "answer": 1,
+          "explain_vi": "Cưa xích có thẻ đỏ: 'can be borrowed only after you have completed a 30-minute safety lesson'. Buổi học này 'free' nên không phải trả thêm.",
+          "type": "detail"
+        },
+        {
+          "q": "What should members do if a tool breaks?",
+          "options": [
+            "Repair it before returning it",
+            "Pay for a new one",
+            "Inform the library about it",
+            "Attach a red tag to it"
+          ],
+          "answer": 2,
+          "explain_vi": "'If something breaks, do not try to fix it. Simply tell us when you bring it back.' Tự sửa là điều bị yêu cầu không làm; thẻ đỏ dùng để đánh dấu dụng cụ cần học an toàn.",
+          "type": "detail"
+        },
+        {
+          "q": "What is NOT indicated about the library?",
+          "options": [
+            "It charges for items returned late.",
+            "It offers different types of membership.",
+            "It allows some loans to be extended.",
+            "It delivers items to members' homes."
+          ],
+          "answer": 3,
+          "explain_vi": "Trang web có 'late fee', ba loại thành viên và 'renewed once online', nhưng không hề nhắc đến giao dụng cụ tận nhà.",
+          "type": "not-true"
+        }
+      ],
+      "translation_vi": "Thư viện dụng cụ Fennimore cho mượn hơn 900 món. Phí năm: cá nhân 40 đô (4 món), hộ gia đình 65 (8 món), doanh nghiệp 150 (15 món). Mượn 7 ngày, gia hạn một lần nếu chưa ai đặt; trễ 2 đô/món/ngày. Món thẻ đỏ phải học an toàn 30 phút (miễn phí, thứ Bảy 11h). Trả đồ sạch; hỏng thì báo, đừng tự sửa. Ngày mở cửa tham quan: Chủ nhật 16/5."
+    },
+    {
+      "id": "x7s-014",
+      "level": 2,
+      "doc_type": "form",
+      "passages": [
+        {
+          "title": "Employee Suggestion Form — Kirkwall Packaging",
+          "text": "Name: Zsofia Lakatos\nDepartment: Shipping, Plant 2\nDate: September 14\nCategory: ☐ Safety ☒ Cost savings ☐ Customer service ☐ Other\n\nDescribe the current situation.\nWe receive raw materials on wooden pallets and then pay a disposal company to take the pallets away. About 300 are removed each month, even though most are in good condition. This costs us roughly $900 a month.\n\nDescribe your idea.\nSell the pallets that can be reused. A garden-supply business in town is willing to pay $2 for each one and collect them from our dock every other week. Only broken pallets would still need disposal.\n\nWhat would be needed to try it?\nA covered area near Dock 4, where sound pallets could be kept dry until they are picked up. No additional staff would be required.\n\nFOR COMMITTEE USE ONLY\nReviewed by: Patrice Dubois\nDecision: Approved for a three-month trial beginning October 1\nComments: Please record the number of pallets sold each month. If the trial goes well, we will introduce the program at Plants 1 and 3."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What problem does Ms. Lakatos describe?",
+          "options": [
+            "The company pays to discard usable items.",
+            "A disposal company often arrives too late.",
+            "Raw materials often arrive damaged.",
+            "Workers have no safe loading area."
+          ],
+          "answer": 0,
+          "explain_vi": "Công ty 'pay a disposal company to take the pallets away... even though most are in good condition' → trả tiền để bỏ đồ còn dùng được. Nguyên liệu không bị hỏng; ô 'Safety' cũng không được đánh dấu.",
+          "type": "detail"
+        },
+        {
+          "q": "In the form, the word \"sound\" is closest in meaning to",
+          "options": [
+            "sensible",
+            "undamaged",
+            "heavy",
+            "noisy"
+          ],
+          "answer": 1,
+          "explain_vi": "'where sound pallets could be kept dry until they are picked up' đối lập với 'broken pallets' → còn nguyên, chắc chắn = 'undamaged'. 'sensible' là nghĩa của 'sound' khi nói về lời khuyên, không dùng cho pallet.",
+          "type": "vocabulary-in-context"
+        },
+        {
+          "q": "What is suggested about the trial?",
+          "options": [
+            "It was first proposed by Patrice Dubois.",
+            "It will require more employees.",
+            "It will end on October 1.",
+            "It may lead to changes at other plants."
+          ],
+          "answer": 3,
+          "explain_vi": "'If the trial goes well, we will introduce the program at Plants 1 and 3.' 1/10 là ngày bắt đầu; Patrice Dubois là người duyệt, còn người đề xuất là cô Lakatos.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Phiếu sáng kiến của Zsofia Lakatos (giao hàng, Nhà máy 2, 14/9): công ty trả khoảng 900 đô/tháng để bỏ chừng 300 pallet gỗ, đa số còn tốt. Đề xuất bán lại cho cửa hàng vật tư làm vườn giá 2 đô/chiếc, hai tuần lấy một lần; chỉ cần khu có mái che gần Dock 4. Patrice Dubois duyệt thử 3 tháng từ 1/10; nếu tốt sẽ áp dụng ở Nhà máy 1 và 3."
+    },
+    {
+      "id": "x7s-015",
+      "level": 2,
+      "doc_type": "review",
+      "passages": [
+        {
+          "title": "www.smallfirmsoftware.net — TallyNest Billing Software ★★★★☆ — Reviewed by Obinna Eze",
+          "text": "I run a three-person graphic design studio, and for years I prepared invoices by hand in a spreadsheet. Last winter, I finally switched to TallyNest. I now spend about one hour a week on billing instead of five.\n\nSetup was painless. The program imported my client list in minutes, and it sends polite reminders when a payment is late. As a result, clients now pay nearly ten days sooner on average. I also appreciate that the customer support team answers the phone; most competing companies offer only online chat.\n\nMy one complaint concerns the mobile application. It is fine for checking whether an invoice has been paid, but you cannot create a new invoice on your phone. The company tells me that this function will be added in the summer update.\n\nAt $18 a month, TallyNest is not the cheapest choice, but it has more than paid for itself. If your business sends fewer than five invoices a month, the free version will probably be enough."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Mr. Eze criticize about TallyNest?",
+          "options": [
+            "Its mobile application",
+            "Its setup process",
+            "Its customer support",
+            "Its monthly price"
+          ],
+          "answer": 0,
+          "explain_vi": "'My one complaint concerns the mobile application' – không tạo được hóa đơn mới trên điện thoại. Giá 18 đô không rẻ nhất nhưng ông nói 'it has more than paid for itself', nên không phải lời chê.",
+          "type": "detail"
+        },
+        {
+          "q": "What does Mr. Eze imply about his clients?",
+          "options": [
+            "They often contact customer support.",
+            "They prefer to receive paper invoices.",
+            "They used to take longer to pay.",
+            "They recommended the software to him."
+          ],
+          "answer": 2,
+          "explain_vi": "'clients now pay nearly ten days sooner on average' → trước đây trả chậm hơn. Bài không nói khách thích hóa đơn giấy hay giới thiệu phần mềm.",
+          "type": "inference"
+        },
+        {
+          "q": "For whom does Mr. Eze recommend the free version?",
+          "options": [
+            "Studios with three employees",
+            "Businesses that send few invoices",
+            "Customers who need phone support",
+            "People who dislike spreadsheets"
+          ],
+          "answer": 1,
+          "explain_vi": "'If your business sends fewer than five invoices a month, the free version will probably be enough.' Studio ba người là của chính ông, và ông đang dùng bản trả phí.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Obinna Eze, chủ studio thiết kế ba người, đánh giá TallyNest 4/5 sao: thời gian làm hóa đơn giảm từ 5 giờ còn 1 giờ/tuần, cài đặt dễ, tự nhắc nợ nên khách trả sớm hơn gần 10 ngày, hỗ trợ qua điện thoại. Điểm trừ: ứng dụng di động chưa tạo được hóa đơn mới (sẽ có trong bản cập nhật mùa hè). Giá 18 đô/tháng xứng đáng; ai gửi dưới 5 hóa đơn/tháng thì bản miễn phí là đủ."
+    },
+    {
+      "id": "x7s-016",
+      "level": 3,
+      "doc_type": "memo",
+      "passages": [
+        {
+          "title": "MEMO — To: Store Managers, Brightwater Pharmacies / From: Leilani Kahale, Operations / Date: January 11 / Re: Self-service kiosks",
+          "text": "Since October, five of our stores have been testing self-service kiosks that allow customers to collect repeat prescriptions without waiting at the counter. [1] The results have been encouraging: the average waiting time fell from eleven minutes to four, and complaints dropped by half.\n\nThe trial also exposed some weaknesses. Customers over 65 rarely used the machines, and many of them said that the text on the screen was too small. [2] In addition, the kiosk at our Elmhurst store stopped working several times, always when the room was unusually warm. [3]\n\nIn light of these findings, we will install kiosks in 20 more stores between March and June, starting with those that are air-conditioned. During the first two weeks, please have one employee stand near the machine to assist customers. [4] No pharmacist positions will be eliminated as a result of this program.\n\nBy January 29, please send me the measurements of the space you could offer and the name of the employee who will be responsible for the equipment."
+        }
+      ],
+      "questions": [
+        {
+          "q": "The word \"exposed\" in paragraph 2 is closest in meaning to",
+          "options": [
+            "endangered",
+            "corrected",
+            "published",
+            "revealed"
+          ],
+          "answer": 3,
+          "explain_vi": "'The trial also exposed some weaknesses' = cuộc thử nghiệm làm lộ ra điểm yếu → 'revealed'. 'corrected' sai vì các điểm yếu mới được phát hiện, chưa được sửa trong đợt thử.",
+          "type": "vocabulary-in-context"
+        },
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"The manufacturer has since released a version with larger lettering.\"",
+          "options": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 1,
+          "explain_vi": "'larger lettering' giải quyết đúng lời phàn nàn vừa nêu 'the text on the screen was too small' → vị trí [2]. Ở [3], câu trước nói về máy hỏng khi trời nóng, không liên quan cỡ chữ.",
+          "type": "sentence-position"
+        },
+        {
+          "q": "What are managers asked to do by January 29?",
+          "options": [
+            "Visit the store in Elmhurst",
+            "Report the number of customer complaints",
+            "Provide details about available space",
+            "Order an air conditioner"
+          ],
+          "answer": 2,
+          "explain_vi": "'By January 29, please send me the measurements of the space you could offer and the name of the employee...' Điều hòa chỉ là tiêu chí chọn cửa hàng lắp trước, không ai được yêu cầu mua.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Bà Kahale thông báo kết quả thử ki-ốt tự phục vụ tại 5 nhà thuốc từ tháng 10: thời gian chờ giảm từ 11 xuống 4 phút, khiếu nại giảm một nửa. Điểm yếu: khách trên 65 tuổi ít dùng vì chữ nhỏ; máy ở Elmhurst hay ngừng khi phòng nóng. Sẽ lắp thêm ở 20 cửa hàng từ tháng 3 đến tháng 6, ưu tiên nơi có điều hòa; không cắt giảm dược sĩ. Trước 29/1 quản lý gửi kích thước chỗ đặt máy và tên người phụ trách."
+    },
+    {
+      "id": "x7s-017",
+      "level": 2,
+      "doc_type": "letter",
+      "passages": [
+        {
+          "title": "Letter — Thornbury Orchestra to Mr. Rashid Karimi, January 15",
+          "text": "Dear Mr. Karimi,\n\nAs a season subscriber, you are among the first to learn that our spring concerts will not be held at Alder Hall. An inspection in November found that the hall's roof needs urgent repairs, and the work is expected to continue until July.\n\nAll four spring concerts will take place at the Meridian Theatre on Castle Road instead. The dates and starting times will not change, and you will be given seats in a comparable section. New tickets showing your seat numbers will be mailed to you by February 5.\n\nBecause the Meridian Theatre has no parking area of its own, we have arranged a free shuttle bus from the Alder Hall parking area. Buses will leave every ten minutes, beginning one hour before each performance.\n\nIf you would rather not attend at the new location, you may request a full refund by February 19. Simply call the box office at 555-0148.\n\nThank you for your patience and support.\n\nSincerely,\n\nBeatrix Amsel\nSubscriptions Manager"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why will the concerts be held at a different location?",
+          "options": [
+            "The rent has recently been increased.",
+            "A building needs to be repaired.",
+            "Parking is too limited.",
+            "More seats are required."
+          ],
+          "answer": 1,
+          "explain_vi": "'the hall's roof needs urgent repairs' → phải sửa tòa nhà. Chuyện thiếu chỗ đỗ xe là của địa điểm mới (Meridian Theatre), không phải lý do chuyển.",
+          "type": "detail"
+        },
+        {
+          "q": "What will be sent to Mr. Karimi?",
+          "options": [
+            "Replacement tickets",
+            "A bus timetable",
+            "A parking permit",
+            "A refund check"
+          ],
+          "answer": 0,
+          "explain_vi": "'New tickets showing your seat numbers will be mailed to you by February 5.' Hoàn tiền chỉ thực hiện nếu ông gọi yêu cầu.",
+          "type": "detail"
+        },
+        {
+          "q": "The word \"comparable\" in paragraph 2 is closest in meaning to",
+          "options": [
+            "separate",
+            "cheaper",
+            "quieter",
+            "similar"
+          ],
+          "answer": 3,
+          "explain_vi": "'you will be given seats in a comparable section' = khu ghế tương đương chỗ cũ → 'similar'. Thư không hứa ghế rẻ hơn hay yên tĩnh hơn.",
+          "type": "vocabulary-in-context"
+        }
+      ],
+      "translation_vi": "Dàn nhạc Thornbury báo ông Karimi (khách mua vé cả mùa): Alder Hall phải sửa mái đến tháng 7 nên bốn buổi mùa xuân chuyển sang Meridian Theatre, giữ nguyên ngày giờ, ghế tương đương; vé mới gửi trước 5/2. Nhà hát mới không có bãi xe nên có xe buýt miễn phí từ bãi Alder Hall, 10 phút/chuyến. Có thể xin hoàn tiền toàn bộ trước 19/2."
+    },
+    {
+      "id": "x7s-018",
+      "level": 3,
+      "doc_type": "text-chain",
+      "passages": [
+        {
+          "title": "Online Chat — Norrland Seafood Distribution",
+          "text": "Signe Aaltonen (8:52 A.M.): The temperature alarm went off on truck 6 at around 7:30. Do we know why?\nBashir Haddad (8:54 A.M.): I'm with the driver now. The cooling unit shut down for about twenty minutes on the highway and then restarted by itself.\nSigne Aaltonen (8:55 A.M.): How warm did it get inside?\nBashir Haddad (8:57 A.M.): It reached 3 degrees. The limit for fresh salmon is 4.\nSigne Aaltonen (8:58 A.M.): Then the fish should be fine. Even so, I want Quality Control to check it before it goes anywhere.\nMireille Tanguay (9:00 A.M.): I can be at the dock in ten minutes. The inspection will take about half an hour.\nBashir Haddad (9:02 A.M.): Gallagher's Market is expecting that delivery at 10:00, and it's 40 minutes away.\nSigne Aaltonen (9:03 A.M.): You do the math. I'll call Mr. Gallagher and tell him to expect us closer to 10:30.\nBashir Haddad (9:05 A.M.): Should I load the salmon onto truck 2? I don't trust this cooling unit until a mechanic has looked at it.\nSigne Aaltonen (9:06 A.M.): Good idea. Go ahead, as soon as Mireille has finished."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Ms. Aaltonen begin the discussion?",
+          "options": [
+            "To find out what set off an alarm",
+            "To report a customer's complaint",
+            "To schedule a driver's next trip",
+            "To ask about the price of salmon"
+          ],
+          "answer": 0,
+          "explain_vi": "Tin đầu tiên: 'The temperature alarm went off on truck 6... Do we know why?' → hỏi nguyên nhân chuông báo. Khách Gallagher chưa hề phàn nàn, bà chủ động gọi báo trễ.",
+          "type": "main-idea"
+        },
+        {
+          "q": "At 9:03 A.M., what does Ms. Aaltonen mean when she writes, \"You do the math\"?",
+          "options": [
+            "Mr. Haddad should correct an invoice.",
+            "Mr. Haddad should count the boxes of fish.",
+            "The delivery clearly cannot arrive on time.",
+            "The temperature was recorded incorrectly."
+          ],
+          "answer": 2,
+          "explain_vi": "Mireille đến lúc 9:10, kiểm tra đến khoảng 9:40, đường đi 40 phút → tới khoảng 10:20, trễ hẹn 10:00; vì vậy bà báo khách 'closer to 10:30'. Thành ngữ này nghĩa là 'tự tính sẽ thấy', không phải yêu cầu làm phép tính trên hóa đơn.",
+          "type": "writer-intent"
+        },
+        {
+          "q": "What will Mr. Haddad most likely do after the inspection?",
+          "options": [
+            "Take the salmon's temperature",
+            "Move the fish to another vehicle",
+            "Telephone Mr. Gallagher",
+            "Repair a cooling unit"
+          ],
+          "answer": 1,
+          "explain_vi": "Bashir hỏi 'Should I load the salmon onto truck 2?' và được trả lời 'Go ahead, as soon as Mireille has finished' → chuyển cá sang xe khác. Người gọi ông Gallagher là bà Aaltonen; sửa máy là việc của thợ.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Xe tải 6 của Norrland báo động nhiệt độ lúc 7:30 vì máy lạnh ngừng khoảng 20 phút; trong xe lên 3 độ, dưới giới hạn 4 độ. Bà Aaltonen vẫn yêu cầu Mireille (kiểm soát chất lượng) kiểm tra khoảng nửa tiếng. Chợ Gallagher hẹn nhận lúc 10:00 và cách 40 phút nên chắc chắn trễ; bà sẽ gọi báo khoảng 10:30. Kiểm tra xong, Bashir chuyển cá sang xe số 2."
+    },
+    {
+      "id": "x7s-019",
+      "level": 2,
+      "doc_type": "email",
+      "passages": [
+        {
+          "title": "To: All Staff, Ostrander Engineering / From: Femi Adebayo, Community Relations / Date: June 21 / Subject: Charity bicycle ride",
+          "text": "Hello, everyone,\n\nOur third annual charity bicycle ride will take place on Saturday, July 17. As in previous years, the money we raise will go to Riverbend Children's Hospital. Last year, 46 employees took part and collected $8,200. This year, we are aiming for $10,000.\n\nThere are two routes: 15 kilometers along the river, which is flat and suitable for beginners, and 40 kilometers through the Penrose Hills. Both start at 8:30 A.M. and finish in the company parking area, where lunch will be served to riders and their families.\n\nTo register, reply to this message by July 2 and tell me which route you prefer and what size T-shirt you will need. If you do not own a bicycle, Wheelhouse Cycles has agreed to lend us ten at no charge. They will go to the first ten people who ask.\n\nNot a cyclist? We also need eight volunteers to hand out water and direct riders.\n\nFemi Adebayo"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is NOT mentioned as something riders may receive?",
+          "options": [
+            "A meal",
+            "A helmet",
+            "The use of a bicycle",
+            "A T-shirt"
+          ],
+          "answer": 1,
+          "explain_vi": "Email nhắc 'lunch will be served to riders', hỏi cỡ 'T-shirt' và cho mượn xe đạp từ Wheelhouse Cycles; mũ bảo hiểm không hề được nhắc.",
+          "type": "not-true"
+        },
+        {
+          "q": "What is indicated about last year's ride?",
+          "options": [
+            "It was the first one to be held.",
+            "It was supported by eight volunteers.",
+            "It raised less than this year's goal.",
+            "It followed a single route."
+          ],
+          "answer": 2,
+          "explain_vi": "Năm ngoái thu '$8,200', mục tiêu năm nay '$10,000' → ít hơn. Năm nay là lần thứ ba ('third annual') nên năm ngoái là lần thứ hai; tám tình nguyện viên là nhu cầu của năm nay.",
+          "type": "detail"
+        },
+        {
+          "q": "What should employees include in their replies?",
+          "options": [
+            "Their choice of route",
+            "The names of family members",
+            "The number of years they have worked",
+            "The amount of their donation"
+          ],
+          "answer": 0,
+          "explain_vi": "'tell me which route you prefer and what size T-shirt you will need' → chọn đường đua (và cỡ áo). Gia đình được mời ăn trưa nhưng email không yêu cầu gửi tên.",
+          "type": "detail"
+        }
+      ],
+      "translation_vi": "Femi Adebayo mời nhân viên tham gia đạp xe từ thiện lần thứ ba, thứ Bảy 17/7, gây quỹ cho Bệnh viện Nhi Riverbend. Năm ngoái 46 người góp 8.200 đô, năm nay mục tiêu 10.000. Hai đường: 15 km ven sông dễ, 40 km qua đồi Penrose; xuất phát 8:30, ăn trưa cùng gia đình ở bãi xe công ty. Đăng ký trước 2/7, nêu đường đua và cỡ áo; có 10 xe cho mượn; cần 8 tình nguyện viên."
+    },
+    {
+      "id": "x7s-020",
+      "level": 3,
+      "doc_type": "article",
+      "passages": [
+        {
+          "title": "Work & Craft Magazine — The Woman Who Makes Restaurants Quieter",
+          "text": "When Tamsin Abara walks into a restaurant, she does not look at the menu. She claps her hands and listens. Ms. Abara is an acoustic consultant, and her firm, Hushwork, has helped more than 200 restaurants reduce noise. [1]\n\nMs. Abara trained as a violinist before studying engineering. Her interest in dining rooms began when her father, who wears hearing aids, stopped going out for meals. [2] \"He loved the food, but he couldn't follow a conversation,\" she recalls.\n\nAccording to Ms. Abara, modern design is largely to blame. Concrete floors, bare walls, and open kitchens look stylish, but they reflect sound. [3] Her solutions are often inexpensive: fabric panels beneath tables, cork on the ceiling, or heavier curtains.\n\nThe effort appears to pay off. Owners report that guests stay longer and order more desserts. [4] Next month, Hushwork will launch a free phone application that lets diners measure the noise in any restaurant and post the results online. Some owners are nervous, but Ms. Abara is not. \"If a place is too loud, customers already know,\" she says."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is NOT indicated about Ms. Abara?",
+          "options": [
+            "She has studied engineering.",
+            "She has a background in music.",
+            "She runs a consulting business.",
+            "She used to own a restaurant."
+          ],
+          "answer": 3,
+          "explain_vi": "Bài viết: 'trained as a violinist before studying engineering' và 'her firm, Hushwork'. Các nhà hàng là khách hàng của bà; không chỗ nào nói bà từng làm chủ nhà hàng.",
+          "type": "not-true"
+        },
+        {
+          "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Softer materials, by contrast, absorb it.\"",
+          "options": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 2,
+          "explain_vi": "'by contrast' đối lập vật liệu mềm với bê tông, tường trống; 'it' = 'sound' trong 'they reflect sound' → vị trí [3], rồi mới nêu giải pháp vải, nút bần, rèm dày. Ở các vị trí khác, câu trước không nhắc vật liệu nào để so sánh.",
+          "type": "sentence-position"
+        },
+        {
+          "q": "Why are some restaurant owners most likely nervous?",
+          "options": [
+            "Customers will be able to publish noise levels.",
+            "Noise-reducing materials are expensive.",
+            "Quiet rooms may lower dessert sales.",
+            "A competing consulting firm is opening in the area."
+          ],
+          "answer": 0,
+          "explain_vi": "Ứng dụng 'lets diners measure the noise in any restaurant and post the results online' → chủ quán sợ kết quả bị công khai. Vật liệu thì 'often inexpensive', và khách lại 'order more desserts' khi phòng yên hơn.",
+          "type": "inference"
+        }
+      ],
+      "translation_vi": "Chân dung Tamsin Abara, chuyên gia âm học, công ty Hushwork đã giúp hơn 200 nhà hàng giảm ồn. Bà từng học violin rồi học kỹ thuật; bắt đầu quan tâm vì cha đeo máy trợ thính không theo được cuộc trò chuyện. Bà cho rằng thiết kế hiện đại gây ồn; giải pháp thường rẻ (vải, nút bần, rèm dày). Khách ở lâu hơn, gọi thêm món tráng miệng. Tháng tới ra ứng dụng đo độ ồn và đăng kết quả lên mạng, khiến vài chủ quán lo."
+    }
+  ]
+}

@@ -90,7 +90,7 @@ export function recordAnswer(id, correct) {
   })
 }
 
-/** ~1/3 ngân hàng câu LR để dành cho bài kiểm tra tuần: bài luyện chỉ dùng tới khi không còn câu nào khác. */
+/** ~1/3 ngân hàng câu LR để dành thêm cho bài kiểm tra tuần (ngoài kho riêng data/exam): bài luyện chỉ dùng tới khi không còn câu nào khác. */
 export function isReserved(id) {
   const k = /^(?:l[1-4]|r5|r6|r7[sm])-(\d+)$/.exec(id)
   return !!k && Number(k[1]) % 3 === 0
