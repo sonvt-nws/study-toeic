@@ -197,6 +197,8 @@ function Quiz({ words, pool, onDone }) {
   )
 }
 
+const PARTS = 3
+
 export function VocabTopic() {
   const { id } = useParams()
   const [sp] = useSearchParams()
@@ -206,26 +208,36 @@ export function VocabTopic() {
   const task = useTask()
   const [tab, setTab] = useState(sp.get('mode') || (task.key ? 'flash' : 'list'))
   const srs = useStore((s) => s.srs)
-  const flashWords = useMemo(() => {
+  // ?part=1..3: lộ trình chia mỗi chủ đề thành 3 phần ~10 từ cho buổi học ngắn
+  const part = Number(sp.get('part')) || 0
+  const words = useMemo(() => {
     if (!topic) return []
+    if (!part) return topic.words
+    const size = Math.ceil(topic.words.length / PARTS)
+    return topic.words.slice((part - 1) * size, part * size)
+  }, [topic, part])
+  const flashWords = useMemo(() => {
     const st = getState().srs
-    return [...topic.words.filter((w) => st[w.word] && isDue(st[w.word])), ...topic.words.filter((w) => !st[w.word])]
+    return [...words.filter((w) => st[w.word] && isDue(st[w.word])), ...words.filter((w) => !st[w.word])]
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [topic, tab])
+  }, [words, tab])
   if (!topic) return <Loading error={error || (m && !entry && new Error('Không có chủ đề ' + id))} />
-  const learned = topic.words.filter((w) => srs[w.word]).length
+  const learned = words.filter((w) => srs[w.word]).length
   return (
     <div>
-      <PageHeader back="/vocab" title={topic.title_vi} subtitle={`${topic.title} · ${topic.words.length} từ · đã học ${learned}`}><LevelBadge level={topic.level} /></PageHeader>
+      <PageHeader back="/vocab" title={topic.title_vi + (part ? ` · phần ${part}/${PARTS}` : '')} subtitle={`${topic.title} · ${words.length} từ · đã học ${learned}`}>
+        <LevelBadge level={topic.level} />
+        {part > 0 && <Link to={`/vocab/${id}`}><Button size="small">Xem cả chủ đề</Button></Link>}
+      </PageHeader>
       <Tabs value={tab} onChange={setTab} tabs={[{ value: 'list', label: '📋 Danh sách' }, { value: 'flash', label: '🃏 Flashcard' }, { value: 'quiz', label: '✅ Kiểm tra' }]} />
       {tab === 'list' && (
         <Card>
           <Text type="secondary">Mẹo: đọc to từ + câu ví dụ, chú ý <b>họ từ</b> (Part 5 rất hay hỏi từ loại) và các ⚠️ bẫy.</Text>
-          {topic.words.map((w) => <WordRow key={w.word} w={w} />)}
+          {words.map((w) => <WordRow key={w.word} w={w} />)}
         </Card>
       )}
       {tab === 'flash' && <Flashcards words={flashWords} title={topic.title_vi} onFinish={<Button type="primary" onClick={() => { task.complete(); setTab('quiz') }}>Làm bài kiểm tra →</Button>} />}
-      {tab === 'quiz' && <Quiz words={topic.words} pool={topic.words} onDone={(c, n) => { if (c / n >= 0.6) task.complete() }} />}
+      {tab === 'quiz' && <Quiz key={part} words={words} pool={topic.words} onDone={(c, n) => { if (c / n >= 0.6) task.complete() }} />}
     </div>
   )
 }

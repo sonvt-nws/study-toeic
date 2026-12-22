@@ -1,6 +1,6 @@
 # 🎯 TOEIC 900+ — Lộ trình tự học 4 kỹ năng
 
-Website tự học TOEIC **Listening · Reading · Speaking · Writing**, dành cho người mất gốc, đi từ cơ bản đến **900+ LR** và **180+ SW** trong 2–3 tháng.
+Website tự học TOEIC **Listening · Reading · Speaking · Writing**, dành cho người mất gốc, đi từ cơ bản đến **900+ LR** và **180+ SW** trong khoảng 8 tháng, mỗi ngày 30–60 phút.
 Chạy hoàn toàn tĩnh trên **GitHub Pages**: không cần server hay database. Giao diện React + **Ant Design** (theme cam, có chế độ tối). Nội dung để trong các file JSON, ảnh và audio là file tĩnh, tiến độ học lưu trên trình duyệt.
 
 👉 Bản online: https://sonvt-nws.github.io/study-toeic/
@@ -9,7 +9,7 @@ Chạy hoàn toàn tĩnh trên **GitHub Pages**: không cần server hay databas
 
 | Mục | Nội dung |
 |---|---|
-| 🗺️ **Lộ trình 12 tuần** | 84 ngày, 4 giai đoạn (Xây nền → Kỹ năng LR → Nâng cao & SW → Luyện đề). Mỗi ngày có danh sách nhiệm vụ; làm xong thì nhiệm vụ tự được đánh dấu. |
+| 🗺️ **Lộ trình 8 tháng** | 34 tuần · 238 buổi, mỗi buổi 30–60 phút, 4 giai đoạn (Xây nền → Kỹ năng LR → Nâng cao & SW → Luyện đề). Tiến độ tính theo buổi: rảnh học vượt, bận nghỉ, mở lại là học tiếp đúng buổi đang dở. Làm xong nhiệm vụ tự được đánh dấu. |
 | 📚 **Từ vựng** | 40 chủ đề × 30 từ (1.200 từ, có audio phát âm), có IPA, ví dụ, họ từ và bẫy TOEIC. Học bằng flashcard lặp lại ngắt quãng (Leitner), kèm quiz nghĩa/nghe. |
 | ✏️ **Ngữ pháp** | 24 chủ điểm, giải thích bằng tiếng Việt cho người mất gốc. Mỗi bài có 15 câu luyện kiểu Part 5 kèm giải thích. |
 | 🎧 **Listening** | Part 1–4 đúng format ETS: 80 câu ảnh chụp thật, 300 câu hỏi–đáp, 100 hội thoại, 74 bài nói ( hỏi–đáp, hội thoại 3 người, câu hỏi biểu đồ, câu hỏi hàm ý). Audio mp3 giọng neural theo 4 accent Mỹ/Anh/Úc(+NZ)/Canada, mỗi người nói một giọng; trình phát có tua, đổi tốc độ, bấm từng câu transcript để nghe lại (shadowing). Thêm 40 bài **giọng người thật** VOA Learning English (public domain) có câu hỏi. |
@@ -27,7 +27,7 @@ Chạy hoàn toàn tĩnh trên **GitHub Pages**: không cần server hay databas
 public/
   data/                    ← TOÀN BỘ NỘI DUNG (JSON) — xem public/data/SCHEMA.md
     manifest.json          ← danh mục, sinh tự động
-    roadmap.json           ← lộ trình 12 tuần, sinh từ tools/build-roadmap.mjs
+    roadmap.json           ← lộ trình 8 tháng (238 buổi), sinh từ tools/build-roadmap.mjs
     strategies.json        ← cấu trúc đề + mẹo từng part
     photos.json            ← ghi công/giấy phép từng ảnh
     resources.json         ← link tài nguyên ngoài

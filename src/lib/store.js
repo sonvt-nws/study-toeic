@@ -6,7 +6,9 @@ import { useSyncExternalStore } from 'react'
  */
 const KEY = 'toeic900.progress.v1'
 
-const today = () => new Date().toISOString().slice(0, 10)
+// ngày theo giờ máy (không phải UTC) — tránh lệch ngày trước 7h sáng ở Việt Nam
+export const localDate = (d = new Date()) => new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10)
+const today = () => localDate()
 
 const DEFAULT = {
   version: 1,
@@ -119,8 +121,8 @@ export function dayIndexFromStart(startDate) {
 export function streak(activity) {
   let n = 0
   const d = new Date()
-  if (!activity[d.toISOString().slice(0, 10)]) d.setDate(d.getDate() - 1)
-  while (activity[d.toISOString().slice(0, 10)]) {
+  if (!activity[localDate(d)]) d.setDate(d.getDate() - 1)
+  while (activity[localDate(d)]) {
     n++
     d.setDate(d.getDate() - 1)
   }

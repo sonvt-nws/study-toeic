@@ -45,6 +45,7 @@ pre { white-space: pre-wrap; font-family: inherit; margin: 0; }
 .section-title { margin: 28px 0 12px !important; display: flex; align-items: center; gap: 8px; }
 .ant-card + .ant-card, .stack > * + * { margin-top: 16px; }
 .mb { margin-bottom: 16px; }
+.mt { margin-top: 16px; }
 .full { width: 100%; }
 .seg-tabs { margin-bottom: 16px; }
 

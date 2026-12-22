@@ -4,6 +4,7 @@ import { Alert, Button, Card, Col, List, Row, Segmented, Space, Tag, Typography 
 import { CheckCircleTwoTone } from '@ant-design/icons'
 import { asset, useData } from '../lib/data'
 import { recordAnswer, useStore } from '../lib/store'
+import { useTask } from '../lib/tasks'
 import { Collapse, LevelBadge, Loading, MCQ, PageHeader } from '../components/ui'
 
 const { Text, Paragraph } = Typography
@@ -42,6 +43,7 @@ export function RealItem() {
   const { data, error } = useData(FILE)
   const [chosen, setChosen] = useState({})
   const [rate, setRate] = useState(1)
+  const task = useTask()
   if (!data) return <Loading error={error} />
   const idx = data.items.findIndex((x) => x.id === id)
   const it = data.items[idx]
@@ -66,7 +68,7 @@ export function RealItem() {
       <Card title="❓ Câu hỏi">
         {it.questions.map((q, qi) => (
           <MCQ key={qi} numberLabel={qi + 1} q={q.q || q.question} options={q.options} answer={q.answer} explain={q.explain_vi} chosen={chosen[qi]}
-            onChoose={(c, ok) => { recordAnswer(`${it.id}:${qi}`, ok); setChosen({ ...chosen, [qi]: c }) }} />
+            onChoose={(c, ok) => { recordAnswer(`${it.id}:${qi}`, ok); const next = { ...chosen, [qi]: c }; setChosen(next); if (Object.keys(next).length >= it.questions.length) task.complete() }} />
         ))}
       </Card>
       <Collapse title="📜 Transcript (mở sau khi làm xong câu hỏi)" open={all}>

@@ -36,11 +36,12 @@ const P = {
   RealItem: pick(() => import('./pages/RealListening'), 'RealItem'),
   TestHome: pick(() => import('./pages/MockTest'), 'TestHome'),
   MockTest: pick(() => import('./pages/MockTest'), 'MockTest'),
+  TestReview: pick(() => import('./pages/MockTest'), 'TestReview'),
 }
 
 const NAV = [
   { key: '/', icon: <HomeOutlined />, label: 'Hôm nay' },
-  { key: '/roadmap', icon: <NodeIndexOutlined />, label: 'Lộ trình 12 tuần' },
+  { key: '/roadmap', icon: <NodeIndexOutlined />, label: 'Lộ trình 8 tháng' },
   { type: 'group', label: 'Nền tảng', children: [
     { key: '/vocab', icon: <BookOutlined />, label: 'Từ vựng' },
     { key: '/grammar', icon: <EditOutlined />, label: 'Ngữ pháp' },
@@ -133,6 +134,7 @@ function Shell() {
                 <Route path="/writing" element={<P.WritingHome />} />
                 <Route path="/writing/:task" element={<P.WritingPractice />} />
                 <Route path="/test" element={<P.TestHome />} />
+                <Route path="/test/review/:type" element={<P.TestReview />} />
                 <Route path="/test/:type" element={<P.MockTest />} />
                 <Route path="/strategies" element={<Strategies />} />
                 <Route path="/resources" element={<Resources />} />

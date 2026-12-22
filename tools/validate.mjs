@@ -82,10 +82,11 @@ for (const d of ['speaking', 'writing']) {
     j.items.forEach((it) => { uniq(f, it.id); img(f, it.image) })
   }
 }
+const realRefs = []
 for (const f of files('listening-real')) {
   const j = read('listening-real/' + f); if (!j) continue
   audioRefs(f, j)
-  j.items.forEach((it) => { uniq(f, it.id); it.questions?.forEach((q, k) => mcq(f, `${it.id} Q${k + 1}`, q, 4)) })
+  j.items.forEach((it) => { realRefs.push('real/' + it.id); uniq(f, it.id); it.questions?.forEach((q, k) => mcq(f, `${it.id} Q${k + 1}`, q, 4)) })
 }
 const strat = existsSync(join(DATA, 'strategies.json')) ? read('strategies.json') : null
 if (!strat) warn.push('chưa có strategies.json')
@@ -96,15 +97,15 @@ const r = read('roadmap.json')
 if (m && r) {
   const refs = {
     vocab: new Set(m.vocab.map((x) => x.id)), grammar: new Set(m.grammar.map((x) => x.id)),
-    listening: new Set(m.listening.map((x) => x.key)), reading: new Set(m.reading.map((x) => x.key)),
+    listening: new Set([...m.listening.map((x) => String(x.key)), ...realRefs]), reading: new Set(m.reading.map((x) => x.key)),
     speaking: new Set(m.speaking.map((x) => x.id)), writing: new Set(m.writing.map((x) => x.id)),
-    review: null, test: new Set(['mini-lr', 'full-lr', 'sw']),
+    review: null, test: new Set(['mini-lr', 'full-lr', 'full-l', 'full-r', 'sw']),
   }
   r.weeks.forEach((w) => w.days.forEach((d) => d.tasks.forEach((t) => {
     const set = refs[t.type]
-    if (t.type === 'review') { if (t.ref && !refs.vocab.has(t.ref)) err('roadmap.json', `ngày ${d.day}: không có vocab ${t.ref}`); return }
-    if (!set) return err('roadmap.json', `ngày ${d.day}: loại không rõ ${t.type}`)
-    if (!set.has(String(t.ref))) err('roadmap.json', `ngày ${d.day}: không tìm thấy ${t.type} "${t.ref}"`)
+    if (t.type === 'review') { if (t.test && !refs.test.has(t.test)) err('roadmap.json', `buổi ${d.day}: không có đề ${t.test}`); if (t.ref && !refs.vocab.has(t.ref)) err('roadmap.json', `buổi ${d.day}: không có vocab ${t.ref}`); return }
+    if (!set) return err('roadmap.json', `buổi ${d.day}: loại không rõ ${t.type}`)
+    if (!set.has(String(t.ref))) err('roadmap.json', `buổi ${d.day}: không tìm thấy ${t.type} "${t.ref}"`)
   })))
 }
 

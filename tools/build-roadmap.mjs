@@ -1,127 +1,148 @@
-// Sinh public/data/roadmap.json — lộ trình 12 tuần (84 ngày) từ mất gốc đến 900+ (LR) & 180+ (SW).
+// Sinh public/data/roadmap.json — lộ trình ~8 tháng (34 tuần · 238 buổi), mỗi buổi 30–60 phút,
+// từ mất gốc đến 900+ (LR) & 180+ (SW). Tiến độ tính theo BUỔI đã học, không theo ngày lịch:
+// hôm nào rảnh học vượt nhiều buổi, hôm nào bận nghỉ — lộ trình chỉ chờ bạn.
 // Chạy: node tools/build-roadmap.mjs  (tự chạy trong `npm run build`)
 import { writeFileSync } from 'node:fs'
 
 const pad = (n) => String(n).padStart(2, '0')
 const V = (n) => 'v' + pad(n)
 const G = (n) => 'g' + pad(n)
+const WEEKS = 34
+const VOCAB_TOPICS = 40
+const GRAMMAR = 24
 
 const PHASES = {
-  1: { name: 'Giai đoạn 1 · Xây nền (Tuần 1–3)', goal: 'Nắm từ loại, thì, cấu trúc câu; 360 từ vựng nền tảng; làm quen Part 1, 2, 5; luyện phát âm qua đọc to.' },
-  2: { name: 'Giai đoạn 2 · Kỹ năng LR (Tuần 4–7)', goal: 'Hoàn thành ngữ pháp TOEIC; chinh phục Part 3, 4, 6, 7; bắt đầu Speaking/Writing có template. Mục tiêu ~600–700.' },
-  3: { name: 'Giai đoạn 3 · Nâng cao & SW (Tuần 8–10)', goal: 'Từ vựng nâng cao, đọc đa đoạn, Part 5 bẫy khó; Speaking Q8–11, Writing email & essay. Mục tiêu ~800.' },
-  4: { name: 'Giai đoạn 4 · Luyện đề (Tuần 11–12)', goal: 'Full test có bấm giờ, phân tích lỗi, ôn trọng tâm phần yếu. Mục tiêu 900+ LR, 180+ SW.' },
+  1: { name: 'Giai đoạn 1 · Xây nền (Tuần 1–8)', goal: 'Từ loại, các thì, cấu trúc câu; ~400 từ vựng nền tảng; làm quen Part 1, 2, 5; đọc to để luyện phát âm.' },
+  2: { name: 'Giai đoạn 2 · Kỹ năng LR (Tuần 9–18)', goal: 'Học hết ngữ pháp TOEIC; làm quen Part 3, 4, 6, 7; Speaking/Writing theo khung mẫu. Mục tiêu ~600–700.' },
+  3: { name: 'Giai đoạn 3 · Nâng cao & SW (Tuần 19–27)', goal: 'Từ vựng nâng cao, đọc nhiều đoạn, bẫy Part 5; Speaking Q8–11, viết email và bài luận. Mục tiêu ~800.' },
+  4: { name: 'Giai đoạn 4 · Luyện đề (Tuần 28–34)', goal: 'Mỗi tuần 1 đề Listening + 1 đề Reading có bấm giờ, chữa kỹ câu sai, luyện phần yếu. Mục tiêu 900+ LR, 180+ SW.' },
+}
+const phaseOf = (w) => (w <= 8 ? 1 : w <= 18 ? 2 : w <= 27 ? 3 : 4)
+
+const L = (ref, count) => ({ type: 'listening', ref, count })
+const R = (ref, count) => ({ type: 'reading', ref, count })
+const S = (ref, count = 1) => ({ type: 'speaking', ref, count })
+const W = (ref, count = 1) => ({ type: 'writing', ref, count })
+const FLASH = { type: 'review', label_vi: 'Ôn flashcard đến hạn (~5–10 phút)' }
+
+// Bài luyện ngắn (~10 phút) xoay vòng theo giai đoạn
+const SMALL = {
+  a: [L('1', 3), R('5', 5), L('2', 5), R('5', 5)], // tuần 1–4
+  b: [L('2', 6), R('5', 6), L('3', 1), R('5', 6)], // tuần 5–8
+  2: [L('3', 1), R('5', 8), L('4', 1), R('7s', 1), L('2', 8), R('6', 1)],
+  3: [L('3', 2), R('7m', 1), L('4', 2), R('5', 10), R('7s', 2), R('6', 2)],
+}
+const smallSet = (w) => (w <= 4 ? SMALL.a : w <= 8 ? SMALL.b : SMALL[phaseOf(w)])
+const rot = {}
+const nextSmall = (w) => { const set = smallSet(w); const k = set === SMALL.a ? 'a' : set === SMALL.b ? 'b' : phaseOf(w); rot[k] = (rot[k] || 0) + 1; return set[(rot[k] - 1) % set.length] }
+
+// Speaking/Writing theo tuần: [buổi nói, buổi viết]
+function sw(w) {
+  if (w <= 6) return [S('read-aloud'), S('read-aloud')]
+  if (w <= 10) return [S('describe-picture'), W('picture-sentence', 5)]
+  if (w <= 14) return [S('respond-questions'), W('email-response')]
+  if (w <= 18) return [S('respond-info'), W('email-response')]
+  return [S('express-opinion'), W('opinion-essay')]
 }
 
-const WEEK_TITLES = [
-  'Từ loại & cấu trúc câu', 'Các thì cơ bản', 'Danh từ, đại từ, tính/trạng từ', 'Giới từ, liên từ, bị động',
-  'V-ing/To V, phân từ, mệnh đề quan hệ', 'Mệnh đề danh ngữ, điều kiện, giả định', 'Từ loại Part 5, đảo ngữ, từ chỉ lượng',
-  'Đọc đa đoạn & Speaking Q5–10', 'Từ vựng nâng cao & bài luận', 'Tổng ôn & mini test', 'Full test LR #1–#2', 'Full test LR & SW #3, nước rút',
-]
-
-// Phân bổ ngữ pháp: 24 bài trong 48 ngày học của tuần 1–8 (mỗi bài 2 ngày: học + làm bài tập).
-// Từ vựng: 30 chủ đề trong 60 ngày học của tuần 1–10 (mỗi chủ đề 2 ngày: học mới + ôn/quiz), rồi v31–v40 mỗi ngày 1 chủ đề.
-function lrTasks(week) {
-  if (week <= 2) return [
-    { type: 'listening', ref: '1', count: 6 },
-    { type: 'listening', ref: '2', count: 10 },
-    { type: 'reading', ref: '5', count: 10 },
-  ]
-  if (week <= 3) return [
-    { type: 'listening', ref: '2', count: 15 },
-    { type: 'listening', ref: '3', count: 1 },
-    { type: 'reading', ref: '5', count: 15 },
-  ]
-  if (week <= 5) return [
-    { type: 'listening', ref: '2', count: 10 },
-    { type: 'listening', ref: '3', count: 2 },
-    { type: 'listening', ref: '4', count: 1 },
-    { type: 'reading', ref: '5', count: 15 },
-    { type: 'reading', ref: '6', count: 1 },
-  ]
-  if (week <= 7) return [
-    { type: 'listening', ref: '3', count: 3 },
-    { type: 'listening', ref: '4', count: 2 },
-    { type: 'reading', ref: '5', count: 15 },
-    { type: 'reading', ref: '6', count: 1 },
-    { type: 'reading', ref: '7s', count: 2 },
-  ]
-  return [
-    { type: 'listening', ref: '2', count: 10 },
-    { type: 'listening', ref: '3', count: 3 },
-    { type: 'listening', ref: '4', count: 3 },
-    { type: 'reading', ref: '5', count: 20 },
-    { type: 'reading', ref: '7s', count: 2 },
-    { type: 'reading', ref: '7m', count: 1 },
-  ]
+const WEEK_TITLES = {
+  1: 'Từ loại & cấu trúc câu', 2: 'Thì hiện tại & quá khứ', 3: 'Thì hoàn thành & tương lai', 4: 'Hòa hợp chủ–vị, danh từ & mạo từ',
+  5: 'Đại từ, tính từ & trạng từ', 6: 'So sánh & giới từ', 7: 'Liên từ & câu bị động', 8: 'V-ing/To V & phân từ',
+  9: 'Mệnh đề quan hệ & danh ngữ', 10: 'Câu điều kiện & giả định', 11: 'Động từ khuyết thiếu & từ loại Part 5', 12: 'Đảo ngữ & từ chỉ lượng',
 }
+const weekTitle = (w) => WEEK_TITLES[w] || { 2: 'Luyện kỹ năng LR', 3: 'Nâng cao & Speaking/Writing', 4: `Luyện đề #${w - 27}` }[phaseOf(w)]
 
-function swTask(week, day) {
-  if (week <= 3) return [{ type: 'speaking', ref: 'read-aloud', count: 1 }]
-  if (week <= 5) return day % 2 ? [{ type: 'speaking', ref: 'describe-picture', count: 1 }] : [{ type: 'writing', ref: 'picture-sentence', count: 5 }]
-  if (week <= 7) return day % 2 ? [{ type: 'speaking', ref: 'respond-questions', count: 1 }] : [{ type: 'writing', ref: 'email-response', count: 1 }]
-  if (week <= 8) return day % 2 ? [{ type: 'speaking', ref: 'respond-info', count: 1 }] : [{ type: 'writing', ref: 'email-response', count: 1 }]
-  return day % 2 ? [{ type: 'speaking', ref: 'express-opinion', count: 1 }] : [{ type: 'writing', ref: 'opinion-essay', count: 1 }]
+// Ước lượng phút cho mỗi nhiệm vụ — dùng để giữ mỗi buổi trong khoảng 30–60 phút
+export function minutes(t) {
+  switch (t.type) {
+    case 'vocab': return 12
+    case 'grammar': return 22
+    case 'review': return t.label_vi?.startsWith('Chữa') ? 25 : 7
+    case 'speaking': return 12
+    case 'writing': return t.ref === 'opinion-essay' ? 30 : t.ref === 'email-response' ? 15 : 12
+    case 'test': return { 'full-l': 45, 'full-r': 75, sw: 80 }[t.ref] || 40
+    case 'listening': return t.ref.startsWith('real') ? 12 : t.ref === '1' ? t.count * 1.2 : t.ref === '2' ? t.count : t.count * 5
+    case 'reading': return t.ref === '5' ? t.count : t.ref === '6' ? t.count * 8 : t.ref === '7s' ? t.count * 7 : t.count * 12
+    default: return 10
+  }
+}
+const total = (tasks) => Math.round(tasks.reduce((a, t) => a + minutes(t), 0))
+
+let day = 0
+let voa = 0 // mỗi tuần lẻ 1 bài VOA khác nhau
+let vocabPart = 0 // 0..119 (40 chủ đề × 3 phần)
+const nextVocab = () => {
+  if (vocabPart >= VOCAB_TOPICS * 3) return null
+  const t = { type: 'vocab', ref: V(Math.floor(vocabPart / 3) + 1), part: (vocabPart % 3) + 1 }
+  vocabPart++
+  return t
 }
 
 const weeks = []
-let studyDay = 0 // đếm ngày học (không tính ngày ôn tập Chủ nhật)
-for (let w = 1; w <= 12; w++) {
-  const phase = w <= 3 ? 1 : w <= 7 ? 2 : w <= 10 ? 3 : 4
+for (let w = 1; w <= WEEKS; w++) {
+  const phase = phaseOf(w)
   const days = []
-  globalThis.advVocab ??= 0
+  const gA = 2 * w - 1, gB = 2 * w // 2 bài ngữ pháp mỗi tuần, tuần 1–12
+  const hasGrammar = gB <= GRAMMAR
+  const [speak, write] = sw(w)
   for (let d = 1; d <= 7; d++) {
-    const tasks = []
+    day++
+    let tasks = []
     let title
     if (phase === 4) {
-      // Tuần 11–12: luyện đề
-      const plan = {
-        1: [{ type: 'test', ref: 'full-lr', label_vi: 'Full test LR 200 câu (bấm giờ 120 phút)' }],
-        2: [{ type: 'review', label_vi: 'Chữa đề: đọc lại giải thích mọi câu sai, ghi từ mới' }, { type: 'reading', ref: '5', count: 30 }],
-        3: [{ type: 'listening', ref: '3', count: 4 }, { type: 'listening', ref: '4', count: 4 }, { type: 'speaking', ref: 'express-opinion', count: 2 }],
-        4: [{ type: 'reading', ref: '7m', count: 3 }, { type: 'writing', ref: 'opinion-essay', count: 1 }],
-        5: [{ type: 'test', ref: 'sw', label_vi: 'Thi thử Speaking & Writing đầy đủ' }],
-        6: [{ type: 'test', ref: 'mini-lr', label_vi: 'Mini test LR 50 câu' }, { type: 'reading', ref: '6', count: 2 }],
-        7: [{ type: 'review', label_vi: 'Ôn flashcard đến hạn + xem lại "Cấu trúc & mẹo"' }],
+      const n = w - 27 // đề số n
+      tasks = {
+        1: [{ type: 'test', ref: 'full-l', label_vi: `Đề Listening #${n} – 100 câu, bấm giờ 45 phút` }],
+        2: [{ type: 'review', test: 'full-l', label_vi: 'Chữa đề Listening: nghe lại từng câu sai, đọc transcript' }, FLASH],
+        3: [R('7m', 2), R('7s', 2), FLASH],
+        4: [R('5', 20), R('6', 2), S('express-opinion')],
+        5: [{ type: 'test', ref: 'full-r', label_vi: `Đề Reading #${n} – 100 câu, bấm giờ 75 phút (buổi dài nhất tuần)` }],
+        6: [{ type: 'review', test: 'full-r', label_vi: 'Chữa đề Reading: ghi lại từ mới & lý do sai' }, L('3', 2), L('4', 2)],
+        7: w === 31 || w === WEEKS
+          ? [{ type: 'test', ref: 'sw', label_vi: 'Thi thử Speaking & Writing (~80 phút, chia 2 lần cũng được)' }]
+          : [S('respond-info'), W(w % 2 ? 'opinion-essay' : 'email-response'), FLASH],
       }[d]
-      tasks.push(...plan)
-      // tuần 11–12: mỗi ngày (trừ ngày nghỉ) học 1 chủ đề từ vựng nâng cao v31–v40
-      if (d !== 7 && globalThis.advVocab < 10) tasks.unshift({ type: 'vocab', ref: V(31 + globalThis.advVocab++) })
-      title = d === 1 ? 'Full test LR' : d === 5 ? 'Thi thử SW' : d === 7 ? 'Nghỉ nhẹ & ôn' : 'Chữa đề & luyện phần yếu'
+      title = { 1: 'Đề Listening', 2: 'Chữa đề Listening', 3: 'Đọc Part 7', 4: 'Part 5–6 & nói', 5: 'Đề Reading', 6: 'Chữa đề Reading', 7: w === 31 || w === WEEKS ? 'Thi thử SW' : 'Speaking & Writing' }[d]
     } else if (d === 7) {
-      tasks.push({ type: 'review', label_vi: 'Ôn tất cả flashcard đến hạn' })
-      tasks.push({ type: 'test', ref: 'mini-lr', label_vi: 'Mini test LR 50 câu – đo tiến bộ tuần' })
-      if (w >= 4) tasks.push({ type: 'speaking', ref: w >= 8 ? 'express-opinion' : 'read-aloud', count: 1 })
-      title = 'Ôn tập & kiểm tra tuần'
+      tasks.push(FLASH)
+      if (w % 2 === 0) { tasks.push({ type: 'test', ref: 'mini-lr', label_vi: 'Mini test LR ~50 câu (40 phút) – đo tiến bộ' }); title = 'Mini test 2 tuần' }
+      else { tasks.push({ type: 'listening', ref: `real/voa-${String(++voa).padStart(3, '0')}` }); tasks.push(phase === 1 ? S('read-aloud') : speak); title = 'Ôn nhẹ cuối tuần' }
+    } else if (d === 6) {
+      // buổi Speaking/Writing, không học từ mới
+      tasks.push(FLASH, speak, write)
+      title = 'Speaking & Writing'
     } else {
-      studyDay++
-      // từ vựng
-      if (studyDay <= 60) {
-        const topic = Math.ceil(studyDay / 2)
-        if (studyDay % 2) tasks.push({ type: 'vocab', ref: V(topic), label_vi: undefined })
-        else tasks.push({ type: 'review', label_vi: `Ôn flashcard + quiz chủ đề ${V(topic)}` , ref: V(topic) })
+      const v = nextVocab()
+      if (v) tasks.push(v)
+      else tasks.push(FLASH)
+      if (hasGrammar && d <= 4) {
+        const g = d <= 2 ? gA : gB
+        const redo = d % 2 === 0
+        tasks.push({ type: 'grammar', ref: G(g), ...(redo ? { label_vi: `Làm lại bài tập ngữ pháp ${G(g)} (mục tiêu ≥ 13/15)` } : {}) })
+        if (redo) tasks.push(FLASH)
+        tasks.push(nextSmall(w))
+        title = redo ? 'Củng cố ngữ pháp' : 'Bài ngữ pháp mới'
       } else {
-        tasks.push({ type: 'review', label_vi: 'Ôn flashcard đến hạn' })
+        tasks.push(nextSmall(w))
+        tasks.push(nextSmall(w))
+        if (phase >= 2 && d === 3) tasks.push(speak)
+        if (v && d % 2 === 0) tasks.push(FLASH)
+        title = 'Luyện kỹ năng'
       }
-      // ngữ pháp
-      if (studyDay <= 48) {
-        const g = Math.ceil(studyDay / 2)
-        tasks.push({ type: 'grammar', ref: G(g), label_vi: studyDay % 2 ? undefined : `Làm lại bài tập ngữ pháp ${G(g)} (mục tiêu ≥ 13/15)` })
-      }
-      tasks.push(...lrTasks(w))
-      tasks.push(...swTask(w, d))
-      title = `Ngày học ${studyDay}`
     }
-    days.push({ day: (w - 1) * 7 + d, title_vi: title, tasks: tasks.map((t) => JSON.parse(JSON.stringify(t))) })
+    if (phase < 4) while (total(tasks) < 30) tasks.push(nextSmall(w)) // buổi nhẹ → thêm 1 bài luyện ngắn
+    days.push({ day, title_vi: title, minutes: total(tasks), tasks: tasks.map((t) => JSON.parse(JSON.stringify(t))) })
   }
-  weeks.push({ week: w, phase, phase_vi: PHASES[phase].name, title_vi: WEEK_TITLES[w - 1], goal_vi: PHASES[phase].goal, days })
+  weeks.push({ week: w, phase, phase_vi: PHASES[phase].name, title_vi: weekTitle(w), goal_vi: PHASES[phase].goal, days })
 }
+if (vocabPart < VOCAB_TOPICS * 3) throw new Error(`Chưa xếp hết từ vựng: ${vocabPart}/${VOCAB_TOPICS * 3}`)
 
 const roadmap = {
-  title_vi: 'Lộ trình 12 tuần: mất gốc → TOEIC 900+ (LR) & 180+ (SW)',
-  intro_vi: 'Mỗi ngày ~2–3 giờ. Học đúng thứ tự, đánh dấu ✓ khi xong (bấm vào nhiệm vụ để làm — làm xong tự động đánh dấu). Muốn rút xuống 2 tháng: gộp 2 ngày ôn (ngày 7) và học 7 ngày/tuần. Chậm hơn kế hoạch không sao — quan trọng là đều đặn mỗi ngày.',
+  title_vi: `Lộ trình ~8 tháng (${WEEKS} tuần · ${day} buổi): mất gốc → TOEIC 900+ (LR) & 180+ (SW)`,
+  intro_vi: 'Mỗi buổi 30–60 phút. Tiến độ tính theo buổi, không theo ngày: rảnh thì học vượt nhiều buổi, bận thì nghỉ — mở lại là học tiếp đúng buổi đang dở. Mỗi buổi ~10 từ mới; buổi thứ 7 của mỗi tuần là buổi ôn nhẹ / mini test. Bấm vào nhiệm vụ để làm — làm xong tự động đánh dấu.',
+  totalDays: day,
   phases: PHASES,
   weeks,
 }
 writeFileSync(new URL('../public/data/roadmap.json', import.meta.url), JSON.stringify(roadmap, null, 2))
-console.log('roadmap.json:', weeks.length, 'tuần,', weeks.reduce((a, w) => a + w.days.length, 0), 'ngày')
+console.log('roadmap.json:', weeks.length, 'tuần,', day, 'buổi')

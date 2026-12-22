@@ -20,15 +20,17 @@ export const PART_NAMES = {
     'respond-info': 'Q8-10 Trả lời dựa trên thông tin', 'express-opinion': 'Q11 Nêu quan điểm',
   },
   writing: { 'picture-sentence': 'Q1-5 Viết câu theo tranh', 'email-response': 'Q6-7 Trả lời email', 'opinion-essay': 'Q8 Bài luận quan điểm' },
-  test: { 'mini-lr': 'Mini test LR (50 câu)', 'full-lr': 'Full test LR (200 câu)', sw: 'Thi thử Speaking & Writing' },
+  test: { 'mini-lr': 'Mini test LR (50 câu)', 'full-lr': 'Full test LR (200 câu)', 'full-l': 'Full Listening (100 câu · 45 phút)', 'full-r': 'Full Reading (100 câu · 75 phút)', sw: 'Thi thử Speaking & Writing' },
 }
 
-export const taskKey = (week, day, idx) => `w${week}d${day}-${idx}`
+/** Khoá nhiệm vụ theo số buổi học (1..N) — không phụ thuộc ngày lịch. */
+export const taskKey = (day, idx) => `b${day}-${idx}`
 
 export function taskLink(t, key) {
   const q = new URLSearchParams()
   if (t.count) q.set('count', t.count)
   if (t.level) q.set('level', t.level)
+  if (t.part) q.set('part', t.part)
   if (key) q.set('task', key)
   const qs = q.toString() ? '?' + q.toString() : ''
   switch (t.type) {
@@ -39,6 +41,7 @@ export function taskLink(t, key) {
     case 'speaking': return `/speaking/${t.ref}${qs}`
     case 'writing': return `/writing/${t.ref}${qs}`
     case 'review': {
+      if (t.test) return `/test/review/${t.test}${qs}`
       if (!t.ref) return `/vocab/review${qs}`
       q.set('mode', 'quiz')
       return `/vocab/${t.ref}?${q.toString()}`
@@ -53,8 +56,9 @@ export function taskLabel(t, manifest) {
   const n = t.count ? ` · ${t.count} ${t.type === 'listening' && (t.ref === '3' || t.ref === '4') ? 'bài' : t.type === 'reading' && t.ref !== '5' ? 'bài' : 'câu'}` : ''
   if (t.type === 'vocab') {
     const v = manifest?.vocab?.find((x) => x.id === t.ref)
-    return `Học từ vựng: ${v ? v.title_vi : t.ref}`
+    return `Học từ vựng: ${v ? v.title_vi : t.ref}${t.part ? ` · phần ${t.part}/3 (~${Math.ceil((v?.count || 30) / 3)} từ)` : ''}`
   }
+  if (t.type === 'listening' && t.ref.startsWith('real/')) return 'Nghe giọng thật (VOA) · 1 bài'
   if (t.type === 'grammar') {
     const g = manifest?.grammar?.find((x) => x.id === t.ref)
     return `Ngữ pháp: ${g ? g.title_vi : t.ref}`
@@ -62,7 +66,7 @@ export function taskLabel(t, manifest) {
   return (PART_NAMES[t.type]?.[t.ref] || t.ref) + n
 }
 
-/** Dùng trong trang luyện tập: ?task=w1d1-0 → khi xong gọi complete() để tick roadmap. */
+/** Dùng trong trang luyện tập: ?task=b1-0 → khi xong gọi complete() để tick roadmap. */
 export function useTask() {
   const [sp] = useSearchParams()
   const key = sp.get('task')

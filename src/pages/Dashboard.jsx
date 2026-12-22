@@ -1,23 +1,36 @@
 import React, { useMemo } from 'react'
 import { Link } from 'react-router-dom'
-import { Alert, Button, Card, Checkbox, Col, List, Row, Space, Statistic, Tag, Typography } from 'antd'
-import { AudioOutlined, CustomerServiceOutlined, FireOutlined, FormOutlined, ReadOutlined, RightOutlined } from '@ant-design/icons'
+import { Alert, Button, Card, Checkbox, Col, List, Popconfirm, Row, Space, Statistic, Tag, Typography } from 'antd'
+import { AudioOutlined, CheckOutlined, ClockCircleOutlined, CustomerServiceOutlined, FireOutlined, FormOutlined, ReadOutlined, RightOutlined } from '@ant-design/icons'
 import { useData, useManifest } from '../lib/data'
-import { dayIndexFromStart, isDue, streak, toggleTask, useStore } from '../lib/store'
+import { isDue, streak, toggleTask, update, useStore } from '../lib/store'
 import { taskKey, taskLabel, taskLink, TYPE_META } from '../lib/tasks'
+import { roadmapProgress } from '../lib/roadmap'
 import { Loading, Progress } from '../components/ui'
 
 const { Title, Text, Paragraph } = Typography
 const TYPE_COLOR = { vocab: 'gold', grammar: 'purple', listening: 'blue', reading: 'cyan', speaking: 'magenta', writing: 'geekblue', review: 'green', test: 'volcano' }
 
-export function DayTasks({ week, day, manifest, compact }) {
+const fmt = (d) => d.split('-').reverse().join('/')
+
+export function markDayDone(day) {
+  update((s) => { day.tasks.forEach((_, i) => { const k = taskKey(day.day, i); if (!s.tasks[k]) s.tasks[k] = Date.now() }) })
+}
+
+export function PaceTag({ p }) {
+  if (!p.started || !p.cur) return null
+  if (p.ahead > 0) return <Tag color="green">Nhanh hơn kế hoạch {p.ahead} buổi</Tag>
+  if (p.ahead < 0) return <Tag color="orange">Chậm {-p.ahead} buổi so với kế hoạch</Tag>
+  return <Tag color="blue">Đúng kế hoạch</Tag>
+}
+
+export function DayTasks({ day, manifest, compact }) {
   const tasks = useStore((s) => s.tasks)
-  const dayOfWeek = ((day.day - 1) % 7) + 1
   return (
     <List
       className="task-list"
       size={compact ? 'small' : 'default'}
-      dataSource={day.tasks.map((t, i) => ({ t, key: taskKey(week.week, dayOfWeek, i) }))}
+      dataSource={day.tasks.map((t, i) => ({ t, key: taskKey(day.day, i) }))}
       renderItem={({ t, key }) => {
         const done = !!tasks[key]
         const meta = TYPE_META[t.type] || {}
@@ -41,7 +54,6 @@ export default function Dashboard() {
   const { data: roadmap, error } = useData('roadmap.json')
   const { data: manifest } = useManifest()
   const s = useStore()
-  const idx = dayIndexFromStart(s.settings.startDate)
 
   const stats = useMemo(() => {
     const ans = Object.values(s.answers)
@@ -52,12 +64,9 @@ export default function Dashboard() {
   }, [s.answers, s.srs])
 
   if (!roadmap) return <Loading error={error} />
-  const allDays = roadmap.weeks.flatMap((w) => w.days.map((d) => ({ w, d })))
-  const totalTasks = allDays.reduce((a, x) => a + x.d.tasks.length, 0)
-  const doneTasks = Object.keys(s.tasks).length
-  const cur = allDays[Math.max(0, Math.min(idx, allDays.length - 1))]
-  const firstOpen = allDays.find(({ w, d }) => d.tasks.some((_, i) => !s.tasks[taskKey(w.week, ((d.day - 1) % 7) + 1, i)]))
-  const lastTest = [...s.tests].reverse().find((t) => t.type !== 'sw')
+  const p = roadmapProgress(roadmap, s.tasks, s.settings.startDate)
+  const cur = p.cur
+  const lastTest = [...s.tests].reverse().find((t) => t.scores?.total != null)
 
   return (
     <div className="stack">
@@ -66,10 +75,13 @@ export default function Dashboard() {
           <Col xs={24} md={13}>
             <Title level={2}>Chào bạn 👋</Title>
             <Paragraph type="secondary" style={{ marginBottom: 8 }}>
-              {idx < 0 ? `Lộ trình bắt đầu từ ${s.settings.startDate}.` : idx >= allDays.length ? 'Bạn đã đi hết lộ trình 12 tuần — tiếp tục luyện đề nhé!' : <>Hôm nay là <b>ngày {idx + 1}/84</b> · Tuần {cur.w.week} · {cur.w.phase_vi}</>}
+              {!cur ? <>Bạn đã học xong cả <b>{p.total} buổi</b> của lộ trình 🎉 — tiếp tục luyện đề ở trang Thi thử nhé!</> : <>Buổi tiếp theo: <b>buổi {cur.d.day}/{p.total}</b> · Tuần {cur.w.week} · {cur.w.phase_vi}</>}
             </Paragraph>
-            <Progress value={doneTasks} max={totalTasks} />
-            <Text type="secondary">{doneTasks}/{totalTasks} nhiệm vụ hoàn thành</Text>
+            <Progress value={p.doneCount} max={p.total} label={`${p.doneCount}/${p.total} buổi`} />
+            <Space wrap size={[8, 4]}>
+              <PaceTag p={p} />
+              {cur && p.eta && <Text type="secondary">Mỗi ngày 1 buổi → xong vào <b>{fmt(p.eta)}</b> (kế hoạch: {fmt(p.planEnd)})</Text>}
+            </Space>
           </Col>
           <Col xs={24} md={11}>
             <Row gutter={[12, 12]}>
@@ -86,13 +98,21 @@ export default function Dashboard() {
         <Alert type="warning" showIcon message={<>Có <b>{stats.due}</b> flashcard đến hạn ôn hôm nay</>} action={<Link to="/vocab/review"><Button size="small" type="primary">Ôn ngay</Button></Link>} />
       )}
 
-      <Card title={<>📅 Nhiệm vụ hôm nay — {cur.d.title_vi}</>} extra={<Link to="/roadmap">Cả lộ trình <RightOutlined /></Link>}>
-        <Text type="secondary">{cur.w.title_vi}</Text>
-        <DayTasks week={cur.w} day={cur.d} manifest={manifest} />
-        {firstOpen && firstOpen.d.day < cur.d.day && (
-          <Alert type="info" showIcon message={<>Bạn còn việc chưa xong từ <b>ngày {firstOpen.d.day}</b>. Có thể làm bù, hoặc đổi ngày bắt đầu trong Cài đặt cho khớp tiến độ thật.</>} />
-        )}
-      </Card>
+      {cur && (
+        <Card title={<>📅 Buổi {cur.d.day}{p.doneToday > 0 && ' (học vượt)'} — {cur.d.title_vi}</>}
+          extra={<Space><Tag icon={<ClockCircleOutlined />} bordered={false}>~{cur.d.minutes} phút</Tag><Link to="/roadmap">Cả lộ trình <RightOutlined /></Link></Space>}>
+          {p.doneToday > 0 && (
+            <Alert className="mb" type="success" showIcon message={<>Hôm nay bạn đã xong <b>{p.doneToday} buổi</b> 🎉 Còn sức thì học vượt buổi dưới đây, mệt thì nghỉ — lần sau mở lại sẽ học tiếp đúng chỗ này.</>} />
+          )}
+          <Text type="secondary">Tuần {cur.w.week}: {cur.w.title_vi}</Text>
+          <DayTasks day={cur.d} manifest={manifest} />
+          <div style={{ textAlign: 'right' }}>
+            <Popconfirm title="Đánh dấu cả buổi này là xong?" description="Dùng khi bạn đã tự học phần này ở chỗ khác hoặc muốn bỏ qua." okText="Đánh dấu xong" cancelText="Huỷ" onConfirm={() => markDayDone(cur.d)}>
+              <Button size="small" type="text" icon={<CheckOutlined />}>Đánh dấu cả buổi xong</Button>
+            </Popconfirm>
+          </div>
+        </Card>
+      )}
 
       <Row gutter={[16, 16]}>
         {[
@@ -109,11 +129,12 @@ export default function Dashboard() {
 
       <Card title="🧭 Phương pháp học">
         <ul>
-          <li><b>Từ vựng mỗi ngày</b>: 30 từ mới bằng flashcard, hệ thống tự nhắc ôn theo lịch lặp lại ngắt quãng (1-2-4-8-16 ngày).</li>
-          <li><b>Ngữ pháp trước, đề sau</b>: tuần 1–8 học hết 24 chủ điểm — nền để làm Part 5/6 nhanh và chính xác.</li>
+          <li><b>Buổi ngắn, đều đặn</b>: mỗi buổi 30–60 phút. Tiến độ tính theo buổi — rảnh thì học vượt, bận thì nghỉ, không bị "trễ lịch".</li>
+          <li><b>Từ vựng</b>: mỗi buổi ~10 từ mới bằng flashcard, hệ thống tự nhắc ôn theo lịch lặp lại ngắt quãng (1-2-4-8-16 ngày).</li>
+          <li><b>Ngữ pháp trước, đề sau</b>: tuần 1–12 học hết 24 chủ điểm (mỗi tuần 2 bài) — nền để làm Part 5/6 nhanh và chính xác.</li>
           <li><b>Nghe chủ động</b>: nghe → trả lời → đọc transcript → nghe lại &amp; nhại theo (shadowing) từng câu, luân phiên 4 giọng Mỹ/Anh/Úc/Canada.</li>
           <li><b>Speaking/Writing theo template</b>: học khung câu trả lời, ghi âm, so với bài mẫu.</li>
-          <li><b>Đo tiến bộ hằng tuần</b> bằng mini test; tuần 11–12 làm full test có bấm giờ và các đề mẫu chính thức của ETS (trang Tài nguyên).</li>
+          <li><b>Đo tiến bộ</b> bằng mini test 2 tuần/lần; tuần 28–34 mỗi tuần 1 đề Listening + 1 đề Reading có bấm giờ, và các đề mẫu chính thức của ETS (trang Tài nguyên).</li>
         </ul>
       </Card>
     </div>

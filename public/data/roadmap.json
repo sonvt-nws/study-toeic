@@ -1,39 +1,42 @@
 {
-  "title_vi": "Lộ trình 12 tuần: mất gốc → TOEIC 900+ (LR) & 180+ (SW)",
-  "intro_vi": "Mỗi ngày ~2–3 giờ. Học đúng thứ tự, đánh dấu ✓ khi xong (bấm vào nhiệm vụ để làm — làm xong tự động đánh dấu). Muốn rút xuống 2 tháng: gộp 2 ngày ôn (ngày 7) và học 7 ngày/tuần. Chậm hơn kế hoạch không sao — quan trọng là đều đặn mỗi ngày.",
+  "title_vi": "Lộ trình ~8 tháng (34 tuần · 238 buổi): mất gốc → TOEIC 900+ (LR) & 180+ (SW)",
+  "intro_vi": "Mỗi buổi 30–60 phút. Tiến độ tính theo buổi, không theo ngày: rảnh thì học vượt nhiều buổi, bận thì nghỉ — mở lại là học tiếp đúng buổi đang dở. Mỗi buổi ~10 từ mới; buổi thứ 7 của mỗi tuần là buổi ôn nhẹ / mini test. Bấm vào nhiệm vụ để làm — làm xong tự động đánh dấu.",
+  "totalDays": 238,
   "phases": {
     "1": {
-      "name": "Giai đoạn 1 · Xây nền (Tuần 1–3)",
-      "goal": "Nắm từ loại, thì, cấu trúc câu; 360 từ vựng nền tảng; làm quen Part 1, 2, 5; luyện phát âm qua đọc to."
+      "name": "Giai đoạn 1 · Xây nền (Tuần 1–8)",
+      "goal": "Từ loại, các thì, cấu trúc câu; ~400 từ vựng nền tảng; làm quen Part 1, 2, 5; đọc to để luyện phát âm."
     },
     "2": {
-      "name": "Giai đoạn 2 · Kỹ năng LR (Tuần 4–7)",
-      "goal": "Hoàn thành ngữ pháp TOEIC; chinh phục Part 3, 4, 6, 7; bắt đầu Speaking/Writing có template. Mục tiêu ~600–700."
+      "name": "Giai đoạn 2 · Kỹ năng LR (Tuần 9–18)",
+      "goal": "Học hết ngữ pháp TOEIC; làm quen Part 3, 4, 6, 7; Speaking/Writing theo khung mẫu. Mục tiêu ~600–700."
     },
     "3": {
-      "name": "Giai đoạn 3 · Nâng cao & SW (Tuần 8–10)",
-      "goal": "Từ vựng nâng cao, đọc đa đoạn, Part 5 bẫy khó; Speaking Q8–11, Writing email & essay. Mục tiêu ~800."
+      "name": "Giai đoạn 3 · Nâng cao & SW (Tuần 19–27)",
+      "goal": "Từ vựng nâng cao, đọc nhiều đoạn, bẫy Part 5; Speaking Q8–11, viết email và bài luận. Mục tiêu ~800."
     },
     "4": {
-      "name": "Giai đoạn 4 · Luyện đề (Tuần 11–12)",
-      "goal": "Full test có bấm giờ, phân tích lỗi, ôn trọng tâm phần yếu. Mục tiêu 900+ LR, 180+ SW."
+      "name": "Giai đoạn 4 · Luyện đề (Tuần 28–34)",
+      "goal": "Mỗi tuần 1 đề Listening + 1 đề Reading có bấm giờ, chữa kỹ câu sai, luyện phần yếu. Mục tiêu 900+ LR, 180+ SW."
     }
   },
   "weeks": [
     {
       "week": 1,
       "phase": 1,
-      "phase_vi": "Giai đoạn 1 · Xây nền (Tuần 1–3)",
+      "phase_vi": "Giai đoạn 1 · Xây nền (Tuần 1–8)",
       "title_vi": "Từ loại & cấu trúc câu",
-      "goal_vi": "Nắm từ loại, thì, cấu trúc câu; 360 từ vựng nền tảng; làm quen Part 1, 2, 5; luyện phát âm qua đọc to.",
+      "goal_vi": "Từ loại, các thì, cấu trúc câu; ~400 từ vựng nền tảng; làm quen Part 1, 2, 5; đọc to để luyện phát âm.",
       "days": [
         {
           "day": 1,
-          "title_vi": "Ngày học 1",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 38,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v01"
+              "ref": "v01",
+              "part": 1
             },
             {
               "type": "grammar",
@@ -42,33 +45,19 @@
             {
               "type": "listening",
               "ref": "1",
-              "count": 6
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 10
-            },
-            {
-              "type": "speaking",
-              "ref": "read-aloud",
-              "count": 1
+              "count": 3
             }
           ]
         },
         {
           "day": 2,
-          "title_vi": "Ngày học 2",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 46,
           "tasks": [
             {
-              "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v01",
-              "ref": "v01"
+              "type": "vocab",
+              "ref": "v01",
+              "part": 2
             },
             {
               "type": "grammar",
@@ -76,34 +65,25 @@
               "label_vi": "Làm lại bài tập ngữ pháp g01 (mục tiêu ≥ 13/15)"
             },
             {
-              "type": "listening",
-              "ref": "1",
-              "count": 6
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 10
-            },
-            {
-              "type": "speaking",
-              "ref": "read-aloud",
-              "count": 1
+              "count": 5
             }
           ]
         },
         {
           "day": 3,
-          "title_vi": "Ngày học 3",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 39,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v02"
+              "ref": "v01",
+              "part": 3
             },
             {
               "type": "grammar",
@@ -111,34 +91,20 @@
             },
             {
               "type": "listening",
-              "ref": "1",
-              "count": 6
-            },
-            {
-              "type": "listening",
               "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 10
-            },
-            {
-              "type": "speaking",
-              "ref": "read-aloud",
-              "count": 1
+              "count": 5
             }
           ]
         },
         {
           "day": 4,
-          "title_vi": "Ngày học 4",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 46,
           "tasks": [
             {
-              "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v02",
-              "ref": "v02"
+              "type": "vocab",
+              "ref": "v02",
+              "part": 1
             },
             {
               "type": "grammar",
@@ -146,89 +112,61 @@
               "label_vi": "Làm lại bài tập ngữ pháp g02 (mục tiêu ≥ 13/15)"
             },
             {
-              "type": "listening",
-              "ref": "1",
-              "count": 6
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 10
-            },
-            {
-              "type": "speaking",
-              "ref": "read-aloud",
-              "count": 1
+              "count": 5
             }
           ]
         },
         {
           "day": 5,
-          "title_vi": "Ngày học 5",
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 31,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v03"
-            },
-            {
-              "type": "grammar",
-              "ref": "g03"
+              "ref": "v02",
+              "part": 2
             },
             {
               "type": "listening",
               "ref": "1",
-              "count": 6
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
+              "count": 3
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 10
+              "count": 5
             },
             {
-              "type": "speaking",
-              "ref": "read-aloud",
-              "count": 1
+              "type": "listening",
+              "ref": "2",
+              "count": 5
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 5
             }
           ]
         },
         {
           "day": 6,
-          "title_vi": "Ngày học 6",
+          "title_vi": "Speaking & Writing",
+          "minutes": 31,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v03",
-              "ref": "v03"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
-              "type": "grammar",
-              "ref": "g03",
-              "label_vi": "Làm lại bài tập ngữ pháp g03 (mục tiêu ≥ 13/15)"
-            },
-            {
-              "type": "listening",
-              "ref": "1",
-              "count": 6
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 10
+              "type": "speaking",
+              "ref": "read-aloud",
+              "count": 1
             },
             {
               "type": "speaking",
@@ -239,16 +177,21 @@
         },
         {
           "day": 7,
-          "title_vi": "Ôn tập & kiểm tra tuần",
+          "title_vi": "Ôn nhẹ cuối tuần",
+          "minutes": 31,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn tất cả flashcard đến hạn"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
-              "type": "test",
-              "ref": "mini-lr",
-              "label_vi": "Mini test LR 50 câu – đo tiến bộ tuần"
+              "type": "listening",
+              "ref": "real/voa-001"
+            },
+            {
+              "type": "speaking",
+              "ref": "read-aloud",
+              "count": 1
             }
           ]
         }
@@ -257,17 +200,66 @@
     {
       "week": 2,
       "phase": 1,
-      "phase_vi": "Giai đoạn 1 · Xây nền (Tuần 1–3)",
-      "title_vi": "Các thì cơ bản",
-      "goal_vi": "Nắm từ loại, thì, cấu trúc câu; 360 từ vựng nền tảng; làm quen Part 1, 2, 5; luyện phát âm qua đọc to.",
+      "phase_vi": "Giai đoạn 1 · Xây nền (Tuần 1–8)",
+      "title_vi": "Thì hiện tại & quá khứ",
+      "goal_vi": "Từ loại, các thì, cấu trúc câu; ~400 từ vựng nền tảng; làm quen Part 1, 2, 5; đọc to để luyện phát âm.",
       "days": [
         {
           "day": 8,
-          "title_vi": "Ngày học 7",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 38,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v04"
+              "ref": "v02",
+              "part": 3
+            },
+            {
+              "type": "grammar",
+              "ref": "g03"
+            },
+            {
+              "type": "listening",
+              "ref": "1",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "day": 9,
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 46,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v03",
+              "part": 1
+            },
+            {
+              "type": "grammar",
+              "ref": "g03",
+              "label_vi": "Làm lại bài tập ngữ pháp g03 (mục tiêu ≥ 13/15)"
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "day": 10,
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v03",
+              "part": 2
             },
             {
               "type": "grammar",
@@ -275,34 +267,20 @@
             },
             {
               "type": "listening",
-              "ref": "1",
-              "count": 6
-            },
-            {
-              "type": "listening",
               "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 10
-            },
-            {
-              "type": "speaking",
-              "ref": "read-aloud",
-              "count": 1
+              "count": 5
             }
           ]
         },
         {
-          "day": 9,
-          "title_vi": "Ngày học 8",
+          "day": 11,
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 46,
           "tasks": [
             {
-              "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v04",
-              "ref": "v04"
+              "type": "vocab",
+              "ref": "v03",
+              "part": 3
             },
             {
               "type": "grammar",
@@ -310,159 +288,61 @@
               "label_vi": "Làm lại bài tập ngữ pháp g04 (mục tiêu ≥ 13/15)"
             },
             {
-              "type": "listening",
-              "ref": "1",
-              "count": 6
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 10
-            },
-            {
-              "type": "speaking",
-              "ref": "read-aloud",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "day": 10,
-          "title_vi": "Ngày học 9",
-          "tasks": [
-            {
-              "type": "vocab",
-              "ref": "v05"
-            },
-            {
-              "type": "grammar",
-              "ref": "g05"
-            },
-            {
-              "type": "listening",
-              "ref": "1",
-              "count": 6
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 10
-            },
-            {
-              "type": "speaking",
-              "ref": "read-aloud",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "day": 11,
-          "title_vi": "Ngày học 10",
-          "tasks": [
-            {
               "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v05",
-              "ref": "v05"
-            },
-            {
-              "type": "grammar",
-              "ref": "g05",
-              "label_vi": "Làm lại bài tập ngữ pháp g05 (mục tiêu ≥ 13/15)"
-            },
-            {
-              "type": "listening",
-              "ref": "1",
-              "count": 6
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 10
-            },
-            {
-              "type": "speaking",
-              "ref": "read-aloud",
-              "count": 1
+              "count": 5
             }
           ]
         },
         {
           "day": 12,
-          "title_vi": "Ngày học 11",
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 31,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v06"
-            },
-            {
-              "type": "grammar",
-              "ref": "g06"
+              "ref": "v04",
+              "part": 1
             },
             {
               "type": "listening",
               "ref": "1",
-              "count": 6
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
+              "count": 3
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 10
+              "count": 5
             },
             {
-              "type": "speaking",
-              "ref": "read-aloud",
-              "count": 1
+              "type": "listening",
+              "ref": "2",
+              "count": 5
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 5
             }
           ]
         },
         {
           "day": 13,
-          "title_vi": "Ngày học 12",
+          "title_vi": "Speaking & Writing",
+          "minutes": 31,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v06",
-              "ref": "v06"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
-              "type": "grammar",
-              "ref": "g06",
-              "label_vi": "Làm lại bài tập ngữ pháp g06 (mục tiêu ≥ 13/15)"
-            },
-            {
-              "type": "listening",
-              "ref": "1",
-              "count": 6
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 10
+              "type": "speaking",
+              "ref": "read-aloud",
+              "count": 1
             },
             {
               "type": "speaking",
@@ -473,16 +353,17 @@
         },
         {
           "day": 14,
-          "title_vi": "Ôn tập & kiểm tra tuần",
+          "title_vi": "Mini test 2 tuần",
+          "minutes": 47,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn tất cả flashcard đến hạn"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "test",
               "ref": "mini-lr",
-              "label_vi": "Mini test LR 50 câu – đo tiến bộ tuần"
+              "label_vi": "Mini test LR ~50 câu (40 phút) – đo tiến bộ"
             }
           ]
         }
@@ -491,212 +372,149 @@
     {
       "week": 3,
       "phase": 1,
-      "phase_vi": "Giai đoạn 1 · Xây nền (Tuần 1–3)",
-      "title_vi": "Danh từ, đại từ, tính/trạng từ",
-      "goal_vi": "Nắm từ loại, thì, cấu trúc câu; 360 từ vựng nền tảng; làm quen Part 1, 2, 5; luyện phát âm qua đọc to.",
+      "phase_vi": "Giai đoạn 1 · Xây nền (Tuần 1–8)",
+      "title_vi": "Thì hoàn thành & tương lai",
+      "goal_vi": "Từ loại, các thì, cấu trúc câu; ~400 từ vựng nền tảng; làm quen Part 1, 2, 5; đọc to để luyện phát âm.",
       "days": [
         {
           "day": 15,
-          "title_vi": "Ngày học 13",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 38,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v07"
+              "ref": "v04",
+              "part": 2
             },
             {
               "type": "grammar",
-              "ref": "g07"
+              "ref": "g05"
             },
             {
               "type": "listening",
-              "ref": "2",
-              "count": 15
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "speaking",
-              "ref": "read-aloud",
-              "count": 1
+              "ref": "1",
+              "count": 3
             }
           ]
         },
         {
           "day": 16,
-          "title_vi": "Ngày học 14",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 46,
           "tasks": [
             {
-              "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v07",
-              "ref": "v07"
+              "type": "vocab",
+              "ref": "v04",
+              "part": 3
             },
             {
               "type": "grammar",
-              "ref": "g07",
-              "label_vi": "Làm lại bài tập ngữ pháp g07 (mục tiêu ≥ 13/15)"
+              "ref": "g05",
+              "label_vi": "Làm lại bài tập ngữ pháp g05 (mục tiêu ≥ 13/15)"
             },
             {
-              "type": "listening",
-              "ref": "2",
-              "count": 15
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 1
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "speaking",
-              "ref": "read-aloud",
-              "count": 1
+              "count": 5
             }
           ]
         },
         {
           "day": 17,
-          "title_vi": "Ngày học 15",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 39,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v08"
+              "ref": "v05",
+              "part": 1
             },
             {
               "type": "grammar",
-              "ref": "g08"
+              "ref": "g06"
             },
             {
               "type": "listening",
               "ref": "2",
-              "count": 15
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "speaking",
-              "ref": "read-aloud",
-              "count": 1
+              "count": 5
             }
           ]
         },
         {
           "day": 18,
-          "title_vi": "Ngày học 16",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 46,
           "tasks": [
             {
-              "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v08",
-              "ref": "v08"
+              "type": "vocab",
+              "ref": "v05",
+              "part": 2
             },
             {
               "type": "grammar",
-              "ref": "g08",
-              "label_vi": "Làm lại bài tập ngữ pháp g08 (mục tiêu ≥ 13/15)"
+              "ref": "g06",
+              "label_vi": "Làm lại bài tập ngữ pháp g06 (mục tiêu ≥ 13/15)"
             },
             {
-              "type": "listening",
-              "ref": "2",
-              "count": 15
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 1
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "speaking",
-              "ref": "read-aloud",
-              "count": 1
+              "count": 5
             }
           ]
         },
         {
           "day": 19,
-          "title_vi": "Ngày học 17",
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 31,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v09"
-            },
-            {
-              "type": "grammar",
-              "ref": "g09"
+              "ref": "v05",
+              "part": 3
             },
             {
               "type": "listening",
-              "ref": "2",
-              "count": 15
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 1
+              "ref": "1",
+              "count": 3
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 15
+              "count": 5
             },
             {
-              "type": "speaking",
-              "ref": "read-aloud",
-              "count": 1
+              "type": "listening",
+              "ref": "2",
+              "count": 5
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 5
             }
           ]
         },
         {
           "day": 20,
-          "title_vi": "Ngày học 18",
+          "title_vi": "Speaking & Writing",
+          "minutes": 31,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v09",
-              "ref": "v09"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
-              "type": "grammar",
-              "ref": "g09",
-              "label_vi": "Làm lại bài tập ngữ pháp g09 (mục tiêu ≥ 13/15)"
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 15
-            },
-            {
-              "type": "listening",
-              "ref": "3",
+              "type": "speaking",
+              "ref": "read-aloud",
               "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 15
             },
             {
               "type": "speaking",
@@ -707,310 +525,16 @@
         },
         {
           "day": 21,
-          "title_vi": "Ôn tập & kiểm tra tuần",
+          "title_vi": "Ôn nhẹ cuối tuần",
+          "minutes": 31,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn tất cả flashcard đến hạn"
-            },
-            {
-              "type": "test",
-              "ref": "mini-lr",
-              "label_vi": "Mini test LR 50 câu – đo tiến bộ tuần"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "week": 4,
-      "phase": 2,
-      "phase_vi": "Giai đoạn 2 · Kỹ năng LR (Tuần 4–7)",
-      "title_vi": "Giới từ, liên từ, bị động",
-      "goal_vi": "Hoàn thành ngữ pháp TOEIC; chinh phục Part 3, 4, 6, 7; bắt đầu Speaking/Writing có template. Mục tiêu ~600–700.",
-      "days": [
-        {
-          "day": 22,
-          "title_vi": "Ngày học 19",
-          "tasks": [
-            {
-              "type": "vocab",
-              "ref": "v10"
-            },
-            {
-              "type": "grammar",
-              "ref": "g10"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 2
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "speaking",
-              "ref": "describe-picture",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "day": 23,
-          "title_vi": "Ngày học 20",
-          "tasks": [
-            {
-              "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v10",
-              "ref": "v10"
-            },
-            {
-              "type": "grammar",
-              "ref": "g10",
-              "label_vi": "Làm lại bài tập ngữ pháp g10 (mục tiêu ≥ 13/15)"
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 2
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "writing",
-              "ref": "picture-sentence",
-              "count": 5
-            }
-          ]
-        },
-        {
-          "day": 24,
-          "title_vi": "Ngày học 21",
-          "tasks": [
-            {
-              "type": "vocab",
-              "ref": "v11"
-            },
-            {
-              "type": "grammar",
-              "ref": "g11"
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 2
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "speaking",
-              "ref": "describe-picture",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "day": 25,
-          "title_vi": "Ngày học 22",
-          "tasks": [
-            {
-              "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v11",
-              "ref": "v11"
-            },
-            {
-              "type": "grammar",
-              "ref": "g11",
-              "label_vi": "Làm lại bài tập ngữ pháp g11 (mục tiêu ≥ 13/15)"
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 2
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "writing",
-              "ref": "picture-sentence",
-              "count": 5
-            }
-          ]
-        },
-        {
-          "day": 26,
-          "title_vi": "Ngày học 23",
-          "tasks": [
-            {
-              "type": "vocab",
-              "ref": "v12"
-            },
-            {
-              "type": "grammar",
-              "ref": "g12"
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 2
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "speaking",
-              "ref": "describe-picture",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "day": 27,
-          "title_vi": "Ngày học 24",
-          "tasks": [
-            {
-              "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v12",
-              "ref": "v12"
-            },
-            {
-              "type": "grammar",
-              "ref": "g12",
-              "label_vi": "Làm lại bài tập ngữ pháp g12 (mục tiêu ≥ 13/15)"
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 2
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "writing",
-              "ref": "picture-sentence",
-              "count": 5
-            }
-          ]
-        },
-        {
-          "day": 28,
-          "title_vi": "Ôn tập & kiểm tra tuần",
-          "tasks": [
-            {
-              "type": "review",
-              "label_vi": "Ôn tất cả flashcard đến hạn"
-            },
-            {
-              "type": "test",
-              "ref": "mini-lr",
-              "label_vi": "Mini test LR 50 câu – đo tiến bộ tuần"
+              "ref": "real/voa-002"
             },
             {
               "type": "speaking",
@@ -1022,294 +546,343 @@
       ]
     },
     {
-      "week": 5,
-      "phase": 2,
-      "phase_vi": "Giai đoạn 2 · Kỹ năng LR (Tuần 4–7)",
-      "title_vi": "V-ing/To V, phân từ, mệnh đề quan hệ",
-      "goal_vi": "Hoàn thành ngữ pháp TOEIC; chinh phục Part 3, 4, 6, 7; bắt đầu Speaking/Writing có template. Mục tiêu ~600–700.",
+      "week": 4,
+      "phase": 1,
+      "phase_vi": "Giai đoạn 1 · Xây nền (Tuần 1–8)",
+      "title_vi": "Hòa hợp chủ–vị, danh từ & mạo từ",
+      "goal_vi": "Từ loại, các thì, cấu trúc câu; ~400 từ vựng nền tảng; làm quen Part 1, 2, 5; đọc to để luyện phát âm.",
       "days": [
         {
-          "day": 29,
-          "title_vi": "Ngày học 25",
+          "day": 22,
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 38,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v13"
+              "ref": "v06",
+              "part": 1
             },
             {
               "type": "grammar",
-              "ref": "g13"
+              "ref": "g07"
             },
             {
               "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 2
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "speaking",
-              "ref": "describe-picture",
-              "count": 1
+              "ref": "1",
+              "count": 3
             }
           ]
         },
         {
-          "day": 30,
-          "title_vi": "Ngày học 26",
+          "day": 23,
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 46,
           "tasks": [
             {
-              "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v13",
-              "ref": "v13"
+              "type": "vocab",
+              "ref": "v06",
+              "part": 2
             },
             {
               "type": "grammar",
-              "ref": "g13",
-              "label_vi": "Làm lại bài tập ngữ pháp g13 (mục tiêu ≥ 13/15)"
+              "ref": "g07",
+              "label_vi": "Làm lại bài tập ngữ pháp g07 (mục tiêu ≥ 13/15)"
             },
             {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 2
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 1
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "writing",
-              "ref": "picture-sentence",
               "count": 5
             }
           ]
         },
         {
-          "day": 31,
-          "title_vi": "Ngày học 27",
+          "day": 24,
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 39,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v14"
+              "ref": "v06",
+              "part": 3
             },
             {
               "type": "grammar",
-              "ref": "g14"
+              "ref": "g08"
             },
             {
               "type": "listening",
               "ref": "2",
-              "count": 10
+              "count": 5
+            }
+          ]
+        },
+        {
+          "day": 25,
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 46,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v07",
+              "part": 1
             },
             {
-              "type": "listening",
-              "ref": "3",
-              "count": 2
+              "type": "grammar",
+              "ref": "g08",
+              "label_vi": "Làm lại bài tập ngữ pháp g08 (mục tiêu ≥ 13/15)"
             },
             {
-              "type": "listening",
-              "ref": "4",
-              "count": 1
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 15
+              "count": 5
+            }
+          ]
+        },
+        {
+          "day": 26,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 31,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v07",
+              "part": 2
+            },
+            {
+              "type": "listening",
+              "ref": "1",
+              "count": 3
             },
             {
               "type": "reading",
-              "ref": "6",
+              "ref": "5",
+              "count": 5
+            },
+            {
+              "type": "listening",
+              "ref": "2",
+              "count": 5
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "day": 27,
+          "title_vi": "Speaking & Writing",
+          "minutes": 31,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "speaking",
+              "ref": "read-aloud",
               "count": 1
             },
             {
               "type": "speaking",
-              "ref": "describe-picture",
+              "ref": "read-aloud",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 28,
+          "title_vi": "Mini test 2 tuần",
+          "minutes": 47,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "test",
+              "ref": "mini-lr",
+              "label_vi": "Mini test LR ~50 câu (40 phút) – đo tiến bộ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "phase": 1,
+      "phase_vi": "Giai đoạn 1 · Xây nền (Tuần 1–8)",
+      "title_vi": "Đại từ, tính từ & trạng từ",
+      "goal_vi": "Từ loại, các thì, cấu trúc câu; ~400 từ vựng nền tảng; làm quen Part 1, 2, 5; đọc to để luyện phát âm.",
+      "days": [
+        {
+          "day": 29,
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 40,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v07",
+              "part": 3
+            },
+            {
+              "type": "grammar",
+              "ref": "g09"
+            },
+            {
+              "type": "listening",
+              "ref": "2",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "day": 30,
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 47,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v08",
+              "part": 1
+            },
+            {
+              "type": "grammar",
+              "ref": "g09",
+              "label_vi": "Làm lại bài tập ngữ pháp g09 (mục tiêu ≥ 13/15)"
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "day": 31,
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v08",
+              "part": 2
+            },
+            {
+              "type": "grammar",
+              "ref": "g10"
+            },
+            {
+              "type": "listening",
+              "ref": "3",
               "count": 1
             }
           ]
         },
         {
           "day": 32,
-          "title_vi": "Ngày học 28",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 47,
           "tasks": [
             {
-              "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v14",
-              "ref": "v14"
+              "type": "vocab",
+              "ref": "v08",
+              "part": 3
             },
             {
               "type": "grammar",
-              "ref": "g14",
-              "label_vi": "Làm lại bài tập ngữ pháp g14 (mục tiêu ≥ 13/15)"
+              "ref": "g10",
+              "label_vi": "Làm lại bài tập ngữ pháp g10 (mục tiêu ≥ 13/15)"
             },
             {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 2
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 1
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "writing",
-              "ref": "picture-sentence",
-              "count": 5
+              "count": 6
             }
           ]
         },
         {
           "day": 33,
-          "title_vi": "Ngày học 29",
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 35,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v15"
-            },
-            {
-              "type": "grammar",
-              "ref": "g15"
+              "ref": "v09",
+              "part": 1
             },
             {
               "type": "listening",
               "ref": "2",
-              "count": 10
+              "count": 6
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 6
             },
             {
               "type": "listening",
               "ref": "3",
-              "count": 2
-            },
-            {
-              "type": "listening",
-              "ref": "4",
               "count": 1
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "speaking",
-              "ref": "describe-picture",
-              "count": 1
+              "count": 6
             }
           ]
         },
         {
           "day": 34,
-          "title_vi": "Ngày học 30",
+          "title_vi": "Speaking & Writing",
+          "minutes": 31,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v15",
-              "ref": "v15"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
-              "type": "grammar",
-              "ref": "g15",
-              "label_vi": "Làm lại bài tập ngữ pháp g15 (mục tiêu ≥ 13/15)"
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 2
-            },
-            {
-              "type": "listening",
-              "ref": "4",
+              "type": "speaking",
+              "ref": "read-aloud",
               "count": 1
             },
             {
-              "type": "reading",
-              "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
+              "type": "speaking",
+              "ref": "read-aloud",
               "count": 1
-            },
-            {
-              "type": "writing",
-              "ref": "picture-sentence",
-              "count": 5
             }
           ]
         },
         {
           "day": 35,
-          "title_vi": "Ôn tập & kiểm tra tuần",
+          "title_vi": "Ôn nhẹ cuối tuần",
+          "minutes": 31,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn tất cả flashcard đến hạn"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
-              "type": "test",
-              "ref": "mini-lr",
-              "label_vi": "Mini test LR 50 câu – đo tiến bộ tuần"
+              "type": "listening",
+              "ref": "real/voa-003"
             },
             {
               "type": "speaking",
@@ -1322,293 +895,150 @@
     },
     {
       "week": 6,
-      "phase": 2,
-      "phase_vi": "Giai đoạn 2 · Kỹ năng LR (Tuần 4–7)",
-      "title_vi": "Mệnh đề danh ngữ, điều kiện, giả định",
-      "goal_vi": "Hoàn thành ngữ pháp TOEIC; chinh phục Part 3, 4, 6, 7; bắt đầu Speaking/Writing có template. Mục tiêu ~600–700.",
+      "phase": 1,
+      "phase_vi": "Giai đoạn 1 · Xây nền (Tuần 1–8)",
+      "title_vi": "So sánh & giới từ",
+      "goal_vi": "Từ loại, các thì, cấu trúc câu; ~400 từ vựng nền tảng; làm quen Part 1, 2, 5; đọc to để luyện phát âm.",
       "days": [
         {
           "day": 36,
-          "title_vi": "Ngày học 31",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 40,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v16"
+              "ref": "v09",
+              "part": 2
             },
             {
               "type": "grammar",
-              "ref": "g16"
+              "ref": "g11"
             },
             {
               "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "speaking",
-              "ref": "respond-questions",
-              "count": 1
+              "ref": "2",
+              "count": 6
             }
           ]
         },
         {
           "day": 37,
-          "title_vi": "Ngày học 32",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 47,
           "tasks": [
             {
-              "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v16",
-              "ref": "v16"
+              "type": "vocab",
+              "ref": "v09",
+              "part": 3
             },
             {
               "type": "grammar",
-              "ref": "g16",
-              "label_vi": "Làm lại bài tập ngữ pháp g16 (mục tiêu ≥ 13/15)"
+              "ref": "g11",
+              "label_vi": "Làm lại bài tập ngữ pháp g11 (mục tiêu ≥ 13/15)"
             },
             {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 2
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "writing",
-              "ref": "email-response",
-              "count": 1
+              "count": 6
             }
           ]
         },
         {
           "day": 38,
-          "title_vi": "Ngày học 33",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 39,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v17"
+              "ref": "v10",
+              "part": 1
             },
             {
               "type": "grammar",
-              "ref": "g17"
+              "ref": "g12"
             },
             {
               "type": "listening",
               "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "speaking",
-              "ref": "respond-questions",
               "count": 1
             }
           ]
         },
         {
           "day": 39,
-          "title_vi": "Ngày học 34",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 47,
           "tasks": [
             {
-              "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v17",
-              "ref": "v17"
+              "type": "vocab",
+              "ref": "v10",
+              "part": 2
             },
             {
               "type": "grammar",
-              "ref": "g17",
-              "label_vi": "Làm lại bài tập ngữ pháp g17 (mục tiêu ≥ 13/15)"
+              "ref": "g12",
+              "label_vi": "Làm lại bài tập ngữ pháp g12 (mục tiêu ≥ 13/15)"
             },
             {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 2
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "writing",
-              "ref": "email-response",
-              "count": 1
+              "count": 6
             }
           ]
         },
         {
           "day": 40,
-          "title_vi": "Ngày học 35",
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 35,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v18"
-            },
-            {
-              "type": "grammar",
-              "ref": "g18"
+              "ref": "v10",
+              "part": 3
             },
             {
               "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 2
+              "ref": "2",
+              "count": 6
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 15
+              "count": 6
             },
             {
-              "type": "reading",
-              "ref": "6",
+              "type": "listening",
+              "ref": "3",
               "count": 1
             },
             {
               "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "speaking",
-              "ref": "respond-questions",
-              "count": 1
+              "ref": "5",
+              "count": 6
             }
           ]
         },
         {
           "day": 41,
-          "title_vi": "Ngày học 36",
+          "title_vi": "Speaking & Writing",
+          "minutes": 31,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v18",
-              "ref": "v18"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
-              "type": "grammar",
-              "ref": "g18",
-              "label_vi": "Làm lại bài tập ngữ pháp g18 (mục tiêu ≥ 13/15)"
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
+              "type": "speaking",
+              "ref": "read-aloud",
               "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "writing",
-              "ref": "email-response",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "day": 42,
-          "title_vi": "Ôn tập & kiểm tra tuần",
-          "tasks": [
-            {
-              "type": "review",
-              "label_vi": "Ôn tất cả flashcard đến hạn"
-            },
-            {
-              "type": "test",
-              "ref": "mini-lr",
-              "label_vi": "Mini test LR 50 câu – đo tiến bộ tuần"
             },
             {
               "type": "speaking",
@@ -1616,298 +1046,191 @@
               "count": 1
             }
           ]
+        },
+        {
+          "day": 42,
+          "title_vi": "Mini test 2 tuần",
+          "minutes": 47,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "test",
+              "ref": "mini-lr",
+              "label_vi": "Mini test LR ~50 câu (40 phút) – đo tiến bộ"
+            }
+          ]
         }
       ]
     },
     {
       "week": 7,
-      "phase": 2,
-      "phase_vi": "Giai đoạn 2 · Kỹ năng LR (Tuần 4–7)",
-      "title_vi": "Từ loại Part 5, đảo ngữ, từ chỉ lượng",
-      "goal_vi": "Hoàn thành ngữ pháp TOEIC; chinh phục Part 3, 4, 6, 7; bắt đầu Speaking/Writing có template. Mục tiêu ~600–700.",
+      "phase": 1,
+      "phase_vi": "Giai đoạn 1 · Xây nền (Tuần 1–8)",
+      "title_vi": "Liên từ & câu bị động",
+      "goal_vi": "Từ loại, các thì, cấu trúc câu; ~400 từ vựng nền tảng; làm quen Part 1, 2, 5; đọc to để luyện phát âm.",
       "days": [
         {
           "day": 43,
-          "title_vi": "Ngày học 37",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 40,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v19"
+              "ref": "v11",
+              "part": 1
             },
             {
               "type": "grammar",
-              "ref": "g19"
+              "ref": "g13"
             },
             {
               "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "speaking",
-              "ref": "respond-questions",
-              "count": 1
+              "ref": "2",
+              "count": 6
             }
           ]
         },
         {
           "day": 44,
-          "title_vi": "Ngày học 38",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 47,
           "tasks": [
             {
-              "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v19",
-              "ref": "v19"
+              "type": "vocab",
+              "ref": "v11",
+              "part": 2
             },
             {
               "type": "grammar",
-              "ref": "g19",
-              "label_vi": "Làm lại bài tập ngữ pháp g19 (mục tiêu ≥ 13/15)"
+              "ref": "g13",
+              "label_vi": "Làm lại bài tập ngữ pháp g13 (mục tiêu ≥ 13/15)"
             },
             {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 2
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "writing",
-              "ref": "email-response",
-              "count": 1
+              "count": 6
             }
           ]
         },
         {
           "day": 45,
-          "title_vi": "Ngày học 39",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 39,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v20"
+              "ref": "v11",
+              "part": 3
             },
             {
               "type": "grammar",
-              "ref": "g20"
+              "ref": "g14"
             },
             {
               "type": "listening",
               "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "speaking",
-              "ref": "respond-questions",
               "count": 1
             }
           ]
         },
         {
           "day": 46,
-          "title_vi": "Ngày học 40",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 47,
           "tasks": [
             {
-              "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v20",
-              "ref": "v20"
+              "type": "vocab",
+              "ref": "v12",
+              "part": 1
             },
             {
               "type": "grammar",
-              "ref": "g20",
-              "label_vi": "Làm lại bài tập ngữ pháp g20 (mục tiêu ≥ 13/15)"
+              "ref": "g14",
+              "label_vi": "Làm lại bài tập ngữ pháp g14 (mục tiêu ≥ 13/15)"
             },
             {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 2
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
-              "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "writing",
-              "ref": "email-response",
-              "count": 1
+              "count": 6
             }
           ]
         },
         {
           "day": 47,
-          "title_vi": "Ngày học 41",
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 35,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v21"
-            },
-            {
-              "type": "grammar",
-              "ref": "g21"
+              "ref": "v12",
+              "part": 2
             },
             {
               "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 2
+              "ref": "2",
+              "count": 6
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 15
+              "count": 6
             },
             {
-              "type": "reading",
-              "ref": "6",
+              "type": "listening",
+              "ref": "3",
               "count": 1
             },
             {
               "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "speaking",
-              "ref": "respond-questions",
-              "count": 1
+              "ref": "5",
+              "count": 6
             }
           ]
         },
         {
           "day": 48,
-          "title_vi": "Ngày học 42",
+          "title_vi": "Speaking & Writing",
+          "minutes": 31,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v21",
-              "ref": "v21"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
-              "type": "grammar",
-              "ref": "g21",
-              "label_vi": "Làm lại bài tập ngữ pháp g21 (mục tiêu ≥ 13/15)"
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 15
-            },
-            {
-              "type": "reading",
-              "ref": "6",
+              "type": "speaking",
+              "ref": "describe-picture",
               "count": 1
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
             },
             {
               "type": "writing",
-              "ref": "email-response",
-              "count": 1
+              "ref": "picture-sentence",
+              "count": 5
             }
           ]
         },
         {
           "day": 49,
-          "title_vi": "Ôn tập & kiểm tra tuần",
+          "title_vi": "Ôn nhẹ cuối tuần",
+          "minutes": 31,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn tất cả flashcard đến hạn"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
-              "type": "test",
-              "ref": "mini-lr",
-              "label_vi": "Mini test LR 50 câu – đo tiến bộ tuần"
+              "type": "listening",
+              "ref": "real/voa-004"
             },
             {
               "type": "speaking",
@@ -1920,328 +1243,171 @@
     },
     {
       "week": 8,
-      "phase": 3,
-      "phase_vi": "Giai đoạn 3 · Nâng cao & SW (Tuần 8–10)",
-      "title_vi": "Đọc đa đoạn & Speaking Q5–10",
-      "goal_vi": "Từ vựng nâng cao, đọc đa đoạn, Part 5 bẫy khó; Speaking Q8–11, Writing email & essay. Mục tiêu ~800.",
+      "phase": 1,
+      "phase_vi": "Giai đoạn 1 · Xây nền (Tuần 1–8)",
+      "title_vi": "V-ing/To V & phân từ",
+      "goal_vi": "Từ loại, các thì, cấu trúc câu; ~400 từ vựng nền tảng; làm quen Part 1, 2, 5; đọc to để luyện phát âm.",
       "days": [
         {
           "day": 50,
-          "title_vi": "Ngày học 43",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 40,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v22"
+              "ref": "v12",
+              "part": 3
             },
             {
               "type": "grammar",
-              "ref": "g22"
+              "ref": "g15"
             },
             {
               "type": "listening",
               "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 3
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 20
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
-              "count": 1
-            },
-            {
-              "type": "speaking",
-              "ref": "respond-info",
-              "count": 1
+              "count": 6
             }
           ]
         },
         {
           "day": 51,
-          "title_vi": "Ngày học 44",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 47,
           "tasks": [
             {
-              "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v22",
-              "ref": "v22"
+              "type": "vocab",
+              "ref": "v13",
+              "part": 1
             },
             {
               "type": "grammar",
-              "ref": "g22",
-              "label_vi": "Làm lại bài tập ngữ pháp g22 (mục tiêu ≥ 13/15)"
+              "ref": "g15",
+              "label_vi": "Làm lại bài tập ngữ pháp g15 (mục tiêu ≥ 13/15)"
             },
             {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 3
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 20
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
-              "count": 1
-            },
-            {
-              "type": "writing",
-              "ref": "email-response",
-              "count": 1
+              "count": 6
             }
           ]
         },
         {
           "day": 52,
-          "title_vi": "Ngày học 45",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 39,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v23"
+              "ref": "v13",
+              "part": 2
             },
             {
               "type": "grammar",
-              "ref": "g23"
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
+              "ref": "g16"
             },
             {
               "type": "listening",
               "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 3
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 20
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
-              "count": 1
-            },
-            {
-              "type": "speaking",
-              "ref": "respond-info",
               "count": 1
             }
           ]
         },
         {
           "day": 53,
-          "title_vi": "Ngày học 46",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 47,
           "tasks": [
             {
-              "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v23",
-              "ref": "v23"
+              "type": "vocab",
+              "ref": "v13",
+              "part": 3
             },
             {
               "type": "grammar",
-              "ref": "g23",
-              "label_vi": "Làm lại bài tập ngữ pháp g23 (mục tiêu ≥ 13/15)"
+              "ref": "g16",
+              "label_vi": "Làm lại bài tập ngữ pháp g16 (mục tiêu ≥ 13/15)"
             },
             {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 3
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 20
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
-              "count": 1
-            },
-            {
-              "type": "writing",
-              "ref": "email-response",
-              "count": 1
+              "count": 6
             }
           ]
         },
         {
           "day": 54,
-          "title_vi": "Ngày học 47",
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 35,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v24"
-            },
-            {
-              "type": "grammar",
-              "ref": "g24"
+              "ref": "v14",
+              "part": 1
             },
             {
               "type": "listening",
               "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 3
+              "count": 6
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 20
+              "count": 6
             },
             {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
+              "type": "listening",
+              "ref": "3",
               "count": 1
             },
             {
-              "type": "speaking",
-              "ref": "respond-info",
-              "count": 1
+              "type": "reading",
+              "ref": "5",
+              "count": 6
             }
           ]
         },
         {
           "day": 55,
-          "title_vi": "Ngày học 48",
+          "title_vi": "Speaking & Writing",
+          "minutes": 31,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v24",
-              "ref": "v24"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
-              "type": "grammar",
-              "ref": "g24",
-              "label_vi": "Làm lại bài tập ngữ pháp g24 (mục tiêu ≥ 13/15)"
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 3
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 20
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
+              "type": "speaking",
+              "ref": "describe-picture",
               "count": 1
             },
             {
               "type": "writing",
-              "ref": "email-response",
-              "count": 1
+              "ref": "picture-sentence",
+              "count": 5
             }
           ]
         },
         {
           "day": 56,
-          "title_vi": "Ôn tập & kiểm tra tuần",
+          "title_vi": "Mini test 2 tuần",
+          "minutes": 47,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn tất cả flashcard đến hạn"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "test",
               "ref": "mini-lr",
-              "label_vi": "Mini test LR 50 câu – đo tiến bộ tuần"
-            },
-            {
-              "type": "speaking",
-              "ref": "express-opinion",
-              "count": 1
+              "label_vi": "Mini test LR ~50 câu (40 phút) – đo tiến bộ"
             }
           ]
         }
@@ -2249,300 +1415,169 @@
     },
     {
       "week": 9,
-      "phase": 3,
-      "phase_vi": "Giai đoạn 3 · Nâng cao & SW (Tuần 8–10)",
-      "title_vi": "Từ vựng nâng cao & bài luận",
-      "goal_vi": "Từ vựng nâng cao, đọc đa đoạn, Part 5 bẫy khó; Speaking Q8–11, Writing email & essay. Mục tiêu ~800.",
+      "phase": 2,
+      "phase_vi": "Giai đoạn 2 · Kỹ năng LR (Tuần 9–18)",
+      "title_vi": "Mệnh đề quan hệ & danh ngữ",
+      "goal_vi": "Học hết ngữ pháp TOEIC; làm quen Part 3, 4, 6, 7; Speaking/Writing theo khung mẫu. Mục tiêu ~600–700.",
       "days": [
         {
           "day": 57,
-          "title_vi": "Ngày học 49",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 39,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v25"
+              "ref": "v14",
+              "part": 2
             },
             {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
+              "type": "grammar",
+              "ref": "g17"
             },
             {
               "type": "listening",
               "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 3
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 20
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
-              "count": 1
-            },
-            {
-              "type": "speaking",
-              "ref": "express-opinion",
               "count": 1
             }
           ]
         },
         {
           "day": 58,
-          "title_vi": "Ngày học 50",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 49,
           "tasks": [
             {
+              "type": "vocab",
+              "ref": "v14",
+              "part": 3
+            },
+            {
+              "type": "grammar",
+              "ref": "g17",
+              "label_vi": "Làm lại bài tập ngữ pháp g17 (mục tiêu ≥ 13/15)"
+            },
+            {
               "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v25",
-              "ref": "v25"
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 3
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 20
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
-              "count": 1
-            },
-            {
-              "type": "writing",
-              "ref": "opinion-essay",
-              "count": 1
+              "count": 8
             }
           ]
         },
         {
           "day": 59,
-          "title_vi": "Ngày học 51",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 39,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v26"
+              "ref": "v15",
+              "part": 1
             },
             {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
+              "type": "grammar",
+              "ref": "g18"
             },
             {
               "type": "listening",
               "ref": "4",
-              "count": 3
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 20
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
-              "count": 1
-            },
-            {
-              "type": "speaking",
-              "ref": "express-opinion",
               "count": 1
             }
           ]
         },
         {
           "day": 60,
-          "title_vi": "Ngày học 52",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 48,
           "tasks": [
             {
+              "type": "vocab",
+              "ref": "v15",
+              "part": 2
+            },
+            {
+              "type": "grammar",
+              "ref": "g18",
+              "label_vi": "Làm lại bài tập ngữ pháp g18 (mục tiêu ≥ 13/15)"
+            },
+            {
               "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v26",
-              "ref": "v26"
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 3
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 20
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
               "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
-              "count": 1
-            },
-            {
-              "type": "writing",
-              "ref": "opinion-essay",
               "count": 1
             }
           ]
         },
         {
           "day": 61,
-          "title_vi": "Ngày học 53",
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 33,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v27"
+              "ref": "v15",
+              "part": 3
             },
             {
               "type": "listening",
               "ref": "2",
-              "count": 10
+              "count": 8
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 1
             },
             {
               "type": "listening",
               "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 3
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 20
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
-              "count": 1
-            },
-            {
-              "type": "speaking",
-              "ref": "express-opinion",
               "count": 1
             }
           ]
         },
         {
           "day": 62,
-          "title_vi": "Ngày học 54",
+          "title_vi": "Speaking & Writing",
+          "minutes": 31,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v27",
-              "ref": "v27"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 3
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 20
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
+              "type": "speaking",
+              "ref": "describe-picture",
               "count": 1
             },
             {
               "type": "writing",
-              "ref": "opinion-essay",
-              "count": 1
+              "ref": "picture-sentence",
+              "count": 5
             }
           ]
         },
         {
           "day": 63,
-          "title_vi": "Ôn tập & kiểm tra tuần",
+          "title_vi": "Ôn nhẹ cuối tuần",
+          "minutes": 31,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn tất cả flashcard đến hạn"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
-              "type": "test",
-              "ref": "mini-lr",
-              "label_vi": "Mini test LR 50 câu – đo tiến bộ tuần"
+              "type": "listening",
+              "ref": "real/voa-005"
             },
             {
               "type": "speaking",
-              "ref": "express-opinion",
+              "ref": "describe-picture",
               "count": 1
             }
           ]
@@ -2551,301 +1586,166 @@
     },
     {
       "week": 10,
-      "phase": 3,
-      "phase_vi": "Giai đoạn 3 · Nâng cao & SW (Tuần 8–10)",
-      "title_vi": "Tổng ôn & mini test",
-      "goal_vi": "Từ vựng nâng cao, đọc đa đoạn, Part 5 bẫy khó; Speaking Q8–11, Writing email & essay. Mục tiêu ~800.",
+      "phase": 2,
+      "phase_vi": "Giai đoạn 2 · Kỹ năng LR (Tuần 9–18)",
+      "title_vi": "Câu điều kiện & giả định",
+      "goal_vi": "Học hết ngữ pháp TOEIC; làm quen Part 3, 4, 6, 7; Speaking/Writing theo khung mẫu. Mục tiêu ~600–700.",
       "days": [
         {
           "day": 64,
-          "title_vi": "Ngày học 55",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 42,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v28"
+              "ref": "v16",
+              "part": 1
             },
             {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 3
+              "type": "grammar",
+              "ref": "g19"
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 20
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
-              "count": 1
-            },
-            {
-              "type": "speaking",
-              "ref": "express-opinion",
-              "count": 1
+              "count": 8
             }
           ]
         },
         {
           "day": 65,
-          "title_vi": "Ngày học 56",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 46,
           "tasks": [
             {
+              "type": "vocab",
+              "ref": "v16",
+              "part": 2
+            },
+            {
+              "type": "grammar",
+              "ref": "g19",
+              "label_vi": "Làm lại bài tập ngữ pháp g19 (mục tiêu ≥ 13/15)"
+            },
+            {
               "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v28",
-              "ref": "v28"
-            },
-            {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "listening",
               "ref": "4",
-              "count": 3
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 20
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
-              "count": 1
-            },
-            {
-              "type": "writing",
-              "ref": "opinion-essay",
               "count": 1
             }
           ]
         },
         {
           "day": 66,
-          "title_vi": "Ngày học 57",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 41,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v29"
+              "ref": "v16",
+              "part": 3
             },
             {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 3
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 20
+              "type": "grammar",
+              "ref": "g20"
             },
             {
               "type": "reading",
               "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
-              "count": 1
-            },
-            {
-              "type": "speaking",
-              "ref": "express-opinion",
               "count": 1
             }
           ]
         },
         {
           "day": 67,
-          "title_vi": "Ngày học 58",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 49,
           "tasks": [
             {
+              "type": "vocab",
+              "ref": "v17",
+              "part": 1
+            },
+            {
+              "type": "grammar",
+              "ref": "g20",
+              "label_vi": "Làm lại bài tập ngữ pháp g20 (mục tiêu ≥ 13/15)"
+            },
+            {
               "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v29",
-              "ref": "v29"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "listening",
               "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 3
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 20
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
-              "count": 1
-            },
-            {
-              "type": "writing",
-              "ref": "opinion-essay",
-              "count": 1
+              "count": 8
             }
           ]
         },
         {
           "day": 68,
-          "title_vi": "Ngày học 59",
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 33,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v30"
+              "ref": "v17",
+              "part": 2
             },
             {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
+              "type": "reading",
+              "ref": "6",
+              "count": 1
             },
             {
               "type": "listening",
               "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 3
+              "count": 1
             },
             {
               "type": "reading",
               "ref": "5",
-              "count": 20
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
-              "count": 1
-            },
-            {
-              "type": "speaking",
-              "ref": "express-opinion",
-              "count": 1
+              "count": 8
             }
           ]
         },
         {
           "day": 69,
-          "title_vi": "Ngày học 60",
+          "title_vi": "Speaking & Writing",
+          "minutes": 31,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn flashcard + quiz chủ đề v30",
-              "ref": "v30"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
-              "type": "listening",
-              "ref": "2",
-              "count": 10
-            },
-            {
-              "type": "listening",
-              "ref": "3",
-              "count": 3
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 3
-            },
-            {
-              "type": "reading",
-              "ref": "5",
-              "count": 20
-            },
-            {
-              "type": "reading",
-              "ref": "7s",
-              "count": 2
-            },
-            {
-              "type": "reading",
-              "ref": "7m",
+              "type": "speaking",
+              "ref": "describe-picture",
               "count": 1
             },
             {
               "type": "writing",
-              "ref": "opinion-essay",
-              "count": 1
+              "ref": "picture-sentence",
+              "count": 5
             }
           ]
         },
         {
           "day": 70,
-          "title_vi": "Ôn tập & kiểm tra tuần",
+          "title_vi": "Mini test 2 tuần",
+          "minutes": 47,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn tất cả flashcard đến hạn"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "test",
               "ref": "mini-lr",
-              "label_vi": "Mini test LR 50 câu – đo tiến bộ tuần"
-            },
-            {
-              "type": "speaking",
-              "ref": "express-opinion",
-              "count": 1
+              "label_vi": "Mini test LR ~50 câu (40 phút) – đo tiến bộ"
             }
           ]
         }
@@ -2853,132 +1753,170 @@
     },
     {
       "week": 11,
-      "phase": 4,
-      "phase_vi": "Giai đoạn 4 · Luyện đề (Tuần 11–12)",
-      "title_vi": "Full test LR #1–#2",
-      "goal_vi": "Full test có bấm giờ, phân tích lỗi, ôn trọng tâm phần yếu. Mục tiêu 900+ LR, 180+ SW.",
+      "phase": 2,
+      "phase_vi": "Giai đoạn 2 · Kỹ năng LR (Tuần 9–18)",
+      "title_vi": "Động từ khuyết thiếu & từ loại Part 5",
+      "goal_vi": "Học hết ngữ pháp TOEIC; làm quen Part 3, 4, 6, 7; Speaking/Writing theo khung mẫu. Mục tiêu ~600–700.",
       "days": [
         {
           "day": 71,
-          "title_vi": "Full test LR",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 39,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v31"
+              "ref": "v17",
+              "part": 3
             },
             {
-              "type": "test",
-              "ref": "full-lr",
-              "label_vi": "Full test LR 200 câu (bấm giờ 120 phút)"
+              "type": "grammar",
+              "ref": "g21"
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 1
             }
           ]
         },
         {
           "day": 72,
-          "title_vi": "Chữa đề & luyện phần yếu",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 48,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v32"
+              "ref": "v18",
+              "part": 1
+            },
+            {
+              "type": "grammar",
+              "ref": "g21",
+              "label_vi": "Làm lại bài tập ngữ pháp g21 (mục tiêu ≥ 13/15)"
             },
             {
               "type": "review",
-              "label_vi": "Chữa đề: đọc lại giải thích mọi câu sai, ghi từ mới"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
-              "ref": "5",
-              "count": 30
+              "ref": "7s",
+              "count": 1
             }
           ]
         },
         {
           "day": 73,
-          "title_vi": "Chữa đề & luyện phần yếu",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 42,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v33"
+              "ref": "v18",
+              "part": 2
+            },
+            {
+              "type": "grammar",
+              "ref": "g22"
             },
             {
               "type": "listening",
-              "ref": "3",
-              "count": 4
-            },
-            {
-              "type": "listening",
-              "ref": "4",
-              "count": 4
-            },
-            {
-              "type": "speaking",
-              "ref": "express-opinion",
-              "count": 2
+              "ref": "2",
+              "count": 8
             }
           ]
         },
         {
           "day": 74,
-          "title_vi": "Chữa đề & luyện phần yếu",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 49,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v34"
+              "ref": "v18",
+              "part": 3
+            },
+            {
+              "type": "grammar",
+              "ref": "g22",
+              "label_vi": "Làm lại bài tập ngữ pháp g22 (mục tiêu ≥ 13/15)"
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
               "type": "reading",
-              "ref": "7m",
-              "count": 3
-            },
-            {
-              "type": "writing",
-              "ref": "opinion-essay",
+              "ref": "6",
               "count": 1
             }
           ]
         },
         {
           "day": 75,
-          "title_vi": "Thi thử SW",
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 30,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v35"
+              "ref": "v19",
+              "part": 1
             },
             {
-              "type": "test",
-              "ref": "sw",
-              "label_vi": "Thi thử Speaking & Writing đầy đủ"
+              "type": "listening",
+              "ref": "3",
+              "count": 1
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 8
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 1
             }
           ]
         },
         {
           "day": 76,
-          "title_vi": "Chữa đề & luyện phần yếu",
+          "title_vi": "Speaking & Writing",
+          "minutes": 34,
           "tasks": [
             {
-              "type": "vocab",
-              "ref": "v36"
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
-              "type": "test",
-              "ref": "mini-lr",
-              "label_vi": "Mini test LR 50 câu"
+              "type": "speaking",
+              "ref": "respond-questions",
+              "count": 1
             },
             {
-              "type": "reading",
-              "ref": "6",
-              "count": 2
+              "type": "writing",
+              "ref": "email-response",
+              "count": 1
             }
           ]
         },
         {
           "day": 77,
-          "title_vi": "Nghỉ nhẹ & ôn",
+          "title_vi": "Ôn nhẹ cuối tuần",
+          "minutes": 31,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn flashcard đến hạn + xem lại \"Cấu trúc & mẹo\""
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "listening",
+              "ref": "real/voa-006"
+            },
+            {
+              "type": "speaking",
+              "ref": "respond-questions",
+              "count": 1
             }
           ]
         }
@@ -2986,82 +1924,1400 @@
     },
     {
       "week": 12,
-      "phase": 4,
-      "phase_vi": "Giai đoạn 4 · Luyện đề (Tuần 11–12)",
-      "title_vi": "Full test LR & SW #3, nước rút",
-      "goal_vi": "Full test có bấm giờ, phân tích lỗi, ôn trọng tâm phần yếu. Mục tiêu 900+ LR, 180+ SW.",
+      "phase": 2,
+      "phase_vi": "Giai đoạn 2 · Kỹ năng LR (Tuần 9–18)",
+      "title_vi": "Đảo ngữ & từ chỉ lượng",
+      "goal_vi": "Học hết ngữ pháp TOEIC; làm quen Part 3, 4, 6, 7; Speaking/Writing theo khung mẫu. Mục tiêu ~600–700.",
       "days": [
         {
           "day": 78,
-          "title_vi": "Full test LR",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 41,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v37"
+              "ref": "v19",
+              "part": 2
             },
             {
-              "type": "test",
-              "ref": "full-lr",
-              "label_vi": "Full test LR 200 câu (bấm giờ 120 phút)"
+              "type": "grammar",
+              "ref": "g23"
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 1
             }
           ]
         },
         {
           "day": 79,
-          "title_vi": "Chữa đề & luyện phần yếu",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 49,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v38"
+              "ref": "v19",
+              "part": 3
+            },
+            {
+              "type": "grammar",
+              "ref": "g23",
+              "label_vi": "Làm lại bài tập ngữ pháp g23 (mục tiêu ≥ 13/15)"
             },
             {
               "type": "review",
-              "label_vi": "Chữa đề: đọc lại giải thích mọi câu sai, ghi từ mới"
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
             },
             {
-              "type": "reading",
-              "ref": "5",
-              "count": 30
+              "type": "listening",
+              "ref": "2",
+              "count": 8
             }
           ]
         },
         {
           "day": 80,
-          "title_vi": "Chữa đề & luyện phần yếu",
+          "title_vi": "Bài ngữ pháp mới",
+          "minutes": 42,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v39"
+              "ref": "v20",
+              "part": 1
             },
             {
-              "type": "listening",
-              "ref": "3",
-              "count": 4
+              "type": "grammar",
+              "ref": "g24"
             },
             {
-              "type": "listening",
-              "ref": "4",
-              "count": 4
-            },
-            {
-              "type": "speaking",
-              "ref": "express-opinion",
-              "count": 2
+              "type": "reading",
+              "ref": "6",
+              "count": 1
             }
           ]
         },
         {
           "day": 81,
-          "title_vi": "Chữa đề & luyện phần yếu",
+          "title_vi": "Củng cố ngữ pháp",
+          "minutes": 46,
           "tasks": [
             {
               "type": "vocab",
-              "ref": "v40"
+              "ref": "v20",
+              "part": 2
+            },
+            {
+              "type": "grammar",
+              "ref": "g24",
+              "label_vi": "Làm lại bài tập ngữ pháp g24 (mục tiêu ≥ 13/15)"
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 82,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v20",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 8
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 1
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 83,
+          "title_vi": "Speaking & Writing",
+          "minutes": 34,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "speaking",
+              "ref": "respond-questions",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "email-response",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 84,
+          "title_vi": "Mini test 2 tuần",
+          "minutes": 47,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "test",
+              "ref": "mini-lr",
+              "label_vi": "Mini test LR ~50 câu (40 phút) – đo tiến bộ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "phase": 2,
+      "phase_vi": "Giai đoạn 2 · Kỹ năng LR (Tuần 9–18)",
+      "title_vi": "Luyện kỹ năng LR",
+      "goal_vi": "Học hết ngữ pháp TOEIC; làm quen Part 3, 4, 6, 7; Speaking/Writing theo khung mẫu. Mục tiêu ~600–700.",
+      "days": [
+        {
+          "day": 85,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 33,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v21",
+              "part": 1
+            },
+            {
+              "type": "listening",
+              "ref": "2",
+              "count": 8
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 86,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v21",
+              "part": 2
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 8
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 87,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v21",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "2",
+              "count": 8
+            },
+            {
+              "type": "speaking",
+              "ref": "respond-questions",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 88,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v22",
+              "part": 1
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 89,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v22",
+              "part": 2
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 8
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 1
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 90,
+          "title_vi": "Speaking & Writing",
+          "minutes": 34,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "speaking",
+              "ref": "respond-questions",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "email-response",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 91,
+          "title_vi": "Ôn nhẹ cuối tuần",
+          "minutes": 31,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "listening",
+              "ref": "real/voa-007"
+            },
+            {
+              "type": "speaking",
+              "ref": "respond-questions",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "phase": 2,
+      "phase_vi": "Giai đoạn 2 · Kỹ năng LR (Tuần 9–18)",
+      "title_vi": "Luyện kỹ năng LR",
+      "goal_vi": "Học hết ngữ pháp TOEIC; làm quen Part 3, 4, 6, 7; Speaking/Writing theo khung mẫu. Mục tiêu ~600–700.",
+      "days": [
+        {
+          "day": 92,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 33,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v22",
+              "part": 3
+            },
+            {
+              "type": "listening",
+              "ref": "2",
+              "count": 8
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 93,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v23",
+              "part": 1
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 8
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 94,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v23",
+              "part": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "2",
+              "count": 8
+            },
+            {
+              "type": "speaking",
+              "ref": "respond-questions",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 95,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v23",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 96,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v24",
+              "part": 1
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 8
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 1
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 97,
+          "title_vi": "Speaking & Writing",
+          "minutes": 34,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "speaking",
+              "ref": "respond-questions",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "email-response",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 98,
+          "title_vi": "Mini test 2 tuần",
+          "minutes": 47,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "test",
+              "ref": "mini-lr",
+              "label_vi": "Mini test LR ~50 câu (40 phút) – đo tiến bộ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 15,
+      "phase": 2,
+      "phase_vi": "Giai đoạn 2 · Kỹ năng LR (Tuần 9–18)",
+      "title_vi": "Luyện kỹ năng LR",
+      "goal_vi": "Học hết ngữ pháp TOEIC; làm quen Part 3, 4, 6, 7; Speaking/Writing theo khung mẫu. Mục tiêu ~600–700.",
+      "days": [
+        {
+          "day": 99,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 33,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v24",
+              "part": 2
+            },
+            {
+              "type": "listening",
+              "ref": "2",
+              "count": 8
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 100,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v24",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 8
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 101,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v25",
+              "part": 1
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "2",
+              "count": 8
+            },
+            {
+              "type": "speaking",
+              "ref": "respond-info",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 102,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v25",
+              "part": 2
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 103,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v25",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 8
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 1
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 104,
+          "title_vi": "Speaking & Writing",
+          "minutes": 34,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "speaking",
+              "ref": "respond-info",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "email-response",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 105,
+          "title_vi": "Ôn nhẹ cuối tuần",
+          "minutes": 31,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "listening",
+              "ref": "real/voa-008"
+            },
+            {
+              "type": "speaking",
+              "ref": "respond-info",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "phase": 2,
+      "phase_vi": "Giai đoạn 2 · Kỹ năng LR (Tuần 9–18)",
+      "title_vi": "Luyện kỹ năng LR",
+      "goal_vi": "Học hết ngữ pháp TOEIC; làm quen Part 3, 4, 6, 7; Speaking/Writing theo khung mẫu. Mục tiêu ~600–700.",
+      "days": [
+        {
+          "day": 106,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 33,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v26",
+              "part": 1
+            },
+            {
+              "type": "listening",
+              "ref": "2",
+              "count": 8
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 107,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v26",
+              "part": 2
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 8
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 108,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v26",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "2",
+              "count": 8
+            },
+            {
+              "type": "speaking",
+              "ref": "respond-info",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 109,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v27",
+              "part": 1
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 110,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v27",
+              "part": 2
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 8
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 1
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 111,
+          "title_vi": "Speaking & Writing",
+          "minutes": 34,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "speaking",
+              "ref": "respond-info",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "email-response",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 112,
+          "title_vi": "Mini test 2 tuần",
+          "minutes": 47,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "test",
+              "ref": "mini-lr",
+              "label_vi": "Mini test LR ~50 câu (40 phút) – đo tiến bộ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 17,
+      "phase": 2,
+      "phase_vi": "Giai đoạn 2 · Kỹ năng LR (Tuần 9–18)",
+      "title_vi": "Luyện kỹ năng LR",
+      "goal_vi": "Học hết ngữ pháp TOEIC; làm quen Part 3, 4, 6, 7; Speaking/Writing theo khung mẫu. Mục tiêu ~600–700.",
+      "days": [
+        {
+          "day": 113,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 33,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v27",
+              "part": 3
+            },
+            {
+              "type": "listening",
+              "ref": "2",
+              "count": 8
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 114,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v28",
+              "part": 1
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 8
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 115,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v28",
+              "part": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "2",
+              "count": 8
+            },
+            {
+              "type": "speaking",
+              "ref": "respond-info",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 116,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v28",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 117,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v29",
+              "part": 1
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 8
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 1
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 118,
+          "title_vi": "Speaking & Writing",
+          "minutes": 34,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "speaking",
+              "ref": "respond-info",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "email-response",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 119,
+          "title_vi": "Ôn nhẹ cuối tuần",
+          "minutes": 31,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "listening",
+              "ref": "real/voa-009"
+            },
+            {
+              "type": "speaking",
+              "ref": "respond-info",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 18,
+      "phase": 2,
+      "phase_vi": "Giai đoạn 2 · Kỹ năng LR (Tuần 9–18)",
+      "title_vi": "Luyện kỹ năng LR",
+      "goal_vi": "Học hết ngữ pháp TOEIC; làm quen Part 3, 4, 6, 7; Speaking/Writing theo khung mẫu. Mục tiêu ~600–700.",
+      "days": [
+        {
+          "day": 120,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 33,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v29",
+              "part": 2
+            },
+            {
+              "type": "listening",
+              "ref": "2",
+              "count": 8
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 121,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v29",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 8
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 122,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v30",
+              "part": 1
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "2",
+              "count": 8
+            },
+            {
+              "type": "speaking",
+              "ref": "respond-info",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 123,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v30",
+              "part": 2
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 124,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v30",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 8
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 1
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 125,
+          "title_vi": "Speaking & Writing",
+          "minutes": 34,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "speaking",
+              "ref": "respond-info",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "email-response",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 126,
+          "title_vi": "Mini test 2 tuần",
+          "minutes": 47,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "test",
+              "ref": "mini-lr",
+              "label_vi": "Mini test LR ~50 câu (40 phút) – đo tiến bộ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 19,
+      "phase": 3,
+      "phase_vi": "Giai đoạn 3 · Nâng cao & SW (Tuần 19–27)",
+      "title_vi": "Nâng cao & Speaking/Writing",
+      "goal_vi": "Từ vựng nâng cao, đọc nhiều đoạn, bẫy Part 5; Speaking Q8–11, viết email và bài luận. Mục tiêu ~800.",
+      "days": [
+        {
+          "day": 127,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 34,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v31",
+              "part": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
             },
             {
               "type": "reading",
               "ref": "7m",
-              "count": 3
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 128,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v31",
+              "part": 2
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 10
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 129,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 54,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v31",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 130,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 41,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v32",
+              "part": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 131,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v32",
+              "part": 2
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "day": 132,
+          "title_vi": "Speaking & Writing",
+          "minutes": 49,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
             },
             {
               "type": "writing",
@@ -3071,24 +3327,48 @@
           ]
         },
         {
-          "day": 82,
-          "title_vi": "Thi thử SW",
+          "day": 133,
+          "title_vi": "Ôn nhẹ cuối tuần",
+          "minutes": 31,
           "tasks": [
             {
-              "type": "test",
-              "ref": "sw",
-              "label_vi": "Thi thử Speaking & Writing đầy đủ"
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "listening",
+              "ref": "real/voa-010"
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "week": 20,
+      "phase": 3,
+      "phase_vi": "Giai đoạn 3 · Nâng cao & SW (Tuần 19–27)",
+      "title_vi": "Nâng cao & Speaking/Writing",
+      "goal_vi": "Từ vựng nâng cao, đọc nhiều đoạn, bẫy Part 5; Speaking Q8–11, viết email và bài luận. Mục tiêu ~800.",
+      "days": [
         {
-          "day": 83,
-          "title_vi": "Chữa đề & luyện phần yếu",
+          "day": 134,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 42,
           "tasks": [
             {
-              "type": "test",
-              "ref": "mini-lr",
-              "label_vi": "Mini test LR 50 câu"
+              "type": "vocab",
+              "ref": "v32",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
             },
             {
               "type": "reading",
@@ -3098,12 +3378,2257 @@
           ]
         },
         {
-          "day": 84,
-          "title_vi": "Nghỉ nhẹ & ôn",
+          "day": 135,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 41,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v33",
+              "part": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 136,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 44,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v33",
+              "part": 2
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 10
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 137,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 49,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v33",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 138,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 34,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v34",
+              "part": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 139,
+          "title_vi": "Speaking & Writing",
+          "minutes": 49,
           "tasks": [
             {
               "type": "review",
-              "label_vi": "Ôn flashcard đến hạn + xem lại \"Cấu trúc & mẹo\""
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "opinion-essay",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 140,
+          "title_vi": "Mini test 2 tuần",
+          "minutes": 47,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "test",
+              "ref": "mini-lr",
+              "label_vi": "Mini test LR ~50 câu (40 phút) – đo tiến bộ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 21,
+      "phase": 3,
+      "phase_vi": "Giai đoạn 3 · Nâng cao & SW (Tuần 19–27)",
+      "title_vi": "Nâng cao & Speaking/Writing",
+      "goal_vi": "Từ vựng nâng cao, đọc nhiều đoạn, bẫy Part 5; Speaking Q8–11, viết email và bài luận. Mục tiêu ~800.",
+      "days": [
+        {
+          "day": 141,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v34",
+              "part": 2
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "day": 142,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 49,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v34",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 143,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 46,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v35",
+              "part": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 1
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 144,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v35",
+              "part": 2
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 10
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 145,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 42,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v35",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 146,
+          "title_vi": "Speaking & Writing",
+          "minutes": 49,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "opinion-essay",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 147,
+          "title_vi": "Ôn nhẹ cuối tuần",
+          "minutes": 31,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "listening",
+              "ref": "real/voa-011"
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 22,
+      "phase": 3,
+      "phase_vi": "Giai đoạn 3 · Nâng cao & SW (Tuần 19–27)",
+      "title_vi": "Nâng cao & Speaking/Writing",
+      "goal_vi": "Từ vựng nâng cao, đọc nhiều đoạn, bẫy Part 5; Speaking Q8–11, viết email và bài luận. Mục tiêu ~800.",
+      "days": [
+        {
+          "day": 148,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 34,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v36",
+              "part": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 149,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v36",
+              "part": 2
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 10
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 150,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 54,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v36",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 151,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 41,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v37",
+              "part": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 152,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v37",
+              "part": 2
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "day": 153,
+          "title_vi": "Speaking & Writing",
+          "minutes": 49,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "opinion-essay",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 154,
+          "title_vi": "Mini test 2 tuần",
+          "minutes": 47,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "test",
+              "ref": "mini-lr",
+              "label_vi": "Mini test LR ~50 câu (40 phút) – đo tiến bộ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 23,
+      "phase": 3,
+      "phase_vi": "Giai đoạn 3 · Nâng cao & SW (Tuần 19–27)",
+      "title_vi": "Nâng cao & Speaking/Writing",
+      "goal_vi": "Từ vựng nâng cao, đọc nhiều đoạn, bẫy Part 5; Speaking Q8–11, viết email và bài luận. Mục tiêu ~800.",
+      "days": [
+        {
+          "day": 155,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 42,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v37",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 156,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 41,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v38",
+              "part": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 157,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 44,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v38",
+              "part": 2
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 10
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 158,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 49,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v38",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 159,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 34,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v39",
+              "part": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 160,
+          "title_vi": "Speaking & Writing",
+          "minutes": 49,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "opinion-essay",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 161,
+          "title_vi": "Ôn nhẹ cuối tuần",
+          "minutes": 31,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "listening",
+              "ref": "real/voa-012"
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 24,
+      "phase": 3,
+      "phase_vi": "Giai đoạn 3 · Nâng cao & SW (Tuần 19–27)",
+      "title_vi": "Nâng cao & Speaking/Writing",
+      "goal_vi": "Từ vựng nâng cao, đọc nhiều đoạn, bẫy Part 5; Speaking Q8–11, viết email và bài luận. Mục tiêu ~800.",
+      "days": [
+        {
+          "day": 162,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v39",
+              "part": 2
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "day": 163,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 49,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v39",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 164,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 46,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v40",
+              "part": 1
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 1
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 165,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v40",
+              "part": 2
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 10
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 166,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 42,
+          "tasks": [
+            {
+              "type": "vocab",
+              "ref": "v40",
+              "part": 3
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 167,
+          "title_vi": "Speaking & Writing",
+          "minutes": 49,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "opinion-essay",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 168,
+          "title_vi": "Mini test 2 tuần",
+          "minutes": 47,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "test",
+              "ref": "mini-lr",
+              "label_vi": "Mini test LR ~50 câu (40 phút) – đo tiến bộ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 25,
+      "phase": 3,
+      "phase_vi": "Giai đoạn 3 · Nâng cao & SW (Tuần 19–27)",
+      "title_vi": "Nâng cao & Speaking/Writing",
+      "goal_vi": "Từ vựng nâng cao, đọc nhiều đoạn, bẫy Part 5; Speaking Q8–11, viết email và bài luận. Mục tiêu ~800.",
+      "days": [
+        {
+          "day": 169,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 170,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 31,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 10
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 171,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 172,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "day": 173,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 37,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 174,
+          "title_vi": "Speaking & Writing",
+          "minutes": 49,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "opinion-essay",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 175,
+          "title_vi": "Ôn nhẹ cuối tuần",
+          "minutes": 31,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "listening",
+              "ref": "real/voa-013"
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 26,
+      "phase": 3,
+      "phase_vi": "Giai đoạn 3 · Nâng cao & SW (Tuần 19–27)",
+      "title_vi": "Nâng cao & Speaking/Writing",
+      "goal_vi": "Từ vựng nâng cao, đọc nhiều đoạn, bẫy Part 5; Speaking Q8–11, viết email và bài luận. Mục tiêu ~800.",
+      "days": [
+        {
+          "day": 176,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 177,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 31,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 10
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 178,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 179,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "day": 180,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 37,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 181,
+          "title_vi": "Speaking & Writing",
+          "minutes": 49,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "opinion-essay",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 182,
+          "title_vi": "Mini test 2 tuần",
+          "minutes": 47,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "test",
+              "ref": "mini-lr",
+              "label_vi": "Mini test LR ~50 câu (40 phút) – đo tiến bộ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 27,
+      "phase": 3,
+      "phase_vi": "Giai đoạn 3 · Nâng cao & SW (Tuần 19–27)",
+      "title_vi": "Nâng cao & Speaking/Writing",
+      "goal_vi": "Từ vựng nâng cao, đọc nhiều đoạn, bẫy Part 5; Speaking Q8–11, viết email và bài luận. Mục tiêu ~800.",
+      "days": [
+        {
+          "day": 183,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 184,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 31,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 10
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 185,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 186,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 39,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 1
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "day": 187,
+          "title_vi": "Luyện kỹ năng",
+          "minutes": 37,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 188,
+          "title_vi": "Speaking & Writing",
+          "minutes": 49,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "opinion-essay",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 189,
+          "title_vi": "Ôn nhẹ cuối tuần",
+          "minutes": 31,
+          "tasks": [
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            },
+            {
+              "type": "listening",
+              "ref": "real/voa-014"
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 28,
+      "phase": 4,
+      "phase_vi": "Giai đoạn 4 · Luyện đề (Tuần 28–34)",
+      "title_vi": "Luyện đề #1",
+      "goal_vi": "Mỗi tuần 1 đề Listening + 1 đề Reading có bấm giờ, chữa kỹ câu sai, luyện phần yếu. Mục tiêu 900+ LR, 180+ SW.",
+      "days": [
+        {
+          "day": 190,
+          "title_vi": "Đề Listening",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "test",
+              "ref": "full-l",
+              "label_vi": "Đề Listening #1 – 100 câu, bấm giờ 45 phút"
+            }
+          ]
+        },
+        {
+          "day": 191,
+          "title_vi": "Chữa đề Listening",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "review",
+              "test": "full-l",
+              "label_vi": "Chữa đề Listening: nghe lại từng câu sai, đọc transcript"
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 192,
+          "title_vi": "Đọc Part 7",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 193,
+          "title_vi": "Part 5–6 & nói",
+          "minutes": 48,
+          "tasks": [
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 20
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 194,
+          "title_vi": "Đề Reading",
+          "minutes": 75,
+          "tasks": [
+            {
+              "type": "test",
+              "ref": "full-r",
+              "label_vi": "Đề Reading #1 – 100 câu, bấm giờ 75 phút (buổi dài nhất tuần)"
+            }
+          ]
+        },
+        {
+          "day": 195,
+          "title_vi": "Chữa đề Reading",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "review",
+              "test": "full-r",
+              "label_vi": "Chữa đề Reading: ghi lại từ mới & lý do sai"
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 196,
+          "title_vi": "Speaking & Writing",
+          "minutes": 34,
+          "tasks": [
+            {
+              "type": "speaking",
+              "ref": "respond-info",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "email-response",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 29,
+      "phase": 4,
+      "phase_vi": "Giai đoạn 4 · Luyện đề (Tuần 28–34)",
+      "title_vi": "Luyện đề #2",
+      "goal_vi": "Mỗi tuần 1 đề Listening + 1 đề Reading có bấm giờ, chữa kỹ câu sai, luyện phần yếu. Mục tiêu 900+ LR, 180+ SW.",
+      "days": [
+        {
+          "day": 197,
+          "title_vi": "Đề Listening",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "test",
+              "ref": "full-l",
+              "label_vi": "Đề Listening #2 – 100 câu, bấm giờ 45 phút"
+            }
+          ]
+        },
+        {
+          "day": 198,
+          "title_vi": "Chữa đề Listening",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "review",
+              "test": "full-l",
+              "label_vi": "Chữa đề Listening: nghe lại từng câu sai, đọc transcript"
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 199,
+          "title_vi": "Đọc Part 7",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 200,
+          "title_vi": "Part 5–6 & nói",
+          "minutes": 48,
+          "tasks": [
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 20
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 201,
+          "title_vi": "Đề Reading",
+          "minutes": 75,
+          "tasks": [
+            {
+              "type": "test",
+              "ref": "full-r",
+              "label_vi": "Đề Reading #2 – 100 câu, bấm giờ 75 phút (buổi dài nhất tuần)"
+            }
+          ]
+        },
+        {
+          "day": 202,
+          "title_vi": "Chữa đề Reading",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "review",
+              "test": "full-r",
+              "label_vi": "Chữa đề Reading: ghi lại từ mới & lý do sai"
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 203,
+          "title_vi": "Speaking & Writing",
+          "minutes": 49,
+          "tasks": [
+            {
+              "type": "speaking",
+              "ref": "respond-info",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "opinion-essay",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 30,
+      "phase": 4,
+      "phase_vi": "Giai đoạn 4 · Luyện đề (Tuần 28–34)",
+      "title_vi": "Luyện đề #3",
+      "goal_vi": "Mỗi tuần 1 đề Listening + 1 đề Reading có bấm giờ, chữa kỹ câu sai, luyện phần yếu. Mục tiêu 900+ LR, 180+ SW.",
+      "days": [
+        {
+          "day": 204,
+          "title_vi": "Đề Listening",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "test",
+              "ref": "full-l",
+              "label_vi": "Đề Listening #3 – 100 câu, bấm giờ 45 phút"
+            }
+          ]
+        },
+        {
+          "day": 205,
+          "title_vi": "Chữa đề Listening",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "review",
+              "test": "full-l",
+              "label_vi": "Chữa đề Listening: nghe lại từng câu sai, đọc transcript"
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 206,
+          "title_vi": "Đọc Part 7",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 207,
+          "title_vi": "Part 5–6 & nói",
+          "minutes": 48,
+          "tasks": [
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 20
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 208,
+          "title_vi": "Đề Reading",
+          "minutes": 75,
+          "tasks": [
+            {
+              "type": "test",
+              "ref": "full-r",
+              "label_vi": "Đề Reading #3 – 100 câu, bấm giờ 75 phút (buổi dài nhất tuần)"
+            }
+          ]
+        },
+        {
+          "day": 209,
+          "title_vi": "Chữa đề Reading",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "review",
+              "test": "full-r",
+              "label_vi": "Chữa đề Reading: ghi lại từ mới & lý do sai"
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 210,
+          "title_vi": "Speaking & Writing",
+          "minutes": 34,
+          "tasks": [
+            {
+              "type": "speaking",
+              "ref": "respond-info",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "email-response",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 31,
+      "phase": 4,
+      "phase_vi": "Giai đoạn 4 · Luyện đề (Tuần 28–34)",
+      "title_vi": "Luyện đề #4",
+      "goal_vi": "Mỗi tuần 1 đề Listening + 1 đề Reading có bấm giờ, chữa kỹ câu sai, luyện phần yếu. Mục tiêu 900+ LR, 180+ SW.",
+      "days": [
+        {
+          "day": 211,
+          "title_vi": "Đề Listening",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "test",
+              "ref": "full-l",
+              "label_vi": "Đề Listening #4 – 100 câu, bấm giờ 45 phút"
+            }
+          ]
+        },
+        {
+          "day": 212,
+          "title_vi": "Chữa đề Listening",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "review",
+              "test": "full-l",
+              "label_vi": "Chữa đề Listening: nghe lại từng câu sai, đọc transcript"
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 213,
+          "title_vi": "Đọc Part 7",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 214,
+          "title_vi": "Part 5–6 & nói",
+          "minutes": 48,
+          "tasks": [
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 20
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 215,
+          "title_vi": "Đề Reading",
+          "minutes": 75,
+          "tasks": [
+            {
+              "type": "test",
+              "ref": "full-r",
+              "label_vi": "Đề Reading #4 – 100 câu, bấm giờ 75 phút (buổi dài nhất tuần)"
+            }
+          ]
+        },
+        {
+          "day": 216,
+          "title_vi": "Chữa đề Reading",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "review",
+              "test": "full-r",
+              "label_vi": "Chữa đề Reading: ghi lại từ mới & lý do sai"
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 217,
+          "title_vi": "Thi thử SW",
+          "minutes": 80,
+          "tasks": [
+            {
+              "type": "test",
+              "ref": "sw",
+              "label_vi": "Thi thử Speaking & Writing (~80 phút, chia 2 lần cũng được)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 32,
+      "phase": 4,
+      "phase_vi": "Giai đoạn 4 · Luyện đề (Tuần 28–34)",
+      "title_vi": "Luyện đề #5",
+      "goal_vi": "Mỗi tuần 1 đề Listening + 1 đề Reading có bấm giờ, chữa kỹ câu sai, luyện phần yếu. Mục tiêu 900+ LR, 180+ SW.",
+      "days": [
+        {
+          "day": 218,
+          "title_vi": "Đề Listening",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "test",
+              "ref": "full-l",
+              "label_vi": "Đề Listening #5 – 100 câu, bấm giờ 45 phút"
+            }
+          ]
+        },
+        {
+          "day": 219,
+          "title_vi": "Chữa đề Listening",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "review",
+              "test": "full-l",
+              "label_vi": "Chữa đề Listening: nghe lại từng câu sai, đọc transcript"
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 220,
+          "title_vi": "Đọc Part 7",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 221,
+          "title_vi": "Part 5–6 & nói",
+          "minutes": 48,
+          "tasks": [
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 20
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 222,
+          "title_vi": "Đề Reading",
+          "minutes": 75,
+          "tasks": [
+            {
+              "type": "test",
+              "ref": "full-r",
+              "label_vi": "Đề Reading #5 – 100 câu, bấm giờ 75 phút (buổi dài nhất tuần)"
+            }
+          ]
+        },
+        {
+          "day": 223,
+          "title_vi": "Chữa đề Reading",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "review",
+              "test": "full-r",
+              "label_vi": "Chữa đề Reading: ghi lại từ mới & lý do sai"
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 224,
+          "title_vi": "Speaking & Writing",
+          "minutes": 34,
+          "tasks": [
+            {
+              "type": "speaking",
+              "ref": "respond-info",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "email-response",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 33,
+      "phase": 4,
+      "phase_vi": "Giai đoạn 4 · Luyện đề (Tuần 28–34)",
+      "title_vi": "Luyện đề #6",
+      "goal_vi": "Mỗi tuần 1 đề Listening + 1 đề Reading có bấm giờ, chữa kỹ câu sai, luyện phần yếu. Mục tiêu 900+ LR, 180+ SW.",
+      "days": [
+        {
+          "day": 225,
+          "title_vi": "Đề Listening",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "test",
+              "ref": "full-l",
+              "label_vi": "Đề Listening #6 – 100 câu, bấm giờ 45 phút"
+            }
+          ]
+        },
+        {
+          "day": 226,
+          "title_vi": "Chữa đề Listening",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "review",
+              "test": "full-l",
+              "label_vi": "Chữa đề Listening: nghe lại từng câu sai, đọc transcript"
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 227,
+          "title_vi": "Đọc Part 7",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 228,
+          "title_vi": "Part 5–6 & nói",
+          "minutes": 48,
+          "tasks": [
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 20
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 229,
+          "title_vi": "Đề Reading",
+          "minutes": 75,
+          "tasks": [
+            {
+              "type": "test",
+              "ref": "full-r",
+              "label_vi": "Đề Reading #6 – 100 câu, bấm giờ 75 phút (buổi dài nhất tuần)"
+            }
+          ]
+        },
+        {
+          "day": 230,
+          "title_vi": "Chữa đề Reading",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "review",
+              "test": "full-r",
+              "label_vi": "Chữa đề Reading: ghi lại từ mới & lý do sai"
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 231,
+          "title_vi": "Speaking & Writing",
+          "minutes": 49,
+          "tasks": [
+            {
+              "type": "speaking",
+              "ref": "respond-info",
+              "count": 1
+            },
+            {
+              "type": "writing",
+              "ref": "opinion-essay",
+              "count": 1
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 34,
+      "phase": 4,
+      "phase_vi": "Giai đoạn 4 · Luyện đề (Tuần 28–34)",
+      "title_vi": "Luyện đề #7",
+      "goal_vi": "Mỗi tuần 1 đề Listening + 1 đề Reading có bấm giờ, chữa kỹ câu sai, luyện phần yếu. Mục tiêu 900+ LR, 180+ SW.",
+      "days": [
+        {
+          "day": 232,
+          "title_vi": "Đề Listening",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "test",
+              "ref": "full-l",
+              "label_vi": "Đề Listening #7 – 100 câu, bấm giờ 45 phút"
+            }
+          ]
+        },
+        {
+          "day": 233,
+          "title_vi": "Chữa đề Listening",
+          "minutes": 32,
+          "tasks": [
+            {
+              "type": "review",
+              "test": "full-l",
+              "label_vi": "Chữa đề Listening: nghe lại từng câu sai, đọc transcript"
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 234,
+          "title_vi": "Đọc Part 7",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "reading",
+              "ref": "7m",
+              "count": 2
+            },
+            {
+              "type": "reading",
+              "ref": "7s",
+              "count": 2
+            },
+            {
+              "type": "review",
+              "label_vi": "Ôn flashcard đến hạn (~5–10 phút)"
+            }
+          ]
+        },
+        {
+          "day": 235,
+          "title_vi": "Part 5–6 & nói",
+          "minutes": 48,
+          "tasks": [
+            {
+              "type": "reading",
+              "ref": "5",
+              "count": 20
+            },
+            {
+              "type": "reading",
+              "ref": "6",
+              "count": 2
+            },
+            {
+              "type": "speaking",
+              "ref": "express-opinion",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "day": 236,
+          "title_vi": "Đề Reading",
+          "minutes": 75,
+          "tasks": [
+            {
+              "type": "test",
+              "ref": "full-r",
+              "label_vi": "Đề Reading #7 – 100 câu, bấm giờ 75 phút (buổi dài nhất tuần)"
+            }
+          ]
+        },
+        {
+          "day": 237,
+          "title_vi": "Chữa đề Reading",
+          "minutes": 45,
+          "tasks": [
+            {
+              "type": "review",
+              "test": "full-r",
+              "label_vi": "Chữa đề Reading: ghi lại từ mới & lý do sai"
+            },
+            {
+              "type": "listening",
+              "ref": "3",
+              "count": 2
+            },
+            {
+              "type": "listening",
+              "ref": "4",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "day": 238,
+          "title_vi": "Thi thử SW",
+          "minutes": 80,
+          "tasks": [
+            {
+              "type": "test",
+              "ref": "sw",
+              "label_vi": "Thi thử Speaking & Writing (~80 phút, chia 2 lần cũng được)"
             }
           ]
         }

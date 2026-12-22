@@ -22,7 +22,7 @@ export default function Settings() {
       <PageHeader title="⚙️ Cài đặt" />
       <Card title="📅 Lộ trình & giao diện">
         <Form layout="vertical">
-          <Form.Item label="Ngày bắt đầu lộ trình" extra="Đổi ngày này nếu bạn học chậm/nhanh hơn kế hoạch — trang Hôm nay sẽ hiện đúng ngày học.">
+          <Form.Item label="Ngày bắt đầu lộ trình" extra="Chỉ dùng để so sánh nhanh/chậm với kế hoạch (~1 buổi mỗi ngày). Buổi học tiếp theo luôn là buổi đầu tiên bạn chưa làm xong, nên học vượt hay nghỉ đều không sao.">
             <DatePicker value={dayjs(st.startDate)} onChange={(d) => d && set('startDate', d.format('YYYY-MM-DD'))} format="DD/MM/YYYY" allowClear={false} />
           </Form.Item>
           <Form.Item label="Chế độ tối"><Switch checked={!!st.dark} onChange={(v) => set('dark', v)} /></Form.Item>
