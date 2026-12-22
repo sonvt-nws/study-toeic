@@ -18,7 +18,7 @@ Chạy hoàn toàn tĩnh trên **GitHub Pages**: không cần server hay databas
 | 📝 **Writing** | Q1–5 viết câu theo tranh, Q6–7 trả lời email, Q8 bài luận. Có đồng hồ, đếm từ, checklist tự chấm và bài mẫu. |
 | 🏁 **Thi thử** | Mini test LR 50 câu, Full test LR 200 câu (ước tính điểm theo thang 990), thi thử SW đầy đủ. Có lịch sử điểm. |
 | 🔗 **Tài nguyên** | Link đề mẫu chính thức miễn phí của ETS/IIG và các trang luyện đề Việt Nam & quốc tế (làm trực tiếp trên trang gốc), ghi công ảnh. |
-| ☁️ **Đồng bộ** | Tự lưu tiến độ trong trình duyệt; kết nối API riêng trên Vercel (thư mục `sync-api/`, Vercel Blob private + mã hoá) để dùng chung tiến độ giữa máy tính và điện thoại. Xem `sync-api/README.md`. |
+| ☁️ **Đồng bộ** | Tự lưu tiến độ trong trình duyệt; dán một token GitHub (quyền gist) ở Cài đặt để dùng chung tiến độ giữa máy tính và điện thoại qua một gist bí mật. |
 | 💾 **Sao lưu** | Xuất/nhập tiến độ ra file JSON để chuyển sang máy khác. |
 
 ## Cấu trúc thư mục
